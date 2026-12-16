@@ -123,7 +123,7 @@ Alternate Earth Modifiers upgrades are *not* kept next to their parents by this 
 
 - Exact IDs of new rows and the new Title rows. (The Alternate Earths interval boundaries are known: `qtxn` and `head--AltEarDiv`.)
 - `cost` behavior for objects lacking an SP score.
-- Whether `cyoa/md_export/config/powers/shardless.py` and `cyoa/tools/meta.py` (both reference `rbdo`) need touching — they should not, as the Original row keeps its ID.
+- `cyoa/md_export/config/powers/shardless.py` and `cyoa/tools/meta.py` list `rbdo` (Miscellaneous OoP) by exact row ID. Keeping the Original row's ID is not enough: more than half of its objects moved to the Franchise row, so that row must be listed too (`group--oyy2xw`). Found in the final review. Rows paged later get new random `group--` IDs that these static lists will not include.
 - If a section's Original half exceeds 100 objects later, move it from `sort.yaml` to `balance.yaml`.
 
 ## Builder-check notes (self-review, no subagent)

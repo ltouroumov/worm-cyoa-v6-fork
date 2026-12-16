@@ -12,6 +12,7 @@ SHARDLESS_ROWS = [
   ("Keystone Powers", "umg9"),
   ("Paragon Powers", "t6in"),
   ("Objects of Power", "rbdo"),
+  ("Objects of Power (Franchise)", "group--oyy2xw"),
   ("Base Power Upgrades", "a0dv"),
   ("Physical Power Upgrades", "fqrt"),
   ("Mental and Psychic Power Upgrades", "8lqj"),

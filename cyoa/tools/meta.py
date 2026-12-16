@@ -29,6 +29,7 @@ POWER_ROWS = [
   "umg9",  # Keystone Powers
   "t6in",  # Paragon Powers
   "rbdo",  # Objects of Power
+  "group--oyy2xw",  # Objects of Power (Franchise)
 ]
 
 UPGRADE_ROWS = [
