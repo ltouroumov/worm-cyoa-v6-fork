@@ -199,3 +199,22 @@ class FlagMisplacedCompanions(PatchBase):
       f"[orange1]Companion '{obj['title']}' is in '{row['title']}', "
       f"expected '{expected}'"
     )
+
+
+MAX_ROW_OBJECTS = 150
+
+
+class FlagOversizedRows(PatchBase):
+  """Report rows with more objects than the viewer handles well (needs paging).
+
+  Warning only: nothing is moved or modified.
+  """
+
+  @patch(target="row")
+  def flag(self, row):
+    count = len(row["objects"])
+    if count > MAX_ROW_OBJECTS:
+      console.print(
+        f"[orange1]Row '{row['title']}' ({row['id']}) has {count} objects, "
+        f"more than {MAX_ROW_OBJECTS}: paginate it"
+      )
