@@ -82,6 +82,20 @@ def remove_rows_from_project(project: dict, row_ids: list[str]) -> None:
       del project["rows"][row_idx]
 
 
+def edit_row(project: dict, row_id: str, *, title: str) -> str:
+  """Set a row's title. Returns the previous title.
+
+  Raises:
+      KeyError: If the row does not exist.
+  """
+  row = find_first(project["rows"], lambda row: row["id"] == row_id)
+  if row is None:
+    raise KeyError(f"Row {row_id!r} not found")
+  old_title = row["title"]
+  row["title"] = title
+  return old_title
+
+
 def split_row(
   project: dict,
   row_id: str,

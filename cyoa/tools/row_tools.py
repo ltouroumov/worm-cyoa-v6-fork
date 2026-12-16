@@ -9,6 +9,7 @@ from rich.box import MARKDOWN
 
 from cyoa.ops.common import find_first
 from cyoa.ops.rows import (
+  edit_row,
   list_rows,
   split_row,
   merge_rows,
@@ -153,6 +154,30 @@ class RowSplitTool(ToolBase, ProjectUtilsMixin):
     self._save_project(args.project_file)
 
 
+class RowEditTool(ToolBase, ProjectUtilsMixin):
+  name = "row.edit"
+
+  @classmethod
+  def setup_parser(cls, parent):
+    parser = parent.add_parser(cls.name, help="Set the title of a row")
+    parser.add_argument("--project", dest="project_file", type=Path, required=True)
+    parser.add_argument("--row-id", type=str, required=True)
+    parser.add_argument("--title", type=str, required=True)
+
+  def run(self, args):
+    self._load_project(args.project_file)
+
+    try:
+      old_title = edit_row(self.project, args.row_id, title=args.title)
+    except KeyError as exc:
+      console.print(str(exc.args[0]), style="red")
+      raise SystemExit(1) from exc
+
+    console.print(f"Row {args.row_id}: {old_title!r} -> {args.title!r}")
+
+    self._save_project(args.project_file)
+
+
 class RowsBalanceTool(ToolBase, ProjectUtilsMixin):
   name = "row.balance"
 
@@ -207,4 +232,11 @@ class RowsBalanceTool(ToolBase, ProjectUtilsMixin):
     console.print(f"Config written to {args.config_file}")
 
 
-TOOLS = (RowListTool, RowCopyTool, RowMergeTool, RowSplitTool, RowsBalanceTool)
+TOOLS = (
+  RowListTool,
+  RowCopyTool,
+  RowMergeTool,
+  RowSplitTool,
+  RowEditTool,
+  RowsBalanceTool,
+)
