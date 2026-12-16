@@ -128,6 +128,7 @@ class RowsSortStep(StepHandler):
           context=sort_context,
           title=title,
           apply_changes=True,
+          prefix=group.get("prefix"),
         )
         redist = result.redistribute_result
         if redist.rows_removed:

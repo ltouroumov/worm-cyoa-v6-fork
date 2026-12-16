@@ -298,6 +298,7 @@ def sort_composite_rows(
   context: SortContext | None = None,
   title: str | None = None,
   apply_changes: bool = False,
+  prefix: str | None = None,
 ) -> CompositeSortResult:
   """Sort objects across multiple rows, then redistribute into pages.
 
@@ -311,6 +312,7 @@ def sort_composite_rows(
       context: Optional sort context (defaults to building from project)
       title: Optional title for the composite group (derived from first row if None)
       apply_changes: If True, mutate project and row_ids list
+      prefix: Optional prefix for the IDs of rows created while redistributing
 
   Returns:
       CompositeSortResult with sorted objects, pages, and redistribution info
@@ -372,7 +374,7 @@ def sort_composite_rows(
   redistribute_result = None
   if apply_changes:
     redistribute_result = redistribute_to_rows(
-      project, row_ids, pages, title, template_row
+      project, row_ids, pages, title, template_row, prefix
     )
 
   return CompositeSortResult(
