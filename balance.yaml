@@ -72,59 +72,81 @@ groups:
   rows:
   - group--nxqpo7
   - group--2j5x6k
+  sort:
+    rule: cyoa.sort:franchise
 - title: Wearable Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--zyjrsz
   - group--nw0reb
+  sort:
+    rule: cyoa.sort:franchise
 - title: Vehicle Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--i1izxj
+  sort:
+    rule: cyoa.sort:franchise
 - title: Property Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--we0z76
   - group--wclma8
+  sort:
+    rule: cyoa.sort:franchise
 - title: Book Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--4y9dle
+  sort:
+    rule: cyoa.sort:franchise
 - title: Magical Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--yb17w8
+  sort:
+    rule: cyoa.sort:franchise
 - title: Technological Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--a4h686
   - group--osuqer
+  sort:
+    rule: cyoa.sort:franchise
 - title: Consumable Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--s8zz69
+  sort:
+    rule: cyoa.sort:franchise
 - title: Crystal Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--5g3jgs
+  sort:
+    rule: cyoa.sort:franchise
 - title: Ally Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--hra3si
+  sort:
+    rule: cyoa.sort:franchise
 - title: Miscellaneous Objects of Power (Franchise)
   max_objects: 100
   prefix: group--
   rows:
   - group--oyy2xw
+  sort:
+    rule: cyoa.sort:franchise
 - title: Physical Power Upgrades
   max_objects: 100
   prefix: group--
@@ -174,6 +196,10 @@ groups:
   - group--0xd7jq
   - group--ocn9gp
   - group--pbcjqa
+  sort:
+    rule: cyoa.sort:lexicographic
+    intervals:
+    - qtxn:head--AltEarDiv
 - title: Alternate Earth Modifiers (Franchise)
   max_objects: 100
   prefix: group--
@@ -181,6 +207,8 @@ groups:
   - group--m7gt8x
   - group--9z5yjr
   - group--falhdg
+  sort:
+    rule: cyoa.sort:franchise_tag
 - title: Locations (Available to Non-Earths)
   max_objects: 100
   prefix: group--

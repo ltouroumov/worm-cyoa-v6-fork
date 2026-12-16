@@ -66,9 +66,30 @@ steps:
         - cyoa.patch:FixMultiSelectCounters
         - cyoa.patch:KeyAddons
 
+  # --- Ordering ---
+  - name: "Sort single rows"
+    uses: rows.sort
+    with: { config: sort.yaml }
+
+  - name: "Sort paged sections"
+    uses: rows.sort
+    with: { config: balance.yaml }
+
+  - name: "Flag misplaced companions"
+    uses: patch
+    with:
+      patches:
+        - cyoa.patch:FlagMisplacedCompanions
+
   - name: "Balance Rows"
     uses: rows.balance
     with: { config: balance.yaml }
+
+  - name: "Flag oversized rows"
+    uses: patch
+    with:
+      patches:
+        - cyoa.patch:FlagOversizedRows
 
   # --- Output ---
   - name: "Save project"
