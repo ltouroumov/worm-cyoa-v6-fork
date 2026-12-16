@@ -2,6 +2,7 @@ import random
 import re
 import string
 from cyoa.ops.common import find_first, is_empty
+from cyoa.sort import franchise_of
 from cyoa.tools.lib import console
 from cyoa.tools.patch import PatchBase, patch, PatchContext
 
@@ -155,3 +156,46 @@ class KeyAddons(PatchBase):
       console.print(f"[orange1]Addon '{obj['title']}' is missing an ID")
       obj_id = str.join("", random.choices(string.ascii_lowercase + string.digits, k=8))
       obj["id"] = obj_id
+
+
+_COMPANION_ROW_RE = re.compile(r"^([A-Z])(?: to ([A-Z]))?: Companions$")
+
+
+def _companion_range(row_title):
+  """Return (first, last) letters of a "X: Companions" row title, or None."""
+  match = _COMPANION_ROW_RE.match(row_title)
+  if match is None:
+    return None
+  first = match.group(1)
+  return first, match.group(2) or first
+
+
+class FlagMisplacedCompanions(PatchBase):
+  """Report crossover companions that sit in the wrong letter section.
+
+  Warning only: nothing is moved or modified.
+  """
+
+  @patch(target="object")
+  def flag(self, obj, row, project):
+    letters = _companion_range(row["title"])
+    if letters is None:
+      return
+
+    tag = franchise_of(obj["title"])
+    letter = tag[:1].upper()
+    if tag and letters[0] <= letter <= letters[1]:
+      return
+
+    expected = "no matching section"
+    if tag:
+      for other in project["rows"]:
+        other_letters = _companion_range(other["title"])
+        if other_letters and other_letters[0] <= letter <= other_letters[1]:
+          expected = other["title"]
+          break
+
+    console.print(
+      f"[orange1]Companion '{obj['title']}' is in '{row['title']}', "
+      f"expected '{expected}'"
+    )
