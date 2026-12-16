@@ -1,0 +1,49 @@
+groups:
+- rows:
+  - group--WeaponOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - group--WearOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - VehicOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - PropOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - BookOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - MagicOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - TechnoOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - ConsumableOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - CrystOoP
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - afap
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - rbdo
+  sort:
+    rule: cyoa.sort:lexicographic
+- rows:
+  - ibxr
+  sort:
+    rule: cyoa.sort:lexicographic
