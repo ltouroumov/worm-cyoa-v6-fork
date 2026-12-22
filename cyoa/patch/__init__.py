@@ -132,21 +132,42 @@ def has_whitespace(data):
   return re.search(r"^\s+", data) or re.search(r"\s+$", data)
 
 
+# Characters that render as nothing: soft hyphen, zero-width space, word joiner,
+# BOM and bidirectional marks. Zero-width (non-)joiners and variation selectors are
+# left alone, emoji and some scripts need them.
+_INVISIBLE_RE = re.compile(
+  "[\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060\u2066-\u2069\ufeff]"
+)
+
+# No-break and fixed-width spaces. The ideographic space (U+3000) is left alone,
+# it is a deliberate full-width character in CJK titles.
+_ODD_SPACE_RE = re.compile("[\u00a0\u2000-\u200a\u202f\u205f]")
+
+
+def clean_title(title):
+  """Drop invisible characters, normalize odd spaces and trim both ends."""
+  title = _INVISIBLE_RE.sub("", title)
+  return _ODD_SPACE_RE.sub(" ", title).strip()
+
+
 class TrimSpaces(PatchBase):
+  def _patch_title(self, data, kind):
+    title = clean_title(data["title"])
+    if title != data["title"]:
+      console.print(f"[orange1]Clean up whitespace in {kind} title {data['title']!a}")
+      data["title"] = title
+
   @patch(target="object")
   def patch_obj(self, obj):
+    # IDs are only trimmed: rewriting them further could break references
     if has_whitespace(obj["id"]):
       console.print(f"[orange1]Remove whitespace from choice ID '{obj['id']}'")
       obj["id"] = str.strip(obj["id"])
-    if has_whitespace(obj["title"]):
-      console.print(f"[orange1]Remove whitespace from choice title '{obj['title']}'")
-      obj["title"] = str.strip(obj["title"])
+    self._patch_title(obj, "choice")
 
   @patch(target="object.addon")
   def patch_addon(self, obj):
-    if has_whitespace(obj["title"]):
-      console.print(f"[orange1]Remove whitespace from addon title '{obj['title']}'")
-      obj["title"] = str.strip(obj["title"])
+    self._patch_title(obj, "addon")
 
 
 class KeyAddons(PatchBase):
