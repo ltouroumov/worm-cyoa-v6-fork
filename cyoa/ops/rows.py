@@ -191,6 +191,13 @@ def merge_rows(project: dict, from_row_ids: list[str], dest_row_id: str) -> Merg
   )
 
 
+def page_titles(title: str, num_pages: int) -> list[str]:
+  """Return the row titles for a group: numbered only when it has several pages."""
+  if num_pages == 1:
+    return [title]
+  return [f"{title} (Page {i + 1})" for i in range(num_pages)]
+
+
 def redistribute_to_rows(
   project: dict,
   row_ids: list[str],
@@ -241,14 +248,12 @@ def redistribute_to_rows(
       rows_created.append(new_row["id"])
 
   # Assign objects and titles
+  titles = page_titles(title, num_pages)
   assigned = []
   for i, page_objects in enumerate(pages):
     row = find_first(project["rows"], lambda r, rid=row_ids[i]: r["id"] == rid)
     row["objects"] = page_objects
-    if num_pages == 1:
-      row["title"] = title
-    else:
-      row["title"] = f"{title} (Page {i + 1})"
+    row["title"] = titles[i]
     assigned.append(row)
 
   return RedistributeResult(
@@ -315,10 +320,13 @@ def balance_groups(project: dict, group: dict) -> BalanceResult:
   # Distribute into pages
   pages = distribute_objects(all_objects, max_objects, row_default_width)
 
-  # Check if already balanced: same page count and same objects per page
+  # Check if already balanced: same page count, objects per page and titles.
+  # Titles count so that renaming a group in the config reaches its rows.
+  titles = page_titles(title, len(pages))
   if len(pages) == len(rows) and all(
-    [o["id"] for o in page] == [o["id"] for o in row["objects"]]
-    for page, row in zip(pages, rows)
+    row["title"] == row_title
+    and [o["id"] for o in page] == [o["id"] for o in row["objects"]]
+    for page, row, row_title in zip(pages, rows, titles)
   ):
     return BalanceResult(
       title=title,

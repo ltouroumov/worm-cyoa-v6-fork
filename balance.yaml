@@ -12,7 +12,7 @@ groups:
   - group--zg2f
   - group--fxkg1a
   - group--zr3ucz
-- title: Power Fusions (Shard)
+- title: Shard Fusions
   max_objects: 100
   prefix: group--
   rows:
@@ -209,7 +209,7 @@ groups:
   - group--falhdg
   sort:
     rule: cyoa.sort:franchise_tag
-- title: Locations (Available to Non-Earths)
+- title: Alternate Earth Locations
   max_objects: 100
   prefix: group--
   rows:
@@ -218,3 +218,5 @@ groups:
   - group--i2j2pf
   - group--lpd4x0
   - group--is8xkp
+  sort:
+    rule: cyoa.sort:franchise_tag
