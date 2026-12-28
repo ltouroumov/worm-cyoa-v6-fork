@@ -150,7 +150,26 @@ def clean_title(title):
   return _ODD_SPACE_RE.sub(" ", title).strip()
 
 
+def clean_text(text):
+  """Remove line separators (U+2028), which some fonts draw as an "L SEP" box.
+
+  A separator that is the only break between two lines becomes a newline. Next to
+  an existing newline, or at either end of the text, it is dropped.
+  """
+  text = re.sub("\\A[ \t]*\u2028|\u2028[ \t]*\\Z", "", text)
+  text = re.sub("\u2028(?=[ \t]*\n)|(?<=\n)\u2028", "", text)
+  return text.replace("\u2028", "\n")
+
+
 class TrimSpaces(PatchBase):
+  def _patch_text(self, data, kind):
+    text = clean_text(data.get("text", ""))
+    if text != data.get("text", ""):
+      console.print(
+        f"[orange1]Remove line separators from {kind} text {data['title']!a}"
+      )
+      data["text"] = text
+
   def _patch_title(self, data, kind):
     title = clean_title(data["title"])
     if title != data["title"]:
@@ -164,10 +183,12 @@ class TrimSpaces(PatchBase):
       console.print(f"[orange1]Remove whitespace from choice ID '{obj['id']}'")
       obj["id"] = str.strip(obj["id"])
     self._patch_title(obj, "choice")
+    self._patch_text(obj, "choice")
 
   @patch(target="object.addon")
   def patch_addon(self, obj):
     self._patch_title(obj, "addon")
+    self._patch_text(obj, "addon")
 
 
 class KeyAddons(PatchBase):
