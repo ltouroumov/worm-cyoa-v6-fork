@@ -1,0 +1,460 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "BattleTech"
+  earths: ["BattleTech"]
+  drawbacks:
+    - title: "Dispossessed"
+      points: 5
+      text: >-
+        You are a dispossessed MechWarrior: the BattleMech your family handed
+        down for generations was lost on your watch. Nobles treat you as a
+        disgrace, mercenary units hire you only as infantry or a tech, and your
+        relatives want the 'Mech back or your name off the family register.
+        Winning or salvaging a 'Mech of your own restores your standing.
+    - title: "Death Commandos"
+      points: 10
+      text: >-
+        The Capellan Chancellor, whichever Liao holds the title in your era, has
+        named you an enemy of the state. A team of Death Commandos, the
+        Chancellor's personal fanatics, is sent to kill you anywhere in the
+        Inner Sphere, and Maskirovka agents feed them your location. If a team
+        fails, the next one has had longer to study you.
+    - title: "ComStar Interdiction"
+      points: 15
+      text: >-
+        ComStar has decided you threaten its plans. Your messages through the
+        HPG network arrive late, garbled or not at all, your C-bill accounts
+        freeze at awkward moments, and ROM agents posing as humble acolytes pass
+        your movements to your enemies. Any world that shelters you can be cut
+        off from interstellar communication until it hands you over. Before
+        ComStar exists, the Ministry of Communications plays this role.
+    - title: "Trial of Annihilation"
+      points: 15
+      text: >-
+        A Clan has declared a Trial of Annihilation against you and anyone sworn
+        to you. Its Star Colonel hunts you with OmniMechs and Elementals,
+        accepts no surrender and offers no bondcord, and every warrior of the
+        Clan counts your death as honor won. If your era has no Clans in the
+        Inner Sphere, a Periphery bandit king swears the same vow with fewer
+        'Mechs and no honor.
+
+- franchise: "Bayonetta"
+  earths: ["Bayonetta"]
+  drawbacks:
+    - title: "Rodin's Tab"
+      points: 5
+      text: >-
+        You owe Rodin, the fallen angel behind the bar at the Gates of Hell,
+        more angel halos than you could collect in a decade. He charges you
+        double for everything he sells, and every so often he sends you to fetch
+        something from Inferno or Paradiso as interest. He never threatens you;
+        he doesn't need to.
+    - title: "Infernal Contract"
+      points: 10
+      text: >-
+        Like the Umbra Witches, you have bound yourself to a demon of Inferno.
+        It lends you nothing you didn't already have, but it must be fed angel
+        souls, and if you go too long without sending it some, or if you die, it
+        drags you down to Inferno in chains. Breaking the contract means
+        defeating the demon in its own realm.
+    - title: "Laguna's Bounty"
+      points: 15
+      text: >-
+        The angels of Paradiso have declared you an enemy of the light. Hosts of
+        Affinities, Applauds and Joys pour out of Purgatorio wherever you go,
+        invisible to the crowds around you, and every few months something far
+        bigger and more radiant follows. Paradiso does not run out of angels, so
+        it lasts until its rulers are cast down.
+
+- franchise: "Ben 10"
+  earths: ["Ben 10 (OG)"]
+  sources:
+    - "https://www.scribd.com/document/700965033/Ben-10-JumpChain"
+  drawbacks:
+    - title: "Kevin 11"
+      points: 5
+      text: >-
+        Kevin Levin, an Osmosian runaway who absorbs energy and matter, has made
+        you his rival. He turns up every few weeks to pick a fight, wreck your
+        stuff or sell you out to whoever pays, and he would love to absorb your
+        powers even though it would probably drive him mad. If he has already
+        reformed in your era, Argit takes his place, with more scheming and less
+        punching.
+    - title: "Forever Knights' Prize"
+      points: 10
+      text: >-
+        The Forever Knights want you in their castle vault, preferably in
+        pieces. Squads in powered armor ambush you with laser lances, their
+        agents buy information about you from every alien smuggler on Earth, and
+        their scientists already have a dissection table with your name on it.
+        Each defeat only convinces them you are worth more.
+    - title: "Vilgax's Grudge"
+      points: 15
+      text: >-
+        Vilgax, the would-be conqueror of the galaxy, has decided your powers
+        belong to him. He sends drones and bounty hunters like Sixsix and Kraab,
+        then comes himself with his warship, and every time you beat him he
+        returns stronger. If he is stranded or imprisoned, his servants keep the
+        hunt going until he is free.
+
+- franchise: "Berserk"
+  earths: ["Berserk"]
+  drawbacks:
+    - title: "Heretic's Name"
+      points: 5
+      text: >-
+        The Holy See has declared you a heretic. Churches bar their doors,
+        villagers report you to the nearest priest for a few coins, and the Holy
+        Iron Chain Knights ride out whenever you are sighted; if Inquisitor
+        Mozgus catches you asleep, his torturers get to work before the stake is
+        lit. Only a public miracle or the See's fall clears your name.
+    - title: "Zodd's Challenge"
+      points: 10
+      text: >-
+        Nosferatu Zodd has sensed your strength and wants the fight he has been
+        looking for for three hundred years. He appears on battlefields and
+        lonely roads, takes his beast form when things get interesting, and does
+        not stop until one of you is dead or he decides you are not worth it.
+        Impressing him might earn you a warning; disappointing him earns you a
+        quick death.
+    - title: "Brand of Sacrifice"
+      points: 15
+      text: >-
+        You bear the Brand of Sacrifice, the mark of those offered to the God
+        Hand. Every night evil spirits, hungry ghosts and the restless dead
+        swarm toward you and anyone close to you, and the brand bleeds whenever
+        an Apostle draws near. Rest comes only behind a witch's wards, such as
+        those Flora or Schierke can draw.
+
+- franchise: "Beyblade"
+  earths: ["Beyblade"]
+  drawbacks:
+    - title: "Let It Rip"
+      points: 5
+      text: >-
+        In this world everything worth fighting over is settled with a Beyblade
+        battle, and you cannot refuse a challenge. Kids, rivals, street gangs
+        and corporate villains challenge you constantly, losing costs you
+        whatever was at stake, and nobody recognizes a win you got any other
+        way. Your opponents also love explaining their strategy at length in
+        mid-battle.
+    - title: "Forbidden Power"
+      points: 10
+      text: >-
+        A sliver of dark power like that of Lightning L-Drago has taken root in
+        you. In heated battles it whispers, feeds on your anger and pushes you
+        toward cruelty, and if you let it win once too often, it takes over the
+        way it once took Ryuga. Calm and real friendships keep it in check, and
+        losing badly to a blader with a pure heart can drive it out.
+    - title: "Biovolt's Subject"
+      points: 10
+      text: >-
+        Biovolt wants you for its experiments at the Balkov Abbey. Boris sends
+        the Demolition Boys to beat you in the dish and drag you back, Voltaire
+        buys tournaments and officials to corner you, and the company's labs
+        build cyber bit-beasts tuned to counter you. In Metal Fight continuity,
+        Doji's Dark Nebula hunts you instead.
+
+- franchise: "Big Hero 6"
+  earths: ["Big Hero 6"]
+  drawbacks:
+    - title: "Yama's Grudge"
+      points: 5
+      text: >-
+        You humiliated Mr. Yama at back-alley bot fighting, and he does not
+        forget. His thugs jump you in alleys, he puts bounties on anything you
+        build, and the police somehow always arrive just in time to arrest you
+        for illegal bot fighting while he walks away. Beating him again only
+        makes him angrier.
+    - title: "Sycorax Study"
+      points: 10
+      text: >-
+        Liv Amara of Sycorax has decided your biology is the breakthrough her
+        company needs. She smiles for the cameras while her labs send mutated
+        test subjects after you, steal your blood samples and buy off anyone who
+        could expose her. If you arrive before Sycorax opens, Krei Tech's
+        security wants the same thing with less subtlety.
+    - title: "Obake's Project"
+      points: 15
+      text: >-
+        Obake has made you part of his plan to remake San Fransokyo. He studies
+        you from his hidden lair, sends the villains he has armed or recruited
+        to test you, and turns your allies against you with carefully placed
+        lies. He always has a contingency. In the film's era, Robert Callaghan
+        hunts you as Yokai with his stolen microbots instead.
+
+- franchise: "BioShock"
+  earths: ["Bioshock"]
+  drawbacks:
+    - title: "Parasite of Rapture"
+      points: 15
+      text: >-
+        Andrew Ryan has branded you a parasite and a spy for Fontaine. Rapture's
+        cameras, turrets and security bots attack on sight, Splicers under
+        Ryan's control hunt you through the leaking halls, and he will happily
+        send a Big Daddy or two. If you start in Columbia instead, Comstock's
+        prophets name you the False Shepherd, and his police, Founders and
+        Motorized Patriots take up the hunt.
+    - title: "ADAM Hunger"
+      points: 10
+      text: >-
+        Your body has learned to crave ADAM, or Salts if you start in Columbia.
+        Every time you use your powers the itch grows, and a few days without a
+        dose bring tremors, hallucinations and the first lesions that turned
+        Rapture's citizens into Splicers. Sooner or later you will be tempted to
+        take it from a Little Sister.
+    - title: "Constants and Variables"
+      points: 5
+      text: >-
+        Robert and Rosalind Lutece have taken an interest in you. They turn up
+        at the worst moments with riddles, coin tosses and unhelpful advice, and
+        they keep nudging you back toward the same choices, because there is
+        always a lighthouse, a man and a city. Nobody else seems to notice them,
+        which makes you look rather mad.
+
+- franchise: "Black Clover"
+  earths: ["Black Clover"]
+  drawbacks:
+    - title: "Dark Triad's Harvest"
+      points: 15
+      text: >-
+        The Dark Triad of the Spade Kingdom wants your mana and your body for
+        the ritual that opens the gate to the underworld. Dante, Vanica and
+        Zenon send the Spade Kingdom's mages after you and come in person when
+        those fail. If the Triad has yet to seize the Spade Kingdom in your
+        timeline, the Eye of the Midnight Sun hunts you instead, to make you a
+        vessel for a reincarnated elf.
+    - title: "Devil Squatter"
+      points: 10
+      text: >-
+        A low-ranking devil from the underworld has been squatting in your soul
+        since birth, and it wants your body for itself. Whenever you are
+        exhausted, badly hurt or furious, it tries to take control, and the
+        Magic Knights who notice treat you as a possessed threat to be watched,
+        sealed or executed.
+    - title: "Forsaken Origins"
+      points: 5
+      text: >-
+        Everyone treats you as a peasant from the Forsaken Realm, whatever your
+        real background. Nobles sneer and expect you to kneel, shops in the
+        Noble Realm refuse to serve you, and the knights of the more snobbish
+        squads write off every success of yours as luck or cheating.
+
+- franchise: "Black Lagoon"
+  earths: ["Black Lagoon"]
+  drawbacks:
+    - title: "Price on Your Head"
+      points: 10
+      text: >-
+        Someone has paid the Rip-Off Church to post a fat bounty on you. Hotel
+        Moscow's soldiers, Chang's Triad, the Colombians, the Italians and every
+        freelance killer in Roanapur come to collect, and Chief Watsup's police
+        take their cut and look the other way. The bounty lapses only if you
+        find out who posted it and persuade them to withdraw it.
+    - title: "The Maid's Vendetta"
+      points: 10
+      text: >-
+        Roberta, the Lovelace family's maid and a former FARC guerrilla, is
+        convinced you harmed her young master Garcia. She crosses oceans to find
+        you, walks through gunfire with an umbrella that hides a shotgun and a
+        rocket launcher, and stops only if you prove your innocence or stop her
+        for good.
+    - title: "Church Credit"
+      points: 5
+      text: >-
+        You bought guns from the Church of Violence on credit. Sister Yolanda
+        adds interest whenever she pleases, Eda refuses to sell you so much as a
+        box of shells until you pay, and the church sells your whereabouts to
+        anyone with cash in hand.
+
+- franchise: "Black Myth: Wukong"
+  earths: ["Black Myth: Wukong"]
+  drawbacks:
+    - title: "Heaven's Warrant"
+      points: 15
+      text: >-
+        The Celestial Court believes you carry one of the Great Sage's lost
+        relics. Heavenly soldiers under the Four Heavenly Kings descend from the
+        clouds to take it from you, and Erlang Shen, the Sage True Lord, watches
+        with his third eye and comes down in person if they keep failing.
+    - title: "Flesh of Immortality"
+      points: 10
+      text: >-
+        Every yaoguai king and chief between Black Wind Mountain and the Webbed
+        Hollow has heard that eating your flesh grants eternal life, just as
+        they once said of the Tang monk. Wolf guai, rat captains, spider sisters
+        and stranger things ambush you on every mountain road, and the patient
+        ones set proper traps.
+    - title: "Golden Fillet"
+      points: 5
+      text: >-
+        A golden fillet sits fixed around your head, and nothing you try will
+        remove it. Anyone who knows the Tightening Spell can recite it to bring
+        you to your knees in agony. Few people do, but the Celestial Court and
+        the Bodhisattva's disciples are among them.
+
+- franchise: "Bleach"
+  earths: ["Bleach"]
+  drawbacks:
+    - title: "Aizen's Variable"
+      points: 15
+      text: >-
+        Sōsuke Aizen has decided you are an interesting variable. He watches and
+        tests you, steering Hollows, Arrancar and unwitting Shinigami into your
+        path to see how you grow, and by the time you notice his hand it has
+        been there for months. If Aizen is already sealed in your timeline,
+        Yhwach of the Wandenreich takes up the study, with far less patience.
+    - title: "Twelfth Division Specimen"
+      points: 10
+      text: >-
+        Mayuri Kurotsuchi wants you on his dissection table. He sends Nemu,
+        modified souls and bugged gifts after you, plants tracking germs on
+        anyone you meet, and always has the paperwork to make it legal. Escaping
+        him once only makes your sample more valuable to him.
+    - title: "Hollow Bait"
+      points: 5
+      text: >-
+        Your spiritual pressure smells delicious to Hollows. They gather
+        wherever you stay for long, from hungry small fry to the occasional
+        Menos Grande, and the Shinigami assigned to your town blames you for
+        every attack and the paperwork that comes with it.
+
+- franchise: "Bloodborne"
+  earths: ["Bloodborne"]
+  drawbacks:
+    - title: "Beast in Human Skin"
+      points: 15
+      text: >-
+        The Healing Church has marked you as a beast in human skin. Church
+        Hunters pursue you through Yharnam's streets every night of the hunt,
+        Logarius's masked Executioners rise to purge you, and whatever survives
+        is wanted by the Choir for the Research Hall. Even the Church's
+        sanctuaries bar their doors to you.
+    - title: "Scourge in the Blood"
+      points: 10
+      text: >-
+        The scourge of the beast is in your blood. Each kill, each blood
+        ministration and each night of hunting pushes you closer to turning,
+        your bloodlust rises with every fight, and other hunters can smell it on
+        you. Hold back, find a cure, or end up like Father Gascoigne.
+    - title: "Too Much Insight"
+      points: 5
+      text: >-
+        You arrive with far more Insight than is healthy. You see the Amygdalae
+        clinging to the cathedral walls and hear the Great Ones whisper, Frenzy
+        builds whenever you stare at the wrong thing, and the things you can now
+        see can also see you.
+
+- franchise: "Blue Archive"
+  earths: ["Blue Archive"]
+  drawbacks:
+    - title: "Gematria's Specimen"
+      points: 15
+      text: >-
+        Gematria has decided you are the key to its research on the Mystic and
+        the Sublime. The man in the black suit makes polite offers, Beatrice
+        prefers kidnapping, Maestro wants you for his art, and Golconde and
+        Decalcomanie want you as the subject of their next story. The group
+        keeps coming until it gets you or falls apart.
+    - title: "Wanted Across Kivotos"
+      points: 10
+      text: >-
+        Your face is on wanted posters in every academy district. Gehenna's
+        Prefect Team, Trinity's Justice Realization Committee and the Valkyrie
+        Police School all want you in custody, delinquents chase the bounty, and
+        every arrest attempt involves automatic weapons. Schale can vouch for
+        you only so many times.
+    - title: "Kaiser Loan Debt"
+      points: 5
+      text: >-
+        You owe Kaiser Loan close to a billion yen, at an interest rate that
+        should be illegal and somehow is not. Collectors and Kaiser PMC soldiers
+        turn up to remind you, your income vanishes into payments, and the
+        principal never seems to shrink.
+
+- franchise: "Bofuri"
+  earths: ["Bofuri"]
+  drawbacks:
+    - title: "Fresh Account"
+      points: 10
+      text: >-
+        Inside NewWorld Online your own powers do not work at all. You start at
+        level 1 like every other new player, with only the stats and skills you
+        earn in the game, while the top guilds treat every event as serious
+        business. Outside the game, your powers work as usual.
+    - title: "Patched Out"
+      points: 5
+      text: >-
+        The NewWorld Online developers watch your account like hawks. Every
+        clever build or broken skill you discover is nerfed in the next
+        emergency patch, unique items you earn get quietly adjusted, and the
+        forums blame you personally for ruining the meta.
+    - title: "Guild War Priority"
+      points: 5
+      text: >-
+        The top guilds have agreed you are the boss to beat. In every event and
+        guild war, Payne's Congregation of the Holy Sword and Mii's Kingdom of
+        the Flame Emperor make taking you down their first objective, and their
+        scouts follow you around town to record your skills.
+
+- franchise: "Borderlands"
+  earths: ["Borderlands"]
+  drawbacks:
+    - title: "Jack's Bandit"
+      points: 15
+      text: >-
+        Handsome Jack has decided you are a bandit worth making an example of.
+        Hyperion loaders, constructors and hired assassins hunt you across
+        Pandora, he taunts you over your ECHO device day and night, and he
+        raises the bounty after every failure. If Jack is not in power in your
+        timeline, the Calypso Twins or another corporate tyrant takes his place.
+    - title: "Wildlife Magnet"
+      points: 10
+      text: >-
+        Pandora's wildlife hates you personally. Skags, rakks, spiderants and
+        varkids go out of their way to attack you, threshers burst from the
+        ground wherever you camp, and every so often Terramorphous the
+        Invincible crawls out of its pit to pay a visit. The wildlife of other
+        planets soon picks up the habit.
+    - title: "Claptrap's Best Friend"
+      points: 5
+      text: >-
+        A CL4P-TP unit has decided you are its best friend. It follows you
+        everywhere, narrates your stealth attempts at full volume, gets stuck on
+        stairs and begs for help at the worst moments, and however you get rid
+        of it, it finds its way back.
+
+- franchise: "Buffy the Vampire Slayer"
+  earths: ["Buffy The Vampire Slayer"]
+  drawbacks:
+    - title: "Mistaken for the Key"
+      points: 15
+      text: >-
+        Glory believes you might be the Key. The hellgod and her minions want to
+        bleed you on a tower to open the way home, while the Knights of
+        Byzantium want you dead to keep it shut. If Glory has not arrived or is
+        already gone in your timeline, another hellgod or the First Evil's
+        Bringers take up the hunt.
+    - title: "Angelus's Muse"
+      points: 10
+      text: >-
+        Angelus has made you his next masterpiece. He stalks you, sketches you
+        while you sleep, and kills the people you care about one at a time so
+        you find them where he left them. If Angel still has his soul in your
+        timeline, Drusilla or Spike takes up the game instead.
+    - title: "Hellmouth Address"
+      points: 5
+      text: >-
+        You live directly above the Sunnydale Hellmouth. Demons, cursed
+        artifacts and the monster of the week find your door far more often than
+        chance allows, your house needs repairs every month, and the town's
+        habit of blaming gangs on PCP means nobody ever comes to help.

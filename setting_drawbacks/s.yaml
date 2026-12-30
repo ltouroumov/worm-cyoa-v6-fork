@@ -9,6 +9,60 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "Skullgirls"
+  earths: ["Canopy Kingdom (Skullgirls)"]
+  drawbacks:
+    - title: "Double's Favorite"
+      points: 15
+      text: >-
+        Double, the Skull Heart's shapeshifting servant, has decided you are
+        either the next Skullgirl or the perfect sacrifice to make one. It wears
+        the faces of people you trust, follows you across the Canopy Kingdom and
+        does not stop until the Skull Heart has you. When it fails, it simply
+        takes another form and tries again.
+    - title: "Lab Zero Candidate"
+      points: 10
+      text: >-
+        Anti-Skullgirl Lab Zero has marked you as ideal material for a new
+        Living Weapon. Valentine, its ninja nurse, tracks you, Brain Drain wants
+        you on his operating table, and every failed abduction is followed by
+        something worse stitched together in the lab's vats, like the one they
+        made of Painwheel.
+    - title: "Medici Debt"
+      points: 5
+      text: >-
+        You owe the Medici Mafia money and a favor. Lorenzo Medici's goons visit
+        regularly to collect, Cerebella and the Cirque des Cartes come by when
+        they do not, and the family keeps asking you to run errands that end in
+        shootouts. Paying it off only ever leads to a bigger favor.
+
+- franchise: "SomacGuffin"
+  earths: ["Cyberspace (SomacGuffin)"]
+  drawbacks:
+    - title: "Agares's Curiosity"
+      points: 15
+      text: >-
+        Agares–2, second of the 72, has noticed you and wonders what you would
+        look like as data. Swarms of Viruses spawned from its blood hunt you
+        through Cyberspace and leak into Realspace after you, and Agares comes
+        to watch in person when they fail. Growing stronger only makes you more
+        interesting to it.
+    - title: "Shadowbanned"
+      points: 10
+      text: >-
+        The Algorithms have buried you. Your videos never trend, your name drops
+        out of search results and recommendation feeds, and the fans you do win
+        forget you within days, so Gifted Time and fame reach you only as a
+        trickle. Programs like YouTube Korea act as if you do not exist.
+    - title: "Copyright Strike"
+      points: 5
+      text: >-
+        Yellow Tag has flagged you as a pirate. Its sanctions follow you
+        everywhere: frozen accounts, confiscated gear and takedown notices on
+        anything you create, and every appeal takes weeks. Stay clean long
+        enough and the strikes expire, but you always seem to trip over another
+        one.
+
 - franchise: "Star Wars"
   sources:
     - "https://lr.sudovanilla.org/r/JumpChain/comments/sjqxny/star_wars_rogue_one_gauntlet_wip"
