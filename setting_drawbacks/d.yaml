@@ -963,23 +963,42 @@
         cabal wants you for its own blood ritual.
 
 - franchise: "Dragon Ball"
+  sources:
+    - "https://repnir.neocities.org/dragonballwishmod/index.html"
+    - "https://dragonballrequiem.neocities.org/CYOA/"
   drawbacks:
     - title: "Frieza's Collection"
       points: 15
       text: >-
-        Frieza wants you as a soldier or a trophy. His forces come to recruit
-        you first; if you refuse, he comes personally.
+        Frieza wants you as a soldier or a trophy for his empire. His scouters
+        track your power level, and his forces come to recruit you first; when
+        you refuse, elite squads like the Ginyu Force follow, and finally Frieza
+        comes personally. If Frieza is dead in your era, his family or his
+        revived self holds the grudge.
     - title: "Red Ribbon Research"
       points: 10
       text: >-
         Dr. Gero has decided your data is perfect for his androids. Spy bugs
-        record your fights, and his creations are built to counter you
-        specifically.
+        record every fight you have, and his creations are built to counter you
+        specifically, each new model learning from the last one's failure. If
+        Gero is gone in your era, the Red Ribbon Army's heirs keep his research
+        going.
     - title: "Fighter's Fever"
-      points: 5
+      points: 10
       text: >-
-        You can't refuse a challenge from a strong fighter. Every worthy
-        opponent who calls you out gets the fight they ask for.
+        You cannot refuse a challenge from a strong fighter. Every worthy
+        opponent who calls you out gets the fight they ask for, whether it is a
+        tournament rival, a Saiyan prince or something that just arrived from
+        space and is far beyond your level. Saiyans think you are a kindred
+        spirit, and they love to test that.
+    - title: "Dragon's Refusal"
+      points: 10
+      text: >-
+        Shenron, Porunga and every other wish dragon refuse to grant any wish
+        that involves you. No one can wish you back from the dead, heal you,
+        restore what you lost or undo what was done to you, and if you die, you
+        stay dead. Even the Super Dragon Balls fall silent when your name comes
+        up.
 
 - franchise: "Dragon Quest"
   earths: ["Dragon Quest"]

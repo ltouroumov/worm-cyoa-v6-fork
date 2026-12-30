@@ -11,6 +11,8 @@
 
 - franchise: "The Wandering Inn"
   earths: ["The Wandering Inn"]
+  sources:
+    - "https://voxelmoon.neocities.org/cyoa/"
   drawbacks:
     - title: "Roshal's Ledger"
       points: 15
@@ -33,6 +35,14 @@
         Gate guards turn you away, innkeepers refuse you service, and
         Bronze-rank adventurers looking for an easy bounty attack you on sight
         until the Adventurer's Guild is convinced otherwise, which it rarely is.
+    - title: "Frost Faerie Debt"
+      points: 5
+      text: >-
+        You owe the Frost Faeries, and they come to collect every winter. Their
+        price is never gold: a memory, a voice for a season, a promise you will
+        hate keeping. Refuse, and the winter around you turns vicious, with
+        blizzards following you indoors and pranks that stop being funny. They
+        always honor the terms, and never the spirit.
 
 - franchise: "Warframe"
   earths: ["Warframe"]

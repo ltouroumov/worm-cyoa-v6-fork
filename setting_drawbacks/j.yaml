@@ -38,14 +38,17 @@
 
 - franchise: "JoJo's Bizarre Adventure Parts 1-6"
   earths: ["JoJo's Bizarre Adventure (Parts 1-6)"]
+  sources:
+    - "https://bookwormer.neocities.org/cyoas/JJBA/"
   drawbacks:
-    - title: "Foundation Subject"
-      points: 5
+    - title: "Stand Users Attract"
+      points: 10
       text: >-
-        The Speedwagon Foundation has opened a file on you. Polite researchers
-        follow you around, ask for blood samples, photograph your powers and
-        book you for interviews you never agreed to. They mean well, but they
-        also share notes with people who do not.
+        The pull that draws Stand users together is far stronger on you. Every
+        few weeks a new Stand user crosses your path by sheer coincidence, and
+        most of them are hostile, deranged or working for someone worse. They
+        never explain their abilities before using them on you. In eras before
+        Stands, Hamon masters and vampires find you instead.
     - title: "Passione's Debt"
       points: 10
       text: >-
@@ -121,21 +124,39 @@
         HCLI money and satellites. Koko smiles the whole time.
 
 - franchise: "Jujutsu Kaisen"
+  sources:
+    - "https://syladinthedragon.neocities.org/jujutsu%20kaisen/"
   drawbacks:
     - title: "Execution Order"
       points: 10
       text: >-
         The jujutsu higher-ups classify you as a special grade danger and
-        sentence you to death. Sorcerers are sent to carry out the sentence,
-        unless someone influential vouches for you and gets it suspended.
+        sentence you to death. Sorcerers are sent to carry out the sentence, the
+        Zenin and Kamo clans volunteer theirs eagerly, and every jujutsu school
+        treats you as a target. Only someone influential vouching for you, the
+        way Gojo did for Yuji, gets the sentence suspended, and suspended is not
+        cancelled.
     - title: "Kenjaku's Vessel"
       points: 15
       text: >-
-        Kenjaku wants your body as his next vessel. Curse users and cursed
-        spirits allied with him hunt you, and he has had a thousand years to
-        learn patience.
+        Kenjaku wants your body as his next vessel, or at least your cursed
+        technique for his collection. Curse users and cursed spirits allied with
+        him hunt you, and he has had a thousand years to learn patience, so his
+        traps are laid years in advance. If Kenjaku is gone in your era,
+        Sukuna's followers want you as a vessel instead.
     - title: "Curse Magnet"
       points: 5
       text: >-
-        Cursed spirits are drawn to you. They gather wherever you live, and the
-        people around you suffer for it.
+        Cursed spirits are drawn to you like to a festering grave. They gather
+        wherever you live, haunt the places you sleep, and the people around you
+        sicken, have accidents and wake up screaming. The jujutsu schools get
+        called in so often that window staff know your address by heart and
+        quietly ask you to move.
+    - title: "Sorcerer Killer's Contract"
+      points: 10
+      text: >-
+        Someone has paid Toji Fushiguro a fortune to kill you. He has no cursed
+        energy for you to sense, studies you for weeks, and strikes only when he
+        has the weapon and the moment to win. If Toji is dead in your era, the
+        curse-user broker network posts the bounty and the deadliest assassin it
+        can find takes the job.

@@ -93,6 +93,8 @@
 
 - franchise: "Pathfinder"
   earths: ["Golarion (Pathfinder)"]
+  sources:
+    - "https://cyoamoar.neocities.org/PFCyoa/"
   drawbacks:
     - title: "Whispering Tyrant's Gaze"
       points: 15
@@ -116,9 +118,20 @@
         keeps sending you on expeditions into ruins full of traps, the
         Decemvirate's orders are never explained, and the Aspis Consortium sends
         its own agents to get there first.
+    - title: "Unseen by the Gods"
+      points: 10
+      text: >-
+        No deity of Golarion acknowledges you. Clerics' healing, divine
+        blessings and resurrection rites slide off you as if you were not there,
+        and no temple will take you in. Worse, Pharasma's Boneyard has no record
+        of your soul, so the daemons of Abaddon and the psychopomps both
+        consider it theirs to collect the day you die.
 
 - franchise: "Percy Jackson and the Olympians"
   earths: ["Percy Jackson and the Olympians"]
+  sources:
+    - "https://dontknowed.neocities.org/Riordanverse%20CYOA/"
+    - "https://nobodytheeyepoker.neocities.org/cyoas/pjocyoav2/"
   drawbacks:
     - title: "Olympian Grudge"
       points: 15
@@ -142,6 +155,15 @@
         tested. It might be pride, a grudge or too much loyalty, and at every
         important choice it pushes you toward the wrong one. Gods and Titans can
         see it at a glance and use it in their offers.
+    - title: "Barred from Camp"
+      points: 5
+      text: >-
+        Mr. D and Chiron have banished you from Camp Half-Blood, and Camp
+        Jupiter has heard the story and closed its gates as well. The magical
+        borders turn you away, old friends are told not to help you, and you
+        spend your winters in motels and abandoned buildings while monsters
+        sniff around outside. Saving a god or one of the camps in a crisis is
+        the only way back in.
 
 - franchise: "Persean Sector"
   earths: ["Persean Sector (Starsector)"]
@@ -339,6 +361,8 @@
 
 - franchise: "Practical Guide to Evil"
   earths: ["Practical Guide to Evil"]
+  sources:
+    - "https://graev.neocities.org/cyoa/A%20Practical%20Guide%20to%20Evil%20CYOA/"
   drawbacks:
     - title: "The Bard's Notice"
       points: 15
@@ -362,6 +386,14 @@
         between towns, report on your contacts, and leak just enough to keep the
         Callowan nobility and Praesi High Lords suspicious of you. Imperial
         officials make every permit and passage cost twice as much.
+    - title: "Red Letter"
+      points: 10
+      text: >-
+        The Gnomes have taken notice of you, and the realm you live in receives
+        a Red Letter on your account. Its rulers know that a third letter means
+        the end of their nation, so they want you gone, preferably dead, while
+        every neighbor watches to see how they handle it. Move to another realm
+        and the next Red Letter follows you there.
 
 - franchise: "Problem Children Are Coming From Another World"
   earths: ["Problem Children Are Coming From Another World"]

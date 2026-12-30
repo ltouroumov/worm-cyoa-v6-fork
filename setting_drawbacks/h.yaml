@@ -111,6 +111,7 @@
 - franchise: "Harry Potter"
   sources:
     - "https://www.scribd.com/document/499821251/Generic-Harry-Potter-Fanfiction"
+    - "https://caspercat.neocities.org/HP%20cyoa%20v0.8%20(I%20hate%20my%20life%20edition)/index.html"
   drawbacks:
     - title: "Headmaster's Attention"
       points: 5
@@ -122,15 +123,25 @@
       points: 15
       text: >-
         Voldemort believes you are a threat to his rule. Death Eaters hunt you,
-        and if he is still without a body, his followers try to capture you and
+        Snatchers and Dementors join them once the war is out in the open, and
+        if he is still without a body, his followers try to capture you and
         bring you to him.
     - title: "Statute Breaker"
       points: 10
       text: >-
         The Ministry of Magic treats you as a walking breach of the Statute of
         Secrecy. Obliviators and Aurors turn up whenever you use your powers in
-        front of Muggles, and repeated offences earn you a cell in Azkaban,
+        front of Muggles, and repeated offenses earn you a cell in Azkaban,
         guarded by Dementors.
+    - title: "Glass Sphere"
+      points: 10
+      text: >-
+        A Seer's prophecy about you sits in the Hall of Prophecy at the
+        Department of Mysteries, describing your powers and, in unhelpful
+        detail, how they can be beaten. Most people never connect it to you, but
+        anyone who hears it in full knows exactly where to strike. Unspeakables,
+        Death Eaters and the occasional ambitious Auror are all trying to get
+        their hands on the glass sphere.
 
 - franchise: "Hazbin Hotel/Helluva Boss"
   earths: ["Hazbin Hotel/Helluva Boss"]
@@ -297,6 +308,8 @@
 
 - franchise: "Hollow Knight"
   earths: ["Hollow Knight"]
+  sources:
+    - "https://missnami.neocities.org/cyoas/hollowknight/"
   drawbacks:
     - title: "Orange Dreams"
       points: 15
@@ -319,6 +332,14 @@
         hostile shade of you. Until you return to that spot and defeat it, your
         abilities are noticeably weaker, and if you fall again before reclaiming
         it, that piece is gone for good.
+    - title: "The Hunter's Quarry"
+      points: 10
+      text: >-
+        The Hunter of Greenpath has marked you as the finest prey in Hallownest.
+        It stalks you from the shadows of every cavern, ambushes you when you
+        are wounded or tired, and learns from every fight. It will stop only
+        when you have beaten it in honest combat many times, or when it has
+        finally eaten you.
 
 - franchise: "Homebody Witch"
   earths: ["Homebody Witch"]

@@ -606,6 +606,8 @@
 
 - franchise: "Sonic the Hedgehog"
   earths: ["Sonic the Hedgehog"]
+  sources:
+    - "https://stardustzx.neocities.org/Sonic%20Universe/"
   drawbacks:
     - title: "Eggman's Prototype"
       points: 15
@@ -628,6 +630,14 @@
         pockets: rings, gadgets, Chaos Emeralds, your lunch. It scatters across
         the ground and blinks out of existence a few seconds later unless you
         grab it back in time.
+    - title: "Night of the Werebeast"
+      points: 10
+      text: >-
+        A sliver of Dark Gaia's energy has lodged inside you. Each night your
+        body swells into a hulking, clawed beast form in which your own powers
+        sputter and your speed is gone, and Dark Gaia's Nightmares home in on
+        you until dawn. Only light from the Gaia Temples, or Dark Gaia sealed
+        for good, burns it out.
 
 - franchise: "Spawn"
   earths: ["Spawn"]
@@ -734,18 +744,24 @@
 - franchise: "Star Wars"
   sources:
     - "https://lr.sudovanilla.org/r/JumpChain/comments/sjqxny/star_wars_rogue_one_gauntlet_wip"
+    - "https://swcyoas.neocities.org/guardianoftherepublic/index.html"
   drawbacks:
     - title: "Lord Vader's Obsession"
       points: 15
       text: >-
-        Darth Vader has become fixated on you. He pursues you personally, with
-        the Empire's fleets behind him. In eras without Vader, the strongest
-        Sith of the time takes his place.
+        Darth Vader has become fixated on you. He hunts you personally from
+        system to system, with Star Destroyers, stormtrooper legions and the
+        Inquisitors at his command, and he never accepts a report of your death
+        without seeing the body. In eras without Vader, the strongest Sith or
+        dark-side warlord of the time takes his place.
     - title: "Hutt Debt"
       points: 5
       text: >-
-        You owe a Hutt cartel a fortune. Bounty hunters track you from system to
-        system, and the interest grows every time you refuse to pay.
+        You owe a Hutt cartel a fortune, and it has put a price on your head
+        until you pay. Bounty hunters track you from system to system, Hutt-run
+        spaceports report your arrival, and the interest grows every time you
+        refuse. Paying it off is possible, but the Hutts always find another
+        fee.
     - title: "Rebel Sympathizer"
       points: 10
       text: >-
@@ -753,6 +769,14 @@
         Security Bureau hunts you, and you are wanted on every Imperial world.
         In other eras, the ruling power of the galaxy names you an enemy of the
         state instead.
+    - title: "Pull of the Dark Side"
+      points: 10
+      text: >-
+        The dark side of the Force has its hooks in you. Anger and fear make
+        your powers stronger and crueler, whispers urge you to strike first, and
+        each time you give in, the pull grows harder to resist. Jedi sense the
+        shadow on you and keep their distance, while Sith and Inquisitors see a
+        recruit worth breaking.
 
 - franchise: "StarCraft"
   earths: ["Starcraft"]

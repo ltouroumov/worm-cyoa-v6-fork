@@ -62,6 +62,8 @@
 
 - franchise: "The Terminator"
   earths: ["The Terminator"]
+  sources:
+    - "https://living-time.neocities.org/terminator-jump/"
   drawbacks:
     - title: "Termination Order"
       points: 15
@@ -72,7 +74,7 @@
         faces of people you trust. If Skynet never exists in your timeline,
         Legion takes up the order.
     - title: "Fixed Judgment Day"
-      points: 10
+      points: 15
       text: >-
         Judgment Day cannot be stopped, only delayed, and it comes within your
         first few years here. Whatever you do, the bombs fall, and you spend the
@@ -85,6 +87,14 @@
         machines, and you start as an escaped patient. The police have your
         file, doctors like Silberman treat your every warning as a delusion, and
         no one in authority believes a word you say about the future.
+    - title: "Naked Arrival"
+      points: 5
+      text: >-
+        You arrive the way time travelers do here: in a crackle of blue
+        lightning, crouched and naked, with nothing inorganic surviving the
+        trip. Whatever you carried is gone, the first police officer to see you
+        calls it in, and a scorched circle of asphalt tells anyone hunting you
+        exactly where you landed.
 
 - franchise: "Terragen Sphere"
   earths: ["Terragen Sphere (Orion's Arm)"]
