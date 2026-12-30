@@ -17947,7 +17947,7 @@
           ],
           "styling": null,
           "template": 1,
-          "text": "You replace one of the people that already existed on Earth Bet. This includes any of the Original Companions, provided you pick the option with the appropriate strength level, even if they may not appear in the story normally. You keep their power if they are already triggered, in addition to any powers you choose here. You shall have all their memories and skills, you'll be able to act just like they did. You can decide how far you merge, if it's just your mind in their body with their memories and skills, or if your personalities merge completely. If you want you can decide how this works if you want to figure out a way to make this not stealing someone's body, mind, and soul from them. If you Self-Insert into someone who has yet to Trigger, if you Trigger or Second-Trigger you will gain their powers.",
+          "text": "You replace one of the people that already exist in your setting, whether that is Earth Bet or an Alternate Earth. This includes any of the Original Companions, provided you pick the option with the appropriate strength level, even if they may not appear in the story normally. You keep their powers if they already have them, in addition to any powers you choose here. You shall have all their memories and skills, you'll be able to act just like they did. You can decide how far you merge, if it's just your mind in their body with their memories and skills, or if your personalities merge completely. If you want you can decide how this works if you want to figure out a way to make this not stealing someone's body, mind, and soul from them. If you insert into someone who has yet to gain their powers, you gain their powers when they would have: on Earth Bet, if you Trigger or Second-Trigger.",
           "title": "Character-Insert"
         },
         {
@@ -29542,6 +29542,64 @@
           "requireds": [],
           "showRequired": false,
           "type": "or"
+        },
+        {
+          "afterText": "",
+          "beforeText": "Incompatible:",
+          "id": "",
+          "operator": "",
+          "orRequired": [
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            }
+          ],
+          "reqId": "i2wv",
+          "reqId1": "",
+          "reqId2": "",
+          "reqId3": "",
+          "reqPoints": 0,
+          "required": false,
+          "requireds": [],
+          "showRequired": false,
+          "type": "id"
+        },
+        {
+          "afterText": "",
+          "beforeText": "Incompatible:",
+          "id": "",
+          "operator": "",
+          "orRequired": [
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            }
+          ],
+          "reqId": "lyns",
+          "reqId1": "",
+          "reqId2": "",
+          "reqId3": "",
+          "reqPoints": 0,
+          "required": false,
+          "requireds": [],
+          "showRequired": false,
+          "type": "id"
         }
       ],
       "resultGroupId": "ak",
@@ -29725,6 +29783,550 @@
       "template": "1",
       "title": "Identity",
       "titleText": "You've chosen to character-insert into someone you know of from Wildbow's predictions. Who will it be?\n\nAll data is assuming it's April 8, 2011.\n\nIf you choose a Scenario prior to your chosen person's birth, you will awaken when your brain first develops in the womb. You will not go insane from this.\n\nWarning: If you character-insert into a member of the Protectorate, Wards, or New Wave, you will likely be put under M/S protocols either due to Gallant's sudden inability to read your emotions and/or Panacea's sudden inability to see your brain, or the fact that Gallant can still see your emotions and Panacea can still see your brain causing them to believe you've been Mastered (mind controlled). \n\nAlternatively if you chose Reincarnation as your Incarnation method this is the section where if you reincarnated as a twin, sibling or family member you pick which character you are related to.\n\nIn addition to any powers you may or may not purchase you can choose to have powers similar to the character you are related to with a similar level of strength or even entirely identical if you are their twin. You may also choose if your new family has powers similar to any you’ve purchased."
+    },
+    {
+      "allowedChoices": 0,
+      "buttonId": "",
+      "buttonRandom": false,
+      "buttonRandomNumber": 1,
+      "buttonText": "Click",
+      "buttonType": true,
+      "currentChoices": 0,
+      "defaultAspectHeight": "5",
+      "defaultAspectWidth": "3",
+      "id": "CustomIdentity",
+      "image": "",
+      "imageIsUrl": false,
+      "imageLink": "",
+      "isButtonRow": false,
+      "isEditModeOn": false,
+      "isInfoRow": false,
+      "isPrivateStyling": false,
+      "isRequirementOpen": false,
+      "isResultRow": false,
+      "objectWidth": "col-sm-6",
+      "objects": [
+        {
+          "addons": [],
+          "defaultAspectHeight": 1,
+          "defaultAspectWidth": 1,
+          "groups": [],
+          "id": "CustomIdentityCost",
+          "image": "",
+          "imageIsUrl": false,
+          "imageLink": "",
+          "isActive": false,
+          "isNotSelectable": false,
+          "isVisible": true,
+          "multipleUseVariable": 0,
+          "objectWidth": "",
+          "requireds": [
+            {
+              "afterText": "",
+              "beforeText": "Incompatible:",
+              "id": "",
+              "operator": "",
+              "orRequired": [
+                {
+                  "req": ""
+                },
+                {
+                  "req": ""
+                },
+                {
+                  "req": ""
+                },
+                {
+                  "req": ""
+                }
+              ],
+              "reqId": "CustomIdentityGain",
+              "reqId1": "",
+              "reqId2": "",
+              "reqId3": "",
+              "reqPoints": 0,
+              "required": false,
+              "requireds": [],
+              "showRequired": true,
+              "type": "id"
+            }
+          ],
+          "scores": [
+            {
+              "afterText": "SP",
+              "beforeText": "Cost:",
+              "id": "rm",
+              "requireds": [
+                {
+                  "afterText": "",
+                  "beforeText": "Required:",
+                  "id": "",
+                  "operator": "",
+                  "orRequired": [
+                    {
+                      "req": "8tcr"
+                    },
+                    {
+                      "req": "ntbm"
+                    },
+                    {
+                      "req": "joa8qw"
+                    }
+                  ],
+                  "reqId": "",
+                  "reqId1": "",
+                  "reqId2": "",
+                  "reqId3": "",
+                  "reqPoints": 0,
+                  "required": true,
+                  "requireds": [],
+                  "showRequired": false,
+                  "type": "or"
+                }
+              ],
+              "showScore": true,
+              "type": "",
+              "value": "1"
+            },
+            {
+              "afterText": "CP",
+              "beforeText": "Cost:",
+              "id": "2b",
+              "requireds": [
+                {
+                  "afterText": "",
+                  "beforeText": "Required:",
+                  "id": "",
+                  "operator": "",
+                  "orRequired": [
+                    {
+                      "req": "kxnn"
+                    },
+                    {
+                      "req": "4w2z"
+                    }
+                  ],
+                  "reqId": "",
+                  "reqId1": "",
+                  "reqId2": "",
+                  "reqId3": "",
+                  "reqPoints": 0,
+                  "required": true,
+                  "requireds": [],
+                  "showRequired": false,
+                  "type": "or"
+                }
+              ],
+              "showScore": true,
+              "type": "",
+              "value": "1"
+            }
+          ],
+          "selectedThisManyTimesProp": 0,
+          "styling": null,
+          "template": 1,
+          "text": "A character who is not in the lists. Write their name in this choice's note, in the Notes panel.",
+          "title": "Custom Character",
+          "isSelectableMultiple": true,
+          "isMultipleUseVariable": false,
+          "numMultipleTimesPluss": "100",
+          "numMultipleTimesMinus": "0"
+        },
+        {
+          "addons": [],
+          "defaultAspectHeight": 1,
+          "defaultAspectWidth": 1,
+          "groups": [],
+          "id": "CustomIdentityGain",
+          "image": "",
+          "imageIsUrl": false,
+          "imageLink": "",
+          "isActive": false,
+          "isNotSelectable": false,
+          "isVisible": true,
+          "multipleUseVariable": 0,
+          "objectWidth": "",
+          "requireds": [
+            {
+              "afterText": "",
+              "beforeText": "Incompatible:",
+              "id": "",
+              "operator": "",
+              "orRequired": [
+                {
+                  "req": ""
+                },
+                {
+                  "req": ""
+                },
+                {
+                  "req": ""
+                },
+                {
+                  "req": ""
+                }
+              ],
+              "reqId": "CustomIdentityCost",
+              "reqId1": "",
+              "reqId2": "",
+              "reqId3": "",
+              "reqPoints": 0,
+              "required": false,
+              "requireds": [],
+              "showRequired": true,
+              "type": "id"
+            }
+          ],
+          "scores": [
+            {
+              "afterText": "SP",
+              "beforeText": "Cost:",
+              "id": "rm",
+              "requireds": [
+                {
+                  "afterText": "",
+                  "beforeText": "Required:",
+                  "id": "",
+                  "operator": "",
+                  "orRequired": [
+                    {
+                      "req": "8tcr"
+                    },
+                    {
+                      "req": "ntbm"
+                    },
+                    {
+                      "req": "joa8qw"
+                    }
+                  ],
+                  "reqId": "",
+                  "reqId1": "",
+                  "reqId2": "",
+                  "reqId3": "",
+                  "reqPoints": 0,
+                  "required": true,
+                  "requireds": [],
+                  "showRequired": false,
+                  "type": "or"
+                }
+              ],
+              "showScore": true,
+              "type": "",
+              "value": "-1"
+            },
+            {
+              "afterText": "CP",
+              "beforeText": "Cost:",
+              "id": "2b",
+              "requireds": [
+                {
+                  "afterText": "",
+                  "beforeText": "Required:",
+                  "id": "",
+                  "operator": "",
+                  "orRequired": [
+                    {
+                      "req": "kxnn"
+                    },
+                    {
+                      "req": "4w2z"
+                    }
+                  ],
+                  "reqId": "",
+                  "reqId1": "",
+                  "reqId2": "",
+                  "reqId3": "",
+                  "reqPoints": 0,
+                  "required": true,
+                  "requireds": [],
+                  "showRequired": false,
+                  "type": "or"
+                }
+              ],
+              "showScore": true,
+              "type": "",
+              "value": "-1"
+            }
+          ],
+          "selectedThisManyTimesProp": 0,
+          "styling": null,
+          "template": 1,
+          "text": "A character who is not in the lists and is a burden to become, like Danny Hebert or Greg Veder. Write their name in this choice's note, in the Notes panel. Each step of the counter gives you 1 point: set it to how much of a burden they are.",
+          "title": "Custom Character (Liability)",
+          "isSelectableMultiple": true,
+          "isMultipleUseVariable": false,
+          "numMultipleTimesPluss": "100",
+          "numMultipleTimesMinus": "0"
+        }
+      ],
+      "requireds": [
+        {
+          "afterText": "choice",
+          "beforeText": "Required:",
+          "id": "",
+          "operator": "",
+          "orNum": 1,
+          "orRequired": [
+            {
+              "req": "5dq9"
+            },
+            {
+              "req": "jfl2"
+            }
+          ],
+          "reqId": "",
+          "reqId1": "",
+          "reqId2": "",
+          "reqId3": "",
+          "reqPoints": 0,
+          "required": true,
+          "requireds": [],
+          "showRequired": false,
+          "type": "or"
+        },
+        {
+          "afterText": "",
+          "beforeText": "Required:",
+          "id": "",
+          "operator": "",
+          "orRequired": [
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            },
+            {
+              "req": ""
+            }
+          ],
+          "reqId": "cjqy",
+          "reqId1": "",
+          "reqId2": "",
+          "reqId3": "",
+          "reqPoints": 0,
+          "required": true,
+          "requireds": [],
+          "showRequired": false,
+          "type": "id"
+        },
+        {
+          "afterText": "",
+          "beforeText": "Required:",
+          "id": "",
+          "operator": "",
+          "orRequired": [
+            {
+              "req": "8tcr"
+            },
+            {
+              "req": "ntbm"
+            },
+            {
+              "req": "kxnn"
+            },
+            {
+              "req": "4w2z"
+            },
+            {
+              "req": "joa8qw"
+            }
+          ],
+          "reqId": "",
+          "reqId1": "",
+          "reqId2": "",
+          "reqId3": "",
+          "reqPoints": 0,
+          "required": true,
+          "requireds": [],
+          "showRequired": false,
+          "type": "or"
+        }
+      ],
+      "resultGroupId": "ak",
+      "styling": {
+        "addonText": "Times New Roman",
+        "addonTextAlign": "center",
+        "addonTextColor": "#F5F5F4FF",
+        "addonTextTextSize": 100,
+        "addonTitle": "Times New Roman",
+        "addonTitleAlign": "center",
+        "addonTitleColor": "#FBBF24FF",
+        "addonTitleTextSize": 200,
+        "backPackWidth": 1200,
+        "backgroundColor": "#09090BFF",
+        "backgroundImage": "",
+        "barBackgroundColor": "#FFFFFFFF",
+        "barMargin": 0,
+        "barPadding": 0,
+        "barTextColor": "#000000",
+        "barTextFont": "Times New Roman",
+        "barTextMargin": 0,
+        "barTextPadding": 17,
+        "barTextSize": 15,
+        "objectBackgroundImage": "",
+        "objectBgColor": "#18181BFF",
+        "objectBgColorIsOn": true,
+        "objectBorderColor": "#FBBF24FF",
+        "objectBorderIsOn": true,
+        "objectBorderRadiusBottomLeft": "1",
+        "objectBorderRadiusBottomRight": "1",
+        "objectBorderRadiusIsPixels": true,
+        "objectBorderRadiusTopLeft": "1",
+        "objectBorderRadiusTopRight": "1",
+        "objectBorderStyle": "solid",
+        "objectBorderWidth": "1",
+        "objectDropShadowBlur": 0,
+        "objectDropShadowColor": "#FFEF00FF",
+        "objectDropShadowH": 0,
+        "objectDropShadowIsOn": false,
+        "objectDropShadowSpread": 0,
+        "objectDropShadowV": 0,
+        "objectHeight": true,
+        "objectImageMarginBottom": 0,
+        "objectImageMarginTop": 0,
+        "objectImageWidth": 100,
+        "objectImgBorderColor": "#FFEEDDFF",
+        "objectImgBorderIsOn": false,
+        "objectImgBorderRadiusBottomLeft": 0,
+        "objectImgBorderRadiusBottomRight": 0,
+        "objectImgBorderRadiusIsPixels": true,
+        "objectImgBorderRadiusTopLeft": 0,
+        "objectImgBorderRadiusTopRight": 0,
+        "objectImgBorderStyle": "solid",
+        "objectImgBorderWidth": 2,
+        "objectImgObjectFillIsOn": false,
+        "objectImgObjectFillStyle": "cover",
+        "objectImgOverflowIsOn": false,
+        "objectMargin": 10,
+        "objectOverflowIsOn": true,
+        "objectText": "Times New Roman",
+        "objectTextAlign": "center",
+        "objectTextColor": "#F5F5F4FF",
+        "objectTextPadding": 10,
+        "objectTextTextSize": 100,
+        "objectTitle": "Times New Roman",
+        "objectTitleAlign": "center",
+        "objectTitleColor": "#FBBF24FF",
+        "objectTitleTextSize": 200,
+        "reqBgColorIsOn": true,
+        "reqFilterBgColor": "#424242FF",
+        "reqFilterBlur": 0,
+        "reqFilterBlurIsOn": false,
+        "reqFilterBright": 100,
+        "reqFilterBrightIsOn": false,
+        "reqFilterCont": 100,
+        "reqFilterContIsOn": false,
+        "reqFilterGray": 100,
+        "reqFilterGrayIsOn": true,
+        "reqFilterHue": 0,
+        "reqFilterHueIsOn": false,
+        "reqFilterInvert": "50",
+        "reqFilterInvertIsOn": false,
+        "reqFilterOpac": "25",
+        "reqFilterOpacIsOn": false,
+        "reqFilterSatur": 1,
+        "reqFilterSaturIsOn": false,
+        "reqFilterSepia": 0,
+        "reqFilterSepiaIsOn": false,
+        "reqFilterVisibleIsOn": false,
+        "rowBackgroundImage": "",
+        "rowBgColor": "#000000FF",
+        "rowBgColorIsOn": false,
+        "rowBodyMarginBottom": 25,
+        "rowBodyMarginSides": 1,
+        "rowBodyMarginTop": 25,
+        "rowBorderColor": "#FFEEDDFF",
+        "rowBorderIsOn": false,
+        "rowBorderRadiusBottomLeft": "0",
+        "rowBorderRadiusBottomRight": "0",
+        "rowBorderRadiusIsPixels": true,
+        "rowBorderRadiusTopLeft": "0",
+        "rowBorderRadiusTopRight": "0",
+        "rowBorderStyle": "solid",
+        "rowBorderWidth": 2,
+        "rowButtonXPadding": 0,
+        "rowButtonYPadding": 0,
+        "rowDesignIsAdvanced": false,
+        "rowDropShadowBlur": 0,
+        "rowDropShadowColor": "#FFFFEEFF",
+        "rowDropShadowH": 0,
+        "rowDropShadowIsOn": false,
+        "rowDropShadowSpread": 0,
+        "rowDropShadowV": 0,
+        "rowImageMarginTop": 0,
+        "rowImageWidth": 100,
+        "rowImgBorderColor": "#FFEEDDFF",
+        "rowImgBorderIsOn": false,
+        "rowImgBorderRadiusBottomLeft": 0,
+        "rowImgBorderRadiusBottomRight": 0,
+        "rowImgBorderRadiusIsPixels": true,
+        "rowImgBorderRadiusTopLeft": 0,
+        "rowImgBorderRadiusTopRight": 0,
+        "rowImgBorderStyle": "solid",
+        "rowImgBorderWidth": 2,
+        "rowImgOverflowIsOn": false,
+        "rowMargin": "5",
+        "rowOverflowIsOn": true,
+        "rowText": "Times New Roman",
+        "rowTextAlign": "center",
+        "rowTextColor": "#F5F5F4FF",
+        "rowTextPaddingX": 10,
+        "rowTextPaddingY": 5,
+        "rowTextTextSize": 100,
+        "rowTitle": "Times New Roman",
+        "rowTitleAlign": "center",
+        "rowTitleColor": "#FBBF24FF",
+        "rowTitleTextSize": 200,
+        "scoreText": "Times New Roman",
+        "scoreTextAlign": "center",
+        "scoreTextColor": "#F5F5F4FF",
+        "scoreTextSize": 75,
+        "selBgColorIsOn": true,
+        "selFilterBgColor": "#172554FF",
+        "selFilterBlur": 0,
+        "selFilterBlurIsOn": false,
+        "selFilterBright": 100,
+        "selFilterBrightIsOn": false,
+        "selFilterCont": 100,
+        "selFilterContIsOn": false,
+        "selFilterGray": 0,
+        "selFilterGrayIsOn": false,
+        "selFilterHue": 0,
+        "selFilterHueIsOn": false,
+        "selFilterInvert": 0,
+        "selFilterInvertIsOn": false,
+        "selFilterOpac": 100,
+        "selFilterOpacIsOn": false,
+        "selFilterSatur": 1,
+        "selFilterSaturIsOn": false,
+        "selFilterSepia": 0,
+        "selFilterSepiaIsOn": false,
+        "unselFilterBlur": 0,
+        "unselFilterBlurIsOn": false,
+        "unselFilterBright": 100,
+        "unselFilterBrightIsOn": false,
+        "unselFilterCont": 100,
+        "unselFilterContIsOn": false,
+        "unselFilterGray": 0,
+        "unselFilterGrayIsOn": false,
+        "unselFilterHue": 0,
+        "unselFilterHueIsOn": false,
+        "unselFilterInvert": 0,
+        "unselFilterInvertIsOn": false,
+        "unselFilterOpac": 100,
+        "unselFilterOpacIsOn": false,
+        "unselFilterSatur": 0,
+        "unselFilterSaturIsOn": false,
+        "unselFilterSepia": 0,
+        "unselFilterSepiaIsOn": false
+      },
+      "template": "1",
+      "title": "Custom Identity",
+      "titleText": "Not finding the character you want? Insert into anyone else, from Worm, an Alternate Earth or anywhere else.\n\nSelect Custom Character, then open the Notes panel and write their name, and the setting they come from, in that choice's note. Set the counter to what you think they are worth, using the other identities and the Other (No Powers / Weak / Average / Strong) options as a guide."
     },
     {
       "allowedChoices": 0,

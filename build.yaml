@@ -16,7 +16,8 @@ steps:
       backpack_ignored_rows: [
         "ckrc", otza, dlut, 4dzp, dn8o, 
         h4ce, kgqo, hd9l, 0v52, umg9, 
-        ObjectOP, lip0, g51j
+        ObjectOP, lip0, g51j,
+        AltEarthIdentity
       ]
 
   - name: "Enforce schema"
@@ -84,6 +85,16 @@ steps:
   - name: "Balance Rows"
     uses: rows.balance
     with: { config: balance.yaml }
+
+  # Mirrors the Crossover Companions as identities for Character-Insert
+  # in crossover and alternate earth settings. Rebuilt on every run.
+  - name: "Generate Alternate Earth identities"
+    uses: identity.alt_earth
+    with:
+      source_row: v62t       # Crossover Companions
+      identity_row: zlil     # Identity (Worm characters)
+      score_template: ptn1   # Other (Weak): SP/CP prices and when each applies
+      meta_choices: [q6x84, f6ix, i2wv, lyns]  # Crossover, AU Crossover, Alternate Earth, AU Alternate Earth
 
   - name: "Flag oversized rows"
     uses: patch
