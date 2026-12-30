@@ -9,6 +9,73 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "Über"
+  drawbacks:
+    - title: "Battleship Pursuit"
+      points: 15
+      text: >-
+        The Third Reich has learned your powers rival those of its
+        battleship-class Übermensch. Siegfried, Sieglinde or Siegmund is sent to
+        bring you in or crush you, and the Reich will burn entire cities to get
+        to you.
+    - title: "Allied Asset"
+      points: 10
+      text: >-
+        Allied intelligence wants you as a weapon in the race to match the
+        German Übermensch. British and American handlers watch you, pressure you
+        to enter their own enhancement program, and treat any refusal as treason
+        or desertion.
+    - title: "Soviet Demand"
+      points: 5
+      text: >-
+        Soviet commissars have decided you belong to the Red Army. NKVD agents
+        follow you, threaten anyone close to you, and keep presenting you with
+        papers to sign, and their patience is shorter than any Western
+        handler's.
+
+- franchise: "ULTRAKILL"
+  drawbacks:
+    - title: "Blood Fuel"
+      points: 10
+      text: >-
+        Like the machines, you run on blood. Your powers weaken steadily unless
+        you stand in the spray of enemies you kill, so you cannot hold back,
+        retreat or rest for long without growing feeble and slow.
+    - title: "Gabriel's Judgment"
+      points: 15
+      text: >-
+        The Archangel Gabriel has sworn to destroy you for defying Heaven. He
+        appears without warning on any layer of Hell, faster and stronger each
+        time, and every defeat you hand him only makes his hatred, and his next
+        attack, burn brighter.
+    - title: "Prime Soul Interest"
+      points: 10
+      text: >-
+        Minos Prime, Sisyphus Prime or another Prime Soul has noticed you.
+        Wherever you are in Hell, it seeks you out for a duel, and it does not
+        care that you are far from its layer.
+
+- franchise: "Ultraman Series"
+  drawbacks:
+    - title: "Three-Minute Limit"
+      points: 15
+      text: >-
+        Your full power runs on a Color Timer. You can fight at your peak for
+        only three minutes before it starts flashing, after which you must
+        withdraw or collapse, and the timer does not recharge for a day.
+    - title: "Kaiju Lure"
+      points: 10
+      text: >-
+        Giant monsters keep surfacing near you. Every few weeks a kaiju rises
+        from the ocean or the earth and heads straight for wherever you are, and
+        the defense team starts asking pointed questions about why.
+    - title: "Alien Infiltrators"
+      points: 10
+      text: >-
+        An alien invader, like the Baltans or Alien Mefilas, has decided you are
+        the key to conquering Earth. Its agents disguise themselves as people
+        you know and try to win you over or kill you.
+
 - franchise: "Umamusume: Pretty Derby"
   earths: ["Umamusume: Pretty Derby"]
   drawbacks:
@@ -26,6 +93,50 @@
         greeting, kidnaps you in a sack for unexplained errands, and drags you
         into increasingly bizarre schemes. Tracen Academy staff regard you as an
         accomplice in all of them.
+
+- franchise: "Undead Unluck"
+  drawbacks:
+    - title: "Union Recruitment"
+      points: 10
+      text: >-
+        The Union wants you at its Round Table, and Under wants you dead before
+        you take a seat. Under's Negators ambush you in crowded places without
+        caring who gets caught in the blast, and if you refuse the Union's
+        offer, Juiz may decide you are a liability worth removing before the
+        next Loop.
+    - title: "Negator Rule"
+      points: 10
+      text: >-
+        Your powers now obey a Negator's rule: they fire whenever a specific
+        condition is met, whether you want them to or not, and cannot be used
+        otherwise. Anyone who works out the trigger, and the Union keeps files
+        on such things, can turn your own gift against you or the people near
+        you.
+    - title: "God's Quest"
+      points: 15
+      text: >-
+        God has given you a personal Quest with an impossible deadline, written
+        in the Book of Apocalypse for anyone to read. Failing it adds a new Rule
+        to the world as punishment, and everyone who learns you caused it, the
+        Union included, blames you for what the world has lost.
+
+- franchise: "Under Night In-Birth"
+  drawbacks:
+    - title: "Void Bait"
+      points: 10
+      text: >-
+        Your Existence burns brightly during the Hollow Night. Voids swarm
+        toward you every time it falls, In-Births seeking an easy meal pick
+        fights with you, and every fight you lose drains away some of your
+        Existence, leaving you weaker and stranger until the next night comes.
+    - title: "Amnesia's Mark"
+      points: 15
+      text: >-
+        The Amnesia organization wants to harvest your Existence for its
+        experiments. Its agents watch your neighborhood and stalk you through
+        the Hollow Night, while the Licht Kreis, unsure whether you work for
+        Amnesia, sends its own fighters to question you and will settle the
+        matter by force.
 
 - franchise: "Undertale"
   earths: ["Undertale"]
@@ -52,6 +163,46 @@
         not deserve it, he promises you will have a bad time. He keeps that
         promise.
 
+- franchise: "Underworld"
+  drawbacks:
+    - title: "Death Dealer Target"
+      points: 15
+      text: >-
+        The vampire covens have named you an enemy of their kind. Death Dealers
+        armed with ultraviolet rounds and silver nitrate bullets hunt you from
+        night to night, and an Elder has been woken early from his sleep for the
+        sole purpose of seeing you dead.
+    - title: "Corvinus Bloodline"
+      points: 10
+      text: >-
+        Your blood carries the Corvinus strain, and every faction in the war
+        knows it. Lycan scientists, rogue covens and the Antigen corporation all
+        want you strapped to a table for samples, and they care little whether
+        you survive the extraction.
+    - title: "Silver Sensitivity"
+      points: 10
+      text: >-
+        Silver burns you the way it burns the Lycans. Even a nick from a silver
+        blade festers for days and a silver nitrate round lodged in you poisons
+        you from within, which matters a great deal in a war where every Death
+        Dealer carries silver.
+
+- franchise: "The Unexplored Summon://Blood Sign"
+  drawbacks:
+    - title: "Contract Breaker"
+      points: 10
+      text: >-
+        A summoning ceremony went wrong around you, and something summoned is
+        now loose and convinced you are its rightful master, its prey or both.
+        Other summoners blame you for the damage it causes and come to collect
+        on the debt.
+    - title: "Marked for the Ceremony"
+      points: 10
+      text: >-
+        Your blood carries a sign that summoners prize. Rival practitioners want
+        it for their own ceremonies and will try to take it from you, by trade
+        if you are lucky and by force if you are not.
+
 - franchise: "UnOrdinary"
   earths: ["UnOrdinary"]
   drawbacks:
@@ -74,3 +225,59 @@
         Your ability assessment says you are a cripple. In Wellston's hierarchy
         that means you are shoved, mocked and used as a target by higher tiers,
         teachers look away, and Royals expect you to clear the way.
+
+- franchise: "UQ Holder"
+  drawbacks:
+    - title: "Immortal Hunter"
+      points: 10
+      text: >-
+        A swordsman of the Shinmei School has been sent to kill you as an
+        immortal. He learns from every duel, his blade is made to cut what does
+        not die, and should he fall, the school sends another, better prepared.
+    - title: "Interest of the Mage"
+      points: 15
+      text: >-
+        The Mage of the Beginning has taken an interest in you as a possible
+        vessel. Its servants manipulate events around you, test you through
+        proxies and strike at anyone you rely on, all to break you down until
+        you are ready to be used.
+    - title: "Bounty Board"
+      points: 5
+      text: >-
+        Your immortality is listed on the bounty boards of the magic world's
+        underground. Small-time hunters, mercenaries and curious mages try to
+        capture you about once a week, mostly incompetently, but they keep
+        wrecking your home and scaring off your friends.
+
+- franchise: "Urban Animal"
+  drawbacks:
+    - title: "Chimera Exposure"
+      points: 10
+      text: >-
+        People have figured out that you are a chimera. Researchers and hunters
+        who capture such beings come after you, and they do not care what
+        happens to your human life, your job or the people who live with you.
+    - title: "Animal Instincts"
+      points: 5
+      text: >-
+        Your animal side bleeds into daily life. You react on instinct when
+        startled, crave odd food, mark your territory in embarrassing ways and
+        have trouble controlling your temper around anyone your instincts read
+        as a rival.
+
+- franchise: "Usogui"
+  drawbacks:
+    - title: "Kakerou Debt"
+      points: 10
+      text: >-
+        You owe a large sum through a bet refereed by the Kakerou. Its referees
+        enforce debts with perfect neutrality, taking a finger, an eye or your
+        life if you cannot pay, and the only other way out they offer is
+        another, larger bet.
+    - title: "Marked Gambler"
+      points: 5
+      text: >-
+        Word has spread in the underground that you are a high-stakes gambler
+        worth fleecing. Con men, card sharps and yakuza invite you to rigged
+        games, and turning them down insults people who carry knives and hold
+        grudges.

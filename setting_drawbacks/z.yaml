@@ -9,6 +9,67 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "Zenless Zone Zero"
+  drawbacks:
+    - title: "Proxy Hunted"
+      points: 10
+      text: >-
+        New Eridu Public Security believes you are a Proxy and wants you behind
+        bars. Officers raid your places, freeze your accounts and tail your
+        friends. Clearing your name takes real help from inside the system.
+    - title: "Corruption Exposure"
+      points: 10
+      text: >-
+        Your resistance to Ether is low. Every trip into a Hollow corrupts you
+        faster than it should, Ether activity spikes around you, and staying too
+        long risks turning you into an Ethereal yourself. Proxies charge double
+        to guide you, if they agree at all.
+    - title: "Exaltists' Chosen"
+      points: 15
+      text: >-
+        The Exaltists believe you are a key to their apocalypse. Their cultists
+        stalk you, spread lies about you and lure you into Hollows to trap you.
+        If they cannot have you, they will make sure nobody does.
+
+- franchise: "Zoeys Extraordinary Playlist"
+  drawbacks:
+    - title: "Heart Song Overload"
+      points: 5
+      text: >-
+        You hear heart songs constantly, in every room you enter. You cannot
+        shut them off, they drown out what people actually say, and you keep
+        answering what they sang instead of what they said, which makes every
+        meeting at work an awkward mess.
+    - title: "Singing Heart"
+      points: 5
+      text: >-
+        Your own feelings sometimes burst out as a heart song that others can
+        see and hear. It happens at the worst possible moments, complete with
+        choreography, and the lyrics always reveal exactly what you were trying
+        to keep to yourself.
+
+- franchise: "Zoids"
+  drawbacks:
+    - title: "Imperial Bounty"
+      points: 15
+      text: >-
+        The Guylos Empire has put a bounty on you. Squadrons of Zoids hunt you
+        across Zi, and if they fail, Prozen's elite take over. If the Empire has
+        fallen, the Backdraft Group picks up the hunt.
+    - title: "Backdraft Interest"
+      points: 10
+      text: >-
+        The Backdraft Group wants your power for their own schemes. Their agents
+        rig the battles you enter, steal parts from your hangar, and bribe your
+        allies to turn on you, and their best warriors are waiting for you
+        whenever a Zoid Battle Commission judge looks away.
+    - title: "Zoid Without Core"
+      points: 5
+      text: >-
+        Your Zoid, or the machine you rely on most, has a damaged core. It
+        stalls in long fights, needs expensive repairs from mechanics who barely
+        understand it, and stops moving at exactly the moment you need it most.
+
 - franchise: "Zootopia"
   earths: ["Zootopia"]
   drawbacks:

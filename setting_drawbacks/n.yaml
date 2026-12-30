@@ -9,6 +9,46 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "Nano Machine"
+  drawbacks:
+    - title: "Bastard of the Cult"
+      points: 5
+      text: >-
+        You are treated as an illegitimate child of the Demonic Cult, the lowest
+        of the low among its many heirs. Elders sneer at you, instructors
+        withhold the good techniques, and servants report everything you do to
+        whichever faction is paying them.
+    - title: "Succession War"
+      points: 15
+      text: >-
+        You are a candidate in the Demonic Cult's war for the position of Young
+        Cult Leader. Rival heirs and their factions send assassins, poison and
+        ambushes to remove you, and the Cult's laws only punish them if they are
+        caught.
+    - title: "Enemy of the Orthodox"
+      points: 10
+      text: >-
+        The Murim Alliance and the orthodox sects know your face and believe you
+        are a demonic martial artist. Righteous heroes of the Nine Great Sects
+        challenge you on sight, and bounty hunters follow you across the Central
+        Plains.
+
+- franchise: "Nanomancer Reborn - I've Become A Snow Girl"
+  drawbacks:
+    - title: "Fragile New Body"
+      points: 10
+      text: >-
+        You are reborn into a small, frail body that tires quickly and draws far
+        too much attention. Your powers work, but your stamina does not, and
+        every hard fight leaves you near collapse for days.
+    - title: "Wasteland Monsters"
+      points: 10
+      text: >-
+        The world has fallen to monsters, and they hunt you persistently. Hordes
+        converge wherever you settle, safe zones turn you away to avoid the
+        attention, and every journey between them becomes a running battle that
+        you fight on fumes.
+
 - franchise: "Naruto"
   sources:
     - "https://i.4pcdn.org/tg/1451082924322.pdf"
@@ -44,6 +84,77 @@
         days, and every year it eats a little more of your strength. The best
         healers in the Land of Fire can slow it, but only a legendary cure, if
         one exists, could stop it.
+
+- franchise: "Negima"
+  drawbacks:
+    - title: "Ermine Punishment"
+      points: 5
+      text: >-
+        You are bound by the mage community's secrecy rule. If ordinary people
+        learn about magic because of you, the Magic Association turns you into
+        an ermine for a while, and you lose your human form and your dignity
+        until the sentence ends.
+    - title: "Wanted in Mundus Magicus"
+      points: 10
+      text: >-
+        The Magic World has posted a large bounty on your head under false
+        charges. Bounty hunters, mercenaries and the occasional arena champion
+        chase you across its cities, and the governments of Megalomesembria and
+        Hellas both refuse to clear your name.
+    - title: "Cosmo Entelecheia"
+      points: 15
+      text: >-
+        Cosmo Entelecheia, the organization behind the Great War, considers you
+        a threat to its plans. Fate Averruncus and his companions come after you
+        with stone curses and impossible power, and they can strike from
+        anywhere through gates. If they are inactive, their remnants still
+        pursue the same goal.
+    - title: "Evangeline's Debt"
+      points: 5
+      text: >-
+        You owe Evangeline A.K. McDowell, the Dark Evangel. She expects you to
+        fetch things, train with her until you collapse and donate blood when
+        she is bored, and refusing her is far more dangerous than obeying.
+
+- franchise: "Neon White"
+  drawbacks:
+    - title: "Demon Quota"
+      points: 5
+      text: >-
+        Heaven expects a body count. You must clear a set number of demons from
+        Heaven every week, and when you fall short the angels cut your rewards
+        and remind you how easily you could be sent back to Hell.
+    - title: "Neon Rivalry"
+      points: 10
+      text: >-
+        Neon Red, Neon Yellow and Neon Violet treat you as their main
+        competition for the year's prize of staying in Heaven. They steal your
+        kills, block your routes and sometimes try to kill you outright, all
+        with a smile.
+    - title: "Heaven's Secret"
+      points: 15
+      text: >-
+        You have learned too much about what Heaven really is. Mikey and the
+        Believers who run the contest decide you are a liability, and angelic
+        enforcers come to send you back to Hell. Only proving yourself
+        indispensable, or exposing them first, buys you time.
+
+- franchise: "Next Gen"
+  drawbacks:
+    - title: "Q-Bot Malfunctions"
+      points: 5
+      text: >-
+        Every domestic Q-Bot in the city glitches around you, spilling drinks,
+        slamming doors and reporting you to the authorities by mistake. Your
+        neighbors blame you for the chaos, and IQ Robotics support refuses to
+        answer your calls.
+    - title: "Justin Pin's Interest"
+      points: 15
+      text: >-
+        Justin Pin, the celebrity CEO of IQ Robotics, wants your powers for his
+        secret plans. His robot army and security forces hunt you through the
+        city, and he uses his public fame to turn the people against you. If Pin
+        has been stopped, the rogue AI that replaced him takes over the hunt.
 
 - franchise: "Nexus"
   earths: ["Nexus"]
@@ -90,6 +201,117 @@
         assume you are compromised, and they won't trade with you or share
         intelligence until you give them reason to trust you.
 
+- franchise: "NieR: Replicant"
+  drawbacks:
+    - title: "Black Scrawl"
+      points: 10
+      text: >-
+        You carry the Black Scrawl, the incurable disease that writes black
+        markings across the skin. It flares under stress, leaving you weak and
+        coughing in fights, and slowly worsens over years unless you find a way
+        to halt it.
+    - title: "Shade Magnet"
+      points: 10
+      text: >-
+        Shades are drawn to you like moths to light. Packs of them gather on the
+        roads you travel and the villages you rest in, and the larger shades
+        always seem to know where you are.
+    - title: "Shadowlord's Attention"
+      points: 15
+      text: >-
+        The Shadowlord and Grimoire Noir have decided you threaten the Gestalt
+        Project. They send their strongest shades after you, and the Shadowlord
+        may personally appear to take someone you care about. If the Shadowlord
+        is gone, the Replicant system's caretakers Devola and Popola take up the
+        task.
+
+- franchise: "Night Angel"
+  drawbacks:
+    - title: "Sa'kage Debt"
+      points: 5
+      text: >-
+        You owe money to the Sa'kage, the criminal underworld that truly runs
+        Cenaria. They want weekly payments, favors on demand and silence, and
+        they are happy to remind you how easily a wetboy can be hired.
+    - title: "Wetboy Contract"
+      points: 10
+      text: >-
+        A wetboy, one of the magically talented assassins of Midcyru, has
+        accepted a contract on your life. They are patient, invisible and
+        lethal, and if you kill them the Sa'kage simply hires another, more
+        expensive one.
+    - title: "The Godking's Eye"
+      points: 15
+      text: >-
+        Godking Garoth Ursuul of Khalidor wants you and your powers for his
+        empire. Meisters and vürdmeisters hunt you with vir, and his spies
+        infiltrate everyone you trust. If the Godking is dead, his successors
+        continue the hunt with the same zeal.
+
+- franchise: "Night at the Museum"
+  drawbacks:
+    - title: "Night Watch"
+      points: 5
+      text: >-
+        You are stuck working night shifts at a natural history museum. Every
+        night the exhibits come to life, and if anything goes missing, breaks or
+        escapes outside before sunrise, you are the one who answers for it.
+    - title: "Kahmunrah's Grudge"
+      points: 10
+      text: >-
+        Kahmunrah, the vain older brother of Ahkmenrah, wants the tablet and
+        blames you for keeping it from him. He raises armies of history's worst
+        villains every night to take it from you and has a flair for theatrics
+        and threats.
+
+- franchise: "Nightside"
+  drawbacks:
+    - title: "Bad Reputation"
+      points: 5
+      text: >-
+        Everyone in the Nightside has heard a dangerous story about you, mostly
+        untrue. Bars refuse you service, informants double their prices and
+        every would-be hero tries to make a name for themselves by killing you
+        in a crowded bar.
+    - title: "The Authorities' Attention"
+      points: 10
+      text: >-
+        Walker, the voice of the Authorities, has decided you are a problem. He
+        can compel almost anyone with his voice, and he sends his agents, or
+        comes himself, to remove you from the Nightside one way or another.
+    - title: "The Harrowing"
+      points: 15
+      text: >-
+        Something from a terrible future sends the Harrowing after you:
+        faceless, relentless hunters that come through time to kill you. They
+        appear without warning, fight without fear and keep coming until you
+        uncover and stop the source.
+
+- franchise: "Nikke Goddess of Victory"
+  drawbacks:
+    - title: "Ark Outsider"
+      points: 5
+      text: >-
+        You have no registration in the Ark. Central Government officials treat
+        you as a security risk, Elysion, Missilis and Tetra refuse to sell you
+        anything without a sponsor, and every checkpoint between the Ark's
+        districts ends in an interrogation.
+    - title: "Rapture Priority"
+      points: 10
+      text: >-
+        The Raptures, the machine invaders that drove humanity underground, rank
+        you above any Commander as a target. Swarms gather wherever you surface,
+        and Tyrant-class units are sent to break whatever defenses you hide
+        behind, no matter who else is sheltering there.
+    - title: "Heretic's Fascination"
+      points: 15
+      text: >-
+        One of the Heretics, a Nikke taken by the Raptures and turned into one
+        of their commanders, has made you her favorite toy. She leads Rapture
+        armies to wherever you are, speaks through captured Nikkes and knows
+        exactly how to make humans despair. If she is slain, another Heretic
+        takes up her game.
+
 - franchise: "Nine Sols"
   earths: ["Nine Sols"]
   drawbacks:
@@ -114,6 +336,23 @@
         Every Solarian sees you as an Apeman, a primitive at best and raw
         material at worst. Shops won't serve you, guards demand your papers, and
         lab recruiters keep trying to get you onto their operating tables.
+
+- franchise: "No. 1 Sentai Gozyuger"
+  drawbacks:
+    - title: "Ring Hunters"
+      points: 10
+      text: >-
+        Other ring-bearers know you carry one of the Sentai Rings, and only one
+        of you can claim the final wish. Rival warriors ambush you in public,
+        try to trick your friends into handing the ring over, and keep coming
+        back until you beat them for good.
+    - title: "Monster of the Week"
+      points: 5
+      text: >-
+        A new monster appears every week and heads straight for you. None of
+        them is especially strong, but they always pick crowded streets, always
+        make a scene and always leave property damage that the news blames on
+        you.
 
 - franchise: "No Game No Life"
   earths: ["No Game No Life"]
@@ -166,3 +405,106 @@
         you, their pilots insult you over open comms, and young warriors keep
         challenging you to duels that they will brag about whether they win or
         lose.
+
+- franchise: "Noblesse"
+  drawbacks:
+    - title: "The Union's Target"
+      points: 15
+      text: >-
+        The Union, the secret organization that rules the world from the
+        shadows, wants your body for its modification labs. Its agents, modified
+        humans and DA-5 squads hunt you, and if they keep failing one of the
+        Twelve Elders comes in person and does not care what burns along the
+        way.
+    - title: "Lukedonia's Judgment"
+      points: 10
+      text: >-
+        The Lord of the Nobles has heard of you and suspects you of crimes
+        against humans. Clan leaders from Lukedonia trail you, weigh everything
+        you do against the Nobles' ancient code, and will execute you the moment
+        they think you have shed innocent blood.
+    - title: "Blood Thirst"
+      points: 5
+      text: >-
+        You feel the thirst that tempts Nobles who forget their pride. Every
+        fight makes it stronger, and giving in even once marks you as a monster
+        in the eyes of every Noble and Werewolf who learns of it.
+
+- franchise: "Noita"
+  drawbacks:
+    - title: "Wrath of the Gods"
+      points: 10
+      text: >-
+        The gods of the mountain are easily angered by you. Breaking anything in
+        a Holy Mountain sends Stevari, its furious guardian, after you, and it
+        chases you through every level of the depths until you die or leave the
+        mountain.
+    - title: "Polymorph Prone"
+      points: 5
+      text: >-
+        You are unusually vulnerable to polymorphine. A splash of the pink
+        liquid, a stray spell or a careless potion turns you into a sheep, a
+        frog or worse, and you have to survive the depths in that form until it
+        wears off.
+    - title: "Noita's Body"
+      points: 15
+      text: >-
+        Your body is as fragile as any noita's. Fire, acid, toxic sludge, your
+        own spells and the mountain's collapsing terrain all hurt you badly, and
+        one bad wand combination can end you no matter how strong your other
+        powers are.
+
+- franchise: "The Novel's Extra"
+  drawbacks:
+    - title: "Off-Script"
+      points: 5
+      text: >-
+        You are an extra in a story that has its main characters. Major events
+        bend around them, not you, and any time you step into the main plot
+        things get harder in ways that seem almost narrative.
+    - title: "Academy Rankings"
+      points: 10
+      text: >-
+        You are enrolled at Cube, the elite academy where the story begins. You
+        face constant rankings, rivals from powerful families eager to prove
+        themselves, and expulsion if you fall behind, which also means losing
+        the protection the academy gives you.
+
+- franchise: "Nowhere Stars"
+  drawbacks:
+    - title: "Nightmare Bait"
+      points: 10
+      text: >-
+        Nightmares, the monsters that magical girls are recruited to fight, are
+        drawn to you. They break through near your home and the places you
+        visit, and each one that is defeated is followed by a stronger one.
+    - title: "Keeper's Leash"
+      points: 5
+      text: >-
+        You are bound to a Keeper who expects you to answer its calls to fight.
+        Ignore it and your powers dim until you comply, and it never explains
+        why it needs what it asks for.
+
+- franchise: "Nurarihyon no Mago"
+  drawbacks:
+    - title: "Onmyouji Hunters"
+      points: 10
+      text: >-
+        The Keikain family of Kyoto onmyouji has marked you as a dangerous
+        youkai, whatever you really are. Their exorcists hunt you with talismans
+        and shikigami, and they are willing to leave whole neighborhoods in
+        ruins if that is what it takes.
+    - title: "Kyoto's Plans"
+      points: 15
+      text: >-
+        Hagoromo Gitsune wants you as part of her scheme to give rebirth to Nue,
+        the Abe no Seimei of old. Her Kyoto youkai, from her own generals to
+        countless lesser demons, hunt you, and she reincarnates again and again
+        until she gets what she wants. If she is gone, her followers carry on
+        the plan.
+    - title: "Nura Clan Suspicion"
+      points: 5
+      text: >-
+        The elders of the Nura Clan believe you are plotting against their heir.
+        Their youkai watch your every move, spoil your deals and make sure no
+        one in Ukiyoe Town offers you shelter, a drink or an alliance.

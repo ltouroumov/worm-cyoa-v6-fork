@@ -9,6 +9,22 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "WALL-E"
+  drawbacks:
+    - title: "Directive A113"
+      points: 10
+      text: >-
+        AUTO has orders to keep humanity from ever returning to Earth. It treats
+        you as a threat to that directive, and every security robot and steward
+        on the Axiom answers to it, so you are tagged as a rogue the moment you
+        step aboard.
+    - title: "Toxic Earth"
+      points: 10
+      text: >-
+        You start on the dead Earth. The surface is barren and toxic, food,
+        clean water and shelter are rare, and dust storms bury the towers of
+        garbage for days, with only a few robots and cockroaches for company.
+
 - franchise: "The Wandering Inn"
   earths: ["The Wandering Inn"]
   sources:
@@ -43,6 +59,58 @@
         hate keeping. Refuse, and the winter around you turns vicious, with
         blizzards following you indoors and pranks that stop being funny. They
         always honor the terms, and never the spirit.
+
+- franchise: "War of the Worlds"
+  drawbacks:
+    - title: "Tripod Hunt"
+      points: 15
+      text: >-
+        The Martians have singled you out. Their tripods stride across the
+        countryside hunting you with heat-rays, the black smoke follows wherever
+        you hide, and they will happily level a city and everyone in it to reach
+        you.
+    - title: "Red Weed"
+      points: 5
+      text: >-
+        The red weed grows wherever you go. It chokes rivers and fields in your
+        wake within days, and the refugees and soldiers who notice the pattern
+        blame you for it and drive you off at gunpoint.
+
+- franchise: "War Thunder"
+  drawbacks:
+    - title: "Repair Costs"
+      points: 5
+      text: >-
+        Every vehicle you use and every bit of equipment you break costs a
+        fortune to repair. You must win battles to earn the money, and a losing
+        streak sends you deep into debt with nothing to field.
+    - title: "Spotted"
+      points: 10
+      text: >-
+        Enemies always know where you are. You show up on their maps the moment
+        you enter a battle, and their artillery, aircraft and gunners target you
+        before anyone else, so cover and camouflage never help you for long.
+
+- franchise: "Warehouse 13"
+  drawbacks:
+    - title: "Artifact Curse"
+      points: 10
+      text: >-
+        You carry an artifact that grants power at a price. It drains your
+        health, memory or luck a little with each use, and Warehouse agents want
+        to bag it, along with you if you resist.
+    - title: "Regents' Watch"
+      points: 5
+      text: >-
+        The Regents have taken an interest in you. Warehouse agents follow you
+        and file reports on everything you do, and you must explain every
+        strange event near you or risk being bronzed as a danger to the world.
+    - title: "Rival Collector"
+      points: 15
+      text: >-
+        A rival collector of artifacts, like James MacPherson or Walter Sykes,
+        wants your powers for his collection. He uses stolen artifacts to hunt
+        you and strikes at the people you love to lure you to him.
 
 - franchise: "Warframe"
   earths: ["Warframe"]
@@ -103,6 +171,22 @@
         gear, and any Forge World you visit sends a skitarii squad to escort you
         off it.
 
+- franchise: "Warhammer: 40k - Lost and Found"
+  drawbacks:
+    - title: "Abominable Intelligence"
+      points: 15
+      text: >-
+        The Adeptus Mechanicus believes you harbor a forbidden thinking machine.
+        Tech-priests and Skitarii hunt you across the sector to purge it, and
+        they would gladly take you apart piece by piece to learn how it works
+        first.
+    - title: "Inquisitorial Interest"
+      points: 10
+      text: >-
+        An Inquisitor suspects you of heresy. His acolytes watch you, question
+        your associates and wait for the first sign of corruption, which is all
+        he needs to have you burned along with everyone who helped you.
+
 - franchise: "Warhammer: Age of Sigmar"
   earths: ["Warhammer: Age of Sigmar"]
   drawbacks:
@@ -158,6 +242,83 @@
         light pyres, and the Colleges refuse to license you. Bretonnia and
         Kislev are not much friendlier.
 
+- franchise: "The Water Magician"
+  drawbacks:
+    - title: "Lost in the Wilds"
+      points: 10
+      text: >-
+        You arrive alone in a monster-infested forest far from any road or town.
+        For your first years you must hunt, cook, sleep and fight among beasts
+        that would trouble a seasoned adventurer, with nobody to help you and no
+        way out until you find one yourself.
+    - title: "Adventurer's Ledger"
+      points: 5
+      text: >-
+        The Adventurers Guild has entered you at the lowest rank, and its rules
+        bind you to accept requests, report your kills and answer to guild
+        masters. Breaking those rules costs you rank, pay and the trust of every
+        guild branch in the kingdom.
+
+- franchise: "We Agreed to Be Villains Together, But You’ve All Been Redeemed?"
+  drawbacks:
+    - title: "Last Villain Standing"
+      points: 10
+      text: >-
+        Your former villain allies have all become heroes. They know your
+        secrets, your hideouts and your plans, and they are always the first to
+        track you down and drag you back whenever you try to commit a crime.
+    - title: "Reformed Expectations"
+      points: 5
+      text: >-
+        Everyone expects you to reform like the others did. Your old comrades
+        lecture you constantly, heroes keep offering you second chances you
+        never asked for, and your villainy is treated as a joke nobody takes
+        seriously.
+
+- franchise: "Wheel Of Time"
+  drawbacks:
+    - title: "Tower Leash"
+      points: 5
+      text: >-
+        The White Tower has decided you belong to it. Aes Sedai turn up wherever
+        you settle, insisting you come to Tar Valon to be tested, and their
+        requests grow less polite with each refusal. Any favor they offer comes
+        wrapped in Three Oaths phrasing that leaves you owing more than you
+        meant to.
+    - title: "Children of the Light"
+      points: 10
+      text: >-
+        The Whitecloaks have named you a Darkfriend and a witch. Questioners
+        under Pedron Niall's banner follow your trail across Amadicia and
+        beyond, burning inns that sheltered you and offering bounties to anyone
+        who points you out. Even rulers who despise the Children find it easier
+        to hand you over than to argue.
+    - title: "Chosen's Notice"
+      points: 15
+      text: >-
+        One of the Forsaken has taken an interest in you, as a tool to bend or a
+        threat to remove. Darkfriends in every city report your movements,
+        Myrddraal and Trolloc fists are sent when subtlety fails, and the Chosen
+        may come in person through a gateway. If the Forsaken are still sealed,
+        the Black Ajah hunts you in their name.
+
+- franchise: "White Knight Chronicles"
+  drawbacks:
+    - title: "Magi's Collectors"
+      points: 10
+      text: >-
+        The Magi cult believes you can wake or control an Incorruptus. Their
+        agents, led by masked knights in the service of Grazel, ambush you on
+        the roads of Balandor and plant spies among anyone you travel with. They
+        want you alive, but they are not careful about the state you arrive in.
+    - title: "Balandor's Suspicion"
+      points: 5
+      text: >-
+        The court of Balandor blames you for an attack on the castle. You are
+        barred from the city's gates, its guards treat you as a suspect, and
+        every ally of King Dalam's line hears your name before they meet you.
+        Clearing it takes a real service to the crown.
+
 - franchise: "White Knuckle"
   earths: ["White Knuckle"]
   drawbacks:
@@ -175,6 +336,24 @@
         hangs leave your fingers cramping and numb, and you have to find ledges
         and footholds to recover before your grip gives out. In the
         Superstructure, there is always a long way down.
+
+- franchise: "Willy Wonka"
+  drawbacks:
+    - title: "Slugworth's Agent"
+      points: 5
+      text: >-
+        Arthur Slugworth, or a rival confectioner like him, is convinced you
+        know Wonka's secrets. His men follow you, offer bribes, and turn up at
+        your door with ever larger sums and ever less patience. They are more
+        pest than threat, but they never stop asking.
+    - title: "Factory Rules"
+      points: 10
+      text: >-
+        You toured the factory once and broke a rule, and Wonka's inventions
+        remember you. Every candy you eat has a chance to be a prototype with an
+        unpredictable effect, from swelling up like a blueberry to shrinking to
+        pocket size, and only the Oompa Loompas know the cure. They sing about
+        you while they apply it.
 
 - franchise: "Wind Breaker"
   earths: ["Wind Breaker"]
@@ -200,6 +379,32 @@
         in front of others gets his fight, right now, wherever you are.
         Makochi's shopkeepers start crossing the street when they see you
         coming.
+
+- franchise: "Wings of Fire"
+  drawbacks:
+    - title: "Prophecy Suspect"
+      points: 5
+      text: >-
+        The Talons of Peace think you are tied to a dragonet prophecy. Their
+        agents keep trying to recruit you, hide you in caves for your own good,
+        or test whether you hatch under the right moon, and they take refusals
+        badly. The warring queens notice whom the Talons are watching.
+    - title: "Scavenger Hunted"
+      points: 10
+      text: >-
+        Every tribe on Pyrrhia agrees you are a strange creature worth killing
+        or caging. Queen Scarlet wants you for her SkyWing arena, the NightWings
+        want to study you, and dragons of any tribe stop to bite first and ask
+        later. If Scarlet has lost her throne, another queen's arena takes her
+        place.
+    - title: "Darkstalker's Eye"
+      points: 15
+      text: >-
+        Darkstalker, the NightWing animus who sees futures and reads minds, has
+        found you in his visions. From his prison or after it, he sends
+        enchanted gifts, manipulates dragons around you, and arranges your life
+        to serve his plans. If he decides you are in the way, his animus magic
+        comes for you directly.
 
 - franchise: "Winx Club"
   earths: ["Winx Club"]
@@ -227,6 +432,47 @@
         every incident near you is reported to the Magic Council, which loves to
         hold hearings.
 
+- franchise: "Wiseman’s Grandchild"
+  drawbacks:
+    - title: "Hero's Shadow"
+      points: 5
+      text: >-
+        Everyone compares you to Shin Wolford, grandson of the sage Merlin, and
+        you always come up short. Teachers at the Earlshide Academy of Magic,
+        nobles and even shopkeepers measure you against him, and his friends
+        treat you as a curiosity. Any credit you earn is assumed to be his.
+    - title: "Demon Bait"
+      points: 15
+      text: >-
+        Oliver Schtrom and the demons he made see your power as either a threat
+        or a promising seed for a new demon. Packs of demonized beasts and men
+        are steered toward wherever you live, and Schtrom's followers watch for
+        a chance to push you past the edge. If Schtrom has not yet fallen,
+        another mage lost to his magic hunts you.
+
+- franchise: "Witchblade"
+  drawbacks:
+    - title: "Irons' Investment"
+      points: 15
+      text: >-
+        Kenneth Irons believes you are the key to controlling the Witchblade, or
+        a bearer worth owning. His money buys police, his Vorschlag agents
+        follow you, and his assassins test your limits. He prefers you broken
+        and grateful, but will settle for dead.
+    - title: "Angelus and Darkness"
+      points: 10
+      text: >-
+        The forces of the Angelus and the Darkness both take you for a piece in
+        their endless balance. Their bearers and servants, Jackie Estacado's mob
+        ties included, keep drawing you into their war, and whoever loses blames
+        you. Neutral ground does not exist for you.
+    - title: "Detective's File"
+      points: 5
+      text: >-
+        An NYPD detective has a thick file on you and a lot of unsolved cases
+        she thinks you belong in. She shows up at crime scenes you passed, pulls
+        you in for questioning, and is not shy about warrants.
+
 - franchise: "The Witcher"
   earths: ["The Witcher"]
   drawbacks:
@@ -252,6 +498,46 @@
         Redania consider you a mage. You are refused entry in cities, priests
         preach against you, and wherever you go there is a chance of a lynch mob
         with torches and a stake.
+
+- franchise: "The World After The Fall"
+  drawbacks:
+    - title: "Nightmare Stage"
+      points: 10
+      text: >-
+        You must clear a Nightmare stage of the Tower: a sealed scenario where
+        death is final and everyone else is a stranger fighting for survival.
+        When you finish one, another opens beneath your feet after a short rest.
+    - title: "Rival Awakener"
+      points: 10
+      text: >-
+        Another Awakened has decided that you are a threat to his climb and that
+        your death is worth more than any reward the Tower offers. He hunts you
+        between stages, recruits others against you, and grows stronger
+        alongside you.
+
+- franchise: "The World Ends With You"
+  drawbacks:
+    - title: "Entry Fee"
+      points: 10
+      text: >-
+        You arrive as a Player in the Reapers' Game, and the Game has already
+        taken your entry fee: the thing you value most, be it a memory, a person
+        or your sense of self. You must survive weeks of Missions in Shibuya
+        with a partner to earn it back. Fail a Mission and you face Erasure.
+    - title: "The Conductor's Note"
+      points: 15
+      text: >-
+        The Conductor has taken an interest in you and wants you erased, or
+        wearing a Red Skull Pin. He bends the Game's rules against you, sends
+        Officer Reapers and Taboo Noise your way, and can make whole districts
+        of Shibuya turn on you. If Kitaniji is not in charge, whoever holds the
+        post does the same.
+    - title: "Pactless"
+      points: 5
+      text: >-
+        Your powers barely work in the Underground unless you are in a pact with
+        a partner. Alone, Noise wears you down quickly, and losing your partner
+        leaves you crippled until you can form a new pact.
 
 - franchise: "World of Archie"
   earths: ["World of Archie"]
@@ -341,3 +627,76 @@
         Guards in Orgrimmar and Stormwind attack you on sight, flight masters
         refuse to fly you, and only goblin towns of the Steamwheedle Cartel will
         deal with you, at their prices.
+
+- franchise: "World Trigger"
+  drawbacks:
+    - title: "Black Trigger Prize"
+      points: 15
+      text: >-
+        A Neighbor nation like Aftokrator believes you can become, or already
+        hold, a Black Trigger. Their invasion fleets plan raids around your
+        position, and commanders like Hyrein arrive with Trion soldiers built to
+        capture you. Every gate opening near you is likely to be for you.
+    - title: "Border Watchlist"
+      points: 5
+      text: >-
+        Border's leadership has marked you as a possible Neighbor or a security
+        risk. Commander Kido's agents monitor you, your Trion levels are
+        recorded, and you are pressured to hand over anything unusual you carry.
+        Joining as an agent comes with strings, refusing comes with
+        surveillance.
+    - title: "Trion Exhaustion"
+      points: 10
+      text: >-
+        Your abilities draw on your Trion, and your supply is low. Using them
+        hard drains you as fast as a Trion body takes damage, and running dry
+        leaves you too weak to fight. Neighbors can sense your reserves and will
+        come to harvest you.
+
+- franchise: "The Wrong Way to use Healing Magic"
+  drawbacks:
+    - title: "Rose's Recruit"
+      points: 5
+      text: >-
+        Rose, captain of the Llinger Kingdom's Rescue Team, has decided you are
+        her next recruit. Her training means running until you collapse, being
+        thrown at bears and getting up again, every day. She finds you wherever
+        you hide, and she considers refusal a sign you need more training.
+    - title: "Battlefield Medic"
+      points: 10
+      text: >-
+        You are bound to the Rescue Team's duty. Whenever an army clashes near
+        you, you must charge into the fighting to carry out and heal the
+        wounded, and you may not abandon a patient however hot the battle gets.
+        Deserting brings the Llinger crown and Rose down on you.
+    - title: "Demon Lord's Notice"
+      points: 15
+      text: >-
+        The Demon Lord's army counts you among its greatest threats. Its
+        commanders lead raids to kill or capture you, and its spies follow you
+        between kingdoms. If the war has not yet reached your era, the Demon
+        Lord's forces gather for it with your name first on their list.
+
+- franchise: "Wuthering Waves"
+  drawbacks:
+    - title: "Fractsidus Interest"
+      points: 15
+      text: >-
+        The Fractsidus have decided you are worth recruiting or dissecting. Scar
+        and his comrades turn up where you are, Tacet Discords are steered
+        toward your path, and they whisper offers that get harder to refuse. If
+        you keep saying no, they turn to destroying the people who protect you.
+    - title: "Overclock Edge"
+      points: 10
+      text: >-
+        Your Resonance is unstable. Pushing your abilities risks Overclock, a
+        spiral that ends in you losing your mind and becoming a threat the
+        Resonators of Jinzhou must put down. Every hard fight forces you to
+        choose between restraint and the edge.
+    - title: "Tacet Scent"
+      points: 5
+      text: >-
+        Tacet Discords are drawn to your Resonance. Small ones gather near
+        wherever you sleep, larger ones track your path through the wilds of
+        Huanglong, and the people of Jinzhou have started blaming you for every
+        attack on the city's outskirts.

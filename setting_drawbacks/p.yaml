@@ -36,6 +36,23 @@
         everything you earn, and the black market kaiju dealers who work for him
         will not sell to you until the debt is cleared.
 
+- franchise: "Pale Lights"
+  drawbacks:
+    - title: "Favor of a Light"
+      points: 10
+      text: >-
+        One of the Lights, the gods whose radiance keeps the world habitable,
+        has taken an interest in you and expects service in return. Its requests
+        are strange, dangerous and never optional, and turning one down brings
+        misfortune on you and everyone near you until you make amends.
+    - title: "Something in the Dark"
+      points: 15
+      text: >-
+        You have drawn the notice of the horrors that dwell in the darkness
+        beyond the Lights' reach. Whenever you leave lit places they stalk you,
+        and every use of gloam sorcery makes the trail fresher, until you find a
+        way to sever their interest.
+
 - franchise: "Pantheon"
   earths: ["Pantheon"]
   drawbacks:
@@ -90,6 +107,57 @@
         solving a puzzle, or after answering trivia, and trying to force them
         loose ejects everything at once. It never gets easier, and no one will
         trade you a better modus.
+
+- franchise: "Patapon"
+  drawbacks:
+    - title: "Zigoton War"
+      points: 15
+      text: >-
+        The Zigoton army has made you its chief enemy. Their generals march
+        fortified columns against wherever you camp, burn the villages that
+        shelter you and set ambushes along every road toward Earthend. If the
+        Zigotons are broken, the Karmen or the Akumapons take up the war.
+    - title: "Drum Dependence"
+      points: 10
+      text: >-
+        Your powers only answer to the rhythm of the sacred drums. Lose the
+        beat, through panic, a wound or a fumbled command, and your abilities
+        sputter out until you find the rhythm again, which your enemies learn to
+        exploit.
+    - title: "Masked Raiders"
+      points: 5
+      text: >-
+        Bands of masked Karmen warriors have heard of you and consider your head
+        a fine trophy. They raid your supplies, harass your allies in the wilds
+        and vanish into the grasslands before you can strike back, only to
+        return a few days later.
+
+- franchise: "Path of Exile"
+  drawbacks:
+    - title: "Branded Exile"
+      points: 5
+      text: >-
+        You arrive in chains, branded as an exile of Oriath and thrown overboard
+        onto the Twilight Strand. Every Oriathan who sees the brand treats you
+        as a criminal, no honest captain will carry you, and you have to make
+        your own way inland past the drowned dead with nothing but what washes
+        ashore.
+    - title: "Vaal Taint"
+      points: 10
+      text: >-
+        Vaal corruption has crept into you. Now and then your abilities twist
+        unpredictably, like a gem dipped in a Vaal Orb, sometimes stronger,
+        sometimes useless. Breaches, Abyssal cracks and Beyond portals also open
+        around you far more often than chance allows, and whatever crawls out
+        goes for you first.
+    - title: "Dominus's Purge"
+      points: 15
+      text: >-
+        High Templar Dominus has named you a blood-mage abomination. Templar
+        purifiers and Oriathan inquisitors hunt you across Wraeclast, and his
+        gold buys Karui raiders and bandit lords to point the way. If Dominus
+        has already fallen, the surviving Templar order keeps his lists and his
+        grudge.
 
 - franchise: "Pathfinder"
   earths: ["Golarion (Pathfinder)"]
@@ -165,6 +233,54 @@
         sniff around outside. Saving a god or one of the camps in a crisis is
         the only way back in.
 
+- franchise: "The Perfect Run"
+  drawbacks:
+    - title: "Psycho Side Effects"
+      points: 10
+      text: >-
+        Your powers come with an Elixir-style side effect: something about your
+        body is off, or your mind is. Overuse makes it worse, steadily pushing
+        you toward being a Psycho, and the Carnival and Dynamis both know how to
+        spot one.
+    - title: "Augusti Debt"
+      points: 5
+      text: >-
+        You owe the Augusti family that runs much of New Rome. Their Genome
+        enforcers expect regular payment and a favor or two, and anyone who
+        crosses them ends up as a lesson to others, so you must keep them happy.
+    - title: "Dynamis Experiment"
+      points: 15
+      text: >-
+        Dynamis wants to copy your powers into its next Elixir. Its security
+        forces, Genome agents and scientists come after you with tranquilizers
+        and money, and they will not stop until they have your blood, your body
+        or both.
+
+- franchise: "Perfect World"
+  drawbacks:
+    - title: "Double-Pupiled Rival"
+      points: 5
+      text: >-
+        A genius heir of a great clan, born with a Double Pupil and the pride
+        that comes with it, has decided you are the stepping stone his legend
+        needs. He challenges you at every gathering and auction, mocks you
+        before the sects, and your standing rises and falls on whether you beat
+        him.
+    - title: "Bone Worth Stealing"
+      points: 10
+      text: >-
+        Word has spread that you carry a Supreme Bone, whether you do or not. A
+        branch of the ancient Stone Clan means to carve it out of you, as was
+        once done to Shi Hao as a child, and each team of cultivators they send
+        is a realm stronger than the one that failed.
+    - title: "Beyond the Pass"
+      points: 15
+      text: >-
+        The dark-blooded beings beyond the Imperial Pass have marked you as a
+        future threat. Their corrupted servants slip into the lower realms to
+        end you before you grow, whole bloodlines turn traitor for their favor,
+        and a few of the things they send are older than any sect you know.
+
 - franchise: "Persean Sector"
   earths: ["Persean Sector (Starsector)"]
   drawbacks:
@@ -227,6 +343,22 @@
         teacher and the police start asking why. Most of your powers have to be
         used after school, and failing grades come with a very public probation.
 
+- franchise: "Petals of Reincarnation"
+  drawbacks:
+    - title: "Hostile Returner"
+      points: 10
+      text: >-
+        Someone else has returned from a future you never lived, and in that
+        future you were their enemy. They know your weaknesses, your allies and
+        where you will be, and they mean to end you before you grow into
+        whatever you became there.
+    - title: "Marked Among Returners"
+      points: 5
+      text: >-
+        Other returners can sense that you do not belong to this timeline. Most
+        treat you with suspicion, some try to recruit you as a pawn, and none of
+        them share what they remember of what is coming.
+
 - franchise: "Petrichor V"
   earths: ["Petrichor V"]
   drawbacks:
@@ -253,6 +385,228 @@
         camp at night, and try to push you into Void portals. They are weak but
         stubborn, and new converts keep joining.
 
+- franchise: "Phantasy Star"
+  drawbacks:
+    - title: "Rookie Hunter"
+      points: 5
+      text: >-
+        You are registered as a low-ranking hunter with no history and too many
+        odd questions on your file. The Hunter's Guild, or the Guardians or ARKS
+        in your era, hands you the worst and most dangerous jobs, and docks your
+        meseta for every one you fail.
+    - title: "Photon Static"
+      points: 10
+      text: >-
+        Photons behave badly around you. Photon weapons and techniques used near
+        you misfire, shields falter when you need them, and every medical scan
+        flags you as a possible carrier of D-Factor or SEED corruption, so
+        quarantine teams keep detaining you.
+    - title: "Eye of Falz"
+      points: 15
+      text: >-
+        Dark Falz, the darkness that returns in every age, has marked you as a
+        vessel or a threat. Its corruption seeps toward you, twisting creatures
+        and people into its servants, and its avatars rise wherever you settle.
+        If Falz is sealed in your era, its cult works to free it so that it can
+        reach you.
+
+- franchise: "Phi Brain: Kami no Puzzle"
+  drawbacks:
+    - title: "Self-Declared Rival"
+      points: 5
+      text: >-
+        A gifted Solver from Baum Academy has decided you are their rival. They
+        follow you around, ambush you with puzzles in the cafeteria, and
+        complain loudly to anyone listening whenever you win, which drags you
+        into every school puzzle feud going.
+    - title: "Can't Refuse a Puzzle"
+      points: 10
+      text: >-
+        When someone challenges you with a puzzle, you must attempt it on the
+        spot. Philosopher's Puzzles play for real stakes: a wrong answer springs
+        traps, collapses rooms or costs someone their freedom, and Givers have
+        learned that you will always walk in.
+    - title: "POG's Sacrifice"
+      points: 15
+      text: >-
+        The Puzzle of God organization has chosen you as a Sacrifice for its
+        Givers. They build deadly puzzles around you, often with innocents
+        locked inside, and every one you solve only convinces them to make the
+        next harder. If POG has fallen, Rook Banjo Crossfield and his Freecell
+        play the same game.
+
+- franchise: "Phineas and Ferb"
+  drawbacks:
+    - title: "Candace Is Watching"
+      points: 5
+      text: >-
+        Candace Flynn is convinced you are behind every impossible thing in
+        Danville and is determined to bust you. She calls your parents, the
+        police and the local news, and although nobody believes her, the
+        scrutiny never stops and the evidence never vanishes until you are
+        already in trouble.
+    - title: "Inator Test Subject"
+      points: 10
+      text: >-
+        Dr. Heinz Doofenshmirtz has decided you are his new nemesis. Every week
+        a fresh -inator, inspired by some childhood misery in Gimmelshtump, is
+        aimed at you, and Perry the Platypus is busy elsewhere. The machines are
+        absurd, but they work, and their effects last until someone hits the
+        self-destruct button.
+    - title: "L.O.V.E.M.U.F.F.I.N."
+      points: 15
+      text: >-
+        The League of Villainous Evildoers Maniacally United For Frightening
+        Investments in Naughtiness has voted you their common enemy.
+        Doofenshmirtz, Rodney, Professor Poofenplotz and the rest pool their
+        budgets and inventions against you, and together they are far more
+        competent than apart.
+
+- franchise: "Pillars of Eternity"
+  drawbacks:
+    - title: "Animancer's Face"
+      points: 5
+      text: >-
+        The Dyrwood blames animancers for the Hollowborn plague, and something
+        about you makes people think you are one. Mobs follow rumors to your
+        door, innkeepers refuse you lodging, and the Duc's guards in Defiance
+        Bay stop you for questioning whenever a soul-machine is smashed.
+    - title: "Cracked Soul"
+      points: 10
+      text: >-
+        Your soul is damaged in a way any cipher or priest can see. Ciphers tear
+        at it more easily in a fight, soul-reading turns up fragments of past
+        lives that are not yours, and now and then those memories overwhelm you,
+        like a Watcher's awakening.
+    - title: "The Leaden Key"
+      points: 15
+      text: >-
+        The Leaden Key, Thaos's secret order of Wael, believes you have glimpsed
+        the truth about the gods. Its cultists, animancers and assassins come
+        for you, and they will wipe minds or burn villages to keep that secret.
+        If Thaos is gone in your time, his surviving followers carry on the
+        work.
+
+- franchise: "Pirates of the Caribbean"
+  drawbacks:
+    - title: "Sparrow's Shadow"
+      points: 5
+      text: >-
+        Captain Jack Sparrow keeps turning up in your life. He borrows your
+        things, gives your name when settling his debts and drags you into his
+        schemes, leaving you to explain to angry pirates, Navy officers and
+        occasional cannibals why he owes them.
+    - title: "Company Warrant"
+      points: 10
+      text: >-
+        The East India Trading Company has a warrant out for you. Lord Cutler
+        Beckett's agents post your face in every port, Royal Navy ships search
+        any vessel you board, and the gallows at Port Royal wait if you are
+        caught. If Beckett is gone, another Company lord inherits the warrant.
+    - title: "The Black Spot"
+      points: 15
+      text: >-
+        Davy Jones claims you owe him a hundred years before the mast. The
+        Flying Dutchman and its barnacled crew find you on any sea, and the
+        black spot on your palm calls the Kraken whenever you are aboard a ship.
+        If Jones is gone, whoever captains the Dutchman collects the debt.
+
+- franchise: "Pixels"
+  drawbacks:
+    - title: "Fire Blaster's Rival"
+      points: 5
+      text: >-
+        Eddie Plant, the self-styled Fire Blaster, has decided you are his
+        rival. He boasts, cheats at everything, demands absurd favors before he
+        will help with anything, and tells the military that whatever went wrong
+        was your fault.
+    - title: "Pixel Brittle"
+      points: 10
+      text: >-
+        Any hit from the aliens' pixel weapons or creatures turns part of you
+        into glowing cubes, just like buildings and cars. What is lost does not
+        come back until the invaders are beaten, and Centipede, Pac-Man and
+        their kin seem to aim for you first.
+    - title: "Earth's Champion"
+      points: 15
+      text: >-
+        The aliens who misread the 1982 arcade footage have registered you as
+        Earth's player. Each of their arcade invasions comes straight for you,
+        and by their rules your losses count against the planet, with three lost
+        rounds meaning the end of the world.
+
+- franchise: "Plague Inc."
+  drawbacks:
+    - title: "Neurax Passenger"
+      points: 5
+      text: >-
+        A Neurax Worm has taken root in your nervous system. Most days you
+        barely notice it, but it nudges your choices and pulls you toward
+        crowds, airports and ports where it could spread, and resisting its
+        urges takes constant effort.
+    - title: "Necroa Outbreak"
+      points: 10
+      text: >-
+        The Necroa virus is loose, and the dead rise in the cities you pass
+        through. The hordes seem drawn toward you, military zones shoot anything
+        that moves, and each country you enter closes its borders behind you.
+    - title: "Patient Zero"
+      points: 15
+      text: >-
+        Your body carries the plague the world is fighting. Every nation's
+        health agencies want you captured for the cure, borders close and
+        airports shut as you approach, and once your nature is confirmed,
+        governments start weighing whether to firebomb the city you are hiding
+        in.
+
+- franchise: "Plants vs. Zombies"
+  drawbacks:
+    - title: "Crazy Dave's Prices"
+      points: 5
+      text: >-
+        Crazy Dave is the only one who sells the seeds and gear you need, and he
+        is convinced you owe him for something. He charges absurd prices,
+        wanders off mid-sale to cook tacos, and turning him away means facing
+        the next wave without his plants.
+    - title: "Brains on the Menu"
+      points: 10
+      text: >-
+        The undead can smell your brain from blocks away. Every zombie in the
+        area shambles straight toward you, past easier victims and through lines
+        of defending plants, and a single bite leaves you slowly turning gray
+        until you find a cure.
+    - title: "Zomboss's Obsession"
+      points: 15
+      text: >-
+        Dr. Edgar George Zomboss has decided yours are the finest brains in the
+        neighborhood. Wave after wave marches on wherever you sleep, from
+        Coneheads to Gargantuars hurling Imps, and every few nights Zomboss
+        himself rolls up in a giant robot.
+
+- franchise: "Platinum End"
+  drawbacks:
+    - title: "Watchful Angel"
+      points: 5
+      text: >-
+        A low-ranked angel has attached itself to you. It cannot give you wings
+        or arrows, it chatters at the worst moments, and other angels can sense
+        it, so rival god candidates always know roughly where you are.
+    - title: "Struck by Red"
+      points: 10
+      text: >-
+        Someone hit you with a red arrow before you could stop it. For 33 days
+        you are devoted to a candidate who sees you as a shield and a weapon,
+        and you must act in their favor unless you find a way to break the
+        effect. When it fades, they have the next arrow ready.
+    - title: "Thirteenth Candidate"
+      points: 15
+      text: >-
+        Everyone in the contest believes you are one of the god candidates.
+        Kanade Uryu, as Metropoliman, and the other candidates want you dead,
+        using red arrows to turn your friends and white arrows that kill
+        instantly. If the contest is over, a new one begins, and you are
+        entered.
+
 - franchise: "Pokemon"
   earths: ["Pokemon"]
   drawbacks:
@@ -278,6 +632,37 @@
         card. Pokémon Centers charge you full price or turn you away, Gyms
         refuse your challenges, and Officer Jenny and her Growlithe stop you to
         check for stolen Pokémon every time you enter a new town.
+
+- franchise: "Poker Night at The Inventory"
+  drawbacks:
+    - title: "Unpaid Marker"
+      points: 5
+      text: >-
+        You lost big at the Inventory's back-room game and signed a marker you
+        cannot cover. The proprietor wants it paid, Strong Bad and Tycho remind
+        you every time you meet, and every week you must sit in on another hand
+        that you are likely to lose.
+    - title: "Heavy's Grudge"
+      points: 10
+      text: >-
+        The Heavy Weapons Guy believes you cheated him at cards. He comes
+        looking for you with Sasha, his minigun, and does not stop at one burst,
+        and the rest of his RED team considers it a team matter.
+
+- franchise: "The Polar Express"
+  drawbacks:
+    - title: "Ticket Punched"
+      points: 5
+      text: >-
+        The Conductor has punched a lesson into your ticket. Until you learn it,
+        the Polar Express keeps returning at night to take you on a long trip to
+        the North Pole, whether you want to go or not.
+    - title: "Hobo on the Roof"
+      points: 5
+      text: >-
+        A ghostly hobo rides the roof of every train you take. He mocks your
+        beliefs, lures you onto the icy roof at the worst moments and vanishes
+        whenever anyone else looks, so nobody believes a word you say about him.
 
 - franchise: "Pondsmith's Cyberpunk"
   earths: ["Pondsmith's Cyberpunk"]
@@ -306,6 +691,54 @@
         call daily, your credit rating has crashed, and your card is flagged, so
         when you are bleeding out, the AV flies right past you. Clinics on the
         corporate side of town won't treat you either.
+
+- franchise: "Portal"
+  drawbacks:
+    - title: "Aperture Property"
+      points: 5
+      text: >-
+        Aperture Science claims to own you under a contract you do not remember
+        signing. Cave Johnson's recorded voice reminds you of it at every
+        opportunity, and any Aperture equipment you touch tries to send you back
+        to the Enrichment Center for further testing.
+    - title: "Wheatley's Best Friend"
+      points: 10
+      text: >-
+        Wheatley, the Intelligence Dampening Sphere, has decided you are his
+        partner in escape. His plans are terrible and he panics under pressure,
+        and once he gets his hands on real power he turns on you with the worst
+        ideas Aperture's archives can offer.
+    - title: "GLaDOS's Favorite"
+      points: 15
+      text: >-
+        GLaDOS has taken a personal interest in you. She sends you through test
+        chamber after test chamber, lies about the cake, and when she gets bored
+        reaches for turrets, neurotoxin and crushers. Escaping the facility only
+        makes her more creative about fetching you back.
+
+- franchise: "Powder Mage"
+  drawbacks:
+    - title: "Royalist Past"
+      points: 5
+      text: >-
+        Field Marshal Tamas believes you were loyal to the executed King
+        Manhouch. His soldiers question you, your property is seized, and an
+        investigator in Adopest keeps digging into your past for proof that you
+        helped the royalists.
+    - title: "Powder Hunger"
+      points: 10
+      text: >-
+        Your abilities now draw on black powder the way a powder mage's do.
+        Without snorting or eating it, they weaken badly, while too much leaves
+        you shaking, powder-blind and craving more. Every army in the Nine wants
+        its powder back.
+    - title: "Kez Cabal's Quarry"
+      points: 15
+      text: >-
+        The Privileged of the Kez royal cabal have marked you as an abomination
+        like the powder mages they hunt. Their sorcery can flay a man with a
+        gesture, and their Wardens, warped brutes bred for loyalty, are sent to
+        tear you apart wherever sorcery fails.
 
 - franchise: "The Power Fantasy"
   earths: ["The Power Fantasy"]
@@ -359,6 +792,51 @@
         Each time you break one, your powers drain to their weakest for a full
         day, usually at the worst moment.
 
+- franchise: "Powerpuff Girls"
+  drawbacks:
+    - title: "Mayor's Hotline"
+      points: 5
+      text: >-
+        The Mayor of Townsville has your number on the hotline and calls for
+        everything: monsters, bank robberies and pickle jars he cannot open. If
+        you ignore him, the town blames you for the next disaster, and Ms.
+        Bellum is not amused.
+    - title: "Antidote X"
+      points: 10
+      text: >-
+        Mojo Jojo has learned to brew Antidote X and tuned it to you. A splash
+        of it strips your abilities for hours or days, and he keeps a stash
+        ready for each new scheme, along with a long speech explaining it.
+    - title: "HIM's Amusement"
+      points: 15
+      text: >-
+        HIM, the lobster-clawed fiend, finds you amusing. He turns your friends
+        against you, invades your dreams and bends reality from his red realm,
+        and he has all eternity to make your life miserable. Beating him only
+        sends him back to sulk and plan a crueler game.
+
+- franchise: "Powerpuff Girls Z"
+  drawbacks:
+    - title: "Transformation Sequence"
+      points: 5
+      text: >-
+        Your abilities only work after a flashy transformation with a shouted
+        name and a pose. Anyone nearby sees it, Professor Utonium wants to study
+        you, and Ken and Poochi pester you constantly about joining the team.
+    - title: "Mojo's Grudge"
+      points: 10
+      text: >-
+        Mojo Jojo, the monkey made a genius by the Chemical Z blast, blames you
+        for all his defeats. His robots rampage through New Townsville looking
+        for you, and every time you beat one, he builds a bigger one.
+    - title: "Black Z Rays"
+      points: 15
+      text: >-
+        HIM, born from the black Z rays, wants you corrupted. He turns people
+        and objects around you into monsters and seeps into your own mood,
+        making you short-tempered and spiteful toward your allies until you
+        shake off his influence.
+
 - franchise: "Practical Guide to Evil"
   earths: ["Practical Guide to Evil"]
   sources:
@@ -395,6 +873,91 @@
         every neighbor watches to see how they handle it. Move to another realm
         and the next Red Letter follows you there.
 
+- franchise: "Preacher"
+  drawbacks:
+    - title: "Heaven's Inquiry"
+      points: 5
+      text: >-
+        Heaven's angels, frantic since God abandoned His throne, suspect you
+        know where He went. Pairs of them keep turning up to interrogate you,
+        rude and bureaucratic, and they report everything you do to the
+        Seraphim.
+    - title: "The Grail's Interest"
+      points: 10
+      text: >-
+        The Grail, the secret order that guards the bloodline of Christ, wants
+        you. Herr Starr's agents track you across the world, intending to
+        recruit, use or bury you, and they have the money and firepower of a
+        small nation.
+    - title: "The Saint of Killers"
+      points: 15
+      text: >-
+        The Saint of Killers has been sent after you. His guns never miss and
+        never run dry, bullets do not slow him down, and he walks straight
+        through soldiers, police and anyone else between you. Only God, or
+        whatever holds God's power, can call him off.
+
+- franchise: "Prey"
+  drawbacks:
+    - title: "Looping Memory"
+      points: 5
+      text: >-
+        Like a neuromod test subject, you keep losing pieces of your memory. Now
+        and then days vanish, you find recordings you made and do not remember,
+        and TranStar staff treat you as an experiment that has wandered off.
+    - title: "The Nightmare"
+      points: 10
+      text: >-
+        A Nightmare, the hulking Typhon bred to hunt neuromod users, has locked
+        onto you. It stalks you through Talos I or wherever you go, cannot be
+        reasoned with, and returns larger and angrier each time you shake it
+        off.
+    - title: "Typhon Beacon"
+      points: 15
+      text: >-
+        The Typhon sense your abilities the way they sense neuromods. Mimics
+        hide in every object around you, Phantoms rise from the crew they kill,
+        and the Coral grows toward you, calling something vast from beyond the
+        stars.
+
+- franchise: "Primal"
+  drawbacks:
+    - title: "No Common Tongue"
+      points: 5
+      text: >-
+        No one in this savage world speaks a language you understand, and you
+        cannot teach them yours. Every alliance must be built with gestures and
+        trust, and every misunderstanding with a tribe can end in spears.
+    - title: "Night Feeder's Taste"
+      points: 10
+      text: >-
+        A Night Feeder, one of the monstrous predators that hunt in the dark,
+        has tasted your blood. Each night it comes looking for you, smashing
+        through any shelter, and it only stops when one of you is dead.
+    - title: "Ape-Men Warband"
+      points: 15
+      text: >-
+        A tribe of ape-men, huge, savage and nearly impossible to hurt, has
+        decided you are their prey. They track you across the land, fight
+        without fear, and a few of them have drunk something that drives them
+        into an unstoppable frenzy.
+
+- franchise: "The Primal Order"
+  drawbacks:
+    - title: "Primal Upkeep"
+      points: 5
+      text: >-
+        Your powers draw on primal energy, and you must replenish it from
+        worshippers or rituals. Go too long without belief and your abilities
+        weaken, so you must keep finding and holding on to new followers.
+    - title: "Rival Pantheon"
+      points: 10
+      text: >-
+        A rival deity sees you as a threat to their worshippers. They send
+        servants, curses and divine agents to undermine your influence, steal
+        your followers and take whatever power you have built up, and they never
+        forget a slight.
+
 - franchise: "Problem Children Are Coming From Another World"
   earths: ["Problem Children Are Coming From Another World"]
   drawbacks:
@@ -420,6 +983,22 @@
         Eyes treat you as a beggar, other communities refuse alliances and send
         you only rigged games, and every slight goes unanswered until you earn a
         name of your own.
+
+- franchise: "Project Altered Beast"
+  drawbacks:
+    - title: "Unstable Genome"
+      points: 10
+      text: >-
+        Your body is as unstable as a Genome-Cyborg's. Using your abilities too
+        long pushes you toward a beast form, and if you lose control, you lash
+        out at friend and foe alike until it passes.
+    - title: "Escaped Experiment"
+      points: 10
+      text: >-
+        The people behind the Genome-Cyborg project think you are an escaped
+        experiment and want you back. Their hunter squads and failed beasts
+        follow your trail from town to town, and anyone who helps you becomes a
+        target too.
 
 - franchise: "Project Moon"
   earths: ["Project Moon"]
@@ -473,6 +1052,52 @@
         families bid for your brain, and the farms want you back on their
         tables. If the aristocracy has fallen in your era, feral demons pick up
         your scent.
+
+- franchise: "Prototype"
+  drawbacks:
+    - title: "Biomass Hunger"
+      points: 5
+      text: >-
+        Your abilities now run on biomass. If you go long without eating far
+        more than any human could, they weaken and your control slips, and the
+        infection detectors around Manhattan soon notice what you have been
+        eating.
+    - title: "Hunter Pack"
+      points: 10
+      text: >-
+        The Blacklight hive knows your scent. Hunters, the virus's brutal
+        predators, track you through the city in packs and tear through anything
+        in their way, and each time a pack fails, Elizabeth Greene sends larger
+        and smarter ones after you.
+    - title: "Priority Target"
+      points: 15
+      text: >-
+        Blackwatch has marked you as a top-priority target. Viral detectors
+        sweep for you, strike teams and supersoldiers come with thermobaric
+        weapons, and Captain Cross or General Randall will level a block to stop
+        you. If the outbreak is over, Gentek's successors take up the work.
+
+- franchise: "Psyren"
+  drawbacks:
+    - title: "Sealed Lips"
+      points: 5
+      text: >-
+        You cannot tell anyone about Psyren, the future or the game. Each time
+        you try, the words dry up and your body warns you painfully that the
+        next attempt may be your last, so you carry the secret alone.
+    - title: "W.I.S.E. Recruits"
+      points: 10
+      text: >-
+        Miroku Amagi's W.I.S.E. wants your power for its new world. Its Star
+        Commanders try to recruit you, and when you refuse, they send their
+        PSI-users after you or try to turn you into one of their Taboo.
+    - title: "Drifter's Call"
+      points: 15
+      text: >-
+        Your phone card rang: you are a Psyren Drifter. You are pulled at random
+        into the ruined future world of Psyren, where Taboo monsters and
+        W.I.S.E. hunt, and you come back only if you reach the exit. Nemesis Q
+        answers no questions.
 
 - franchise: "PTJ Verse"
   earths: ["PTJ Verse"]

@@ -9,6 +9,74 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "Okami"
+  drawbacks:
+    - title: "Fading Faith"
+      points: 10
+      text: >-
+        Nobody believes in you, and in Nippon belief is power. Your abilities
+        are weakened until you earn praise by helping people, restoring withered
+        guardian saplings and bringing flowers back to cursed land, and they
+        slip again whenever you neglect the people.
+    - title: "Orochi's Grudge"
+      points: 15
+      text: >-
+        The eight-headed serpent Orochi has marked you for revenge. Cursed zones
+        spread toward wherever you live, its demons harass your allies, and it
+        demands a maiden sacrifice from Kamiki Village in your name. If Orochi
+        has been slain, Yami's other servants take up its hunt.
+    - title: "Imp Pestilence"
+      points: 5
+      text: >-
+        Imps and lesser demons are drawn to you like flies. They ambush you on
+        every road, hide in demon scrolls along your path and lurk in the
+        shadows of every village you visit, never dangerous alone but always
+        there.
+
+- franchise: "The Old Guard"
+  drawbacks:
+    - title: "Shared Dreams"
+      points: 5
+      text: >-
+        Every immortal dreams of the others, and now they dream of you. Andy's
+        crew, Booker or the drowned Quynh know your face, your secrets and where
+        you sleep, and some of them will come to see what you are.
+    - title: "Merrick's Lab"
+      points: 15
+      text: >-
+        A pharmaceutical executive like Steven Merrick has proof of your powers.
+        He wants you in a lab and cut apart for profit, and he has hired
+        mercenaries, a former CIA man like Copley and a lawyer to keep it quiet.
+    - title: "Last Life"
+      points: 10
+      text: >-
+        Like Andy, you are aging again, and you don't know how many more deaths
+        you have left. Each time you are killed you may not return, and you have
+        no idea when that will happen.
+
+- franchise: "The Old Kingdom"
+  drawbacks:
+    - title: "Charter-Marked"
+      points: 5
+      text: >-
+        Your Charter mark is flawed or absent, so many Charter mages assume you
+        are a Free Magic sorcerer. Guards check you at the Wall, Clayr refuse to
+        see your future and you are always the first suspect.
+    - title: "Dead Walking"
+      points: 10
+      text: >-
+        The Dead are drawn to you. Hands and Shadow Hands come at night,
+        Mordicants and Greater Dead follow your trail, and only running water,
+        sunlight and strong Charter marks keep them at bay for long.
+        Necromancers hear of you through their Dead.
+    - title: "Necromancer's Mark"
+      points: 15
+      text: >-
+        A greater power like Kerrigor, Chlorr of the Mask or Hedge wants your
+        body or spirit. Necromancers with bells, armies of Dead and Free Magic
+        creatures pursue you; if they are defeated, Orannis the Destroyer's
+        servants come next.
+
 - franchise: "Omniscient Reader's Viewpoint"
   earths: ["Omniscient Reader's Viewpoint"]
   drawbacks:
@@ -33,6 +101,23 @@
         The Constellations find you dull to watch. You earn coins at a fraction
         of the normal rate, sponsorship offers dry up, and the Dokkaebi Bag
         charges you more than anyone else for the same items.
+
+- franchise: "Omori"
+  drawbacks:
+    - title: "Something"
+      points: 10
+      text: >-
+        Something lurks at the edge of your vision and in every mirror, always
+        just out of sight. It comes closer when you are stressed, and if you
+        face it unprepared, you are frozen by panic and memories you would
+        rather keep buried.
+    - title: "Headspace Pull"
+      points: 5
+      text: >-
+        You keep sinking into a bright dreamworld of your own making, with
+        picnics, friends and no consequences. Hours or days pass while you
+        sleep, and waking up leaves you groggy and unsure what you have
+        forgotten in the real world.
 
 - franchise: "Once and Future"
   earths: ["Once and Future"]
@@ -59,6 +144,29 @@
         the things she used to hunt. She keeps a gun in her handbag, turns up
         wherever stories wake, and treats you as a suspect until you prove
         yourself several times over.
+
+- franchise: "Once Upon a Time"
+  drawbacks:
+    - title: "Magic's Price"
+      points: 10
+      text: >-
+        All magic comes with a price, and yours is no exception. Every use of
+        your powers costs something personal, a memory, a relationship or a
+        piece of your heart, and the bigger the feat, the higher the bill when
+        it comes due.
+    - title: "Dark Curse"
+      points: 15
+      text: >-
+        A powerful witch, the Evil Queen or someone like her, casts a dark curse
+        that sends you to Storybrooke with false memories. Only true love's kiss
+        can break it, and she does everything in her power to keep that kiss
+        from happening.
+    - title: "Rumplestiltskin's Deals"
+      points: 5
+      text: >-
+        The Dark One finds you fascinating and keeps offering deals. They are
+        always tempting, always worded with care and always lead to more deals,
+        and saying no is never as final as you hope it will be.
 
 - franchise: "One Piece"
   sources:
@@ -122,6 +230,93 @@
         The Hero Association registered you at the bottom of C-Class. You must
         meet a weekly activity quota or lose your license, the public mocks you,
         and the Tank Top brotherhood picks fights with you to prove a point.
+
+- franchise: "Ori and the Blind Forest/Will of the Wisps"
+  drawbacks:
+    - title: "Kuro's Hunt"
+      points: 15
+      text: >-
+        Kuro the giant owl blames you for the loss of her children. She hunts
+        you through Nibel, diving from the sky to tear you apart and destroying
+        anything in her path until you make amends or defeat her. If Kuro is
+        gone, her son Shriek inherits her grudge.
+    - title: "The Decay"
+      points: 10
+      text: >-
+        The Decay, the creeping rot that is devouring Niwen, has seeped into
+        your body. Prolonged exposure weakens your powers and slowly ages you,
+        and only the light of a Spirit Tree or a Wisp can cleanse you.
+
+- franchise: "Originals"
+  drawbacks:
+    - title: "Klaus's Vendetta"
+      points: 15
+      text: >-
+        Niklaus Mikaelson has decided you are a threat to his family. His
+        hybrids, vampires and witches hunt you across New Orleans, and he kills
+        anyone you love to prove a point. If Klaus is gone, another Mikaelson
+        inherits the grudge.
+    - title: "Vervain Everywhere"
+      points: 5
+      text: >-
+        Vervain burns you on contact and dulls your powers, and the people of
+        New Orleans know it. Locals lace drinks, food and weapons with it, and
+        you never know who carries it until it is too late.
+    - title: "The Hollow"
+      points: 10
+      text: >-
+        An ancient spirit known as the Hollow has chosen you as a vessel. It
+        whispers to you through dreams and spells, takes control in moments of
+        weakness and turns your allies against you, until a coven powerful
+        enough to bind it can be found.
+
+- franchise: "The Orville"
+  drawbacks:
+    - title: "Union Review"
+      points: 5
+      text: >-
+        The Planetary Union has questions about your powers. A review board
+        scrutinizes your actions, demands reports after every mission, and is
+        quick to confine you to quarters or suspend your posting if you bend
+        protocol even slightly.
+    - title: "Krill Holy War"
+      points: 10
+      text: >-
+        The Krill believe you are a heretic and an affront to their god Avis.
+        Their warships and assassins hunt you through Union space, and every
+        Krill civilian sees killing you as a sacred duty that earns a place in
+        the afterlife.
+    - title: "Kaylon Purge"
+      points: 15
+      text: >-
+        The Kaylon have decided that you are the proof biological life cannot be
+        trusted. Their fleets target you and any ship or world that shelters
+        you, and their spies blend into Union crews to find where you are
+        hiding.
+
+- franchise: "Oshi no Ko"
+  drawbacks:
+    - title: "Fervent Fan"
+      points: 5
+      text: >-
+        An obsessive fan follows your career a little too closely, sending
+        letters, showing up at every event and once at your door. Their
+        obsession is slowly escalating, and you never know when it will turn
+        violent.
+    - title: "Industry Blacklist"
+      points: 10
+      text: >-
+        You offended the wrong person in the entertainment industry. Agencies
+        refuse to sign you, producers cut your scenes, and gossip magazines and
+        online forums spread rumors that ruin your reputation. Getting any work
+        at all means swallowing your pride and taking the roles nobody else
+        wants.
+    - title: "Kamiki's Interest"
+      points: 15
+      text: >-
+        Hikaru Kamiki has decided your life is worth more as a story than as a
+        living person. He manipulates those around you, ruins your career from
+        the shadows and pushes unstable people toward killing you.
 
 - franchise: "Other World, Even"
   earths: ["Other World (Even)"]
