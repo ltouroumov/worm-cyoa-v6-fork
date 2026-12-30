@@ -1,0 +1,34 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Harry Potter"
+  sources:
+    - "https://www.scribd.com/document/499821251/Generic-Harry-Potter-Fanfiction"
+  drawbacks:
+    - title: "Headmaster's Attention"
+      points: 5
+      text: >-
+        Albus Dumbledore takes far too much interest in you. He keeps tabs on
+        where you go and who you meet, and nudges your life toward whatever role
+        he thinks you should play in the greater good.
+    - title: "Marked by the Dark Lord"
+      points: 15
+      text: >-
+        Voldemort believes you are a threat to his rule. Death Eaters hunt you,
+        and if he is still without a body, his followers try to capture you and
+        bring you to him.
+    - title: "Statute Breaker"
+      points: 10
+      text: >-
+        The Ministry of Magic treats you as a walking breach of the Statute of
+        Secrecy. Obliviators and Aurors turn up whenever you use your powers in
+        front of Muggles, and repeated offences earn you a cell in Azkaban,
+        guarded by Dementors.

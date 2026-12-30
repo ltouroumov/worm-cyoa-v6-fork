@@ -1,0 +1,52 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Mass Effect"
+  drawbacks:
+    - title: "Reaper Whispers"
+      points: 10
+      text: >-
+        You touched a Reaper artifact. Headaches, whispers and strange urges
+        creep in, growing stronger near Reaper technology. You can resist them,
+        but never quite silence them.
+    - title: "Cerberus Project"
+      points: 10
+      text: >-
+        The Illusive Man has a file on you and wants your powers studied.
+        Cerberus sends abduction teams after you, and if you can't be taken
+        alive, assassins.
+    - title: "Collector Priority"
+      points: 15
+      text: >-
+        The Collectors have marked you for acquisition. Seeker swarms and
+        Collector ships follow your trail, and Harbinger takes a personal
+        interest in your capture.
+
+- franchise: "My Hero Academia"
+  drawbacks:
+    - title: "All For One's Collection"
+      points: 15
+      text: >-
+        All For One wants your powers, and he believes he can take them. The
+        League of Villains and his Nomu are sent after you, and he is patient
+        enough to wait for the right moment.
+    - title: "Unregistered Quirk"
+      points: 5
+      text: >-
+        Your powers are on no Quirk registry. Using them in public without a
+        hero license is a crime, and the Hero Public Safety Commission wants you
+        either recruited or behind bars.
+    - title: "Hero Killer's Judgment"
+      points: 10
+      text: >-
+        Stain has judged you a fake, whatever you actually do. The Hero Killer
+        will stalk you, and he only stops if you change his mind or stop him for
+        good.

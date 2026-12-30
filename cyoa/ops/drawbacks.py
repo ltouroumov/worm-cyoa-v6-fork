@@ -11,10 +11,15 @@ of tabs opens the worlds of one part of the alphabet, filed by franchise, the la
 part of the title in parentheses. The drawbacks that work in any world go into an
 "(Alternate Earth)" row under the Drawbacks category a config file names.
 
+Setting drawbacks, written for one franchise, come from data files (see
+`setting_drawbacks/`). Each is linked to the Alternate Earth whose title is its
+franchise, or one of the titles it lists; a franchise without an Alternate Earth
+waits until one is added.
+
 The rows are derived data: every run removes the rows and links of a previous run
 and rebuilds them, so edits to the modifiers carry over and edits to the mirrors
-are lost. Drawbacks written for the Alternate Earth Drawbacks row itself are kept:
-they move into the tab rows, and a later run sorts them again.
+are lost. Drawbacks written in the editor for the Alternate Earth Drawbacks row
+itself are kept: they move into the tab rows, and a later run sorts them again.
 """
 
 import copy
@@ -46,6 +51,18 @@ LETTER_RANGES = [
 ]
 
 ALL_ID = PREFIX + "All"
+SETTING_PREFIX = PREFIX + "S--"
+
+# Standard price -> (Easy, Hard), the scaling most existing drawbacks use
+DIFFICULTY_SCALE = {
+  5: (10, 5),
+  10: (15, 5),
+  15: (20, 10),
+  20: (30, 10),
+  25: (35, 15),
+  30: (45, 15),
+}
+DIFFICULTIES = ("dstd", "deasy", "dhard")
 TABS_ROW_ID = PREFIX + "Tabs"
 
 _FRANCHISE_RE = re.compile(r"\(([^()]*)\)\s*$")
@@ -56,6 +73,8 @@ class DrawbacksResult:
   rows_removed: int
   rows_created: list[dict]
   objects_created: int
+  # Franchises of setting drawbacks that have no Alternate Earth yet
+  waiting: list[str]
 
 
 def _gives_points(obj: dict) -> bool:
@@ -112,15 +131,49 @@ def _unlink(obj: dict) -> None:
   ]
 
 
-def _mirror(modifier: dict) -> dict:
+def _mirror(modifier: dict, mirrored: set[str]) -> dict:
   obj = copy.deepcopy(modifier)
   obj["id"] = PREFIX + modifier["id"]
   obj["isActive"] = False
-  obj["requireds"].append(_incompatible(modifier["id"]))
+
+  # A modifier that builds on another one accepts it from the Setting tab or as
+  # a drawback (the viewer would name it twice, so the line is not shown)
+  requireds = []
+  for req in obj["requireds"]:
+    rid = req.get("reqId", "")
+    if req.get("type") == "id" and rid in mirrored:
+      if req.get("required", True):
+        req = _requirement(
+          type="or",
+          orRequired=[{"req": rid}, {"req": PREFIX + rid}, {"req": ""}, {"req": ""}],
+        )
+      else:
+        requireds.append(copy.deepcopy(req))
+        req = {**req, "reqId": PREFIX + rid}
+    elif req.get("type") == "or" and req.get("required", True):
+      items = [item for item in req.get("orRequired", []) if item.get("req")]
+      extra = [{"req": PREFIX + i["req"]} for i in items if i["req"] in mirrored]
+      if extra:
+        req = {**req, "orRequired": items + extra}
+    requireds.append(req)
+  obj["requireds"] = requireds + [_incompatible(modifier["id"])]
   for addon in obj.get("addons", []):
     if addon.get("id"):
       addon["id"] = PREFIX + addon["id"]
   return obj
+
+
+def _earth_ties(
+  obj: dict, earths: dict, modifiers: dict, seen: frozenset = frozenset()
+) -> set[str]:
+  """The Alternate Earths a choice needs, also through the modifiers it needs."""
+  ties = _required_ids(obj) & earths.keys()
+  for req in obj.get("requireds", []):
+    rid = req.get("reqId", "")
+    needed = req.get("type") == "id" and req.get("required", True)
+    if needed and rid in modifiers and rid not in seen:
+      ties |= _earth_ties(modifiers[rid], earths, modifiers, seen | {rid})
+  return ties
 
 
 def _required_ids(obj: dict) -> set[str]:
@@ -153,6 +206,65 @@ def _sort_key(text: str) -> str:
   return "".join(c for c in decomposed if not unicodedata.combining(c)).casefold()
 
 
+def _name_key(text: str) -> str:
+  """Match names that differ in case, accents, punctuation or a leading "The"."""
+  key = re.sub(r"^the\s+", "", _sort_key(re.sub("['\u2019]", "", text)).strip())
+  return re.sub(r"[^a-z0-9]+", " ", key).strip()
+
+
+def _slug(text: str) -> str:
+  return _name_key(text).replace(" ", "-")
+
+
+def _earth_requirement(earth_ids: list[str]) -> dict:
+  if len(earth_ids) == 1:
+    return _requirement(reqId=earth_ids[0], showRequired=True)
+  slots = [{"req": i} for i in earth_ids] + [{"req": ""}] * (4 - len(earth_ids))
+  return _requirement(type="or", orRequired=slots, showRequired=True)
+
+
+def _setting_drawback(
+  template: dict, franchise: str, drawback: dict, earth_ids: list[str]
+) -> dict:
+  title = f"{drawback['title']} ({franchise})"
+  standard = drawback.get("points")
+  if standard not in DIFFICULTY_SCALE:
+    raise ValueError(
+      f"{title}: points must be one of {sorted(DIFFICULTY_SCALE)}, not {standard!r}"
+    )
+  if not str(drawback.get("text", "")).strip():
+    raise ValueError(f"{title}: text is missing")
+  easy, hard = DIFFICULTY_SCALE[standard]
+  value = dict(zip(DIFFICULTIES, (standard, easy, hard)))
+
+  obj = copy.deepcopy(template)
+  obj.update(
+    id=f"{SETTING_PREFIX}{_slug(franchise)}--{_slug(drawback['title'])}",
+    title=title,
+    text=drawback["text"].strip(),
+    image="",
+    imageIsUrl=False,
+    imageLink="",
+    addons=[],
+    groups=[],
+    isActive=False,
+    requireds=[_earth_requirement(earth_ids)],
+  )
+  for score in obj["scores"]:
+    difficulty = next(
+      (
+        req["reqId"]
+        for req in score.get("requireds", [])
+        if req.get("reqId") in DIFFICULTIES
+      ),
+      None,
+    )
+    if difficulty is None:
+      raise ValueError("Every score of the score template needs a difficulty")
+    score["value"] = str(-value[difficulty])
+  return obj
+
+
 def _range_index(franchise: str) -> int:
   letter = franchise[:1].upper()
   for index, (first, last) in enumerate(LETTER_RANGES):
@@ -180,6 +292,8 @@ def generate_alt_earth_drawbacks(
   tabs_template_id: str,
   categories: dict,
   meta_choice_ids: list[str],
+  settings: list[dict],
+  score_template_id: str,
 ) -> DrawbacksResult:
   """Rebuild the Alternate Earth drawback rows.
 
@@ -204,6 +318,12 @@ def generate_alt_earth_drawbacks(
       "after" (the row the new row goes after) and "drawbacks" (modifier ids)
     meta_choice_ids: Meta choices (settings with Alternate Earths) that show the
       category rows
+    settings: Setting drawbacks by franchise: each entry has a "franchise", an
+      optional list of Alternate Earth titles "earths" (the franchise if left
+      out) and "drawbacks", each with a "title", "points" (Standard difficulty)
+      and "text"
+    score_template_id: A drawback whose scores, one per point type and
+      difficulty, are copied onto the setting drawbacks
   """
   rows = project["rows"]
   target = find_first(rows, lambda r: r["id"] == target_row_id)
@@ -212,6 +332,11 @@ def generate_alt_earth_drawbacks(
   tabs_template = find_first(rows, lambda r: r["id"] == tabs_template_id)
   if tabs_template is None or len(tabs_template["objects"]) < 2:
     raise ValueError(f"Row {tabs_template_id!r} not found or without tab buttons")
+  score_template = next(
+    (o for r in rows for o in r["objects"] if o["id"] == score_template_id), None
+  )
+  if score_template is None:
+    raise ValueError(f"Choice {score_template_id!r} not found")
 
   # Drawbacks written by hand: those in the target row, and those a previous run
   # moved into the tab rows
@@ -229,14 +354,19 @@ def generate_alt_earth_drawbacks(
     for obj in row["objects"]:
       _unlink(obj)
 
+  modifiers = {
+    obj["id"]: obj
+    for row in rows
+    if row["title"].startswith(source_title)
+    for obj in row["objects"]
+  }
+  mirrored = {i for i, obj in modifiers.items() if _gives_points(obj)}
   mirrors = []
-  for row in rows:
-    if not row["title"].startswith(source_title):
+  for modifier_id, modifier in modifiers.items():
+    if modifier_id not in mirrored:
       continue
-    for modifier in row["objects"]:
-      if _gives_points(modifier):
-        mirrors.append(_mirror(modifier))
-        modifier["requireds"].append(_incompatible(PREFIX + modifier["id"]))
+    mirrors.append((modifier, _mirror(modifier, mirrored)))
+    modifier["requireds"].append(_incompatible(PREFIX + modifier_id))
 
   earths = {
     obj["id"]: obj["title"]
@@ -245,14 +375,56 @@ def generate_alt_earth_drawbacks(
     for obj in row["objects"]
   }
 
+  earths_by_key = {}
+  for earth_id, title in earths.items():
+    if _name_key(title):
+      earths_by_key.setdefault(_name_key(title), []).append(earth_id)
+
+  # Setting drawbacks from the data files, with their franchise
+  tied = []
+  waiting = []
+  seen = set()
+  for entry in settings:
+    franchise = entry["franchise"]
+    names = entry.get("earths") or [franchise]
+    earth_ids = sorted({i for n in names for i in earths_by_key.get(_name_key(n), [])})
+    if not earth_ids:
+      waiting.append(franchise)
+      continue
+    for drawback in entry.get("drawbacks") or []:
+      obj = _setting_drawback(score_template, franchise, drawback, earth_ids)
+      if obj["id"] in seen:
+        raise ValueError(f"{obj['title']} is listed twice")
+      seen.add(obj["id"])
+      tied.append((franchise, obj))
+
+  # Modifiers that work in any world from the Setting tab, but as drawbacks only
+  # make sense in their own Alternate Earth
+  own_setting = {}
+  for modifier_id, titles in (categories.get("own_setting") or {}).items():
+    ids = sorted({i for t in titles for i in earths_by_key.get(_name_key(t), [])})
+    if modifier_id not in mirrored or not ids:
+      raise ValueError(
+        f"own_setting: {modifier_id!r} is no point-giving modifier, or none of "
+        f"{titles} is an Alternate Earth"
+      )
+    own_setting[modifier_id] = ids
+
   general = []
-  by_range = [[] for _ in LETTER_RANGES]
-  for obj in written + mirrors:
-    earth_ids = _required_ids(obj) & earths.keys()
+  sources = [(obj, obj) for obj in written] + mirrors
+  for source, obj in sources:
+    if source["id"] in own_setting:
+      obj["requireds"].insert(0, _earth_requirement(own_setting[source["id"]]))
+    earth_ids = _earth_ties(obj, earths, modifiers) | _earth_ties(
+      source, earths, modifiers
+    )
     if not earth_ids:
       general.append(obj)
       continue
-    franchise = _franchise(obj, [earths[i] for i in earth_ids])
+    tied.append((_franchise(obj, [earths[i] for i in earth_ids]), obj))
+
+  by_range = [[] for _ in LETTER_RANGES]
+  for franchise, obj in tied:
     by_range[_range_index(franchise)].append((_sort_key(franchise), franchise, obj))
 
   # Drawbacks for any world, by category
@@ -346,4 +518,5 @@ def generate_alt_earth_drawbacks(
     rows_removed=removed,
     rows_created=created,
     objects_created=len(general) + sum(len(e) for e in by_range),
+    waiting=waiting,
   )

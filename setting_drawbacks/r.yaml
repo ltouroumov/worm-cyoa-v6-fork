@@ -1,0 +1,31 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "RWBY"
+  drawbacks:
+    - title: "Salem's Attention"
+      points: 15
+      text: >-
+        Salem sees you as a threat to her plans. Her inner circle (Cinder,
+        Tyrian, Hazel and Watts, or their equivalents in your timeline) hunt
+        you.
+    - title: "Grimm Magnet"
+      points: 10
+      text: >-
+        Your negative emotions are a beacon to the Grimm. They gather around
+        you, and stronger ones come when you are distressed. Living in a kingdom
+        draws attacks on it.
+    - title: "Faunus-Born"
+      points: 5
+      text: >-
+        You have animal traits like a Faunus, and you are treated like one. You
+        face prejudice almost everywhere, the White Fang tries to recruit you,
+        and the Schnee Dust Company would happily put you to work in its mines.

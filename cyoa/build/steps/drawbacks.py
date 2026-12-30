@@ -21,6 +21,8 @@ class AltEarthDrawbacksStep(StepHandler):
       "tabs_template",
       "categories",
       "meta_choices",
+      "settings",
+      "score_template",
     )
     missing = [key for key in keys if key not in params]
     if missing:
@@ -28,6 +30,11 @@ class AltEarthDrawbacksStep(StepHandler):
 
     with (context.work_dir / params["categories"]).open() as fd:
       categories = yaml.safe_load(fd)
+
+    settings = []
+    for path in sorted((context.work_dir / params["settings"]).glob("*.yaml")):
+      with path.open() as fd:
+        settings += yaml.safe_load(fd) or []
 
     try:
       result = generate_alt_earth_drawbacks(
@@ -38,6 +45,8 @@ class AltEarthDrawbacksStep(StepHandler):
         tabs_template_id=params["tabs_template"],
         categories=categories,
         meta_choice_ids=params["meta_choices"],
+        settings=settings,
+        score_template_id=params["score_template"],
       )
     except ValueError as e:
       raise BuildError(str(e))
@@ -45,6 +54,11 @@ class AltEarthDrawbacksStep(StepHandler):
     for row in result.rows_created:
       context.console.print(
         f"  {row['id']}: {row['title']} — {len(row['objects'])} objects"
+      )
+    if result.waiting:
+      context.console.print(
+        f"  {len(result.waiting)} franchise(s) wait for an Alternate Earth: "
+        + ", ".join(result.waiting)
       )
 
     return StepResult(

@@ -98,6 +98,8 @@ steps:
       tabs_template: v62t
       categories: alt_earth_drawbacks.yaml
       meta_choices: [q6x84, f6ix, i2wv, lyns]
+      settings: setting_drawbacks
+      score_template: hl2k
 
   - name: "Flag oversized rows"
     uses: patch

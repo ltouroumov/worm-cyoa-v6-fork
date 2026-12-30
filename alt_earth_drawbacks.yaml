@@ -2,6 +2,13 @@
 # in the Drawbacks tab (see the drawbacks.alt_earth step). Each category gets an
 # "(Alternate Earth)" row after the row named in `after`, shown only for settings
 # with Alternate Earths. Modifiers not listed go to the default category.
+#
+# Modifiers that need a world-tied modifier go to that world's tab on their own.
+# `own_setting` ties the others that, as drawbacks, only make sense in their own
+# Alternate Earth (titles as in the Alternate Earths section).
+own_setting:
+  "MaidenWorldWH40k": ["Warhammer: 40k/30k"]  # Maiden World
+  "TombWorldWH40k": ["Warhammer: 40k/30k"]  # Tomb World
 default: World
 categories:
   Enemy:
@@ -29,7 +36,6 @@ categories:
       - "LeaguesofVotann"  # Leagues Of Votann (Warhammer: 40k)
       - "o6czzi"  # Let's Go Psycho (Power Rangers)
       - "LunarAssault"  # Lunar Assault (Granblue Fantasy)
-      - "MaidenWorldWH40k"  # Maiden World (Warhammer: 40k)
       - "9lu1xm"  # Nevron Scourge (Clair Obscur: Expedition 33)
       - "NightmareCreatSS"  # Nightmare Creatures (Shadow Slave)
       - "a7ng3a"  # Resistance Is Futile (Star Trek)
@@ -57,7 +63,6 @@ categories:
       - "zfd8h6"  # The Terminid Invasion (Helldivers 2)
       - "mb7gcr"  # The Viltrumite Empire (Invincible)
       - "prj42x"  # Tomb Kings (Warhammer: Fantasy)
-      - "TombWorldWH40k"  # Tomb World (Warhammer: 40k)
       - "eg7q6w"  # Vermintide (Warhammer: Fantasy)
       - "svs9ck"  # Warherds (Warhammer: Fantasy)
       - "8nidhv"  # Winston Waves (RimWorld Mod)
@@ -72,9 +77,7 @@ categories:
     after: h2ju
     drawbacks:
       - "grvtyJJ_Aojae"  # Gravity! (JoJo's Bizarre Adventure)
-      - "sb6d07"  # I Owe My Starter To The Company Store (Pokémon)
       - "LetCrimebeLegal"  # Let Crime Be Legal (The Purge)
-      - "u0ki1z"  # Nuzlocke Capitalism (Pokemon)
   World:
     row: WorldDrawbacks
     after: cpk7
@@ -95,7 +98,6 @@ categories:
       - "DungeonCrawlWrld"  # Dungeon Crawler World (Dungeon Crawler Carl)
       - "033w2i"  # Dungeon Realms (Pokemon)
       - "7aaf69"  # Endless Wonder (Warehouse 13)
-      - "bky7cz"  # Even More Evolutions (Pokemon: Evolved)
       - "bab3og"  # Fallen (DIE)
       - "gue0mv"  # Forge of Creation (Ben 10)
       - "ufzytu"  # Gaze of the Visitor (Look Outside)
@@ -113,14 +115,12 @@ categories:
       - "5s2fvu"  # Mystery Dungeons (Pokemon)
       - "PhasesRaildex"  # Phases (Raildex)
       - "1wuv1z"  # Power Primordial (Marvel)
-      - "PrimeWrldMarvel"  # Prime World (Marvel)
       - "yphxw6"  # Returners From The Past (Petals of Reincarnation)
       - "RingsofPower"  # Rings Of Power (Lord of the Rings)
       - "21f5da"  # Rise of The Endless (DC Comics)
       - "xidnw3"  # Sacred Gear System (High School DxD)
       - "rkm0nb"  # Sburb (Homestuck)
       - "SCP610AltMod"  # SCP-610: The Flesh That Hates (SCP Foundation)
-      - "SemiRealPKM"  # Semi-Realistic Pokémon (Pokémon)
       - "xv0tot"  # Spiritual World (DanDaDan)
       - "t2ub4y"  # Star Stream (Omniscient Reader's Viewpoint)
       - "stargates"  # Stargates (Stargate)
@@ -148,7 +148,6 @@ categories:
       - "TreeofSephiroth"  # Tree of Sephiroth (Raildex)
       - "5tmavc"  # Twisted World (Terraria: Calamity Mod)
       - "89edc7"  # Ultra Beast Invasion (Pokemon)
-      - "ygj3ht"  # Variant Multi-Typing (Pokémon)
       - "p78aj1"  # War Broke Out In Heaven (Shin Megami Tensei)
       - "m9jhgo"  # White Chlorination Syndrome (NieR: Replicant)
       - "WildMagicIchiW"  # Wild Magics (Ichi the Witch)

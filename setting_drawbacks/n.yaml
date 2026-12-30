@@ -1,0 +1,37 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Naruto"
+  sources:
+    - "https://i.4pcdn.org/tg/1451082924322.pdf"
+    - "https://www.scribd.com/document/827999831/Naruto-JumpChain"
+  drawbacks:
+    - title: "Akatsuki's Interest"
+      points: 15
+      text: >-
+        Akatsuki has decided that you, your powers or your body are worth
+        collecting. A pair of S-rank missing-nin is sent after you, and every
+        pair that fails is replaced by a stronger one. If Akatsuki has yet to
+        form in your timeline, another band of missing-nin forms to take its
+        place.
+    - title: "Priceless Bloodline"
+      points: 10
+      text: >-
+        Every hidden village is convinced your body carries a priceless kekkei
+        genkai, whether or not it does. Root agents, Orochimaru's experimenters
+        and kidnappers from rival villages want you alive, and some hunter-nin
+        would settle for your corpse.
+    - title: "Demon Host"
+      points: 5
+      text: >-
+        The village believes a Tailed Beast is sealed inside you. Most villagers
+        fear and shun you, shops overcharge you or turn you away, and an ANBU
+        squad keeps watch in case the seal breaks.
