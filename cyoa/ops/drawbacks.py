@@ -9,7 +9,8 @@ A drawback is tied to a world when it requires one of the Alternate Earths. Thos
 go into the Alternate Earth Drawbacks, split like the Crossover Companions: a row
 of tabs opens the worlds of one part of the alphabet, filed by franchise, the last
 part of the title in parentheses. The drawbacks that work in any world go into an
-"(Alternate Earth)" row under the Drawbacks category a config file names.
+"(Franchise)" row under the Drawbacks category a config file names, for every
+setting, Worm included.
 
 Setting drawbacks, written for one franchise, come from data files (see
 `setting_drawbacks/`). Each is linked to the Alternate Earth whose title is its
@@ -192,14 +193,6 @@ def _franchise(obj: dict, earth_titles: list[str]) -> str:
   return re.sub(r"^the\s+", "", name.strip(), flags=re.IGNORECASE)
 
 
-def _meta_requirement(meta_choice_ids: list[str]) -> dict:
-  return _requirement(
-    type="or",
-    orRequired=[{"req": i} for i in meta_choice_ids]
-    + [{"req": ""}] * max(0, 4 - len(meta_choice_ids)),
-  )
-
-
 def _sort_key(text: str) -> str:
   # "Pokémon" sorts with "Pokemon"
   decomposed = unicodedata.normalize("NFKD", text)
@@ -291,14 +284,13 @@ def generate_alt_earth_drawbacks(
   earths_title: str,
   tabs_template_id: str,
   categories: dict,
-  meta_choice_ids: list[str],
   settings: list[dict],
   score_template_id: str,
 ) -> DrawbacksResult:
   """Rebuild the Alternate Earth drawback rows.
 
   Drawbacks tied to an Alternate Earth go into tab rows after the target row.
-  Those that work in any world go into an "(Alternate Earth)" row under the
+  Those that work in any world go into a "(Franchise)" row under the
   Drawbacks category they fit, shown only for settings with Alternate Earths.
 
   Args:
@@ -316,8 +308,6 @@ def generate_alt_earth_drawbacks(
       category for drawbacks not listed, "categories" maps a category name to
       its "row" (the category row, whose requirements and look are copied),
       "after" (the row the new row goes after) and "drawbacks" (modifier ids)
-    meta_choice_ids: Meta choices (settings with Alternate Earths) that show the
-      category rows
     settings: Setting drawbacks by franchise: each entry has a "franchise", an
       optional list of Alternate Earth titles "earths" (the franchise if left
       out) and "drawbacks", each with a "title", "points" (Standard difficulty)
@@ -448,13 +438,13 @@ def generate_alt_earth_drawbacks(
       raise ValueError(f"Row {category['row']!r} of category {name!r} not found")
     row = copy.deepcopy(base)
     row["id"] = f"{PREFIX}{name}"
-    row["title"] = f"{base['title']} (Alternate Earth)"
+    row["title"] = f"{base['title']} (Franchise)"
     row["titleText"] = (
-      "Alternate Earth Modifiers that give points and work in any world you go "
-      "to. You can take each of them here or in the Setting section, not both."
+      "Alternate Earth Modifiers from other franchises that give points and work "
+      "in any world, Worm included. You can take each of them here or in the "
+      "Setting section, not both."
     )
     row["isEditModeOn"] = False
-    row["requireds"].append(_meta_requirement(meta_choice_ids))
     row["objects"] = sorted(objects, key=lambda o: _sort_key(o["title"]))
     category_rows.append((category["after"], row))
 

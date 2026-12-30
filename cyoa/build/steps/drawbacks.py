@@ -20,7 +20,6 @@ class AltEarthDrawbacksStep(StepHandler):
       "earths_title",
       "tabs_template",
       "categories",
-      "meta_choices",
       "settings",
       "score_template",
     )
@@ -44,7 +43,6 @@ class AltEarthDrawbacksStep(StepHandler):
         earths_title=params["earths_title"],
         tabs_template_id=params["tabs_template"],
         categories=categories,
-        meta_choice_ids=params["meta_choices"],
         settings=settings,
         score_template_id=params["score_template"],
       )
