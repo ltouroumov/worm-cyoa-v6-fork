@@ -39,7 +39,8 @@ LINK_MARK = "AltEarthDrawbacks"
 # The letter ranges of the Crossover Companions tabs
 LETTER_RANGES = [
   ("A", "B"),
-  ("C", "D"),
+  ("C", "C"),
+  ("D", "D"),
   ("E", "G"),
   ("H", "H"),
   ("I", "L"),
