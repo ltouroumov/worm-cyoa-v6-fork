@@ -19,6 +19,7 @@ they move into the tab rows, and a later run sorts them again.
 
 import copy
 import re
+import unicodedata
 from dataclasses import dataclass
 
 from cyoa.ops.common import find_first, find_first_index
@@ -139,6 +140,12 @@ def _franchise(obj: dict, earth_titles: list[str]) -> str:
   return re.sub(r"^the\s+", "", name.strip(), flags=re.IGNORECASE)
 
 
+def _sort_key(text: str) -> str:
+  # "Pokémon" sorts with "Pokemon"
+  decomposed = unicodedata.normalize("NFKD", text)
+  return "".join(c for c in decomposed if not unicodedata.combining(c)).casefold()
+
+
 def _range_index(franchise: str) -> int:
   letter = franchise[:1].upper()
   for index, (first, last) in enumerate(LETTER_RANGES):
@@ -226,7 +233,7 @@ def generate_alt_earth_drawbacks(
       general.append(obj)
       continue
     franchise = _franchise(obj, [earths[i] for i in earth_ids])
-    by_range[_range_index(franchise)].append((franchise.casefold(), obj))
+    by_range[_range_index(franchise)].append((_sort_key(franchise), obj))
 
   def tab_row(row_id: str, title: str, button_id: str, objects: list[dict]) -> dict:
     row = copy.deepcopy(target)
@@ -248,7 +255,7 @@ def generate_alt_earth_drawbacks(
       PREFIX + "GeneralRow",
       "General: Alternate Earth Drawbacks",
       GENERAL_ID,
-      sorted(general, key=lambda o: o["title"].casefold()),
+      sorted(general, key=lambda o: _sort_key(o["title"])),
     )
   ]
   for (first, last), entries in zip(LETTER_RANGES, by_range):
@@ -257,7 +264,7 @@ def generate_alt_earth_drawbacks(
     label = first if first == last else f"{first} to {last}"
     button_id = f"{PREFIX}{first}to{last}"
     buttons.append(_button(tab_template, button_id, label))
-    entries.sort(key=lambda e: (e[0], e[1]["title"].casefold()))
+    entries.sort(key=lambda e: (e[0], _sort_key(e[1]["title"])))
     created.append(
       tab_row(
         f"{button_id}Row",
