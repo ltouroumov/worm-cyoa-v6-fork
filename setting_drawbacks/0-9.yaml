@@ -1,0 +1,111 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "07th Expansion"
+  earths: ["07th Expansion"]
+  drawbacks:
+    - title: "Bernkastel's Favorite"
+      points: 15
+      text: >-
+        Bernkastel, the Witch of Miracles, has picked you as her new favorite
+        piece. A chain of impossible coincidences keeps steering the people
+        around you toward gruesome deaths, and whenever you finally save them,
+        she resets the board and starts a crueler game. Lambdadelta sometimes
+        joins in to make sure the bad outcomes stick. Bernkastel only loses
+        interest when you beat one of her games so thoroughly that it bores her.
+    - title: "Hinamizawa Syndrome"
+      points: 10
+      text: >-
+        You carry the parasite behind Hinamizawa Syndrome. Stress, loneliness or
+        distrust push it toward Level 5: maddening itches at your throat,
+        footsteps that follow you when no one is there, and a growing certainty
+        that your friends plan to kill you. Injections from Dr. Irie's clinic
+        keep it down, as long as you are willing to trust the doctor who gives
+        them.
+    - title: "Rokkenjima Invitation"
+      points: 5
+      text: >-
+        Once a year you are drawn to a gathering cut off from the world, most
+        often the Ushiromiya family conference on Rokkenjima, and a typhoon
+        arrives with you. Someone dies there in a way that looks impossible, the
+        other guests suspect you first, and a letter signed by the Golden Witch
+        claims the deaths. You may leave when the storm breaks, provided you are
+        still alive.
+
+- franchise: "The 10th Kingdom"
+  drawbacks:
+    - title: "The Queen's Mirror"
+      points: 15
+      text: >-
+        The Evil Queen has seen you in one of her magic mirrors and decided you
+        are either a threat or a tool. Her troll allies, her huntsman and
+        whatever enchanted servants she can spare are sent after you, and she is
+        patient enough to set traps years ahead. If she is still locked in her
+        cell, her loyalists act in her name until she escapes.
+    - title: "Crossbow Bolt"
+      points: 10
+      text: >-
+        The Huntsman carries your name on his list. His magic crossbow never
+        misses what it was aimed at, and every soul it takes makes it stronger.
+        He tracks you across all Nine Kingdoms with tireless patience and will
+        not stop until one of you is dead.
+    - title: "Troll Trouble"
+      points: 5
+      text: >-
+        You insulted the Troll King's family, or Relish believes you did. Troll
+        kin recognize you on sight, Troll Kingdom is closed to you, and every
+        few weeks a trio of thick-headed but very strong young trolls ambushes
+        you with a magic item they should not have.
+
+- franchise: "4-Cut Hero"
+  drawbacks:
+    - title: "Hero's Party"
+      points: 10
+      text: >-
+        A brave party of heroes has decided you are a minion of the Demon Lord
+        and must be slain for the good of the realm. They are earnest,
+        persistent and very bad at listening, and they keep coming back
+        stronger.
+    - title: "Comic Timing"
+      points: 5
+      text: >-
+        Your life runs on four-panel comedy logic. Your grand plans tend to fall
+        apart in the final panel, misunderstandings pile up faster than you can
+        clear them, and someone is always nearby to deliver the punchline at
+        your expense.
+
+- franchise: "The 9th Age"
+  earths: ["The 9th Age"]
+  drawbacks:
+    - title: "Sonnstahl Heretic"
+      points: 5
+      text: >-
+        The Empire of Sonnstahl has declared you a heretic and a witch. Your
+        likeness is nailed up in every imperial town, priests refuse you
+        shelter, and zealous mobs and wandering witch hunters try their luck.
+        Beyond the border, Equitaine's knights have heard the stories and keep
+        their lances pointed your way.
+    - title: "Swarm Experiment"
+      points: 10
+      text: >-
+        The Vermin Swarm's warlock-engineers want your powers bottled and wired
+        into their engines. Ratmen assassins slip up from the tunnels beneath
+        every city you visit, and each failed attempt only teaches the Swarm to
+        dig closer and send more. Burning one nest just means the next breaks
+        through your cellar floor.
+    - title: "Mark of the Dark Gods"
+      points: 15
+      text: >-
+        One of the Dark Gods has claimed you, and its mark burns on your skin
+        for anyone with the sight. Warriors of the Dark Gods ride out of the
+        north to drag you back as a champion or a sacrifice, Daemon Legions
+        spill through every rift you pass near, and the god's whispers grow
+        louder whenever you lose your temper.

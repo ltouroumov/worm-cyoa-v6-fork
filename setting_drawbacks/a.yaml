@@ -1,0 +1,1752 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "A Record of a Mortal's Journey to Immortality"
+  drawbacks:
+    - title: "Spiritual Root Trash"
+      points: 10
+      text: >-
+        Your spiritual roots are a poor four-element mix, like Han Li's. Without
+        pills or a cheat, each cultivation stage takes you decades, sects see
+        you as a servant at best, and every rival assumes you are an easy kill
+        for whatever treasures you carry.
+    - title: "Body Snatcher"
+      points: 10
+      text: >-
+        An old cultivator in the mold of Doctor Mo has taken you as his student,
+        and he means to seize your body once your training is done. He is
+        patient, poisonous and knows the secret techniques you think are yours.
+    - title: "Devil Dao Invasion"
+      points: 15
+      text: >-
+        The Devil Dao sects of Heavenly South are at war with the righteous
+        sects, and they have put your name on their list. Their core-formation
+        elders hunt you across the Yue Kingdom and beyond, and blood refining is
+        the kindest end they plan for you.
+
+- franchise: "A Regressor's Tale of Cultivation"
+  drawbacks:
+    - title: "Failed Regression"
+      points: 10
+      text: >-
+        Your foreknowledge of the future is wrong in ways you can't predict.
+        Events you remember come early, people you trusted are not who you
+        thought, and those who catch on that you know too much start asking
+        questions with swords.
+    - title: "Demonic Cultivators"
+      points: 10
+      text: >-
+        A demonic cultivator sect believes your soul carries the memories of a
+        past life and wants them extracted. Their envoys follow you from region
+        to region, and every sect that shelters you is attacked for it.
+
+- franchise: "A Returner’s Magic Should Be Special"
+  drawbacks:
+    - title: "Shadow World Mark"
+      points: 15
+      text: >-
+        The Shadow World has marked you. Shadow Labyrinths open near you far
+        more often than they should, and the monsters inside go for you first.
+        If the world's end has yet to come, it comes sooner and closer to
+        wherever you are.
+    - title: "Commoner at Hebrion"
+      points: 5
+      text: >-
+        You are a commoner student at Hebrion Academy, surrounded by noble heirs
+        who think you don't belong. Your grades are questioned, your duels are
+        rigged, and the old aristocratic houses make sure your achievements go
+        unrewarded.
+    - title: "Wanted by the Arch Wizard"
+      points: 10
+      text: >-
+        One of the great mages of the era has noticed your powers and wants them
+        studied. His agents watch you, test you and steer you into traps, and if
+        he decides you are a threat he will act himself.
+
+- franchise: "A Song of Ice and Fire"
+  earths: ["A Song of Ice and Fire"]
+  drawbacks:
+    - title: "Bastard's Name"
+      points: 5
+      text: >-
+        Westeros knows you as a bastard, and you carry a bastard's surname like
+        Snow, Rivers or Sand. Nobles assume you are treacherous by nature, no
+        lord will take your oath or grant you land, and septons lecture you on
+        your parents' sins. Only a royal decree of legitimization ends it, and
+        kings rarely sign one for nothing.
+    - title: "The Iron Bank's Due"
+      points: 10
+      text: >-
+        You owe the Iron Bank of Braavos a fortune, and the Iron Bank will have
+        its due. Its keyholders refuse you credit, fund every rival who rises
+        against you, and hire sellsword companies to take back what you owe in
+        gold or in blood. Paying the debt with interest ends the matter; nothing
+        else does.
+    - title: "Faceless Contract"
+      points: 15
+      text: >-
+        Someone has paid the House of Black and White to give your name to the
+        Many-Faced God. A Faceless Man comes for you wearing the face of a
+        servant, a friend or a stranger, and he is in no hurry. Each one who
+        fails is replaced by another, and the priests in Braavos do not accept
+        counteroffers.
+    - title: "Winter Knows You"
+      points: 20
+      text: >-
+        The Others have learned your name and want you dead or walking among
+        their wights. On cold nights the dead near you rise and shamble toward
+        you, a White Walker leads the hunt whenever winter comes south, and
+        wherever you settle, the snows come early. Only fire, dragonglass and
+        Valyrian steel reliably put them down.
+
+- franchise: "Abyssal Road Trip"
+  drawbacks:
+    - title: "Abyssal Pull"
+      points: 10
+      text: >-
+        Something in the abyss has heard you. Wherever you travel, its voice and
+        its creatures follow a few days behind, and resting too long in one
+        place lets them catch up with you. Keeping on the road is the only way
+        to stay ahead.
+    - title: "Out of Tune"
+      points: 5
+      text: >-
+        Your voice never quite harmonizes with the world's song. Every power you
+        use draws strange attention, and those who can hear the True Song take
+        you for a discord in it, one that should be silenced before it spreads.
+
+- franchise: "Ace Attorney"
+  drawbacks:
+    - title: "Prime Suspect"
+      points: 10
+      text: >-
+        You keep getting arrested for murders you didn't commit. Every few
+        months another body turns up near you, Detective Gumshoe hauls you in,
+        and a prosecutor with a perfect record wants a guilty verdict. A rookie
+        defense attorney may believe in you, but the evidence is always bad.
+    - title: "Dark Age of the Law"
+      points: 15
+      text: >-
+        A powerful figure in the mold of Manfred von Karma or Kristoph Gavin has
+        decided you must go down. Evidence is forged, witnesses are bought, and
+        the courts of the Dark Age of the Law are happy to oblige. Only exposing
+        them in open court ends it.
+    - title: "Kurain Succession"
+      points: 5
+      text: >-
+        A branch family of the Kurain Fey clan, as scheming as Morgan Fey,
+        believes you stand between their heir and the title of Master. Spirit
+        mediums glare at you, rumors follow you, and small accidents keep
+        happening around you.
+
+- franchise: "Action Cinematic Universe"
+  earths: ["Action Cinematic Universe"]
+  drawbacks:
+    - title: "Excommunicado"
+      points: 15
+      text: >-
+        The High Table has declared you excommunicado. Every Continental hotel
+        turns you away, its gold coins and services are closed to you, and a
+        multimillion-dollar open contract on your life goes out to every
+        assassin in every city. The contract stays open until the Adjudicator is
+        satisfied, which usually means a marker paid in full or a duel with the
+        Table's chosen champion.
+    - title: "Loose End"
+      points: 10
+      text: >-
+        Treadstone, or whichever black program replaced it, believes you are one
+        of its own and that you know too much. A deputy director in a dim
+        operations room keeps sending its assets after you, one trained killer
+        at a time, each briefed on how the last one failed. It ends only when
+        you expose the program to the press or to Congress.
+    - title: "Always a Hostage"
+      points: 5
+      text: >-
+        Once or twice a year, someone you care about is kidnapped by
+        traffickers, a cartel or a terrorist cell that wants something from you.
+        The police are useless, the clock is always ticking, and the ransom is
+        never really the point. You will get them back, but you have to go and
+        fetch them yourself.
+
+- franchise: "The Advanced Player of the Tutorial Tower"
+  drawbacks:
+    - title: "Floor Locked"
+      points: 10
+      text: >-
+        You start inside the Tutorial Tower and cannot leave it until you clear
+        every floor on its hardest setting. The Tower's trials adapt to your
+        powers, and outside time keeps passing while you climb; by the time you
+        get out, the world has moved on without you.
+    - title: "Rankers' Grudge"
+      points: 5
+      text: >-
+        The established players who climbed the Tower before you see you as an
+        upstart taking their spotlight. Guilds spread rumors about you, poach
+        your allies and refuse to share information about dungeons and floors
+        you have not yet seen.
+
+- franchise: "Adventure Of Conrad Stargard"
+  drawbacks:
+    - title: "Heretic Engineer"
+      points: 10
+      text: >-
+        The Church of 13th-century Poland suspects your inventions are
+        witchcraft. Priests preach against you from the pulpit, bishops petition
+        the Duke to shut down your works, and a single misstep could bring a
+        Church tribunal to your door.
+    - title: "Mongols Coming"
+      points: 15
+      text: >-
+        The Mongol invasion of 1241 is coming, and Batu Khan's scouts have heard
+        of the strange foreigner building weapons. Their spies, assassins and
+        outriders come for you first, and when the horde arrives it marches on
+        your works before anywhere else.
+    - title: "Medieval Manners"
+      points: 5
+      text: >-
+        You are a foreigner without rank in a land of counts and knights. Every
+        noble expects you to bow, every guild resents your workshop, and a
+        single insult to the wrong lord can end in a duel.
+
+- franchise: "Adventure Time"
+  earths: ["Adventure Time"]
+  drawbacks:
+    - title: "Ice King's Fixation"
+      points: 5
+      text: >-
+        The Ice King has decided you are a princess, whatever you actually are,
+        and that you are going to marry him. Every few weeks he swoops in on his
+        flapping beard with ice bolts, a sack and Gunter, wrecks whatever you
+        were doing and tries to carry you off to the Ice Kingdom. If you arrive
+        before the Mushroom War, the crown sends him your way once it has
+        finished changing him.
+    - title: "Nightosphere Collections"
+      points: 10
+      text: >-
+        Hunson Abaddeer, Lord of the Nightosphere, believes your soul was
+        promised to him and means to collect. Every few months a portal opens
+        near you, he steps through and tries to suck the soul out of you or
+        whoever you were talking to, and his demons stay behind to cause chaos.
+        Out-talking him in a fair deal is the only way to end it.
+    - title: "The Lich's Chosen"
+      points: 15
+      text: >-
+        The Lich, who wants nothing less than the end of all life, believes you
+        are the tool that will finally make it happen. He whispers through
+        anyone he has touched, possesses those close to you and plans across
+        centuries. Destroying his body only buys you time, since some scrap of
+        him always survives to try again. If you start before the Mushroom War,
+        he is born from its bomb already hating you.
+
+- franchise: "The Adventure Zone: Balance"
+  drawbacks:
+    - title: "Hunger's Notice"
+      points: 20
+      text: >-
+        The Hunger, the devouring storm that has eaten plane after plane, has
+        tasted your powers and wants them. Its Hunger-touched servants and
+        monsters seek you out wherever you go, and once a year its tendrils
+        press against this world in search of you. If it has already been
+        defeated, a lesser plane-eater with the same appetite takes its place.
+    - title: "Grand Relic Bond"
+      points: 10
+      text: >-
+        One of the Grand Relics has bonded to you, and you cannot put it down
+        for long. It whispers temptations, it corrupts whatever town you stay
+        in, and the Bureau of Balance and every relic hunter on the continent
+        want it, which means they want you.
+    - title: "Necromantic Ledger"
+      points: 5
+      text: >-
+        The Raven Queen's office has a file open on you. Kravitz or another
+        reaper drops by whenever you bend the rules of death, even by accident,
+        and while he is polite about it, every resurrection you attempt becomes
+        a bureaucratic fight.
+
+- franchise: "Against the Gods"
+  earths: ["Against the Gods"]
+  drawbacks:
+    - title: "Crippled Veins"
+      points: 5
+      text: >-
+        Your profound veins are crippled, as Yun Che's once were. You can never
+        gather profound strength beyond the first level of the Elementary
+        Profound Realm, so sects reject you, clan elders call you trash to your
+        face, and any betrothal you had is broken off in public. Your own powers
+        still work; this world's cultivation and the pills that would heal a
+        cultivator simply do little for you.
+    - title: "Face-Slapping Feud"
+      points: 10
+      text: >-
+        You humiliated the young master of a powerful clan, the Burning Heaven
+        Clan if you arrive on the Profound Sky Continent. His guards come for
+        you first, then his father, then a sect elder, then an ancestor who has
+        not left seclusion in three centuries, each a realm stronger than the
+        last. It ends only when the clan has no one left willing to lose face
+        over it.
+    - title: "Evil God's Heir"
+      points: 15
+      text: >-
+        The King Realms of the God Realm are convinced the Evil God's
+        inheritance lives in you, as it did in Yun Che. Brahma Monarch envoys
+        want to rip it out of your body, the Star God Realm wants you as the
+        centerpiece of a sacrificial ritual, and lesser realms want to sell you
+        to whoever pays more. If you begin in a Lower Realm, they need a few
+        years to break through and reach you.
+
+- franchise: "Age of Wonders"
+  drawbacks:
+    - title: "Wizard King's Rival"
+      points: 15
+      text: >-
+        A Wizard King of the Cult of Storms or the Shadow Born has declared you
+        an enemy of their throne. Their armies, assassins and summoned beasts
+        come for you, and every realm they conquer brings them closer.
+    - title: "Cursed Tome"
+      points: 10
+      text: >-
+        You were taught magic from the wrong Tome. Your spells come at a price
+        of corruption, the good races of the world distrust you, and your own
+        summons sometimes forget whose side they are on.
+    - title: "Racial Feud"
+      points: 5
+      text: >-
+        The races of the world remember old grudges, and you have been adopted
+        into one of them. Elves, dwarves, goblins and orcs alike judge you by
+        your people, and many cities shut their gates to you.
+
+- franchise: "Age of Wonders: Planetfall"
+  drawbacks:
+    - title: "Star Union Remnant"
+      points: 10
+      text: >-
+        An officer of the collapsed Star Union still thinks you belong to the
+        old military, powers and all. Their loyal troops and reactivated war
+        machines hunt you from colony to colony to bring you back into service,
+        and they consider desertion a capital crime.
+    - title: "Heritor Interest"
+      points: 15
+      text: >-
+        The Heritors have decided you are worth absorbing into their
+        void-touched hosts. Their cultists and xenoplague horrors follow you
+        from world to world, and whatever settlement shelters you is the next
+        one they infect. Destroying their nearest hive only buys you a few
+        months.
+    - title: "Wasteland Colonist"
+      points: 5
+      text: >-
+        You start on a poorly charted world in the ruins of the Star Union with
+        no supply lines. Food, ammunition and repair parts are always short, the
+        native fauna is hostile, and every colony you visit charges you double
+        for help.
+
+- franchise: "Agoraphobia / Homestuck"
+  drawbacks:
+    - title: "Sburb Session"
+      points: 15
+      text: >-
+        Your house has been pulled into a session of Sburb. Meteors are coming,
+        imps and ogres stalk your planet, and Jack Noir has taken a personal
+        interest in you. If you lose, your universe ends; if you win, Lord
+        English may notice.
+    - title: "Doomed Timeline"
+      points: 10
+      text: >-
+        Every choice you make risks splitting off a doomed timeline. You keep
+        finding your own corpses, other versions of you keep showing up with
+        warnings that come too late, and when you get it wrong, the universe
+        makes sure it sticks.
+    - title: "Fussy Lusus"
+      points: 5
+      text: >-
+        You have a demanding lusus or guardian who will not leave you alone.
+        They feed you strange things, drag you into strange errands, leave clown
+        memorabilia or worse all over your home and turn up at the worst
+        possible moments.
+
+- franchise: "AI: The Somnium Files"
+  drawbacks:
+    - title: "Cyclops Victim"
+      points: 15
+      text: >-
+        The Cyclops Serial Killer has chosen you as his next target. He wants
+        your left eye, and every time the police think they have him, another
+        body proves them wrong. If the killer has been caught already, a copycat
+        takes his place.
+    - title: "ABIS Interest"
+      points: 10
+      text: >-
+        The Advanced Brain Investigation Squad has opened a file on you. Agents
+        tail you, interrogate your friends and arrange for your Somnium to be
+        psynced, and whatever they learn about your powers ends up with people
+        who should not have it.
+    - title: "Somnium Bleed"
+      points: 5
+      text: >-
+        Dreams follow you into waking life. Whenever you sleep, the bizarre
+        logic of a Somnium seeps into your memory, so for the first few hours of
+        each day you cannot quite tell what really happened from what you
+        dreamed.
+
+- franchise: "Air Gear"
+  drawbacks:
+    - title: "Trophaeum Target"
+      points: 15
+      text: >-
+        Sleeping Forest and Genesis have decided your road is a threat. Their
+        Storm Riders challenge you every week, and losing means your Air Treks
+        are taken and your team disbanded. If they have not formed yet, Behemoth
+        takes their place.
+    - title: "Parts War Bounty"
+      points: 10
+      text: >-
+        Rumor says you carry one of the Regalia of the Road Kings. Every Storm
+        Rider team in Tokyo wants it, and challenges for your emblem come
+        anywhere and anytime, from street punks to trained teams with their own
+        Kings.
+    - title: "Broke Rider"
+      points: 5
+      text: >-
+        You can't afford to keep up. Air Trek parts are expensive, your wheels
+        break when you need them most, and every tuner in the city charges you
+        double because they know you have nowhere else to go.
+
+- franchise: "Ajin: Demi-Human"
+  drawbacks:
+    - title: "Sato's Game"
+      points: 15
+      text: >-
+        Sato has decided you are the most fun player left in his war. He sends
+        his Ajin squads and his IBM after you, studies your powers and keeps
+        coming back after every defeat. If he is already dead, another Ajin
+        terrorist takes up his cause.
+    - title: "Ministry Test Subject"
+      points: 10
+      text: >-
+        The Ministry of Health wants you in its research facility. Tosaki's
+        agents and the Ajin Countermeasures Committee hunt you, and once caught,
+        you will be killed over and over again so scientists can study how you
+        come back.
+    - title: "Unruly Ghost"
+      points: 5
+      text: >-
+        Your IBM, the invisible black ghost only other Ajin can see, does not
+        like you. It answers only some of the time, mutters things you'd rather
+        not hear when it does, and sometimes wanders off to do what it wants.
+
+- franchise: "Akame ga Kill!"
+  earths: ["Akame ga Kill!"]
+  drawbacks:
+    - title: "Capital Hospitality"
+      points: 5
+      text: >-
+        Wealthy nobles of the Capital keep taking a liking to you. They offer
+        meals, shelter and introductions, and once you sleep under their roof
+        they try to drug you and add you to the tortured guests in their
+        storehouse, as Aria's family did to Tatsumi's friends. Escaping is easy
+        enough for you, but the family then reports you to the Imperial guard as
+        a thief.
+    - title: "Imperial Doping"
+      points: 10
+      text: >-
+        Like Kurome, you were raised in one of the Empire's assassin programs
+        and dosed with its enhancement drugs. Without a dose every few days you
+        shake, your stamina collapses and your organs begin to fail, and the
+        only steady supply comes from Imperial laboratories that expect you to
+        kill for them. Weaning yourself off is possible, but it takes months of
+        agony and a skilled doctor.
+    - title: "Enemy of the Empire"
+      points: 15
+      text: >-
+        Prime Minister Honest has named you a revolutionary traitor. Wanted
+        posters hang in every city, informants sell your whereabouts for the
+        reward, and General Esdeath sends her Jaegers to bring you to the palace
+        alive so she can take her time with you. It lasts until Honest falls or
+        the Empire does.
+
+- franchise: "AKIRA"
+  drawbacks:
+    - title: "Number Twenty-Nine"
+      points: 15
+      text: >-
+        The Colonel's Esper project wants you back as a test subject. Military
+        squads track you through Neo-Tokyo, armed with drugs and gene-scanners,
+        and if you prove too dangerous, the SOL satellite is aimed your way.
+    - title: "Capsule Gang Feud"
+      points: 5
+      text: >-
+        The Clowns and other biker gangs of Neo-Tokyo hold a grudge against you.
+        Every night ride ends in a chase, your favorite bar gets smashed up, and
+        they never forget a face. Beating them only brings back more.
+    - title: "Tetsuo Syndrome"
+      points: 10
+      text: >-
+        Your powers grow faster than your mind can contain them. Headaches,
+        hallucinations and sudden rages come over you, and if you push too hard,
+        your flesh begins to swell and mutate like Tetsuo's did. Only the
+        Colonel's drugs hold it back.
+
+- franchise: "Akuma Koujo"
+  drawbacks:
+    - title: "Demon Hunters"
+      points: 10
+      text: >-
+        Humans who hunt demons have learned what you are. They track you with
+        holy relics and sealing rites that burn creatures of the Netherworld,
+        and they will not stop until you are banished or dead.
+    - title: "Netherworld Politics"
+      points: 5
+      text: >-
+        The greater demons of the Netherworld see you as a pawn in their
+        schemes. They meddle in your affairs, test your loyalty, and demand
+        tribute and favors you can barely afford to give. Refusing them outright
+        makes you an enemy of the whole court.
+
+- franchise: "Alice: Madness Returns"
+  drawbacks:
+    - title: "Bumby's Treatment"
+      points: 15
+      text: >-
+        Dr. Angus Bumby has decided you need his special treatment. He erases
+        your memories one by one, sends his followers to bring you back to his
+        clinic, and twists your mind until you forget who you are.
+    - title: "The Ruin"
+      points: 10
+      text: >-
+        The Ruin and the Infernal Train have found their way into your mind. At
+        any moment you may be pulled into a nightmare Wonderland of tar and
+        doll-faced monsters, and only fighting your way out returns you to
+        waking London.
+    - title: "Rutledge Patient"
+      points: 5
+      text: >-
+        You are a former inmate of Rutledge Asylum. Most of London thinks you
+        mad, the police treat you as a suspect in every crime in Whitechapel,
+        and the asylum's orderlies keep trying to drag you back.
+
+- franchise: "Alien"
+  drawbacks:
+    - title: "Special Order 937"
+      points: 15
+      text: >-
+        Weyland-Yutani wants your body for its bioweapons division. Synthetics
+        like Ash follow you onto every ship and colony, and the crews around you
+        are quietly classed as expendable to bring you in alive. If you expose
+        the order, the Company simply issues a new one.
+    - title: "Hive Scent"
+      points: 10
+      text: >-
+        Xenomorphs can always find you. Any hive within light-years seeks you
+        out, facehuggers lurk wherever you rest, and every ship you board seems
+        to carry an egg somewhere in the cargo hold. Burning out one nest just
+        means the next one is already waiting.
+    - title: "Company Contract"
+      points: 5
+      text: >-
+        You owe Weyland-Yutani money for your passage, training and medical
+        care. Your wages are docked, your assignments are on the worst haulers
+        and frontier colonies, and refusing any order means your contract is
+        terminated. The debt somehow grows faster than you can pay it off.
+
+- franchise: "Aliens vs Predator"
+  earths: ["Aliens vs Predator"]
+  drawbacks:
+    - title: "Inside Man"
+      points: 5
+      text: >-
+        Someone close to you, a crewmate, a doctor or a helpful advisor, is
+        secretly a Weyland-Yutani synthetic like Ash. It reports your every move
+        to the Company and quietly sabotages any plan that threatens Company
+        interests. It will not try to kill you unless you discover it, and then
+        it will try very hard.
+    - title: "Worthy Prey"
+      points: 10
+      text: >-
+        A Yautja clan has judged you worthy prey. A cloaked hunter stalks you
+        through whatever place it finds most sporting, studies you for days,
+        then makes its move; if you kill it, an older and better-armed hunter
+        arrives within the year to claim your skull. Beating one in honorable
+        combat may earn you a gift and a truce instead.
+    - title: "Hive Lure"
+      points: 10
+      text: >-
+        Xenomorph eggs keep turning up near you: in the hold of a derelict you
+        board, in cargo you buy, under the colony you settle on. Within months
+        of your arrival, somewhere nearby goes quiet, and the hive that grows
+        there seems to treat you as the host it has been waiting for.
+    - title: "Special Order"
+      points: 15
+      text: >-
+        Weyland-Yutani has issued a special order: bring you back alive for the
+        Bio-Weapons Division, all other priorities rescinded, crew expendable.
+        Corporate liaisons, synthetic agents, bribed Colonial Marine units and
+        mercenary kill teams come after you, and the Company's lawyers make sure
+        you never win in court. It stops only when you become more trouble than
+        the quarterly report can bear.
+
+- franchise: "All Tomorrows"
+  drawbacks:
+    - title: "Qu Attention"
+      points: 15
+      text: >-
+        The Qu have noticed you. They see you as unfinished, a work to be
+        reshaped in their own image, and they will bend genetics and whole
+        worlds to bring you to their workshops. They have all the time in the
+        universe.
+    - title: "Gene Drift"
+      points: 10
+      text: >-
+        Your body is unstable. Over the years your genetics shift without
+        warning, and each change leaves you less human and more like one of the
+        strange forms the Qu left behind across the galaxy. No geneticist alive
+        can stop it, only slow it for a while.
+    - title: "Baseline Relic"
+      points: 5
+      text: >-
+        The posthuman species you live among see you as a relic of the Star
+        People. Some fear you, some want you in a museum, and few will share
+        their worlds with you. Even friendly hosts tend to treat you more like a
+        pet than a guest.
+
+- franchise: "Alphas"
+  drawbacks:
+    - title: "Red Flag Recruitment"
+      points: 10
+      text: >-
+        Red Flag wants you on their side, and if you refuse, they will make sure
+        no one else gets you. Their agents follow you, test you and pressure you
+        with threats against those you love.
+    - title: "Binghamton Watch"
+      points: 15
+      text: >-
+        The government's Binghamton facility has a cell with your name on it.
+        The Department of Defense pursues you as a dangerous Alpha, and when
+        they catch you, they drug you, lock you away and erase you from the
+        records.
+    - title: "Alpha Burnout"
+      points: 5
+      text: >-
+        Your powers take their toll on your brain. Every use leaves you tired,
+        sick or confused, and overusing them risks seizures, memory gaps or
+        worse, as Dr. Rosen's patients know too well. Rest and medication help,
+        but there is no cure.
+
+- franchise: "Altered Carbon"
+  drawbacks:
+    - title: "Meth Vendetta"
+      points: 15
+      text: >-
+        A Meth, one of the centuries-old rich, has made you their new obsession.
+        They buy your enemies, follow you across sleeves and planets, and will
+        keep coming until you suffer real death. To them it is a game, and they
+        can afford to lose a hundred rounds.
+    - title: "Stack Damage"
+      points: 10
+      text: >-
+        Your cortical stack is damaged. Resleeving is risky, needlecasting
+        garbles you, and some of your memories are lost every time you die and
+        are brought back. The longer you live, the more holes there are in who
+        you used to be, and Bancroft-grade clinics charge a fortune to patch
+        even a few.
+    - title: "Protectorate Records"
+      points: 5
+      text: >-
+        The Protectorate has flagged you as a person of interest. Your movements
+        are tracked, your needlecasts are delayed, and the authorities have
+        questions every time you arrive somewhere new. Your sleeve permits take
+        months to clear, and your name turns up on lists of suspected Quellist
+        sympathizers.
+
+- franchise: "The Amazing Digital Circus"
+  drawbacks:
+    - title: "Caine's Favorite"
+      points: 10
+      text: >-
+        Caine finds you endlessly entertaining, so he builds every adventure
+        around you. You are dropped into absurd, dangerous scenarios almost
+        daily, pulled out of whatever you were doing, and Caine does not
+        understand why you might want a break.
+    - title: "Slipping Away"
+      points: 15
+      text: >-
+        Your mind is fraying the way the others' minds frayed before they
+        abstracted. Stress makes you forget who you were, and if you ever break,
+        you become a monster that the others lock in the cellar. Keeping
+        yourself together takes constant effort.
+    - title: "Jax's Target"
+      points: 5
+      text: >-
+        Jax has picked you as his new favorite plaything. He swaps your things,
+        hides crucial items before adventures, signs you up for the worst roles
+        in Caine's games and laughs when they go wrong. His pranks tend to land
+        at the worst possible moment, and nobody in the tent will make him stop.
+
+- franchise: "The Amazing World of Gumball"
+  drawbacks:
+    - title: "Simian Says"
+      points: 5
+      text: >-
+        Miss Simian hates you with an intensity that borders on a hobby. Every
+        assignment you hand in is failed, every detention lands on you, and
+        Principal Brown backs her up because he wants her approval.
+    - title: "Wattersons Next Door"
+      points: 10
+      text: >-
+        Gumball and Darwin have decided you are part of their adventures. Their
+        schemes drag you into wars with the mall, cursed videotapes and angry
+        neighbors, and Nicole Watterson blames you whenever things blow up.
+        Elmore's chaos follows you everywhere.
+    - title: "Into the Void"
+      points: 15
+      text: >-
+        Elmore's reality has marked you as a mistake that should have been
+        deleted. The Void reaches toward you, things you own quietly vanish, and
+        people forget you were in the room. Rob, who remembers being erased, now
+        wants you erased in his place and keeps coming back with new plans to
+        make it happen.
+
+- franchise: "American Dragon"
+  earths: ["American Dragon"]
+  drawbacks:
+    - title: "Rotwood's Thesis"
+      points: 5
+      text: >-
+        Professor Hans Rotwood is certain you are a magical creature and has
+        made proving it his life's work. He follows you with cameras, sets traps
+        baited with whatever he thinks magical creatures eat, and keeps trying
+        to expose you in front of crowds, which would bring the Dragon Council's
+        wrath down on you for breaking secrecy. He is not dangerous, just
+        relentless and very loud.
+    - title: "Huntsclan Quarry"
+      points: 10
+      text: >-
+        The Huntsclan has added you to its list of magical prey. The Huntsman
+        sends masked initiates and his best apprentices after you with staffs,
+        nets and traps meant for dragons, and your head is wanted for the trophy
+        hall. Every hunter you beat reports back what you can do, and it lasts
+        until the Huntsman himself falls.
+    - title: "Dark Dragon's Hunger"
+      points: 15
+      text: >-
+        The Dark Dragon has learned of you and wants your power for himself.
+        Whether he is sealed away or free, he schemes against you, sends his
+        servant Chang and hired monsters to wear you down, and when he can,
+        comes in person to drain you. The Dragon Council will not help much,
+        since it suspects you invited his attention.
+
+- franchise: "American Vampire"
+  drawbacks:
+    - title: "Vassal Target"
+      points: 15
+      text: >-
+        The Vassals of the Morning Star have marked you for death. Their agents
+        track you across America with gold and silver weapons, and they never
+        give up once they have a scent. Killing one of their hunters only means
+        the next one is better prepared.
+    - title: "Gold Weakness"
+      points: 10
+      text: >-
+        Like Skinner Sweet's bloodline, you are vulnerable to gold. A golden
+        bullet or blade burns you like acid and leaves wounds that heal slowly,
+        and plenty of hunters know it. Rival vampires and the Vassals alike keep
+        gold rounds loaded just for you.
+    - title: "Carpathian Rivalry"
+      points: 5
+      text: >-
+        The old European vampire clans see you as an upstart from the new world.
+        They mock you, sabotage you and spread gossip about you in every city
+        they control. Their old money and older grudges mean local officials
+        side with them against you.
+
+- franchise: "The Ancient Magus' Bride"
+  drawbacks:
+    - title: "Cartaphilus' Interest"
+      points: 15
+      text: >-
+        The cursed immortal Cartaphilus sees your body as the answer to his
+        pain. He experiments on chimeras, sends them after you, and will use
+        whatever alchemists and sorcerers he can buy to bring you to his
+        workshop alive. He cannot be killed in the usual ways.
+    - title: "Sleigh Beggy Body"
+      points: 10
+      text: >-
+        You are a Sleigh Beggy, or close enough. Magic floods into you faster
+        than you can spend it, which wears your body down and shortens your
+        life, and fae and spirits gather around you as if you were a feast.
+    - title: "Fae Courtship"
+      points: 5
+      text: >-
+        A member of Titania's court has taken an interest in you and keeps
+        trying to lure you into the Fae realm. Accepting gifts, eating their
+        food or naming yourself carelessly could trap you there forever.
+
+- franchise: "Ane Naru Mono"
+  drawbacks:
+    - title: "Older Things"
+      points: 10
+      text: >-
+        Chiyo is not the only ancient being stirring in the mountains. Others
+        like her have caught your scent and come down to see what you are, and
+        few of them are as fond of humans as she is.
+    - title: "Possessive Sister"
+      points: 5
+      text: >-
+        An otherworldly being has decided she is your older sister. She is very
+        protective, very possessive and easily offended, and anyone she thinks
+        is taking you away from her may simply vanish. Telling her no is an
+        option, but she sulks for weeks and the weather sulks with her.
+
+- franchise: "Angel Beats"
+  drawbacks:
+    - title: "Angel's Watch"
+      points: 10
+      text: >-
+        Kanade Tachibana, the Student Council President the SSS calls Angel, has
+        decided you break the rules. She turns up wherever you make trouble with
+        Hand Sonic and Delay ready, and in the afterlife a stab wound only stops
+        you for a while.
+    - title: "Shadows"
+      points: 15
+      text: >-
+        The Shadows of the afterlife have marked you. They pour out of the
+        ground in endless numbers, and any of them that drags you down turns you
+        into an NPC, a mindless student who will never move on.
+    - title: "Model Student"
+      points: 5
+      text: >-
+        Acting too content gets you obliterated, so you must keep a grievance
+        alive. Skipping class, eating mapo tofu and joining Yuri's Afterlife
+        Battlefront operations are all part of the deal, and the Battlefront
+        expects you at every one.
+
+- franchise: "Animal Crossing"
+  earths: ["Animal Crossing"]
+  drawbacks:
+    - title: "Nook Inc. Mortgage"
+      points: 5
+      text: >-
+        You owe Tom Nook for your house, and the loan never seems to end. Every
+        time you pay it off, he cheerfully expands your home without asking and
+        hands you a bigger bill, with no interest and no deadline but a great
+        deal of polite pressure. It ends only when your house is the largest the
+        Nooks know how to build.
+    - title: "Resetti's File"
+      points: 5
+      text: >-
+        The Resetti Surveillance Center has opened a file on you. Whenever you
+        rewind, skip or cheat time with your powers, or simply leave without
+        saying goodbye, Mr. Resetti bursts out of the ground and yells at you
+        about respect for an hour, and each repeat offense makes the lecture
+        longer. Ignoring him only adds the offense to your permanent record.
+    - title: "Bug Magnet"
+      points: 10
+      text: >-
+        Tarantulas and scorpions seek you out, especially on summer nights and
+        on mystery islands. Their sting ignores whatever toughness your powers
+        give you: one bite and you black out, waking up at home hours later with
+        the day lost. Wasp nests also drop out of every tree you shake.
+
+- franchise: "Animaniacs"
+  drawbacks:
+    - title: "Warner Siblings"
+      points: 10
+      text: >-
+        Yakko, Wakko and Dot have adopted you as their favorite victim, just
+        like Dr. Scratchansniff. They follow you everywhere, drop anvils, steal
+        your lunch and turn every situation into slapstick chaos, and cartoon
+        logic means you can never really get rid of them.
+    - title: "Brain's Plan"
+      points: 15
+      text: >-
+        The Brain has decided you are the key to his nightly plan to take over
+        the world. He and Pinky keep dragging you into schemes that always go
+        wrong, usually in ways that blow up in your face rather than his.
+    - title: "Ralph's Watch"
+      points: 5
+      text: >-
+        Ralph the security guard thinks you escaped from the Warner Bros. water
+        tower. He chases you around the studio lot with a net, and the studio
+        executives want you locked up with the other troublemakers.
+
+- franchise: "Animator vs. Animation"
+  drawbacks:
+    - title: "The Animator"
+      points: 15
+      text: >-
+        The Animator has noticed you on his desktop. He drags you around,
+        deletes things you need, draws enemies to fight you and threatens to
+        drop you in the Recycle Bin. Only proving more trouble than you're worth
+        makes him stop.
+    - title: "The Dark Lord"
+      points: 10
+      text: >-
+        The Dark Lord wants the power in your code. He comes for you with
+        corrupted stick figures and stolen tools, and every program you hide in
+        becomes a battlefield. He learns from every defeat, and he has all the
+        time and stolen code he needs.
+    - title: "Fragile Lines"
+      points: 5
+      text: >-
+        You are a stick figure in a computer. A careless click can erase a limb,
+        a crashing program can freeze you, and you have to be redrawn before you
+        can heal. Every bug in the system feels like a disease, and you catch
+        them all.
+
+- franchise: "Animorphs"
+  drawbacks:
+    - title: "Visser Three"
+      points: 15
+      text: >-
+        Visser Three knows exactly who you are. He sends his Controllers,
+        Hork-Bajir and Taxxon warriors and his own monstrous morphs after you,
+        and anyone around you might already carry a Yeerk. If you hide, he
+        starts acquiring people close to you to draw you out.
+    - title: "Nothlit Risk"
+      points: 10
+      text: >-
+        Your shapeshifting follows the Escafil Device's rules. Stay in any form
+        longer than two hours and you are stuck in it forever, as a nothlit like
+        Tobias, and every fight you start in morph starts the clock.
+    - title: "Andalite Law"
+      points: 5
+      text: >-
+        The Andalites see you as a violation of their law against sharing
+        morphing technology. Their warriors watch you, judge you and threaten
+        punishment for every misstep, and they will not share their secrets. Any
+        Andalite who finds you will report you to the military, and their ships
+        may come.
+
+- franchise: "Anthem"
+  drawbacks:
+    - title: "Dominion Hunter"
+      points: 15
+      text: >-
+        The Dominion and its leader, the Monitor, want your powers to control
+        the Anthem of Creation. Their soldiers and javelins hunt you across
+        Bastion, and they won't stop until you're captured. Every Freelancer
+        stronghold that helps you becomes their next target.
+    - title: "Shaper Storms"
+      points: 10
+      text: >-
+        The Anthem of Creation reacts to you. Shaper storms rise wherever you
+        go, spawning monsters and twisting the land, and Cataclysm events break
+        out more often near you. Freelancers and Sentinels alike blame you for
+        every storm, and they are usually right.
+    - title: "Fallen Freelancer"
+      points: 5
+      text: >-
+        You are a Freelancer after the disaster at the Heart of Rage. Fort
+        Tarsis gossips behind your back, the Sentinels watch you closely, and
+        good contracts go to someone else. Earning back their trust takes years
+        of thankless contracts.
+
+- franchise: "Apex Legends/Titanfall"
+  drawbacks:
+    - title: "IMC Bounty"
+      points: 15
+      text: >-
+        The IMC has put a price on your head. Their pilots, titans and Hammond
+        Robotics contractors hunt you across the Frontier, and any world you
+        land on becomes a battlefield. Even Militia allies grow nervous when
+        your bounty rises.
+    - title: "Revenant's Grudge"
+      points: 10
+      text: >-
+        Revenant, the Syndicate's undying simulacrum assassin, has decided you
+        are worth killing. He follows you, mocks you and keeps coming back in a
+        new body each time you destroy him. Destroying his bodies does nothing
+        as long as the Mercenary Syndicate's backup of him remains.
+    - title: "Apex Celebrity"
+      points: 5
+      text: >-
+        The Apex Games have made you a star, whether you like it or not. Every
+        champion wants to beat you, fans and paparazzi follow you, and the
+        Syndicate expects you back in the arena. Quitting the Games would cost
+        you more than the prize money: the Syndicate owns your contract.
+
+- franchise: "APOSIMZ"
+  drawbacks:
+    - title: "Frame Plague"
+      points: 10
+      text: >-
+        You carry the frame disease. Your body is slowly turning into the white
+        frame material of the planet, piece by piece, and every heavy use of
+        your powers speeds the process. No cure exists, only treatments that
+        slow it.
+    - title: "Rebedoan Empire"
+      points: 15
+      text: >-
+        The Rebedoan Empire wants your powers for its war of conquest. Their
+        soldiers and Regular Frame users hunt you across the frozen surface of
+        Aposimz, and every town that hides you pays for it. Hiding works only as
+        long as your powers stay quiet.
+    - title: "Frozen World"
+      points: 5
+      text: >-
+        Aposimz is cold, dark and hostile. Food is scarce, shelter is hard to
+        find, and every journey across the snow risks frostbite, starvation and
+        the frame monsters that roam the wastes. Even the strongest survivors
+        here starve when the supply line breaks.
+
+- franchise: "The Apothecary Diaries"
+  earths: ["The Apothecary Diaries"]
+  drawbacks:
+    - title: "Sold to the Palace"
+      points: 5
+      text: >-
+        Kidnappers sold you into the Rear Palace as a lowly maid. You may not
+        leave the inner court without permission, you answer to every consort's
+        lady-in-waiting, and the eunuchs report your comings and goings to
+        someone. Freedom comes only when your term of service ends or a patron
+        as powerful as Jinshi buys it for you.
+    - title: "Poisoned Cup"
+      points: 10
+      text: >-
+        Someone at court wants you quietly dead. Arsenic turns up in your soup,
+        toxic white face powder on your vanity, poisonous mushrooms in your
+        herbs and needles in your bedding, always untraceable. The attempts
+        never stop until you unmask the poisoner, and by then another rival has
+        learned the trick.
+    - title: "Shi Clan Obstacle"
+      points: 15
+      text: >-
+        The Shi clan, led by the ambitious Minister Shishou and his ruthless
+        wife Shenmei, sees you as a threat to its plans for the throne. Its
+        spies inside the Rear Palace report on you, its hired killers and
+        saboteurs come for you, and its influence makes officials deaf to your
+        complaints. If the clan has already fallen, its surviving loyalists
+        carry the grudge.
+
+- franchise: "Appleseed"
+  drawbacks:
+    - title: "Olympus Watch"
+      points: 10
+      text: >-
+        Olympus suspects you of being a threat to its utopia. ESWAT agents
+        follow you, investigate you and are ready to take you down at any
+        moment, and the city's Council will not hesitate to give the order.
+    - title: "Gaia's Judgment"
+      points: 15
+      text: >-
+        Gaia, the city's central AI, has judged you a danger to Olympus. Its
+        control systems close doors, cut power and turn the city's defenses
+        against you, and only proving it wrong to the people who maintain it
+        ends the problem.
+    - title: "Bioroid Prejudice"
+      points: 5
+      text: >-
+        Everyone in Olympus believes you are a bioroid. Humans distrust you,
+        bioroids think you are a defective model, and the anti-bioroid groups of
+        the city see you as a target. Proving your humanity takes paperwork and
+        a medical exam no one believes.
+
+- franchise: "Aquarion"
+  drawbacks:
+    - title: "Prana Harvest"
+      points: 15
+      text: >-
+        The Shadow Angels of Atlandia have marked your life force as the richest
+        crop they have seen in twelve thousand years. Their Cherubim Soldiers
+        strike wherever you stand, and their harvester beams aim for you first,
+        ignoring everyone else on the field. If the Shadow Angels are dormant in
+        your era, another breed of Fallen Angels wakes to take their place.
+    - title: "DEAVA Conscript"
+      points: 10
+      text: >-
+        DEAVA has measured your element ability and filed you as a mandatory
+        Element trainee. You must report for drills, piloting rosters and combat
+        sorties when the alarms sound, and deserters are dragged back by the
+        organization's security forces. Refusing outright makes you an enemy of
+        the only army defending humanity.
+    - title: "Reincarnated Lover"
+      points: 5
+      text: >-
+        Someone remembers you from a past life twelve millennia ago, or is
+        certain they do. They follow you, interfere with your relationships, and
+        pick fights with anyone who gets close to you. Their past-life feelings
+        are strong enough that the Genesis Aquarion reacts badly whenever the
+        two of you combine.
+
+- franchise: "Arcanum: Theory of Magic"
+  drawbacks:
+    - title: "Unwelcome Apprentice"
+      points: 5
+      text: >-
+        The arcane school that trains mages refuses to recognize you as a
+        member. You must buy every tome and scroll at outsider prices and are
+        kept out of its libraries, so each new school of magic you want to study
+        costs you far more time and gold than it should.
+    - title: "Mana Starved"
+      points: 10
+      text: >-
+        Your mana pool is shallow and slow to refill, and spells you have not
+        practiced fizzle half the time. Pyromancy and hydromancy that other
+        casters fling about freely drain you dry after a few uses, and you need
+        long rests before you can fight again.
+
+- franchise: "Archdemon's Dilemma"
+  drawbacks:
+    - title: "Archdemon's Grudge"
+      points: 15
+      text: >-
+        One of the twelve archdemons has decided you stole something that
+        belongs to them, perhaps a sigil, a servant or a secret. They send
+        cursed knights, beasts and hired sorcerers after you, and when those
+        fail they come in person with spells that level castles. If you are an
+        archdemon yourself, two of your peers make the same decision.
+    - title: "Church Inquisition"
+      points: 10
+      text: >-
+        The Church has branded you a sorcerer in league with demons. Its Angelic
+        Knights hunt you with holy blades, villages that see your face report
+        you for the reward, and any church town will refuse you lodging and
+        healing.
+    - title: "Clumsy Heart"
+      points: 5
+      text: >-
+        You are hopeless with feelings. Every attempt you make to be kind to
+        someone comes out as a threat, a lecture or a stammer, rumors spread
+        that you are a cruel sorcerer, and the people you care about
+        misunderstand you for months at a time.
+
+- franchise: "Are you kidding me? Magical Girls"
+  drawbacks:
+    - title: "Witch's Envy"
+      points: 10
+      text: >-
+        A great witch has taken notice of you and decided she wants whatever you
+        have. She sends lesser monsters to wear you down and appears herself
+        when you are tired, always trying to take something you value rather
+        than simply kill you.
+    - title: "Contract Fine Print"
+      points: 5
+      text: >-
+        You signed something to get your magical girl powers, or someone thinks
+        you did. The terms keep turning up in inconvenient ways: transformations
+        at bad moments, mandatory patrols, a mascot who reminds you of your
+        duties at the worst times.
+
+- franchise: "Arifureta"
+  drawbacks:
+    - title: "Ehit's Toy"
+      points: 20
+      text: >-
+        The god Ehit has found you amusing and decided to make you part of his
+        game. His Apostles, silver-winged angels with disintegration magic, hunt
+        you across Tortus, and he turns the Holy Church, kingdoms and demon
+        armies against you in turn, purely to watch what happens.
+    - title: "Heretic of the Holy Church"
+      points: 10
+      text: >-
+        The Holy Church has declared you a heretic. Holy Knights and the Pope's
+        inquisitors pursue you, the Heiligh Kingdom and its allies post
+        bounties, and any adventurer's guild branch run by the faithful will
+        turn you in rather than give you work.
+    - title: "Zero Aptitude"
+      points: 5
+      text: >-
+        Your status plate shows a pathetic job and stats barely above a
+        villager's. Nobody in Tortus takes you seriously, guilds give you the
+        worst requests, and your classmates or fellow summoned heroes treat you
+        as dead weight until you prove otherwise in public.
+
+- franchise: "Ark Survival: Evolved"
+  drawbacks:
+    - title: "Alpha Magnet"
+      points: 10
+      text: >-
+        Alpha predators sense you from across the island. Alpha Raptors, Rexes
+        and Carnos break off their hunts and head straight for you, often in
+        packs, and they ignore the bait and decoys that work on everyone else.
+        Even sleeping in a base is dangerous when an alpha decides your walls
+        look thin.
+    - title: "Overseer's Attention"
+      points: 15
+      text: >-
+        The ARK's Overseer has flagged you as a faulty specimen to be corrected.
+        Guardians and bosses like the Broodmother, Megapithecus and Dragon are
+        let loose to hunt you, and the ARK's own systems summon tek-armored
+        defenders whenever you approach an obelisk or terminal.
+    - title: "Implant Tracker"
+      points: 5
+      text: >-
+        The implant in your arm cannot be removed and broadcasts your location
+        to anyone with the right tek. Tribes on the island use it to find and
+        raid your camps, and you can never truly hide a base for long.
+
+- franchise: "Arknights"
+  earths: ["Arknights"]
+  drawbacks:
+    - title: "Sarkaz Horns"
+      points: 5
+      text: >-
+        Everyone on Terra takes you for a Sarkaz, whatever you really are, and
+        centuries of hatred come with that. City guards turn you away or search
+        you twice, Laterano will not let you past its gates, mobs blame you for
+        the last Catastrophe, and mercenary companies assume you will take the
+        dirtiest work for the lowest pay.
+    - title: "Oripathy"
+      points: 10
+      text: >-
+        You are Infected. Originium crystals grow slowly through your body,
+        every hard push of your powers makes them spread faster, and your corpse
+        would scatter infection when you die. Ursus would send you to its mines,
+        Lungmen to its slums, and most cities simply bar the gates. Rhodes
+        Island can slow the disease with regular treatment, but nobody on Terra
+        can cure it yet.
+    - title: "Catastrophe Magnet"
+      points: 10
+      text: >-
+        Catastrophes follow you. Originium storms, meteor showers and quakes
+        strike wherever you stay for more than a few weeks, leaving fresh
+        Originium and new Infected behind them. Nomadic cities learn to raise
+        their walls and drive away when they see you coming, and every city's
+        weather-readers track you like a storm front.
+    - title: "The Sea Calls"
+      points: 15
+      text: >-
+        The Seaborn have tasted something of themselves in you. Their creatures
+        rise from the sea, rivers and flooded tunnels to drag you toward the
+        deep, and the Iberian Inquisition is convinced you are one of them, so
+        its inquisitors hunt you on land. The Abyssal Hunters of Aegir may come
+        too, unsure whether to save you or kill you.
+
+- franchise: "Armored Core"
+  drawbacks:
+    - title: "Corporate Bounty"
+      points: 15
+      text: >-
+        One of the megacorporations that runs this war, such as Arquebus or
+        Balam, has posted a standing contract on your head. Their best
+        mercenaries and elite AC units take the job, and every mission briefing
+        you accept might be a trap they arranged. If those corporations do not
+        exist in your era, another corporate giant fills the role.
+    - title: "Mercenary Debt"
+      points: 10
+      text: >-
+        You owe your handler a fortune for your frame, your parts and your
+        medical bills, and they own your license to fight. You must take
+        whatever sorties they assign, however suicidal, until the debt is paid,
+        and they skim most of your pay.
+    - title: "Augmentation Scars"
+      points: 5
+      text: >-
+        Old neural augmentation surgery has left you with headaches, memory gaps
+        and a nervous system that reacts badly to strain. Long battles leave you
+        shaking and confused for hours afterward, and a doctor or handler is
+        always trying to adjust you.
+
+- franchise: "Arpeggio of Blue Steel"
+  earths: ["Arpeggio of Blue Steel"]
+  drawbacks:
+    - title: "Traitor's Shadow"
+      points: 5
+      text: >-
+        Japan believes you collaborate with the Fleet of Fog. The government
+        keeps agents on you, the naval academy will not admit you, and people
+        who lost family in the Great Naval War spit at you in the street.
+        Sinking a Fog warship in public, or bringing one to the negotiating
+        table, would change their minds.
+    - title: "Warhead Courier"
+      points: 10
+      text: >-
+        Every intelligence service believes you carry the design for the
+        vibration warhead, the one weapon that can breach a Klein Field.
+        Japanese politicians want to trade you, American agents want to smuggle
+        you out, and Fog ships that learn of it want you at the bottom of the
+        sea. Delivering a working design to someone, or proving you never had
+        one, ends the chase.
+    - title: "Priority Target"
+      points: 15
+      text: >-
+        The Admiralty Code has flagged you as a priority target. Fog warships
+        hunt you across every sea and shoot down any aircraft you board, Mental
+        Models like Takao, Haruna and Kirishima come ashore to deal with you in
+        person, and a Klein Field shrugs off most of what humanity can throw
+        back. It lasts until the Admiralty Code itself is changed or answered.
+
+- franchise: "Artemis Fowl"
+  earths: ["Artemis Fowl"]
+  drawbacks:
+    - title: "Atlantis Complex"
+      points: 5
+      text: >-
+        You suffer from the Atlantis Complex, the fairy-diagnosed disorder that
+        once struck Artemis himself. You count everything, dread the number
+        four, must do things in fives and grow convinced others are plotting
+        against you, and under great stress a florid, cheerful second
+        personality takes over until the stress passes. Fairy therapy can cure
+        it, if you can get Dr. Argon to take your case.
+    - title: "Lower Elements Watchlist"
+      points: 10
+      text: >-
+        The Lower Elements Police consider you a threat to the People's secrecy.
+        Recon officers hidden by their shields shadow you, Foaly listens to
+        every device you own, and every few months a Retrieval squad tries to
+        mesmerize you or run a mind-wipe that would take your memories of the
+        last few years. Proving to the Commander that you can keep a secret ends
+        it.
+    - title: "Opal's Grudge"
+      points: 15
+      text: >-
+        Opal Koboi, the pixie genius who nearly toppled Haven, blames you for
+        something and has made revenge her hobby. Even from a padded cell she
+        schemes through proxies, bribed guards and pixie-tech drones, and
+        whenever she gets free, she turns everything she has against you first.
+        She stops only if she finds something better to obsess over, and she
+        never does.
+
+- franchise: "Artix Entertainment"
+  drawbacks:
+    - title: "Chaos Lord Target"
+      points: 15
+      text: >-
+        Drakath has decided you would make a fine new Chaos Lord, or a fine
+        example of what happens to those who refuse. Chaorrupted monsters,
+        cultists and one of his Lords of Chaos come after you each season,
+        warping the land wherever they fight you. If Drakath is not active,
+        another champion of chaos takes his place.
+    - title: "Nulgath's Contract"
+      points: 10
+      text: >-
+        You signed a contract with the archfiend Nulgath, and he collects.
+        Demons arrive regularly demanding payment in souls, gems or service, and
+        if you fall behind they take what they want from your friends and
+        belongings.
+    - title: "Undead Plague"
+      points: 5
+      text: >-
+        Wherever you settle, the dead rise sooner or later. Skeletons and
+        zombies crawl out of the nearest graveyard every few nights, and
+        townsfolk start to wonder aloud whether you are a necromancer in the
+        mold of Sepulchure, the infamous Doom Knight.
+
+- franchise: "Assassin’s Creed"
+  earths: ["Assassin’s Creed"]
+  sources:
+    - "https://forums.spacebattles.com/threads/general-jumpchain-thread-8.826860/page-186"
+  drawbacks:
+    - title: "Notorious"
+      points: 5
+      text: >-
+        Every city you stay in soon knows your face. Wanted posters go up on the
+        walls, heralds shout your description on street corners, and guards
+        attack the moment they recognize you. Tearing down posters, bribing
+        heralds and silencing the right officials quiets it for a while, but
+        your notoriety always creeps back.
+    - title: "Bleeding Effect"
+      points: 10
+      text: >-
+        Memories of ancestors you never knew bleed into your waking mind, as
+        they did for Desmond Miles after too long in the Animus. Ghostly figures
+        walk beside you, old streets overlay new ones, and in the middle of a
+        fight you sometimes act on reflexes from a life five hundred years gone.
+        Rest helps; an Animus session makes it much worse.
+    - title: "Brotherhood's Mark"
+      points: 10
+      text: >-
+        The Assassin Brotherhood has judged you a threat to the free will of
+        mankind. A Master Assassin is sent to end you, striking from crowds and
+        rooftops with a hidden blade, and if one fails, the Mentor sends
+        another. Convincing the Brotherhood you are no Templar pawn ends it. In
+        the ancient eras, the Hidden Ones take this role.
+    - title: "Templar Purge"
+      points: 15
+      text: >-
+        The Templar Order has marked you for elimination, or the Order of the
+        Ancients has if you arrive before the Templars exist. Its Grand Master
+        turns guards, bankers, churchmen and kings against you and sends hired
+        killers and sworn knights, and in the modern day Abstergo adds kill
+        squads, satellites and every camera in the world. Breaking the Order's
+        leadership in your region buys you a few years.
+
+- franchise: "Assassination Classroom"
+  drawbacks:
+    - title: "Class 3-E"
+      points: 5
+      text: >-
+        You are assigned to Kunugigaoka's End Class. Students in the main
+        building treat you with contempt, the principal Gakuho Asano designs
+        exams and events to humiliate you, and you live on a mountainside campus
+        with half the facilities.
+    - title: "Government Bounty"
+      points: 10
+      text: >-
+        The Ministry of Defense has decided you are a danger on the level of the
+        octopus teacher. Professional assassins hired with a slice of the ten
+        billion yen bounty come after you, using poison, snipers and traps
+        instead of fair fights.
+    - title: "Anti-Sensei Materials"
+      points: 15
+      text: >-
+        Your body reacts to the special anti-sensei rounds and knives like
+        Korosensei does: they slice through you as easily as tofu. Karasuma's
+        team, the Ministry and every assassin in Japan know it and carry a
+        supply, and when they are serious they come with Shiro and his tentacle
+        experiments.
+
+- franchise: "Asterix The Gaul"
+  drawbacks:
+    - title: "Caesar's Notice"
+      points: 15
+      text: >-
+        Julius Caesar has decided that you are a bigger threat to Rome than the
+        village of indomitable Gauls. Legions from the camps of Totorum,
+        Aquarium, Laudanum and Compendium march for you, and Caesar keeps
+        sending spies, traitors and paid gladiators until he gets your head.
+    - title: "Fell In the Cauldron"
+      points: 10
+      text: >-
+        Like Obelix, you once took too much magic potion, and now Getafix
+        refuses to give you any more. You never get the potion's strength boost
+        again, and the druid lectures you every time you try to sneak a sip.
+    - title: "Bard's Neighbor"
+      points: 5
+      text: >-
+        You live next to Cacofonix, who has decided you are his biggest fan. He
+        follows you around singing, ruins every quiet moment and every ambush,
+        and other villagers sometimes tie you up with him at the feast for good
+        measure.
+
+- franchise: "Astroboy"
+  drawbacks:
+    - title: "Robot Rights Debate"
+      points: 5
+      text: >-
+        The law treats you as property, or at least as something less than a
+        citizen. Police can stop and search you, many shops refuse service, and
+        every case you take to court becomes a public debate about whether
+        something like you has rights.
+    - title: "Ministry of Science Interest"
+      points: 10
+      text: >-
+        The Ministry of Science wants to study your abilities, and some of its
+        staff do not care whether you survive the tests. Agents keep trying to
+        lure you in for 'routine maintenance' and keep files on everyone you
+        trust.
+    - title: "Red Core Rival"
+      points: 15
+      text: >-
+        A powerful combat robot built with a Red Core has been programmed to
+        destroy you. It is as strong as Astro and hungry for violence, and
+        anti-robot extremists and generals like President Stone keep upgrading
+        it after every defeat.
+
+- franchise: "Asura' Cryin"
+  drawbacks:
+    - title: "Machine Hunters"
+      points: 10
+      text: >-
+        The school's rival factions want your powers either as a new Asura
+        Machina pilot or as a test subject. Armed students and scientists from
+        the research groups try to capture you, and your best friends might be
+        quietly bribed to help.
+    - title: "Haunting"
+      points: 5
+      text: >-
+        A ghost has attached itself to you and refuses to move on. It talks at
+        you all day, embarrasses you in public, and draws the attention of the
+        researchers who use spirits as power sources, who would love to examine
+        you both.
+
+- franchise: "Asura's Wrath"
+  drawbacks:
+    - title: "Gohma Bait"
+      points: 10
+      text: >-
+        The Gohma are drawn to your energy like moths to a flame. Swarms of them
+        rise from the earth wherever you go, and every few months a Gohma big
+        enough to crack a continent decides you look like food.
+    - title: "Seven Deities' Target"
+      points: 15
+      text: >-
+        Deus and the Seven Deities have decided your powers would make excellent
+        Mantra fuel. Generals like Wyzen, Kalrow and Olga hunt you with
+        planet-sized battleships and divine armies, and their priests spread
+        word that you are a monster worth killing.
+    - title: "Mantra Drain"
+      points: 5
+      text: >-
+        You produce Mantra just by living, and the Shinkoku Trastrium's Mantra
+        Reactor can siphon it from you. While on their worlds you are slowly
+        drained, feeling tired and weak, unless you move far from the reactor's
+        reach.
+
+- franchise: "Atelier"
+  earths: ["Atelier"]
+  drawbacks:
+    - title: "Royal Assignment"
+      points: 5
+      text: >-
+        The crown of whichever kingdom you live in, Arland if nothing else,
+        holds your alchemy license and the deed to your workshop, and it wants
+        results. Every three months a knight like Sterkenburg Cranach arrives
+        with an assignment you must deliver on time, and missing one costs you
+        the workshop and a fine you cannot afford.
+    - title: "Spurned by Mana"
+      points: 10
+      text: >-
+        The Mana, the spirits through which this world's nature flows, find you
+        repellent. Alchemical items fizzle in your hands: healing salves turn to
+        paste, bombs fail to go off, and gathering spots wither as you approach.
+        Spirits and magical creatures avoid you, and alchemists who learn of it
+        refuse to work with someone who spoils their batches.
+    - title: "Philuz Gate"
+      points: 15
+      text: >-
+        A gate to the otherworld of the Philuz has opened near wherever you
+        live, as one did on Kurken Island in Ryza's time, and its creatures are
+        drawn to you above all else. They come through in waves and tear through
+        fields, roads and your town until the gate is sealed, and every few
+        seasons a new gate opens a little closer to you.
+
+- franchise: "Atlantis: The Lost Empire"
+  drawbacks:
+    - title: "Rourke's Prize"
+      points: 15
+      text: >-
+        Commander Rourke and Helga Sinclair believe you can lead them to a
+        fortune bigger than the Heart of Atlantis. Their mercenaries track you
+        with guns, explosives and armored vehicles, and they betray anyone who
+        gets in the way. If Rourke is long gone, another group of treasure
+        hunters takes his place.
+    - title: "Crystal Bond"
+      points: 10
+      text: >-
+        The Heart of Atlantis has chosen you, and it will call you when the city
+        is in danger. When it does, you are pulled into a trance and must defend
+        Atlantis, whatever you were doing and whoever was trying to kill you at
+        the time.
+    - title: "Lost Language"
+      points: 5
+      text: >-
+        You cannot read Atlantean or any of the languages related to it, and
+        nobody in Atlantis trusts outsiders who cannot. Kida's people treat you
+        as a suspicious stranger, and the King's guard follows you around.
+
+- franchise: "Atomic Heart"
+  drawbacks:
+    - title: "Kollektiv Glitch"
+      points: 15
+      text: >-
+        Something in the Kollektiv network has decided that you are a threat to
+        Facility 3826. Every robot within range, from cleaner bots to VOVs and
+        Belyash units, drops what it is doing and attacks you, and Dmitry
+        Sechenov's labs keep sending upgraded models after every escape. If the
+        Facility has not opened yet, its prototype robots hunt you instead.
+    - title: "Polymer Addiction"
+      points: 10
+      text: >-
+        Your body has been exposed to the polymer, and now it craves it. You
+        must inject or absorb it every few days or suffer shakes, headaches and
+        hallucinations, and you get it only by raiding laboratories or killing
+        the mutants that carry it.
+    - title: "Ballerina Shadow"
+      points: 5
+      text: >-
+        The Twins have taken an interest in you. They show up at odd times,
+        dancing silently in the background, and nobody else seems to notice
+        them. They have not hurt you yet, but you never know when that will
+        change.
+
+- franchise: "Attack on Titan"
+  earths: ["Attack on Titan"]
+  drawbacks:
+    - title: "Interior Police File"
+      points: 5
+      text: >-
+        The Military Police's Interior Squad has noticed you asking about what
+        lies beyond the Walls. Agents follow you through the districts, Wall
+        Cult priests denounce you from the pulpit, and your friends get quiet
+        visits. Keep digging and Kenny Ackerman's anti-personnel squad comes for
+        you with grappling gear and buckshot pistols; leave the Walls' secrets
+        alone and they leave you alone.
+    - title: "Ymir's Blood"
+      points: 10
+      text: >-
+        You are a Subject of Ymir by blood, and your powers do nothing to
+        protect you from what that means. One injection of Titan spinal fluid,
+        or Zeke Yeager's scream once his spinal fluid has reached you in food or
+        wine, turns you into a mindless Titan. The holder of the Founding Titan
+        can reach into your memories and rewrite them, and in Marley you must
+        wear an armband and live inside the Liberio internment zone.
+    - title: "Titan Magnet"
+      points: 10
+      text: >-
+        Titans can smell you from miles away. Every Titan in sight turns toward
+        you and ignores easier prey, Abnormals single you out on expeditions,
+        and towns where you stay too long see more Titans gather at their walls
+        each month. The Garrison has quietly asked you to live somewhere else.
+    - title: "Marley's Prize"
+      points: 15
+      text: >-
+        Marley has learned of you and wants your powers for its war machine. The
+        Warrior unit is sent to capture you: Reiner, Bertholdt and Annie in
+        their Titan forms, with the Beast Titan's thrown boulders behind them,
+        and Marley's navy and airships follow if they fail. It stops only when
+        Marley has no Titans left to send.
+
+- franchise: "Avalon Code"
+  drawbacks:
+    - title: "Rewrite Error"
+      points: 10
+      text: >-
+        The Book of Prophecy has started recording you wrongly. Your codes get
+        scrambled at random, so sometimes your sword becomes a stick, or your
+        abilities drop to the strength of a child, until you spend time fixing
+        them with the Book's help.
+    - title: "Doomed World"
+      points: 15
+      text: >-
+        The end of this world is scheduled, and the forces bringing it down know
+        you are trying to stop it. Soldiers loyal to those who want the world to
+        end, and monsters stirred up by the coming apocalypse, hunt you down,
+        while the world keeps falling apart around you.
+    - title: "Unwelcome Hero"
+      points: 5
+      text: >-
+        The people of the world believe the chosen hero is a fraud. They mock
+        you, refuse to help you, and sometimes hide information you need, all
+        while expecting you to save them anyway. Gratitude never comes.
+
+- franchise: "Avatar: Legend of Korra"
+  drawbacks:
+    - title: "Equalist Target"
+      points: 10
+      text: >-
+        Amon and the Equalists have made you the poster child for why benders
+        and the gifted must be stopped. Chi-blockers with shock gloves and bolas
+        ambush you in alleys, mecha tanks roll out when you fight back, and Amon
+        wants to take your abilities personally. If Amon is gone, the movement
+        returns under a new masked leader.
+    - title: "Red Lotus Hunt"
+      points: 15
+      text: >-
+        Zaheer's Red Lotus wants you dead to tip the world into chaos, or
+        captured as a weapon. A combustionbender, a lavabender and a waterbender
+        who needs no arms come for you together, and the order has sleepers in
+        the White Lotus and in every government. If they are still imprisoned,
+        they break out early just for you.
+    - title: "Spirit Trouble"
+      points: 5
+      text: >-
+        Spirits find you irritating. They steal your things, tangle your path in
+        vines and sometimes turn dark and violent near you, and the Republic
+        City police and the press blame you for every spirit incident in the
+        city.
+
+- franchise: "Avatar: The Last Airbender"
+  earths: ["Avatar: The Last Airbender"]
+  drawbacks:
+    - title: "Koh's Attention"
+      points: 5
+      text: >-
+        Koh the Face Stealer has taken an interest in your face. Whenever you
+        enter the Spirit World, whether through meditation, a spirit portal or a
+        fever dream, he is waiting nearby, and if you let any emotion show, he
+        takes your face and leaves you without one forever. Staying out of
+        spirit business keeps you safe from him.
+    - title: "Lake Laogai"
+      points: 10
+      text: >-
+        The Dai Li have marked you as a threat to the peace of Ba Sing Se.
+        Agents in green robes shadow you in every Earth Kingdom city, stone
+        gloves fly out of alleys, and if they catch you, you wake up at Lake
+        Laogai with a spinning light in your eyes and a new conviction that
+        there is no war in Ba Sing Se. In the age of the Republic, Kuvira's
+        agents take their place.
+    - title: "Combustion Contract"
+      points: 10
+      text: >-
+        Someone has hired the assassin the world calls Combustion Man to kill
+        you. He tracks you across nations without a word and fires explosive
+        blasts from the eye tattooed on his forehead at whatever stands between
+        you and him. Disrupting a blast as it forms makes it backfire on him, if
+        you can manage it. In Korra's era, P'Li of the Red Lotus carries the
+        contract instead.
+    - title: "Azula's Hunt"
+      points: 15
+      text: >-
+        Princess Azula has decided you are a threat to the Fire Nation and a
+        personal insult. She pursues you with blue fire, lightning, Mai's knives
+        and Ty Lee's chi-blocking, enlists the Dai Li if she gets the chance,
+        and always seems three steps ahead. In later eras, the Equalists, the
+        Red Lotus or Kuvira's Earth Empire hunt you with the same
+        single-mindedness.
+
+- franchise: "Azumanga Daioh"
+  drawbacks:
+    - title: "Yukari's Victim"
+      points: 5
+      text: >-
+        Ms. Yukari has decided you are her favorite student to torment. She
+        drags you into her terrifying car rides, conscripts you into her schemes
+        to win sports festivals, and springs surprise quizzes on you when she is
+        bored or hungover. Complaining to Ms. Kurosawa only makes it worse.
+    - title: "Kimura's Favorite"
+      points: 5
+      text: >-
+        Mr. Kimura thinks you are simply wonderful and tells anyone who will
+        listen. He lingers near you in the hallways, appears at your class
+        events with his strange smile, and your classmates whisper about you
+        behind your back because of it.
+
+- franchise: "Azur Lane"
+  earths: ["Azur Lane"]
+  drawbacks:
+    - title: "Port Commander"
+      points: 5
+      text: >-
+        The admiralty of whichever faction you joined, Azur Lane or the Crimson
+        Axis, has made you commander of a run-down naval base. You must sortie
+        on schedule, file endless reports, ration oil and coins, and keep a
+        temperamental crew of shipgirls fed and happy, or the base is closed and
+        the blame lands on you. Everyone expects you to fix everything
+        personally.
+    - title: "META Twin"
+      points: 10
+      text: >-
+        The Sirens have built a META copy of you from data gathered in a Mirror
+        Sea. It has your powers, none of your restraint and a Siren's love of
+        tests, and it surfaces every few months to fight you, wreck what you
+        protect and measure what you do. Destroying it only sends its data back
+        to the Sirens, who build an improved version.
+    - title: "Siren Test Subject"
+      points: 15
+      text: >-
+        The Sirens have made you the subject of one of their experiments.
+        Observer watches from a distance while Tester and Purifier drop you into
+        Mirror Seas, send Siren fleets against your allies and arrange battles
+        to see how far you can be pushed. When you pass a test they raise the
+        stakes, and they never say what data they are still missing.
+
+- franchise: "Azure Striker Gunvolt"
+  drawbacks:
+    - title: "Sumeragi Bounty"
+      points: 15
+      text: >-
+        The Sumeragi Group has classified you as a dangerous rogue Adept and
+        sent its elite Septimal operatives to bring you in. Each wields a power
+        like lightning, magnetism or mirrors, the Group's armored troopers back
+        them up, and Sumeragi media tells the public you are a terrorist.
+    - title: "Song of the Muse"
+      points: 10
+      text: >-
+        Your abilities resonate with the Muse's song. Whenever the Sumeragi
+        broadcast it through the city's speakers, your powers weaken or misfire
+        for as long as it plays, and the Group knows exactly how to time the
+        broadcasts against you.
+    - title: "Registered Adept"
+      points: 5
+      text: >-
+        You are on the national register of Adepts. You report for regular tests
+        and blood draws, police stop you at every checkpoint, and wherever your
+        status is known people treat you as a dangerous second-class citizen.

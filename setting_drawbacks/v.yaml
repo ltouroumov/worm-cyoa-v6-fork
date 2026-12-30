@@ -1,0 +1,298 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Valerian and Laureline"
+  earths: ["Valerian and Laureline"]
+  drawbacks:
+    - title: "Timeline Correction"
+      points: 15
+      text: >-
+        Galaxity's Spatio-Temporal Service has flagged you as an anomaly that
+        threatens the timeline. Agents are dispatched to correct your history,
+        which means removing you from it, and they have all of time to try
+        again.
+    - title: "Shingouz Debt"
+      points: 5
+      text: >-
+        You owe the Shingouz, the three little information brokers. They turn up
+        at every port demanding payment, sell information about you to anyone
+        who asks, and keep adding expenses you never agreed to. Paying them off
+        somehow only ever covers last month's interest.
+
+- franchise: "Valhalla Saga"
+  earths: ["Valhalla Saga"]
+  drawbacks:
+    - title: "Utgard-Loki's Interest"
+      points: 15
+      text: >-
+        Utgard-Loki has taken a liking to you. Giants of Jotunheim follow you
+        through every realm, his illusions lead you into trap after trap, and he
+        thinks it fair to bring Muspelheim's fire into the game if you ever
+        begin to win.
+    - title: "Corrupted Olympian"
+      points: 10
+      text: >-
+        One of the corrupted gods of Olympus has cursed you. Their monsters and
+        fallen heroes hunt you, Olympus's quests turn against you, and you will
+        never be able to take a quest from the corrupted god's domain without
+        facing the god himself.
+    - title: "Valkyrie's Summons"
+      points: 5
+      text: >-
+        Asgard has registered you as one of its warriors. Valkyries can summon
+        you to any battle at any time, mid-meal or mid-sleep, and refusing their
+        call costs you Asgard's favor and support. The battles they choose for
+        you are rarely ones you would have picked.
+
+- franchise: "Valiant"
+  drawbacks:
+    - title: "Harbinger Interest"
+      points: 15
+      text: >-
+        Toyo Harada believes you are a psiot of rare power. The Harbinger
+        Foundation hunts you with its strongest Eggbreakers and psiots, offering
+        a place at his side first and a cage second, and Harada himself comes
+        once his patience runs out.
+    - title: "Rising Spirit Property"
+      points: 10
+      text: >-
+        Project Rising Spirit considers you a weapon it paid for. Its strike
+        teams track you across the world to bring their asset home, and you
+        cannot be fully sure which of your memories are yours and which were
+        installed in a lab.
+    - title: "Vine Infiltration"
+      points: 10
+      text: >-
+        The alien Vine have planted sleeper agents among the people around you.
+        Some of your friends, coworkers or neighbors report your every move to
+        their masters in orbit, and when the Vine decide you are a threat, they
+        all wake at once.
+
+- franchise: "Vampire Hunter D"
+  drawbacks:
+    - title: "Noble's Bride"
+      points: 15
+      text: >-
+        A Noble of great age has chosen you as his bride or his servant. By day
+        he sends mutant beasts, hired hunters and human servants after you; by
+        night he comes himself, and his bite would make you his for good.
+    - title: "Sunlight Syndrome"
+      points: 10
+      text: >-
+        Like a dhampir, you suffer from sunlight syndrome. The daylight saps
+        your strength, and every few days spent under the sun leave you shaking
+        with fever unless you bury yourself in the earth to recover, which the
+        Frontier makes no safer.
+    - title: "Frontier Mistrust"
+      points: 5
+      text: >-
+        Frontier villagers take you for a dhampir or a Noble's servant. They
+        refuse you water and lodging, the sheriff wants you gone by sundown, and
+        the moment livestock goes missing, a mob with stakes and torches comes
+        looking for you.
+
+- franchise: "Vampire: The Masquerade - Bloodlines"
+  earths: ["Vampire: The Masquerade - Bloodlines"]
+  drawbacks:
+    - title: "Sabbat Kill Order"
+      points: 15
+      text: >-
+        Archbishop Andrei and the Sabbat of Los Angeles have decided you must
+        die. Packs of frenzied Sabbat vampires and Tzimisce shovelheads come
+        after you, your havens are firebombed, and the Sabbat leaders make it
+        known that whoever brings back your head will be rewarded.
+    - title: "Society of Leopold"
+      points: 10
+      text: >-
+        The Society of Leopold has your name. Hunters armed with true faith,
+        holy water and old relics track you through Los Angeles, and Grünfeld's
+        agents are ready to die if it means you burn in the sun with them.
+    - title: "LaCroix's Errand Boy"
+      points: 5
+      text: >-
+        Prince Sebastian LaCroix has spared your life on a technicality and now
+        considers you his property. He sends you on dangerous errands, blames
+        you for his failures, and has the Sheriff stand ready to finish the job
+        if you refuse.
+
+- franchise: "Van Hellsing"
+  drawbacks:
+    - title: "Dracula's Notice"
+      points: 15
+      text: >-
+        Count Dracula believes you can help or hurt his plans to bring his
+        children to life. His three Brides hunt you through Transylvania, his
+        werewolves stalk every road you take, and the villagers of Vaseria have
+        learned that standing near you gets people killed.
+    - title: "Order's Agent"
+      points: 5
+      text: >-
+        The Knights of the Holy Order have made you one of their agents. Their
+        cardinal sends you after monsters with no warning and little support,
+        and the authorities of the cities where your missions end messily
+        consider you a wanted murderer.
+    - title: "Werewolf Bite"
+      points: 10
+      text: >-
+        You have been bitten by a werewolf. On each full moon you turn into a
+        beast that answers to Dracula's will, and the only known cure is hidden
+        in his castle, guarded by everything that serves him.
+
+- franchise: "Vanripper Verse"
+  earths: ["Vanripper Verse"]
+  drawbacks:
+    - title: "Judgement's Docket"
+      points: 15
+      text: >-
+        Judgement, the High Prosecutor of Hell, has put you on trial for crimes
+        you have not yet committed. Her chains come for you wherever you go, and
+        every escape adds a charge. She will settle only for a confession, a
+        pardon or an extremely good pancake.
+    - title: "Awaria Shift"
+      points: 10
+      text: >-
+        You are under contract as an expendable worker in Awaria's industrial
+        tunnels. When the generators fail, you must repair them, and ghosts born
+        from old disasters haunt the tunnels while you work. Skipping a shift
+        means they come up to find you.
+    - title: "Pancake Obligation"
+      points: 5
+      text: >-
+        Hell expects your pancakes. Lucifer, Cerberus and an ever-growing crowd
+        of demons arrive weekly for breakfast, and if the pancakes are not
+        perfect, they make their displeasure known in demonic ways. Skipping a
+        week is not an option anyone in Hell will accept.
+
+- franchise: "Veritas"
+  drawbacks:
+    - title: "Martial Grudge"
+      points: 10
+      text: >-
+        A powerful martial artist has sworn to defeat you after you shamed him.
+        He seeks you out time and again, picking fights in public, and every
+        loss only drives him to harder training and nastier techniques.
+    - title: "Hidden Sect"
+      points: 5
+      text: >-
+        An old martial sect has decided you belong to it and pushes you through
+        its cruel training. If you refuse to obey, its members spread rumors
+        about you, challenge you at every turn and make your daily life a series
+        of ambushes.
+
+- franchise: "Versus"
+  earths: ["Versus"]
+  drawbacks:
+    - title: "Demon King's Bounty"
+      points: 15
+      text: >-
+        One of the 47 Demon Kings has put a bounty on you. His armies track you
+        through all thirteen merged worlds, and if you kill him, the Great Demon
+        King notices you. Bandits, mercenaries and desperate humans all know the
+        price on your head.
+    - title: "Natural Enemy"
+      points: 10
+      text: >-
+        Your arrival has given you a natural enemy, just as each of the thirteen
+        worlds was destroyed by its own. Whether kaiju, parasites or Titans, it
+        adapts to your powers and always finds you. Killing one only means its
+        kind sends a larger one.
+
+- franchise: "Villain Initialization"
+  drawbacks:
+    - title: "Villain's Role"
+      points: 10
+      text: >-
+        The world has cast you as its villain. Heroes and their allies suspect
+        everything you do, your good deeds are taken as schemes, and anything
+        that goes wrong nearby is blamed on you, whether you were there or not.
+    - title: "Script Ending"
+      points: 5
+      text: >-
+        Fate pushes you toward a villain's ending. Small misfortunes pile up
+        around you, misunderstandings spread at the worst possible moments, and
+        your allies turn on you whenever the story seems to call for a betrayal.
+
+- franchise: "VOCALOID"
+  drawbacks:
+    - title: "Viral Fame"
+      points: 5
+      text: >-
+        A song about you went viral overnight. Fans recognize you everywhere you
+        go, crowds gather to film you, and producers hound you to sing on their
+        tracks, making a quiet life or a secret identity nearly impossible.
+    - title: "Voice Lock"
+      points: 10
+      text: >-
+        Your voice now sounds synthetic and works best in song. Ordinary speech
+        comes out flat and robotic, and every word you say outside of music
+        strains your throat until you need hours of rest to talk again.
+
+- franchise: "Volcanic Age"
+  drawbacks:
+    - title: "Demonic Cult's Hunt"
+      points: 15
+      text: >-
+        The Heavenly Demon Cult has heard of your abilities. Its masters hunt
+        you to take your techniques for themselves, and the orthodox sects,
+        seeing how often the cult turns up around you, suspect you are one of
+        its agents.
+    - title: "Sect Obligations"
+      points: 5
+      text: >-
+        You belong to the Mount Hua Sect, and its elders demand obedience. They
+        assign you endless duties, from guarding caravans to sweeping
+        courtyards, and punish any slacking with harsh discipline that even your
+        talent does not excuse.
+
+- franchise: "Voltes V"
+  drawbacks:
+    - title: "Boazanian Target"
+      points: 15
+      text: >-
+        Prince Heinel and the Boazan Empire have marked you as a threat to their
+        conquest of Earth. Beast fighters descend from the Boazanian motherships
+        to attack whatever city you are in, and Zuhl's spies try to learn your
+        weaknesses.
+    - title: "Hornless Blood"
+      points: 5
+      text: >-
+        You carry Boazanian blood but no horns. To Boazan's nobility that makes
+        you a slave by birth, beneath notice or worth killing, and humans who
+        learn your ancestry wonder whether you are a spy for the invaders.
+    - title: "Camp Big Falcon"
+      points: 10
+      text: >-
+        You have been drafted into Camp Big Falcon's defense force. You must
+        answer every alarm, fight wherever the commander sends you and obey
+        orders you disagree with, because the military treats desertion during
+        an invasion as treason.
+
+- franchise: "Voltron: Legendary Defender"
+  drawbacks:
+    - title: "Galra Bounty"
+      points: 15
+      text: >-
+        Emperor Zarkon has put a huge bounty on your head. Galra fleets search
+        every system you pass through, bounty hunters chase you across the
+        galaxy, and planets that shelter you are punished with occupation and
+        forced labor.
+    - title: "Haggar's Experiment"
+      points: 10
+      text: >-
+        The witch Haggar wants to study your quintessence. Her Druids hunt you,
+        she can sense you whenever you use your powers, and any capture ends in
+        her laboratory, where she turns the living into Robeasts.
+    - title: "Blade of Marmora Trial"
+      points: 5
+      text: >-
+        The Blade of Marmora suspects you are a Galra spy. Its members test you
+        with grueling trials, keep you out of their plans and watch you closely,
+        and the Paladins treat you with suspicion until you prove yourself.

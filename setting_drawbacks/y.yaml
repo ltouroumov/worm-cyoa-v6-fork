@@ -1,0 +1,238 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Yakuza"
+  drawbacks:
+    - title: "Tojo Debt"
+      points: 10
+      text: >-
+        You owe the Tojo Clan, and no amount of money settles it. Lieutenants
+        keep calling you in for favors that put you in the middle of clan wars,
+        and refusing earns you a beating at best and a car trunk at worst. If
+        the Tojo fall, the Omi Alliance buys your debt.
+    - title: "Majima Everywhere"
+      points: 5
+      text: >-
+        Goro Majima has decided you are his new favorite fighting partner. He
+        jumps out of manholes, traffic cones and dumpsters to challenge you, and
+        he never takes no for an answer. He is not trying to kill you, but he
+        does not hold back.
+    - title: "Street Trouble"
+      points: 5
+      text: >-
+        Kamurocho's punks, drunks, salarymen with something to prove and
+        low-level yakuza all single you out. Every walk down Tenkaichi Street
+        ends in a brawl, and the cops of the Kamurocho police box have decided
+        you are the troublemaker, not the victims.
+
+- franchise: "Yakuza: Like a Dragon"
+  drawbacks:
+    - title: "Hello Work Woes"
+      points: 5
+      text: >-
+        You have no job, no money and no official identity. Every bill, room and
+        doctor's visit is a struggle, and Hello Work keeps sending you to absurd
+        part-time jobs that never last long enough to pay anything.
+    - title: "Three Gangs"
+      points: 15
+      text: >-
+        The Seiryu Clan, the Liumang and the Geomijul all decide you upset the
+        balance of Ijincho. They take turns sending hit squads, then blame each
+        other while plotting together against you. Only a peace among them would
+        end it.
+    - title: "Bleach Japan"
+      points: 10
+      text: >-
+        Bleach Japan has made you a target of its public cleanup campaign. They
+        rally crowds against you, buy off police and pay goons in masks to beat
+        you, and the press believes everything they say.
+
+- franchise: "Yo-kai Watch"
+  drawbacks:
+    - title: "Inspirited Sufferer"
+      points: 5
+      text: >-
+        Mischievous yo-kai like Dismarelda and Tattletell inspirit you
+        constantly. You turn suddenly hungry, gloomy, forgetful or picky with no
+        warning, and nobody without a Yo-kai Watch understands why you keep
+        acting so strangely or why it always happens at the worst moment.
+    - title: "Terror Time"
+      points: 10
+      text: >-
+        Some nights you fall into Terror Time. The town goes dark, oni like
+        Gargaros prowl the streets, and if they catch you, you lose everything
+        you were carrying. Escaping means finding the exit before they find you.
+    - title: "Wicked Tribe"
+      points: 15
+      text: >-
+        A powerful wicked yo-kai and its followers want to use you to spread
+        their influence. They inspirit people around you to turn on you, and
+        their stronger members fight you directly. If none have risen yet,
+        another rogue yo-kai lord takes their place.
+
+- franchise: "Yoko Tsuno"
+  earths: ["Yoko Tsuno"]
+  drawbacks:
+    - title: "Vinean Remnant"
+      points: 10
+      text: >-
+        A remnant faction of Vineans believes your abilities could restore their
+        lost power. Their agents, hidden among humans and in secret bases, try
+        to capture you with advanced weapons and machines, and they are patient
+        enough to wait years between attempts.
+    - title: "The Devil's Organ"
+      points: 5
+      text: >-
+        A scientist obsessed with the Devil's Organ, the medieval instrument of
+        torture under the castle on the Rhine, wants to test its lethal
+        resonance on you. He follows you across Europe and keeps finding new
+        allies to help him lure you into the cathedral.
+
+- franchise: "Yomi no Tsugai"
+  drawbacks:
+    - title: "Village Claim"
+      points: 10
+      text: >-
+        A powerful family of tsugai masters claims you belong to them, as a
+        vessel or as a weapon. Their agents and their paired tsugai hunt you
+        down, and any family or friends you have are treated as leverage until
+        you come quietly.
+    - title: "Pact Price"
+      points: 5
+      text: >-
+        Every bond you form with a tsugai comes with a price. You owe them a
+        regular task, gift or debt of honor, and failing to pay weakens the pact
+        until the pair is free to turn their strength against you instead.
+
+- franchise: "Youjo Senki"
+  earths: ["Youjo Senki"]
+  drawbacks:
+    - title: "Being X's Lesson"
+      points: 15
+      text: >-
+        Being X has taken an interest in your lack of faith. He arranges for
+        wars to break out wherever you go, steers enemy armies into your path
+        and promises it will stop once you sincerely pray. He does not care how
+        many others die in the process.
+    - title: "Assigned to the 203rd"
+      points: 10
+      text: >-
+        You have been drafted into the Imperial Army's 203rd Aerial Mage
+        Battalion under Major Tanya Degurechaff. She sends you to the deadliest
+        fronts, expects you to excel and treats desertion as a capital crime.
+        She also volunteers the battalion for every suicidal operation the
+        General Staff dreams up.
+    - title: "Enemy Nickname"
+      points: 5
+      text: >-
+        Enemy newspapers have given you a frightening nickname. The Republic,
+        the Entente and the Federation prioritize you in battle, put bounties on
+        your head and plan ambushes around your known routines. Your own side
+        uses the name in its propaganda, which only makes things worse.
+
+- franchise: "Your Only Move Is HUSTLE"
+  drawbacks:
+    - title: "Frame Trap"
+      points: 10
+      text: >-
+        Every fight you are in becomes a turn-based duel. You must declare your
+        moves in advance, then watch them play out frame by frame, and enemies
+        who read your timing punish you with long combos.
+    - title: "Rival Challenger"
+      points: 5
+      text: >-
+        A wandering fighter has picked you as their rival. They challenge you to
+        duels at awkward times, refuse to fight anyone else, and seem to have
+        studied every recording of your past fights, so they always know your
+        favorite moves before you use them.
+
+- franchise: "Yu-Gi-Oh!"
+  earths: ["Yu-Gi-Oh!"]
+  drawbacks:
+    - title: "Seal of Orichalcos"
+      points: 15
+      text: >-
+        Dartz has decided your soul would feed the Great Leviathan well. Doma's
+        Swordsmen challenge you to duels under the Seal of Orichalcos, where
+        losing means your soul is taken, and they also target your friends to
+        force you into duels. If Doma has not risen, the Dark Signers or
+        Iliaster take over.
+    - title: "Rare Hunters' Mark"
+      points: 10
+      text: >-
+        The Rare Hunters believe you hold a priceless card. They ambush you with
+        rigged duels, mind-controlled minions and Shadow Games, and stealing
+        your deck is only the beginning. If Marik is not active, another gang of
+        card thieves takes their place.
+    - title: "Kaiba's Rival"
+      points: 5
+      text: >-
+        Seto Kaiba has decided you are a rival worth crushing. He challenges you
+        publicly, hacks your records, bans you from Kaiba Corporation events and
+        reminds everyone that his Blue-Eyes White Dragon is better than anything
+        you have.
+
+- franchise: "Yu Yu Hakusho"
+  drawbacks:
+    - title: "Spirit World Watch"
+      points: 10
+      text: >-
+        Spirit World has listed you as a dangerous anomaly. Koenma sends a
+        Spirit Detective to check on you, and if King Enma decides you are a
+        threat, the Spirit Defense Force arrives with orders to erase you,
+        memories and all.
+    - title: "Dark Tournament"
+      points: 15
+      text: >-
+        You have been entered into the Dark Tournament against your will. Demons
+        and their rich human backers come for you, matches are rigged, and
+        losing in the ring is fatal. If you refuse, the organizers send their
+        best to settle it.
+    - title: "Demon Bait"
+      points: 5
+      text: >-
+        Your spirit energy smells delicious to demons. Low-class demons slip
+        through every weak spot in the barrier between worlds just to get a bite
+        of you, and the human world's quieter demons resent you for drawing so
+        much attention to their neighborhood.
+
+- franchise: "Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita"
+  drawbacks:
+    - title: "Six Kings' Attention"
+      points: 5
+      text: >-
+        One of the Six Kings of the Demon Realm has taken a personal interest in
+        you. They visit at odd hours, drag you to parties, and test you with
+        tasks no ordinary person survives. They mean well, mostly.
+    - title: "Goddess's Gaze"
+      points: 10
+      text: >-
+        Shallow Vernal, the God of Creation, has grown curious about you. She
+        watches your every move, nudges events to see how you react, and lets
+        you know when you bore her. In a world where the gods are this powerful,
+        her attention is never comfortable.
+
+- franchise: "Yuusha, Yamemasu"
+  drawbacks:
+    - title: "Expelled Hero"
+      points: 10
+      text: >-
+        The kingdom you once saved has decided you are too dangerous to keep.
+        The church condemns you, your former companions are ordered to bring you
+        in, and the people who cheered your victory now spit at you in the
+        street.
+    - title: "Demon Army Recruiter"
+      points: 5
+      text: >-
+        Echidna and the Demon Lord's army think you would make a perfect
+        general. Their officers show up with offers, tests and paperwork, and
+        treat every refusal as a negotiating tactic. Nobody in the human
+        kingdoms believes you are not already working for them.

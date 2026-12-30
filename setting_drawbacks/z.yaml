@@ -1,0 +1,96 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Zenless Zone Zero"
+  drawbacks:
+    - title: "Proxy Hunted"
+      points: 10
+      text: >-
+        New Eridu Public Security believes you are a Proxy and wants you behind
+        bars. Officers raid your places, freeze your accounts and tail your
+        friends. Clearing your name takes real help from inside the system.
+    - title: "Corruption Exposure"
+      points: 10
+      text: >-
+        Your resistance to Ether is low. Every trip into a Hollow corrupts you
+        faster than it should, Ether activity spikes around you, and staying too
+        long risks turning you into an Ethereal yourself. Proxies charge double
+        to guide you, if they agree at all.
+    - title: "Exaltists' Chosen"
+      points: 15
+      text: >-
+        The Exaltists believe you are a key to their apocalypse. Their cultists
+        stalk you, spread lies about you and lure you into Hollows to trap you.
+        If they cannot have you, they will make sure nobody does.
+
+- franchise: "Zoeys Extraordinary Playlist"
+  drawbacks:
+    - title: "Heart Song Overload"
+      points: 5
+      text: >-
+        You hear heart songs constantly, in every room you enter. You cannot
+        shut them off, they drown out what people actually say, and you keep
+        answering what they sang instead of what they said, which makes every
+        meeting at work an awkward mess.
+    - title: "Singing Heart"
+      points: 5
+      text: >-
+        Your own feelings sometimes burst out as a heart song that others can
+        see and hear. It happens at the worst possible moments, complete with
+        choreography, and the lyrics always reveal exactly what you were trying
+        to keep to yourself.
+
+- franchise: "Zoids"
+  drawbacks:
+    - title: "Imperial Bounty"
+      points: 15
+      text: >-
+        The Guylos Empire has put a bounty on you. Squadrons of Zoids hunt you
+        across Zi, and if they fail, Prozen's elite take over. If the Empire has
+        fallen, the Backdraft Group picks up the hunt.
+    - title: "Backdraft Interest"
+      points: 10
+      text: >-
+        The Backdraft Group wants your power for their own schemes. Their agents
+        rig the battles you enter, steal parts from your hangar, and bribe your
+        allies to turn on you, and their best warriors are waiting for you
+        whenever a Zoid Battle Commission judge looks away.
+    - title: "Zoid Without Core"
+      points: 5
+      text: >-
+        Your Zoid, or the machine you rely on most, has a damaged core. It
+        stalls in long fights, needs expensive repairs from mechanics who barely
+        understand it, and stops moving at exactly the moment you need it most.
+
+- franchise: "Zootopia"
+  earths: ["Zootopia"]
+  drawbacks:
+    - title: "Night Howler Target"
+      points: 10
+      text: >-
+        Someone has a supply of Night Howler serum and wants to use it on you.
+        If they hit you with a dart, you go savage and lose control in front of
+        the city, and the ZPD and media assume the worst. If Bellwether is in
+        jail, a copycat from her old lab carries on.
+    - title: "Mr. Big's Displeasure"
+      points: 5
+      text: >-
+        You have offended Mr. Big, the arctic shrew crime boss. His polar bear
+        enforcers keep showing up to bring you in for a chat, his associates
+        make your business difficult, and he never forgets to threaten to ice
+        you.
+    - title: "Predator Stigma"
+      points: 5
+      text: >-
+        Whatever species you are, the city treats you as a dangerous predator.
+        Shopkeepers refuse to serve you, police officers stop and search you,
+        and prey residents carry fox repellent when you are near. Even Chief
+        Bogo assumes you started any trouble you are near.

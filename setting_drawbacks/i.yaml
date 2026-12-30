@@ -1,0 +1,785 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "I Am the Sorcerer King"
+  drawbacks:
+    - title: "Hunter Association Watch"
+      points: 5
+      text: >-
+        The hunter associations of this world track every powerful newcomer, and
+        you are on their list. You are registered, monitored and pressured into
+        raids on dungeons and gates, and refusing their requests makes your life
+        difficult in a hundred small bureaucratic ways.
+    - title: "Devourer's Hunger"
+      points: 10
+      text: >-
+        A dimensional devourer has sensed your power and wants to eat it. Its
+        spawn slip through gates and rifts near wherever you live, and the
+        stronger you become, the more it craves you and the bigger the creatures
+        it sends.
+
+- franchise: "I Created an Urban Legend"
+  drawbacks:
+    - title: "Living Rumors"
+      points: 5
+      text: >-
+        Stories spread about you, and in this world stories have weight. As
+        people whisper exaggerated tales about you online and on the street,
+        your abilities and even your personality bend to match the rumors, for
+        better or worse.
+    - title: "Legend Hunters"
+      points: 10
+      text: >-
+        Investigators and exorcists who track urban legends believe you are one
+        of them. They hunt you through the city, follow every rumor that
+        mentions you, and some carry tools made to unravel a legend's story and
+        erase it from the world.
+
+- franchise: "I'm a Spider, So What?"
+  earths: ["I'm a Spider, So What? (Kumo Desu ga, Nani ka?)"]
+  drawbacks:
+    - title: "Potimas's Specimen"
+      points: 15
+      text: >-
+        Potimas Harrifenas wants your powers for his quest for eternal youth.
+        His elves and mechanized cyborg puppets hunt you across nations, and he
+        never sends his true body. If Potimas falls, his research labs keep
+        running on his standing orders.
+    - title: "Taboo"
+      points: 10
+      text: >-
+        You start with the Taboo skill well advanced, and every level you gain
+        brings it closer to maximum. When it maxes out, you learn the history of
+        the System in full and the despair and guilt crush your morale, making
+        you hesitant and erratic in fights for weeks.
+    - title: "Word of God Heretic"
+      points: 5
+      text: >-
+        The Word of God religion has declared you a demon in disguise. Its
+        priests preach against you, inquisitors follow you between human
+        nations, and adventurer guilds post bounties on your head. Saving lives
+        in public only delays the next sermon.
+
+- franchise: "I'm an Infinite Regressor, But I've Got Stories to Tell"
+  earths: ["I'm an Infinite Regressor, But I've Got Stories to Tell"]
+  drawbacks:
+    - title: "Anomaly Magnet"
+      points: 10
+      text: >-
+        Anomalies are drawn to you. Strange rules creep into the buildings you
+        sleep in, Voids open near your routes, and the Monster Waves bend their
+        paths to cross yours. SGnet users quickly learn to keep their distance,
+        and some guilds refuse to let you join.
+    - title: "Mastermind's Pawn"
+      points: 15
+      text: >-
+        The Mastermind has noticed you and finds you useful. Every alliance you
+        join is infiltrated, every plan leaks, and people you trust turn out to
+        have been working for it all along. Rooting out its agents in one region
+        only makes it start again in another.
+
+- franchise: "I'm the Evil Lord of an Intergalactic Empire!"
+  drawbacks:
+    - title: "The Guide's Plan"
+      points: 15
+      text: >-
+        The Guide, a demonic being who feeds on suffering, has chosen you as his
+        next toy. He arranges disasters, pirate raids and betrayals against you
+        and the people you care for. His efforts backfire often, but he never
+        stops.
+    - title: "Noble Debts"
+      points: 5
+      text: >-
+        You inherited a ruined, indebted noble house of the Algrand Empire.
+        Creditors and merchants demand payment, rival noble houses circle for a
+        chance to absorb your territory, and the imperial bureaucracy buries you
+        in obligations and court duties.
+    - title: "Pirate Bounty"
+      points: 10
+      text: >-
+        Space pirate fleets have put a large bounty on you. Raiders attack your
+        ships, colonies and supply lines, and some of the biggest pirate
+        captains, backed by corrupt nobles who profit from them, come after you
+        personally.
+
+- franchise: "I'm The Grim Reaper"
+  earths: ["I'm The Grim Reaper"]
+  drawbacks:
+    - title: "Satan's Contract"
+      points: 15
+      text: >-
+        You are bound as a Reaper to Satan. You must kill your quota of demons
+        every month and turn in their remains, or your Domain withers and Satan
+        sends his collectors for you. The deal cannot be broken by anyone short
+        of Satan himself.
+    - title: "Red Spades Target"
+      points: 10
+      text: >-
+        The Red Spades have decided you are a threat to their plans. Their
+        killers stalk you through Southern City and the ruined poles, and each
+        failed attempt brings a more dangerous member to the next one.
+    - title: "Rival Reaper"
+      points: 5
+      text: >-
+        Another Reaper is convinced you are stealing their kills and their
+        standing. They undermine your hunts, report you to the archangels and
+        pick fights at the worst times, but stop short of trying to kill you
+        outright.
+
+- franchise: "I was reincarnated as the 7th prince"
+  drawbacks:
+    - title: "Grimoire's Bargain"
+      points: 5
+      text: >-
+        A demon sealed in a grimoire is bound to you. It whines, schemes and
+        waits for any chance to break free and devour your power, and you must
+        keep feeding it magic to keep it under control.
+    - title: "Church Inquisition"
+      points: 10
+      text: >-
+        The kingdom's church considers your magic dangerous, possibly heretical.
+        Holy knights and priests wielding holy magic watch you, interfere with
+        your research, and will try to purge you if your experiments ever go too
+        far in public.
+    - title: "Demon Lords' Notice"
+      points: 15
+      text: >-
+        The demon realm has noticed your magic and finds it delicious. Powerful
+        demons possess people around you, set traps throughout the kingdom, and
+        scheme to take your body for themselves or slaughter your allies to
+        break you.
+
+- franchise: "Ice Cream Man"
+  drawbacks:
+    - title: "Rick's Route"
+      points: 10
+      text: >-
+        Rick, the ice cream man, has added you to his route. Wherever you go,
+        the jingle plays, and strange misfortunes follow anyone who buys from
+        him near you. He has interest in your life story and will meddle to make
+        it darker.
+    - title: "Cowboy's War"
+      points: 5
+      text: >-
+        Caleb, the Cowboy, sees you as a piece in Riccardus's game. He follows
+        you from town to town, questions you at gunpoint, and drags you into his
+        long war against the ice cream man whether you want to fight it or not.
+
+- franchise: "Ichi the Witch"
+  earths: ["Ichi the Witch"]
+  drawbacks:
+    - title: "Hated by Majiks"
+      points: 10
+      text: >-
+        Human Hater Majiks sense you from far away and despise you more than any
+        other human. They attack you on sight, set traps across their territory,
+        and refuse every attempt to tame them. Only the Seven Stars are polite
+        enough to wait for a proper challenge.
+    - title: "Association Inquiry"
+      points: 5
+      text: >-
+        The Mantel Witch's Association considers your powers unregistered magic
+        and wants you licensed. Its witches follow you around, demand reports,
+        confiscate anything they consider a Majik, and block you from official
+        work until Desscaras personally vouches for you.
+    - title: "World Hater's Attention"
+      points: 15
+      text: >-
+        The World Hater Majik has decided you are worth its notice. Disasters
+        bloom around you, lesser Majiks are stirred into frenzies by its
+        presence, and it tests you personally whenever it thinks you have grown
+        strong enough to be amusing.
+
+- franchise: "Idaten"
+  drawbacks:
+    - title: "Demon Remnants"
+      points: 10
+      text: >-
+        Demons are believed extinct, but a group of them has survived in hiding
+        and has chosen you as part of their plans. They possess people near you,
+        stage attacks that seem to point at you, and keep testing how much of
+        your power they could steal.
+    - title: "Idaten's Suspicion"
+      points: 15
+      text: >-
+        The Idaten gods guarding the world believe you are a demon or carrier of
+        demonic power. Rin, Hayato and the other gods watch you closely, and
+        Hayato in particular will strike first and ask later.
+
+- franchise: "Illwinter's Dominions"
+  drawbacks:
+    - title: "Pretender's Rival"
+      points: 15
+      text: >-
+        A newly awakened Pretender God has decided you are a contender for
+        godhood and must be destroyed before it can ascend. Its nation's mages
+        script assassins, curses and summoned horrors against you, and its
+        armies march wherever you are rumored to be. If it falls, its priests
+        keep the crusade going in its name.
+    - title: "Hostile Dominion"
+      points: 10
+      text: >-
+        Wherever you go, the land believes in some other god. Hostile dominion
+        follows you like weather: crops fail, unrest grows and temple priests
+        preach against you, while sacred units fight harder in their god's name.
+        Lands faithful to the death-cult of Ermor rot a little faster around
+        you.
+    - title: "Ill-Omened Province"
+      points: 5
+      text: >-
+        Bad events cling to you the way a cursed item clings to a commander.
+        Your camp is raided by barbarians, a horror knocks on your door now and
+        then, and your income seems to vanish in a fire or a plague of rats.
+        Luck can be bought back with a temple of order, but never for long.
+
+- franchise: "Image Comics"
+  drawbacks:
+    - title: "Malebolgia's Ledger"
+      points: 15
+      text: >-
+        The lord of the Eighth Circle believes your soul is already his and
+        wants it delivered. Hell sends the Violator, who hides as the foul
+        little Clown between attempts on your life and mocks you through every
+        one. If Malebolgia has been deposed, whoever rules his circle inherits
+        the debt.
+    - title: "Heaven's Redeemer"
+      points: 10
+      text: >-
+        Heaven has marked you as an agent of Hell, whatever the truth. An angel
+        hunter in the mold of Angela tracks you for sport and trophies, and when
+        she fails, Heaven raises a human Redeemer in shining armor to finish the
+        work, never asking whether you deserve it.
+    - title: "Necroplasm Clock"
+      points: 5
+      text: >-
+        Your powers draw on a finite reserve that does not refill, and a counter
+        in the back of your mind ticks down with every use. When it hits zero
+        you are dragged to the underworld. Recharging it is possible, but only
+        by deals with very unpleasant people.
+
+- franchise: "In/Spectre"
+  drawbacks:
+    - title: "Kotoko's Ruling"
+      points: 10
+      text: >-
+        Kotoko Iwanaga, the goddess of wisdom whom the yokai consult, has judged
+        you a disturbance to the order between the human and the spirit worlds.
+        She sends kappa, ghosts and spirits to watch and hinder you, and builds
+        rational lies that turn people against you. She will negotiate, at a
+        price.
+    - title: "Rikka's Experiment"
+      points: 15
+      text: >-
+        Rikka Sakuragawa, who ate the flesh of both the kudan and the ningyo,
+        has decided your powers are the key to undoing her immortality. She
+        manipulates the future and the rumors of the internet to shape monsters
+        like Steel Lady Nanase around you, and dying does not stop her.
+    - title: "Kudan's Prophecy"
+      points: 5
+      text: >-
+        A kudan was born, spoke a prophecy about you, and died. Everyone in the
+        yokai world now knows the gist and argues about what it means. Spirits
+        gossip, avoid you or test you, and humans who heard the whispered
+        version keep acting on its worst reading.
+
+- franchise: "In Stars and Time"
+  drawbacks:
+    - title: "Caught in the Loop"
+      points: 15
+      text: >-
+        A wish has trapped you in the same few days of Vaugarde's journey to the
+        House of Change. Every time you die, time resets to the start and only
+        you remember. Your companions forget every bond you built, and the loop
+        ends only when the King is defeated, however many tries that takes.
+    - title: "Frozen by the King"
+      points: 10
+      text: >-
+        The King's timecraft has noticed you. Each time he sees you, a little
+        more of your body freezes like the people of Dormont, and a full freeze
+        leaves you a statue until he falls. His Sadnesses and the stray time
+        bubbles he leaves behind seem to find you first.
+    - title: "Forgotten Name"
+      points: 5
+      text: >-
+        Like a certain star-touched traveler, you cannot quite be remembered.
+        Friends forget your name between conversations, shopkeepers ask if you
+        are new in town every visit, and the people of Vaugarde find it oddly
+        hard to trust a face they never recognize.
+
+- franchise: "The Incredibles"
+  drawbacks:
+    - title: "Relocation Program"
+      points: 5
+      text: >-
+        Superhero work is illegal, and Rick Dicker's Superhero Relocation
+        Program has a thick file on you. Every public use of your powers earns a
+        new identity, a new town and a dull office job you must keep, and too
+        many incidents end the program's patience and land you in court.
+    - title: "Super Fan Turned Foe"
+      points: 10
+      text: >-
+        Someone you once brushed off has spent years and a fortune turning
+        resentment into technology. Like Buddy Pine before him, he builds robots
+        designed specifically to beat you, studies every fight you are filmed
+        in, and wants to stage your defeat on live television.
+    - title: "Nomanisan Invitation"
+      points: 15
+      text: >-
+        A private island operation in the mold of Syndrome's Nomanisan has
+        picked you as its next test subject. Its staff of armed guards,
+        velocipods and learning Omnidroids comes for you in escalating waves
+        until the project is destroyed; if Syndrome is already gone, an imitator
+        has bought his leftover tech.
+
+- franchise: "Independence Day"
+  drawbacks:
+    - title: "Harvester Priority"
+      points: 15
+      text: >-
+        The alien invaders have identified you as the most dangerous thing on
+        the planet. City destroyers reroute to wherever you are, attacker
+        squadrons hunt you behind their shields, and their telepathic commanders
+        try to seize your mind on contact. If the invasion has been repelled, a
+        returning harvest fleet remembers your name.
+    - title: "Area 51 Asset"
+      points: 10
+      text: >-
+        The U.S. government knows you exist and wants you in a cell next to the
+        captured alien bodies. Area 51 scientists and armed Air Force teams come
+        to bring you in, and the President's advisors argue that what you are
+        justifies any method of study.
+    - title: "Telepathic Echo"
+      points: 5
+      text: >-
+        Like Dr. Okun after his capture, you hear the aliens. Their hive mind
+        bleeds into your head as migraines, nightmares and sudden visions of
+        burning cities, worst when one of their ships is near. You learn things
+        from it, but never at a good time.
+
+- franchise: "Indian in the Cupboard"
+  drawbacks:
+    - title: "Small Enough"
+      points: 10
+      text: >-
+        Someone used the cupboard and its key on you, and now you are three
+        inches tall. You keep your powers but have to survive on a scale where
+        house cats, rats and careless feet are deadly. Finding the key and the
+        cupboard again is the only way back to full size.
+    - title: "Toys That Remember"
+      points: 5
+      text: >-
+        Plastic figures you never wanted brought to life keep showing up around
+        you: cowboys, soldiers and a monster or two, each from a different time,
+        each furious about where they are. They blame you, and they never stop
+        scheming in miniature.
+
+- franchise: "Indivisible"
+  drawbacks:
+    - title: "Ravannavar's Hunt"
+      points: 15
+      text: >-
+        Lord Ravannavar believes you are a threat to Kala's plan and sends the
+        Iron Kingdom after you. General Dhar's soldiers burn villages to flush
+        you out, and their best warriors are relentless. If Dhar has turned
+        against him, Ravannavar sends his own guards in his place.
+    - title: "Inner Realm Tenant"
+      points: 10
+      text: >-
+        Someone you killed or wronged was absorbed into your inner realm, and
+        they did not forgive you. They speak up at the worst moments, fight your
+        control when you are tired and try to slip out to take your body for a
+        walk. They can be reconciled, slowly.
+    - title: "Kala's Notice"
+      points: 5
+      text: >-
+        The creator goddess Kala has glimpsed you through the Heruka's eyes and
+        is curious. Her curiosity bends things: storms follow you, beasts on the
+        Mount Sumeru road grow bolder, and tributes and temples treat you as an
+        omen rather than a guest.
+
+- franchise: "InFamous"
+  earths: ["InFamous"]
+  sources:
+    - "https://axebps-redlib.hf.space/r/JumpChain/comments/dj0zoj/jumper_request_thread_5/fbd4lm2/?context=3"
+  drawbacks:
+    - title: "Bio-Terrorist"
+      points: 15
+      text: >-
+        The Department of Unified Protection lists you as a bio-terrorist.
+        Brooke Augustine's concrete-wielding agents and checkpoint drones hunt
+        you, and every Conduit you meet assumes you will bring the DUP down on
+        them. If you arrive in Empire City's era, the First Sons fill the same
+        role with their own black-ops teams.
+    - title: "Ray Sphere Sickness"
+      points: 10
+      text: >-
+        Your body is a carrier of the plague that followed the Ray Sphere blast.
+        Ordinary people near you sicken over time, hospitals turn you away, and
+        anyone who works out the link wants you quarantined, cured or dead.
+    - title: "Gang Target"
+      points: 5
+      text: >-
+        The Reapers, Dust Men or Militia of whatever city you are in have
+        decided you are a threat to their turf. Their gangs harass you in every
+        district, ambush you from rooftops, and occasionally field a Conduit of
+        their own.
+
+- franchise: "Infinite Dendrogram"
+  earths: ["Infinite Dendrogram"]
+  drawbacks:
+    - title: "Tian Death Rules"
+      points: 15
+      text: >-
+        You do not count as a Master. You have no Embryo, no respawn and no
+        24-hour logout on death: if you die in Infinite Dendrogram, you die for
+        good. Masters treat you as one more Tian, and some will see your gear as
+        loot.
+    - title: "PK Bounty"
+      points: 10
+      text: >-
+        Your name is on a wanted list shared among player-killer clans. Masters
+        with absurd Superior Embryos ambush you in dungeons and on roads, and
+        they keep coming back after each death penalty with a new plan.
+    - title: "UBM's Grudge"
+      points: 5
+      text: >-
+        An Unique Boss Monster has chosen you as its rival. It shows up at
+        inconvenient moments, retreats when outmatched and grows stronger
+        between appearances, and other Masters keep stealing your kill when it
+        finally weakens.
+
+- franchise: "Infinite Stratos"
+  drawbacks:
+    - title: "Phantom Task Target"
+      points: 15
+      text: >-
+        Phantom Task wants your powers or whatever lets you do what you do.
+        Squall, Autumn and the masked pilot Madoka strike in stolen IS units at
+        festivals, tournaments and your home, and each failure brings a
+        better-equipped attempt. Before Phantom Task's attacks begin, another
+        IS-armed terrorist cell takes its place.
+    - title: "Tabane's Curiosity"
+      points: 10
+      text: >-
+        Tabane Shinonono, the genius who built the IS, has found you
+        interesting. She hacks your devices, sends unmanned Golem units to test
+        you in combat and leaks your secrets just to see what happens. She never
+        means harm, which does not make her any less dangerous.
+    - title: "Women's Era"
+      points: 5
+      text: >-
+        Since the Infinite Stratos changed the world, society treats those who
+        cannot pilot one as second-class citizens, and somehow that includes
+        you. Officials ignore you, the Women's Rights Group harasses you, and if
+        you do pilot an IS, every nation and lab wants to dissect how.
+
+- franchise: "Inheritance Cycle"
+  earths: ["Inheritance Cycle"]
+  drawbacks:
+    - title: "Galbatorix Knows Your Name"
+      points: 15
+      text: >-
+        Galbatorix has learned your true name, or he believes he can learn it.
+        His soldiers, Ra'zac and magicians hunt you across Alagaësia, and if he
+        gets close enough, one word could bind you. If Galbatorix is already
+        dead, his loyalists and Eldunarí-mad magicians take up the hunt.
+    - title: "Shade's Prey"
+      points: 10
+      text: >-
+        A Shade like Durza has fixated on you. The spirits within it crave your
+        power, and it can survive almost any blow except one through the heart.
+        If the Shade falls, the spirits break free and look for another vessel
+        to come after you.
+    - title: "Bound by Oath"
+      points: 5
+      text: >-
+        You swore an oath in the ancient language before you understood what you
+        promised. The words bind you to a task you would rather not do, and
+        breaking them is impossible short of having your true name changed.
+
+- franchise: "Inkheart"
+  drawbacks:
+    - title: "Capricorn's Fire"
+      points: 15
+      text: >-
+        Capricorn has learned that your powers would make you a fine prize or a
+        fine corpse. Basta's knife, his black-jacketed men and his arsonists
+        come after you, and when they fail, he has a Silvertongue read the
+        Shadow out of a book to finish you. If Capricorn is gone, the Adderhead
+        inherits the grudge.
+    - title: "Read Away"
+      points: 10
+      text: >-
+        Whenever someone with a Silvertongue's voice reads aloud near you, there
+        is a chance you are pulled into the book and a character takes your
+        place. You come out in a random story world, and you must find someone
+        who reads well enough to bring you back.
+    - title: "Fenoglio's Character"
+      points: 5
+      text: >-
+        The author Fenoglio has written you into his Inkworld, and his words
+        leave marks. Fate pushes you toward a role he chose, a tragic one if he
+        was in a mood, and the more you resist the story, the harder the story
+        pushes back.
+
+- franchise: "Inside Out"
+  drawbacks:
+    - title: "Anxiety at the Console"
+      points: 10
+      text: >-
+        An Anxiety has taken over the controls of your Headquarters and will not
+        give them back. You over-plan, freeze at the worst moments and spiral
+        into worst-case scenarios before every fight. Your other Emotions are
+        working on a way to get the console back, slowly.
+    - title: "Lost Core Memories"
+      points: 5
+      text: >-
+        Your core memories have rolled out of Headquarters into Long Term
+        Memory, and some of your Personality Islands are crumbling. You feel
+        less like yourself, forget why you care about the people you love and
+        are at risk of the Mind Workers sending your oldest memories to the
+        Memory Dump.
+
+- franchise: "Inspector Gadget"
+  drawbacks:
+    - title: "M.A.D. Target"
+      points: 10
+      text: >-
+        Dr. Claw has decided you are a threat to M.A.D.'s plans. His agents set
+        traps, plant bombs and try to recruit you, while M.A.D. Cat watches from
+        his lap and Claw shouts "I'll get you next time" at every failure. He
+        means it, and next time is never far off.
+    - title: "Gadget's Partner"
+      points: 5
+      text: >-
+        Chief Quimby has assigned you to work alongside Inspector Gadget. He
+        takes credit for everything you do, triggers the wrong gadget at the
+        worst time and mistakes the villains for friends. Messages in your
+        mailbox explode after reading, usually in your face.
+    - title: "Malfunctioning Parts"
+      points: 5
+      text: >-
+        Some of your abilities work like a cheap gadget: call for one and
+        sometimes you get something else entirely, like an umbrella, a spring or
+        a mallet. It happens at least once per serious fight, and never when it
+        would be funny for you.
+
+- franchise: "Inuyasha"
+  drawbacks:
+    - title: "Naraku's Pawn"
+      points: 15
+      text: >-
+        Naraku has decided you are either a weapon he can corrupt or an obstacle
+        to his collecting the Shikon Jewel. He sends his detachments, like
+        Kagura and Kanna, along with demon swarms and puppets, and he twists
+        your allies into enemies with lies and jewel shards. If Naraku has yet
+        to be born, another half-demon plots in his place.
+    - title: "Night of Weakness"
+      points: 10
+      text: >-
+        Like a half-demon, you lose your powers one night each month and become
+        an ordinary human until sunrise. Demons can sense the change, and every
+        enemy who learns which night it is plans around it.
+    - title: "Sesshomaru's Disdain"
+      points: 10
+      text: >-
+        Sesshomaru believes you insulted him, or that something you carry is his
+        by right. He attacks you whenever you cross his path, with Tokijin, his
+        poison claws and his true form, and he is too proud to accept an
+        apology.
+    - title: "Shard Magnet"
+      points: 5
+      text: >-
+        A Shikon Jewel shard is lodged in your body. It glows to anyone with
+        spiritual sight, so demons hunt you to eat it, priestesses want to
+        purify it, and the shard whispers temptations that grow louder as you
+        get angrier.
+
+- franchise: "Inuyashiki"
+  drawbacks:
+    - title: "Shishigami's Game"
+      points: 15
+      text: >-
+        Hiro Shishigami, a teenager in an alien cyborg body, has chosen you as
+        his new target. He kills people around you with finger guns from a
+        distance, hunts your family through the internet and enjoys every
+        minute. If he has died or been stopped, a copycat with the same body
+        takes his place.
+    - title: "Machine Body"
+      points: 10
+      text: >-
+        You wake up with a machine body like the one aliens gave Ichiro
+        Inuyashiki. You no longer eat or cry, you need water to cool down and
+        recharge, and your body could fail if broken badly. You also show up on
+        every radar, X-ray and drone feed in Japan.
+    - title: "Most Wanted"
+      points: 5
+      text: >-
+        Japan's police think you are the serial killer behind a string of
+        impossible deaths. Your face is on the news, a special investigation
+        team follows your movements, and the internet loves posting conspiracy
+        theories about you.
+
+- franchise: "Invincible"
+  earths: ["Invincible (Comics)"]
+  drawbacks:
+    - title: "Viltrumite Recruitment"
+      points: 15
+      text: >-
+        The Viltrum Empire wants you to join or die. Viltrumite enforcers like
+        Thragg's lieutenants visit periodically, first with offers and then with
+        fists. If you refuse long enough, they take it as an insult to the
+        Empire.
+    - title: "Angstrom's Grudge"
+      points: 10
+      text: >-
+        Angstrom Levy blames you for a ruined dimension. He opens portals into
+        your home, your workplace and your battles, dragging in alternate
+        versions of your enemies and of you. Killing him in one dimension does
+        not stop another version of him from trying.
+    - title: "GDA Asset"
+      points: 5
+      text: >-
+        Cecil Stedman and the Global Defense Agency have you on file. They
+        expect you to report for missions, keep tabs on you with Reanimen and
+        teleporting agents, and treat every refusal as a threat assessment.
+
+- franchise: "Invisible Sun"
+  drawbacks:
+    - title: "Enemy in the Silent War"
+      points: 10
+      text: >-
+        The secret war between rival vislae and their orders has made you a
+        target. A rival of your power curses you, steals your secrets and sends
+        things through the Shadow to wreck your life in Satyrine. They never
+        fight openly, and they never stop.
+    - title: "Hunger of the Shadow"
+      points: 5
+      text: >-
+        Strange things in the Shadow can smell your power. Small horrors follow
+        you home, odd houses lock behind you, and people in the Actuality who
+        see you work your abilities forget it or go mad. Getting rid of them
+        takes regular rituals and a lot of effort.
+
+- franchise: "Iron Harvest"
+  drawbacks:
+    - title: "Fenris Wants You"
+      points: 15
+      text: >-
+        Fenris, the secret society that schemes to start a new great war, wants
+        your powers on its side or out of the game. Its agents infiltrate
+        Polania, Saxony and Rusviet alike, and they send mechs, assassins and
+        Rasputin's influence after you. If Fenris has been exposed, its remnants
+        keep the hunt going.
+    - title: "Iron Harvest Crop"
+      points: 10
+      text: >-
+        Like the farmers who plow unexploded shells and wrecked mechs out of the
+        fields, you live under that iron harvest. Duds explode near you,
+        abandoned walkers reactivate when you pass and every army in Eastern
+        Europe wants to drag you into its war.
+    - title: "Tesla's Notebook"
+      points: 5
+      text: >-
+        Rumors say you have one of Nikola Tesla's lost notebooks or know where
+        he vanished to. Spies of every power follow you, journalists write about
+        you and old soldiers beg you for a cure to their shell shock that you
+        cannot give.
+
+- franchise: "Iron Kingdoms"
+  drawbacks:
+    - title: "Cryx Covets You"
+      points: 15
+      text: >-
+        Lord Toruk's Nightmare Empire of Cryx wants your corpse for its
+        necrotech and your soul for its soul cages. Iron liches, bonejacks and
+        blackclad thralls raid wherever you are, and a slain servant of Cryx
+        simply comes back in a new body.
+    - title: "Menite Crusade"
+      points: 10
+      text: >-
+        The Protectorate of Menoth has declared you a heretic. Scrutators preach
+        against you, zealots and a warcaster with a battlegroup of crusader
+        warjacks come to burn you, and every Menite in western Immoren is told
+        that killing you is worship.
+    - title: "Warjack's Ghost"
+      points: 5
+      text: >-
+        Your powers make every steamjack within sight act strangely. Labor jacks
+        stall, cortexes overheat and battle jacks lock on to you as if you were
+        the enemy. Mechaniks hate working near you, and warcasters treat you as
+        an interference to remove.
+
+- franchise: "Irredeemable"
+  drawbacks:
+    - title: "Plutonian's Attention"
+      points: 25
+      text: >-
+        The Plutonian, Earth's greatest hero turned murderer, has decided you
+        are the reason he fell. He hears you from across the planet, kills
+        anyone who helps you and plays with you before he gets serious. If he is
+        still a hero, his attention starts as friendly and turns as the world
+        does.
+    - title: "Paradigm's Pawn"
+      points: 10
+      text: >-
+        What is left of the Paradigm thinks you are the key to stopping the
+        Plutonian, and will sacrifice you to do it. Qubit runs simulations about
+        you, Bette Noir lies to you and the team keeps drawing you into fights
+        you never chose.
+    - title: "Modeus's Interest"
+      points: 10
+      text: >-
+        The supervillain Modeus wants a new body and finds yours ideal. His
+        robots and agents try to capture you, and he whispers into others' minds
+        to set them against you. If he has been dealt with, his machines keep
+        the job going.
+
+- franchise: "Isha"
+  earths: ["Isha (The Seven Part Pact)"]
+  drawbacks:
+    - title: "The Pact Takes Notice"
+      points: 15
+      text: >-
+        One member of the Seven Part Pact, perhaps the Necromancer or the
+        Warlock, believes your powers threaten their bargain with the Devil.
+        They send servants, curses and stolen armies after you, and if you
+        defeat one, another member takes up the grudge.
+    - title: "Royal Disfavor"
+      points: 5
+      text: >-
+        The Ishan Dynasty and its Royal Clans have declared you an undesirable.
+        You are turned away from cities, harassed by tax collectors and
+        soldiers, and Pirate Kings are offered pardons for your capture. A
+        public act of loyalty to the throne might soften them.
+
+- franchise: "Ishura"
+  drawbacks:
+    - title: "Shura Hunter"
+      points: 15
+      text: >-
+        Aureatia's Twenty-Nine Officials believe you are a shura, a being too
+        strong to be allowed to roam after the True Demon King's death. One of
+        them uses spies, politics and an assassin who is also a shura to remove
+        you, and the next official in line takes up the work.
+    - title: "Hero Candidate"
+      points: 10
+      text: >-
+        You have been dragged into the royal tournament to choose the true hero.
+        Your opponents and their sponsors study you, sabotage you and try to win
+        before the match even starts, and losing could mean your death.
+    - title: "Demon King's Shadow"
+      points: 5
+      text: >-
+        People sense in you something of the True Demon King's terror. Crowds
+        panic, villagers flee and soldiers draw their blades before you even
+        speak. Children cry when you pass, and you cannot shake the dread that
+        clings to you.
