@@ -155,10 +155,11 @@ def _range_index(franchise: str) -> int:
   return 0
 
 
-def _button(template: dict, button_id: str, title: str) -> dict:
+def _button(template: dict, button_id: str, title: str, text: str) -> dict:
   obj = copy.deepcopy(template)
   obj["id"] = button_id
   obj["title"] = title
+  obj["text"] = text
   obj["isActive"] = False
   return obj
 
@@ -233,7 +234,7 @@ def generate_alt_earth_drawbacks(
       general.append(obj)
       continue
     franchise = _franchise(obj, [earths[i] for i in earth_ids])
-    by_range[_range_index(franchise)].append((_sort_key(franchise), obj))
+    by_range[_range_index(franchise)].append((_sort_key(franchise), franchise, obj))
 
   def tab_row(row_id: str, title: str, button_id: str, objects: list[dict]) -> dict:
     row = copy.deepcopy(target)
@@ -247,8 +248,8 @@ def generate_alt_earth_drawbacks(
 
   all_template, tab_template = tabs_template["objects"][:2]
   buttons = [
-    _button(all_template, ALL_ID, "ALL"),
-    _button(tab_template, GENERAL_ID, "General"),
+    _button(all_template, ALL_ID, "ALL", ""),
+    _button(tab_template, GENERAL_ID, "General", "Drawbacks for any world"),
   ]
   created = [
     tab_row(
@@ -263,14 +264,19 @@ def generate_alt_earth_drawbacks(
       continue
     label = first if first == last else f"{first} to {last}"
     button_id = f"{PREFIX}{first}to{last}"
-    buttons.append(_button(tab_template, button_id, label))
-    entries.sort(key=lambda e: (e[0], _sort_key(e[1]["title"])))
+    entries.sort(key=lambda e: (e[0], _sort_key(e[2]["title"])))
+    # The franchises of the tab, like the Crossover Companions tabs list theirs
+    franchises = {}
+    for key, franchise, _ in entries:
+      franchises.setdefault(key, franchise)
+    text = " - ".join(franchises.values())
+    buttons.append(_button(tab_template, button_id, label, text))
     created.append(
       tab_row(
         f"{button_id}Row",
         f"{label}: Alternate Earth Drawbacks",
         button_id,
-        [obj for _, obj in entries],
+        [obj for _, _, obj in entries],
       )
     )
 
