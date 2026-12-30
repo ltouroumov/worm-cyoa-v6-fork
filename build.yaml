@@ -86,8 +86,9 @@ steps:
     with: { config: balance.yaml }
 
   # Mirrors the point-giving franchise modifiers in the Drawbacks tab, for
-  # Alternate Earth settings, and sorts all Alternate Earth drawbacks into tabs
-  # like the Crossover Companions. Rebuilt on every run.
+  # Alternate Earth settings. Drawbacks tied to one world go into letter tabs
+  # like the Crossover Companions, the others under the category set in
+  # alt_earth_drawbacks.yaml. Rebuilt on every run.
   - name: "Generate Alternate Earth drawbacks"
     uses: drawbacks.alt_earth
     with:
@@ -95,6 +96,8 @@ steps:
       target_row: AltEarthDrawbacks
       earths_title: "Alternate Earths (Page"
       tabs_template: v62t
+      categories: alt_earth_drawbacks.yaml
+      meta_choices: [q6x84, f6ix, i2wv, lyns]
 
   - name: "Flag oversized rows"
     uses: patch

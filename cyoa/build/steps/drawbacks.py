@@ -1,5 +1,7 @@
 """Drawbacks build step: mirror point-giving Alternate Earth Modifiers as drawbacks."""
 
+import yaml
+
 from cyoa.build.errors import BuildError
 from cyoa.build.registry import StepHandler, StepResult
 
@@ -12,10 +14,20 @@ class AltEarthDrawbacksStep(StepHandler):
   def execute(self, context, params):
     from cyoa.ops.drawbacks import generate_alt_earth_drawbacks
 
-    keys = ("source_title", "target_row", "earths_title", "tabs_template")
+    keys = (
+      "source_title",
+      "target_row",
+      "earths_title",
+      "tabs_template",
+      "categories",
+      "meta_choices",
+    )
     missing = [key for key in keys if key not in params]
     if missing:
       raise BuildError(f"drawbacks.alt_earth step requires {', '.join(missing)}")
+
+    with (context.work_dir / params["categories"]).open() as fd:
+      categories = yaml.safe_load(fd)
 
     try:
       result = generate_alt_earth_drawbacks(
@@ -24,6 +36,8 @@ class AltEarthDrawbacksStep(StepHandler):
         target_row_id=params["target_row"],
         earths_title=params["earths_title"],
         tabs_template_id=params["tabs_template"],
+        categories=categories,
+        meta_choice_ids=params["meta_choices"],
       )
     except ValueError as e:
       raise BuildError(str(e))

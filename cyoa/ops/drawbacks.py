@@ -5,11 +5,11 @@ Alternate Earth setting find them with the other drawbacks. Every mirror keeps t
 requirements of its modifier (some only apply to their own Alternate Earth), and
 the mirror and its modifier exclude each other so the points can't be taken twice.
 
-The drawbacks are split like the Crossover Companions: a row of tabs opens either
-the General drawbacks, which work in any world, or the drawbacks tied to the
-worlds of one part of the alphabet. A drawback is tied to a world when it requires
-one of the Alternate Earths; it is filed under its franchise, the last part of its
-title in parentheses.
+A drawback is tied to a world when it requires one of the Alternate Earths. Those
+go into the Alternate Earth Drawbacks, split like the Crossover Companions: a row
+of tabs opens the worlds of one part of the alphabet, filed by franchise, the last
+part of the title in parentheses. The drawbacks that work in any world go into an
+"(Alternate Earth)" row under the Drawbacks category a config file names.
 
 The rows are derived data: every run removes the rows and links of a previous run
 and rebuilds them, so edits to the modifiers carry over and edits to the mirrors
@@ -46,7 +46,6 @@ LETTER_RANGES = [
 ]
 
 ALL_ID = PREFIX + "All"
-GENERAL_ID = PREFIX + "General"
 TABS_ROW_ID = PREFIX + "Tabs"
 
 _FRANCHISE_RE = re.compile(r"\(([^()]*)\)\s*$")
@@ -140,6 +139,14 @@ def _franchise(obj: dict, earth_titles: list[str]) -> str:
   return re.sub(r"^the\s+", "", name.strip(), flags=re.IGNORECASE)
 
 
+def _meta_requirement(meta_choice_ids: list[str]) -> dict:
+  return _requirement(
+    type="or",
+    orRequired=[{"req": i} for i in meta_choice_ids]
+    + [{"req": ""}] * max(0, 4 - len(meta_choice_ids)),
+  )
+
+
 def _sort_key(text: str) -> str:
   # "Pokémon" sorts with "Pokemon"
   decomposed = unicodedata.normalize("NFKD", text)
@@ -171,8 +178,14 @@ def generate_alt_earth_drawbacks(
   target_row_id: str,
   earths_title: str,
   tabs_template_id: str,
+  categories: dict,
+  meta_choice_ids: list[str],
 ) -> DrawbacksResult:
-  """Rebuild the Alternate Earth Drawbacks tab rows after the target row.
+  """Rebuild the Alternate Earth drawback rows.
+
+  Drawbacks tied to an Alternate Earth go into tab rows after the target row.
+  Those that work in any world go into an "(Alternate Earth)" row under the
+  Drawbacks category they fit, shown only for settings with Alternate Earths.
 
   Args:
     project: The project dict, modified in place
@@ -185,6 +198,12 @@ def generate_alt_earth_drawbacks(
       "Alternate Earths (Page"
     tabs_template_id: A row of tab buttons to copy the look of, e.g. the Crossover
       Companions row; its first button is the ALL button
+    categories: Where the drawbacks for any world go: "default" names the
+      category for drawbacks not listed, "categories" maps a category name to
+      its "row" (the category row, whose requirements and look are copied),
+      "after" (the row the new row goes after) and "drawbacks" (modifier ids)
+    meta_choice_ids: Meta choices (settings with Alternate Earths) that show the
+      category rows
   """
   rows = project["rows"]
   target = find_first(rows, lambda r: r["id"] == target_row_id)
@@ -236,6 +255,37 @@ def generate_alt_earth_drawbacks(
     franchise = _franchise(obj, [earths[i] for i in earth_ids])
     by_range[_range_index(franchise)].append((_sort_key(franchise), franchise, obj))
 
+  # Drawbacks for any world, by category
+  category_of = {
+    drawback_id: name
+    for name, category in categories["categories"].items()
+    for drawback_id in category.get("drawbacks") or []
+  }
+  by_category = {name: [] for name in categories["categories"]}
+  for obj in general:
+    source_id = obj["id"].removeprefix(PREFIX)
+    by_category[category_of.get(source_id, categories["default"])].append(obj)
+
+  category_rows = []
+  for name, objects in by_category.items():
+    if not objects:
+      continue
+    category = categories["categories"][name]
+    base = find_first(rows, lambda r, i=category["row"]: r["id"] == i)
+    if base is None:
+      raise ValueError(f"Row {category['row']!r} of category {name!r} not found")
+    row = copy.deepcopy(base)
+    row["id"] = f"{PREFIX}{name}"
+    row["title"] = f"{base['title']} (Alternate Earth)"
+    row["titleText"] = (
+      "Alternate Earth Modifiers that give points and work in any world you go "
+      "to. You can take each of them here or in the Setting section, not both."
+    )
+    row["isEditModeOn"] = False
+    row["requireds"].append(_meta_requirement(meta_choice_ids))
+    row["objects"] = sorted(objects, key=lambda o: _sort_key(o["title"]))
+    category_rows.append((category["after"], row))
+
   def tab_row(row_id: str, title: str, button_id: str, objects: list[dict]) -> dict:
     row = copy.deepcopy(target)
     row["id"] = row_id
@@ -249,16 +299,8 @@ def generate_alt_earth_drawbacks(
   all_template, tab_template = tabs_template["objects"][:2]
   buttons = [
     _button(all_template, ALL_ID, "ALL", ""),
-    _button(tab_template, GENERAL_ID, "General", "Drawbacks for any world"),
   ]
-  created = [
-    tab_row(
-      PREFIX + "GeneralRow",
-      "General: Alternate Earth Drawbacks",
-      GENERAL_ID,
-      sorted(general, key=lambda o: _sort_key(o["title"])),
-    )
-  ]
+  created = []
   for (first, last), entries in zip(LETTER_RANGES, by_range):
     if not entries:
       continue
@@ -283,9 +325,7 @@ def generate_alt_earth_drawbacks(
   tabs = copy.deepcopy(tabs_template)
   tabs["id"] = TABS_ROW_ID
   tabs["title"] = "Alternate Earth Drawbacks by World"
-  tabs["titleText"] = (
-    "Pick General, or the letter your Alternate Earth's franchise starts with."
-  )
+  tabs["titleText"] = "Pick the letter your Alternate Earth's franchise starts with."
   tabs["requireds"] = copy.deepcopy(target["requireds"])
   tabs["resultGroupId"] = ""
   tabs["isEditModeOn"] = False
@@ -294,6 +334,13 @@ def generate_alt_earth_drawbacks(
 
   index = find_first_index(rows, lambda r: r["id"] == target_row_id)
   rows[index + 1 : index + 1] = created
+
+  for after, row in category_rows:
+    index = find_first_index(rows, lambda r, i=after: r["id"] == i)
+    if index is None:
+      raise ValueError(f"Row {after!r} to put {row['title']!r} after not found")
+    rows.insert(index + 1, row)
+    created.append(row)
 
   return DrawbacksResult(
     rows_removed=removed,
