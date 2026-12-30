@@ -12,7 +12,8 @@ class AltEarthDrawbacksStep(StepHandler):
   def execute(self, context, params):
     from cyoa.ops.drawbacks import generate_alt_earth_drawbacks
 
-    missing = [key for key in ("source_title", "target_row") if key not in params]
+    keys = ("source_title", "target_row", "earths_title", "tabs_template")
+    missing = [key for key in keys if key not in params]
     if missing:
       raise BuildError(f"drawbacks.alt_earth step requires {', '.join(missing)}")
 
@@ -21,6 +22,8 @@ class AltEarthDrawbacksStep(StepHandler):
         context.project,
         source_title=params["source_title"],
         target_row_id=params["target_row"],
+        earths_title=params["earths_title"],
+        tabs_template_id=params["tabs_template"],
       )
     except ValueError as e:
       raise BuildError(str(e))

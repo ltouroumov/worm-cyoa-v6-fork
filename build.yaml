@@ -86,12 +86,15 @@ steps:
     with: { config: balance.yaml }
 
   # Mirrors the point-giving franchise modifiers in the Drawbacks tab, for
-  # Alternate Earth settings. Rebuilt on every run.
+  # Alternate Earth settings, and sorts all Alternate Earth drawbacks into tabs
+  # like the Crossover Companions. Rebuilt on every run.
   - name: "Generate Alternate Earth drawbacks"
     uses: drawbacks.alt_earth
     with:
       source_title: "Alternate Earth Modifiers (Franchise)"
       target_row: AltEarthDrawbacks
+      earths_title: "Alternate Earths (Page"
+      tabs_template: v62t
 
   - name: "Flag oversized rows"
     uses: patch
