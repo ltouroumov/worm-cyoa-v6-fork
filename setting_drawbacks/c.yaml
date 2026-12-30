@@ -177,6 +177,32 @@
         landlords evict you, dogs bark, and if you stay too long in one town,
         mobs form. Moving on is the only cure.
 
+- franchise: "The Chronicles of Narnia"
+  earths: ["The Chronicles of Narnia"]
+  drawbacks:
+    - title: "Deaf to Beasts"
+      points: 5
+      text: >-
+        Like Uncle Andrew, you cannot hear Narnia's talking beasts speak. Their
+        words come to you as growls, barks and creaking branches, and Aslan's
+        voice sounds like a roar. The Narnians find you rude or mad for ignoring
+        them. Only real humility, earned the hard way, opens your ears.
+    - title: "Tisroc's Bounty"
+      points: 10
+      text: >-
+        The Tisroc of Calormen, may he live forever, has named you an enemy of
+        Tash. Tarkaans ride north with scimitars, slavers watch every road, and
+        priests of Tash poison your name in every southern market. Step into a
+        temple of Tash and you may find the god himself paying attention.
+    - title: "Statue for the Courtyard"
+      points: 15
+      text: >-
+        Jadis the White Witch wants you turned to stone and set in her
+        courtyard. Maugrim's wolves follow your scent through the snow, dwarfs
+        and hags in her service watch every ford, and she will lead the hunt
+        herself once she knows where you are. If your era has no White Witch,
+        the Lady of the Green Kirtle sends her Earthmen instead.
+
 - franchise: "Code Geass"
   earths: ["Code Geass"]
   drawbacks:
@@ -237,6 +263,32 @@
         “Insufficient funds” and “Our base is under attack” at full volume. No
         one can find the speaker, and enemy commanders have learned to follow
         the voice to find you.
+
+- franchise: "Conquest of Elysium"
+  earths: ["Elysium (Conquest of Elysium)"]
+  drawbacks:
+    - title: "Vagrant's Taxes"
+      points: 5
+      text: >-
+        Every Burgmeister's town and Markgraf's march counts you as a vagrant
+        who owes back taxes. Militia stop you at every gate, your goods are
+        seized to settle the debt, and lords keep sending tax collectors with
+        escorts. You can pay, but the amount you owe grows faster than you earn.
+    - title: "Necromancer's Harvest"
+      points: 10
+      text: >-
+        A powerful Necromancer covets your corpse for her legions. Ghouls dig up
+        the roads ahead of you, skeleton armies march on any town you sleep in,
+        and she raises everyone who dies near you to join the hunt. Kill her and
+        a rival necromancer buys her notes.
+    - title: "Archdevil's Claim"
+      points: 15
+      text: >-
+        An Archdevil of the Inferno believes your soul was promised to it.
+        Demonologists across Elysium are paid to summon devils on your doorstep,
+        and every blood sacrifice made near you strengthens the bond. If its
+        servants fail, the Archdevil tries to cross into the world itself to
+        collect.
 
 - franchise: "Cthulhu Mythos"
   earths: ["Cthulhu Mythos"]

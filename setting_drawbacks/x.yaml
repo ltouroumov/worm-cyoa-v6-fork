@@ -1,0 +1,91 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "XCOM"
+  earths: ["XCOM"]
+  drawbacks:
+    - title: "Ethereal Specimen"
+      points: 15
+      text: >-
+        The Ethereals have decided you are the perfect specimen for their
+        project. Abduction missions cluster around you, Sectoids, Mutons and
+        Chryssalids are sent after you, and the aliens will level a city to take
+        you alive. In the ADVENT era, the Elders send the Chosen.
+    - title: "Open Mind"
+      points: 10
+      text: >-
+        Your mind is unusually easy to reach for psionics. Sectoids can
+        mind-merge you from across a battlefield, Ethereals can seize control of
+        you for several turns, and your allies always worry you will turn on
+        them.
+    - title: "EXALT Propaganda"
+      points: 5
+      text: >-
+        EXALT has made you the face of the alien conspiracy. Their media cells
+        spread doctored footage, the Council of Nations treats you as a
+        liability, and panic rises in every country you visit. Every agent you
+        unmask is called a martyr on the evening news.
+
+- franchise: "Xeelee Sequence"
+  earths: ["Xeelee Sequence"]
+  drawbacks:
+    - title: "Nightfighter Shadow"
+      points: 15
+      text: >-
+        A Xeelee nightfighter has noticed you. It shadows your movements across
+        systems, and whenever your powers attract too much attention, it wipes
+        out whatever you were working on. It might never attack you directly,
+        but nothing you build lasts.
+    - title: "Commissary Inquiry"
+      points: 10
+      text: >-
+        The Commissaries of the Coalition of Governance have decided you are a
+        threat to the Doctrines. Their agents monitor you, ban your stories and
+        arrest anyone who listens to them. If the Coalition has not yet risen,
+        another human regime's thought police takes their place.
+    - title: "Out of Time"
+      points: 5
+      text: >-
+        You arrived through a Poole wormhole with no records. No government or
+        registry lists you as a person, you have no credit or rights in any
+        human polity, and every official treats you as a temporal anomaly to
+        study.
+
+- franchise: "Xianxia"
+  earths: ["Xianxia"]
+  drawbacks:
+    - title: "Covetous Old Monster"
+      points: 15
+      text: >-
+        An old monster several realms above you wants to seize your body. He
+        watches you from afar, sends disciples and puppets to drive you into his
+        trap, and if you escape, waits until your cultivation is ripe. He only
+        gives up if you kill him or rise past him.
+    - title: "Heaven's Disfavor"
+      points: 10
+      text: >-
+        Heaven itself dislikes you. Every breakthrough and every major display
+        of your powers calls down a heavenly tribulation far worse than anyone
+        else would face, with bolts of lightning, inner demons and visions that
+        strike at your weaknesses.
+    - title: "Branded Demonic"
+      points: 10
+      text: >-
+        The righteous sects have declared you a demonic cultivator. Their
+        alliance offers rich rewards for your head, sect elders lead hunts in
+        your area, and any sect that sheltered you is punished. Clearing your
+        name would take a sect leader willing to vouch for you, and none will.
+    - title: "Young Master's Grudge"
+      points: 5
+      text: >-
+        You have offended the young master of an ancient clan. He appears
+        wherever you go with his entourage to insult you, and every time you
+        humiliate him, a stronger elder from his clan comes to restore its face.

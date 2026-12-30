@@ -1,0 +1,76 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Umamusume: Pretty Derby"
+  earths: ["Umamusume: Pretty Derby"]
+  drawbacks:
+    - title: "Inherited Fate"
+      points: 10
+      text: >-
+        You inherited the fate of a racehorse whose career was cut short by
+        injury. Fractures and strains strike when you push yourself hardest, the
+        Three Goddesses seem deaf to your prayers, and only stubborn
+        rehabilitation lets you defy your fate for one race at a time.
+    - title: "Gold Ship's Friend"
+      points: 5
+      text: >-
+        Gold Ship has decided you are her friend. She dropkicks you as a
+        greeting, kidnaps you in a sack for unexplained errands, and drags you
+        into increasingly bizarre schemes. Tracen Academy staff regard you as an
+        accomplice in all of them.
+
+- franchise: "Undertale"
+  earths: ["Undertale"]
+  drawbacks:
+    - title: "The Seventh Soul"
+      points: 15
+      text: >-
+        King Asgore needs one more human SOUL to break the barrier, and yours
+        will do. Undyne and the Royal Guard hunt you through the Underground,
+        every Royal Guard patrol has your description, and Asgore himself waits
+        at the end. If you are not human, Asgore wants your SOUL anyway.
+    - title: "Flowey's Plaything"
+      points: 10
+      text: >-
+        Flowey has decided you are more fun than Frisk. He manipulates monsters
+        against you, appears to taunt you at every turn, and whenever he can
+        grab the power to SAVE and LOAD, he uses it to replay your worst moments
+        until he is bored.
+    - title: "Watched by the Judge"
+      points: 5
+      text: >-
+        Sans is keeping an eye on you. He appears without warning, lingers
+        wherever you go, and if you ever gain LOVE by hurting someone who did
+        not deserve it, he promises you will have a bad time. He keeps that
+        promise.
+
+- franchise: "UnOrdinary"
+  earths: ["UnOrdinary"]
+  drawbacks:
+    - title: "Authority Watchlist"
+      points: 15
+      text: >-
+        The Authorities have decided your power is too dangerous to leave loose.
+        Enforcement squads track you, the media paints you as a threat, and
+        Authority agents with top-tier abilities are sent to bring you in or put
+        you down.
+    - title: "Mandatory Limiter"
+      points: 10
+      text: >-
+        You are required to wear a limiter that caps your power. Removing it is
+        a crime, damaging it is a crime, and while you wear it, your abilities
+        are restrained to a fraction of their strength.
+    - title: "Cripple Ranking"
+      points: 5
+      text: >-
+        Your ability assessment says you are a cripple. In Wellston's hierarchy
+        that means you are shoved, mocked and used as a target by higher tiers,
+        teachers look away, and Royals expect you to clear the way.

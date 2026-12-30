@@ -1,0 +1,333 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "The Wandering Inn"
+  earths: ["The Wandering Inn"]
+  drawbacks:
+    - title: "Roshal's Ledger"
+      points: 15
+      text: >-
+        The Slavers of Roshal have entered your name in their ledger as a prize
+        to be collected. Their agents, slaver captains and enchanted collars
+        follow you across continents, rulers who owe Roshal quietly sell your
+        location, and anyone sheltering you finds their friends going missing.
+    - title: "Otherworlder Exposed"
+      points: 10
+      text: >-
+        Everyone important knows you came from Earth. Wistram's factions want
+        you in their tower, the Blighted Kingdom wants you on its front lines
+        against the Demon Kingdom, and Ailendamus wants you hidden away. Each
+        tries persuasion first, and none of them stops there.
+    - title: "Mistaken for a Monster"
+      points: 5
+      text: >-
+        Izrilians keep mistaking you for a Goblin or some other monster race.
+        Gate guards turn you away, innkeepers refuse you service, and
+        Bronze-rank adventurers looking for an easy bounty attack you on sight
+        until the Adventurer's Guild is convinced otherwise, which it rarely is.
+
+- franchise: "Warframe"
+  earths: ["Warframe"]
+  drawbacks:
+    - title: "Corpus Acquisition"
+      points: 15
+      text: >-
+        The Corpus Board of Directors has listed you as a valuable asset. Nef
+        Anyo and other board members send proxies, bounty hunters and
+        Zanuka-class hunters after you, and every Corpus outpost knows the
+        reward for your capture.
+    - title: "Stalker's Grudge"
+      points: 10
+      text: >-
+        The Stalker holds you responsible for the deaths of the Orokin. He
+        appears after your victories to strike you down with his Void-forged
+        weapons, and if he loses, he returns stronger. If the Stalker has yet to
+        awaken, another Orokin remnant hunts you.
+    - title: "The Man in the Wall"
+      points: 5
+      text: >-
+        The Man in the Wall has noticed you. He speaks to you from reflections,
+        whispers in quiet moments, and sometimes tugs at your powers in ways you
+        cannot predict. No one else can see him, so you look like a lunatic
+        talking to mirrors.
+
+- franchise: "Warhammer: 40k/30k"
+  earths: ["Warhammer: 40k/30k"]
+  drawbacks:
+    - title: "Excommunicate Traitoris"
+      points: 15
+      text: >-
+        An Inquisitor of the Ordo Hereticus has declared you an unsanctioned
+        witch and a heretic. Her retinue, a squad of Sisters of Battle and any
+        Imperial Guard regiment she can commandeer follow you from world to
+        world, and a successor inherits the case if she dies. In the Horus
+        Heresy era, a Legion's Librarius takes up the hunt in her place.
+    - title: "Bright Soul"
+      points: 10
+      text: >-
+        Your soul burns in the Warp like a signal flare. Daemons press against
+        reality wherever you sleep, would-be possessors whisper in your dreams,
+        and Chaos cults spring up around you to worship or sacrifice you. Every
+        Navigator and astropath within a sector knows where you are.
+    - title: "Worthy Foe"
+      points: 10
+      text: >-
+        A Warboss has heard that you are the best fight in the galaxy. His
+        Waaagh! follows you across systems, growing with every battle, and
+        killing him only promotes the biggest Nob in the mob, who wants you even
+        more. Orks never forget a good scrap.
+    - title: "Abominable Intelligence"
+      points: 5
+      text: >-
+        Machine spirits sulk in your presence: lasguns jam, servitors stall and
+        doors refuse your touch. The Adeptus Mechanicus considers you a walking
+        techno-heresy, Tech-priests will not sell you parts or service your
+        gear, and any Forge World you visit sends a skitarii squad to escort you
+        off it.
+
+- franchise: "Warhammer: Age of Sigmar"
+  earths: ["Warhammer: Age of Sigmar"]
+  drawbacks:
+    - title: "Owed to Nagash"
+      points: 15
+      text: >-
+        Nagash has decided your soul is his by right. Ossiarch Bonereapers
+        arrive to collect a tithe of bone, Nighthaunt processions wail through
+        the walls of any city that shelters you, and dying offers no rest, only
+        a Mortarch waiting on the other side. He is patient and has all of
+        Shyish to spend.
+    - title: "Skryre Prototype"
+      points: 10
+      text: >-
+        The warlock engineers of Clan Skryre believe your abilities could power
+        a new doom-engine. Clanrats burst from the underway to drag you off,
+        Eshin assassins strike when you sleep, and every failed attempt brings a
+        bigger, more explosive contraption. Their Grey Seer insists it was all
+        his idea.
+    - title: "Order of Azyr Scrutiny"
+      points: 5
+      text: >-
+        A witch hunter of the Order of Azyr suspects you of Chaos taint.
+        Freeguild officials ask for your papers at every gate, citizens report
+        anything odd you do, and each strange use of your powers in a Free City
+        earns a public interrogation. He never finds proof, and never stops
+        looking.
+
+- franchise: "Warhammer: Fantasy"
+  earths: ["Warhammer: Fantasy"]
+  drawbacks:
+    - title: "Marked by Chaos"
+      points: 15
+      text: >-
+        All four Dark Gods have taken an interest in you and squabble over who
+        gets you. Norscan warbands raid wherever you settle, Chaos champions
+        seek your skull for glory, and mutated cultists in every city try to
+        bargain, tempt or abduct you. If Archaon has risen, he sends his own
+        Chosen.
+    - title: "Warpstone Rumor"
+      points: 10
+      text: >-
+        The Skaven Under-Empire has decided your body is soaked in warpstone.
+        Clan Moulder wants to breed from you, Clan Skryre wants to grind you
+        into fuel, and Clan Eshin's assassins are hired by whoever bids highest.
+        Every sewer and cellar is a possible ambush.
+    - title: "Unlicensed Witch"
+      points: 5
+      text: >-
+        Imperial law says any magic worked outside the Colleges of Magic is
+        witchcraft, and everyone treats your abilities as magic. Witch hunters
+        of the Order of the Silver Hammer follow rumors of you, village mobs
+        light pyres, and the Colleges refuse to license you. Bretonnia and
+        Kislev are not much friendlier.
+
+- franchise: "White Knuckle"
+  earths: ["White Knuckle"]
+  drawbacks:
+    - title: "It Rises for You"
+      points: 10
+      text: >-
+        The Mass climbs faster when you are near. Whenever you stop to rest,
+        scavenge or explore a Substructure, it creeps up the shaft after you,
+        and powers that break walls or fly only seem to make it hungrier. You
+        have to keep climbing until you are far above its reach.
+    - title: "Failing Grip"
+      points: 5
+      text: >-
+        Your hands tire like any climber's, whatever else your powers do. Long
+        hangs leave your fingers cramping and numb, and you have to find ledges
+        and footholds to recover before your grip gives out. In the
+        Superstructure, there is always a long way down.
+
+- franchise: "Wind Breaker"
+  earths: ["Wind Breaker"]
+  drawbacks:
+    - title: "KEEL's Grudge"
+      points: 10
+      text: >-
+        KEEL, the gang that fights with weapons and no rules, has decided you
+        embarrassed them. They ambush you in numbers, wreck the shops you visit
+        and go after the people around you, because they know they cannot beat
+        you head-on. Bofurin will help, but only if you tell them.
+    - title: "Tomiyama's Favorite"
+      points: 5
+      text: >-
+        Choji Tomiyama of Shishitoren has decided you are the most fun opponent
+        in town. He and his crew show up at your school, your job and your
+        favorite restaurant to start a fight, and refusing only makes him laugh
+        and try again tomorrow.
+    - title: "Can't Back Down"
+      points: 5
+      text: >-
+        You cannot walk away from a challenge. Any delinquent who calls you out
+        in front of others gets his fight, right now, wherever you are.
+        Makochi's shopkeepers start crossing the street when they see you
+        coming.
+
+- franchise: "Winx Club"
+  earths: ["Winx Club"]
+  drawbacks:
+    - title: "Valtor's Collection"
+      points: 15
+      text: >-
+        Valtor wants your powers for his collection of stolen magic. He spies on
+        you through his followers, manipulates those around you, and waits for
+        the right moment to take your magic for himself. If Valtor is still
+        sealed in the Omega Dimension, the Wizards of the Black Circle hunt you
+        instead.
+    - title: "The Trix's Target"
+      points: 10
+      text: >-
+        Icy, Darcy and Stormy have chosen you as their favorite victim. They
+        freeze your rooms, turn your friends against you with Darcy's illusions
+        and attack whenever you look tired, and they come back stronger every
+        time someone gives them a new source of power.
+    - title: "Magix Probation"
+      points: 5
+      text: >-
+        Faragonda considers your powers a danger to Magix. You are watched by
+        Alfea's teachers, banned from Red Fountain and Cloud Tower grounds, and
+        every incident near you is reported to the Magic Council, which loves to
+        hold hearings.
+
+- franchise: "The Witcher"
+  earths: ["The Witcher"]
+  drawbacks:
+    - title: "Riders in the Sky"
+      points: 15
+      text: >-
+        Eredin and the Wild Hunt believe your blood is as valuable as Elder
+        Blood. Spectral riders arrive on frost-wrapped nights through portals
+        from Tir na Lia, the Red Riders' Navigator tracks you between worlds,
+        and every village you shelter in pays for it. If the Hunt has not yet
+        stirred, the Aen Elle send scouts instead.
+    - title: "Mirror Man's Due"
+      points: 10
+      text: >-
+        You owe Gaunter O'Dimm a debt. The smiling merchant appears whenever you
+        are most comfortable and asks for a favor that is cruel, absurd or
+        nearly impossible, and every bargain you strike to escape only makes him
+        more amused.
+    - title: "Mark of the Pyre"
+      points: 5
+      text: >-
+        The Church of the Eternal Fire and the witch hunters of Novigrad and
+        Redania consider you a mage. You are refused entry in cities, priests
+        preach against you, and wherever you go there is a chance of a lynch mob
+        with torches and a stake.
+
+- franchise: "World of Archie"
+  earths: ["World of Archie"]
+  drawbacks:
+    - title: "Witches' Council Review"
+      points: 10
+      text: >-
+        The Witches' Council has noticed your powers and wants to know why it
+        was not consulted. It summons you to hearings, sets you absurd tests,
+        and punishes any public slip with a curse, such as a century as a cat.
+        Hilda and Zelda Spellman are sympathetic but busy.
+    - title: "Lodge's Disapproval"
+      points: 5
+      text: >-
+        Hiram Lodge has decided you are a bad influence. His butler Smithers
+        watches you, your job applications around Riverdale vanish, and you are
+        banned from every Lodge party and property. Veronica finds this
+        hilarious. It lasts until you somehow impress him, which nobody ever
+        has.
+    - title: "Reggie's Rival"
+      points: 5
+      text: >-
+        Reggie Mantle has made you his personal rival. Expect pranks in your
+        locker, rumors at Pop's, sabotage at every dance and game, and a smug
+        grin whenever you get detention from Mr. Weatherbee for something he
+        did.
+
+- franchise: "World of Darkness"
+  earths: ["World of Darkness"]
+  drawbacks:
+    - title: "Blood Hunt"
+      points: 15
+      text: >-
+        The Prince of your city has called a Blood Hunt on you as a breach of
+        the Masquerade. Every Camarilla Kindred in the domain may take you, and
+        many want to diablerize something as potent as you. Leaving town only
+        spreads the word to the next Prince; the Sabbat would just like you
+        dead.
+    - title: "Pentex Acquisition"
+      points: 10
+      text: >-
+        Pentex wants your abilities for its research. A First Team of fomori and
+        Wyrm-tainted mercenaries comes for you, and each team that fails is
+        replaced by a nastier one. Their subsidiaries buy your landlord, your
+        employer and your local police.
+    - title: "Paradox Magnet"
+      points: 10
+      text: >-
+        Consensus reality rejects your powers as vulgar. Whenever Sleepers see
+        you use them openly, Paradox backlash hits you with burns, bad luck or
+        worse, and Paradox spirits may come to set things right. The Technocracy
+        also takes note.
+    - title: "Imbued Cell"
+      points: 5
+      text: >-
+        A cell of Imbued hunters has seen through you and is sure you are a
+        monster. They follow you, leave threatening messages and try to burn
+        your home while you sleep. They are only human, but they do not give up.
+
+- franchise: "World of Warcraft"
+  earths: ["World of Warcraft"]
+  drawbacks:
+    - title: "Kil'jaeden's Offer"
+      points: 15
+      text: >-
+        Kil'jaeden wants you as a servant of the Burning Legion. Eredar warlocks
+        summon demons at your doorstep, Legion cultists poison your allies, and
+        every refusal brings a more powerful dreadlord. If the Legion has not
+        yet reached Azeroth, the Shadow Council does the work for it.
+    - title: "Whispers Below"
+      points: 10
+      text: >-
+        An Old God has found a crack in your mind. Its whispers disturb your
+        sleep and cloud your judgment, and the cultists of the Twilight's Hammer
+        gather where you are, eager to bring you to their master.
+    - title: "Death Knight Material"
+      points: 10
+      text: >-
+        The Lich King wants you raised as one of his death knights. The Scourge
+        sends its abominations, liches and Cult of the Damned agents after you,
+        and in every plague-stricken village, someone has been told to watch for
+        you. If he has not yet risen, Ner'zhul's servants take this role.
+    - title: "Kill on Sight"
+      points: 5
+      text: >-
+        Both the Horde and Alliance think you are a spy for the other side.
+        Guards in Orgrimmar and Stormwind attack you on sight, flight masters
+        refuse to fly you, and only goblin towns of the Steamwheedle Cartel will
+        deal with you, at their prices.

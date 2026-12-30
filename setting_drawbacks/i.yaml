@@ -1,0 +1,219 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "I'm a Spider, So What?"
+  earths: ["I'm a Spider, So What? (Kumo Desu ga, Nani ka?)"]
+  drawbacks:
+    - title: "Potimas's Specimen"
+      points: 15
+      text: >-
+        Potimas Harrifenas wants your powers for his quest for eternal youth.
+        His elves and mechanized cyborg puppets hunt you across nations, and he
+        never sends his true body. If Potimas falls, his research labs keep
+        running on his standing orders.
+    - title: "Taboo"
+      points: 10
+      text: >-
+        You start with the Taboo skill well advanced, and every level you gain
+        brings it closer to maximum. When it maxes out, you learn the history of
+        the System in full and the despair and guilt crush your morale, making
+        you hesitant and erratic in fights for weeks.
+    - title: "Word of God Heretic"
+      points: 5
+      text: >-
+        The Word of God religion has declared you a demon in disguise. Its
+        priests preach against you, inquisitors follow you between human
+        nations, and adventurer guilds post bounties on your head. Saving lives
+        in public only delays the next sermon.
+
+- franchise: "I'm an Infinite Regressor, But I've Got Stories to Tell"
+  earths: ["I'm an Infinite Regressor, But I've Got Stories to Tell"]
+  drawbacks:
+    - title: "Anomaly Magnet"
+      points: 10
+      text: >-
+        Anomalies are drawn to you. Strange rules creep into the buildings you
+        sleep in, Voids open near your routes, and the Monster Waves bend their
+        paths to cross yours. SGnet users quickly learn to keep their distance,
+        and some guilds refuse to let you join.
+    - title: "Mastermind's Pawn"
+      points: 15
+      text: >-
+        The Mastermind has noticed you and finds you useful. Every alliance you
+        join is infiltrated, every plan leaks, and people you trust turn out to
+        have been working for it all along. Rooting out its agents in one region
+        only makes it start again in another.
+
+- franchise: "I'm The Grim Reaper"
+  earths: ["I'm The Grim Reaper"]
+  drawbacks:
+    - title: "Satan's Contract"
+      points: 15
+      text: >-
+        You are bound as a Reaper to Satan. You must kill your quota of demons
+        every month and turn in their remains, or your Domain withers and Satan
+        sends his collectors for you. The deal cannot be broken by anyone short
+        of Satan himself.
+    - title: "Red Spades Target"
+      points: 10
+      text: >-
+        The Red Spades have decided you are a threat to their plans. Their
+        killers stalk you through Southern City and the ruined poles, and each
+        failed attempt brings a more dangerous member to the next one.
+    - title: "Rival Reaper"
+      points: 5
+      text: >-
+        Another Reaper is convinced you are stealing their kills and their
+        standing. They undermine your hunts, report you to the archangels and
+        pick fights at the worst times, but stop short of trying to kill you
+        outright.
+
+- franchise: "Ichi the Witch"
+  earths: ["Ichi the Witch"]
+  drawbacks:
+    - title: "Hated by Majiks"
+      points: 10
+      text: >-
+        Human Hater Majiks sense you from far away and despise you more than any
+        other human. They attack you on sight, set traps across their territory,
+        and refuse every attempt to tame them. Only the Seven Stars are polite
+        enough to wait for a proper challenge.
+    - title: "Association Inquiry"
+      points: 5
+      text: >-
+        The Mantel Witch's Association considers your powers unregistered magic
+        and wants you licensed. Its witches follow you around, demand reports,
+        confiscate anything they consider a Majik, and block you from official
+        work until Desscaras personally vouches for you.
+    - title: "World Hater's Attention"
+      points: 15
+      text: >-
+        The World Hater Majik has decided you are worth its notice. Disasters
+        bloom around you, lesser Majiks are stirred into frenzies by its
+        presence, and it tests you personally whenever it thinks you have grown
+        strong enough to be amusing.
+
+- franchise: "InFamous"
+  earths: ["InFamous"]
+  sources:
+    - "https://axebps-redlib.hf.space/r/JumpChain/comments/dj0zoj/jumper_request_thread_5/fbd4lm2/?context=3"
+  drawbacks:
+    - title: "Bio-Terrorist"
+      points: 15
+      text: >-
+        The Department of Unified Protection lists you as a bio-terrorist.
+        Brooke Augustine's concrete-wielding agents and checkpoint drones hunt
+        you, and every Conduit you meet assumes you will bring the DUP down on
+        them. If you arrive in Empire City's era, the First Sons fill the same
+        role with their own black-ops teams.
+    - title: "Ray Sphere Sickness"
+      points: 10
+      text: >-
+        Your body is a carrier of the plague that followed the Ray Sphere blast.
+        Ordinary people near you sicken over time, hospitals turn you away, and
+        anyone who works out the link wants you quarantined, cured or dead.
+    - title: "Gang Target"
+      points: 5
+      text: >-
+        The Reapers, Dust Men or Militia of whatever city you are in have
+        decided you are a threat to their turf. Their gangs harass you in every
+        district, ambush you from rooftops, and occasionally field a Conduit of
+        their own.
+
+- franchise: "Infinite Dendrogram"
+  earths: ["Infinite Dendrogram"]
+  drawbacks:
+    - title: "Tian Death Rules"
+      points: 15
+      text: >-
+        You do not count as a Master. You have no Embryo, no respawn and no
+        24-hour logout on death: if you die in Infinite Dendrogram, you die for
+        good. Masters treat you as one more Tian, and some will see your gear as
+        loot.
+    - title: "PK Bounty"
+      points: 10
+      text: >-
+        Your name is on a wanted list shared among player-killer clans. Masters
+        with absurd Superior Embryos ambush you in dungeons and on roads, and
+        they keep coming back after each death penalty with a new plan.
+    - title: "UBM's Grudge"
+      points: 5
+      text: >-
+        An Unique Boss Monster has chosen you as its rival. It shows up at
+        inconvenient moments, retreats when outmatched and grows stronger
+        between appearances, and other Masters keep stealing your kill when it
+        finally weakens.
+
+- franchise: "Inheritance Cycle"
+  earths: ["Inheritance Cycle"]
+  drawbacks:
+    - title: "Galbatorix Knows Your Name"
+      points: 15
+      text: >-
+        Galbatorix has learned your true name, or he believes he can learn it.
+        His soldiers, Ra'zac and magicians hunt you across Alagaësia, and if he
+        gets close enough, one word could bind you. If Galbatorix is already
+        dead, his loyalists and Eldunarí-mad magicians take up the hunt.
+    - title: "Shade's Prey"
+      points: 10
+      text: >-
+        A Shade like Durza has fixated on you. The spirits within it crave your
+        power, and it can survive almost any blow except one through the heart.
+        If the Shade falls, the spirits break free and look for another vessel
+        to come after you.
+    - title: "Bound by Oath"
+      points: 5
+      text: >-
+        You swore an oath in the ancient language before you understood what you
+        promised. The words bind you to a task you would rather not do, and
+        breaking them is impossible short of having your true name changed.
+
+- franchise: "Invincible"
+  earths: ["Invincible (Comics)"]
+  drawbacks:
+    - title: "Viltrumite Recruitment"
+      points: 15
+      text: >-
+        The Viltrum Empire wants you to join or die. Viltrumite enforcers like
+        Thragg's lieutenants visit periodically, first with offers and then with
+        fists. If you refuse long enough, they take it as an insult to the
+        Empire.
+    - title: "Angstrom's Grudge"
+      points: 10
+      text: >-
+        Angstrom Levy blames you for a ruined dimension. He opens portals into
+        your home, your workplace and your battles, dragging in alternate
+        versions of your enemies and of you. Killing him in one dimension does
+        not stop another version of him from trying.
+    - title: "GDA Asset"
+      points: 5
+      text: >-
+        Cecil Stedman and the Global Defense Agency have you on file. They
+        expect you to report for missions, keep tabs on you with Reanimen and
+        teleporting agents, and treat every refusal as a threat assessment.
+
+- franchise: "Isha"
+  earths: ["Isha (The Seven Part Pact)"]
+  drawbacks:
+    - title: "The Pact Takes Notice"
+      points: 15
+      text: >-
+        One member of the Seven Part Pact, perhaps the Necromancer or the
+        Warlock, believes your powers threaten their bargain with the Devil.
+        They send servants, curses and stolen armies after you, and if you
+        defeat one, another member takes up the grudge.
+    - title: "Royal Disfavor"
+      points: 5
+      text: >-
+        The Ishan Dynasty and its Royal Clans have declared you an undesirable.
+        You are turned away from cities, harassed by tax collectors and
+        soldiers, and Pirate Kings are offered pardons for your capture. A
+        public act of loyalty to the throne might soften them.

@@ -1,0 +1,120 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Valerian and Laureline"
+  earths: ["Valerian and Laureline"]
+  drawbacks:
+    - title: "Timeline Correction"
+      points: 15
+      text: >-
+        Galaxity's Spatio-Temporal Service has flagged you as an anomaly that
+        threatens the timeline. Agents are dispatched to correct your history,
+        which means removing you from it, and they have all of time to try
+        again.
+    - title: "Shingouz Debt"
+      points: 5
+      text: >-
+        You owe the Shingouz, the three little information brokers. They turn up
+        at every port demanding payment, sell information about you to anyone
+        who asks, and keep adding expenses you never agreed to. Paying them off
+        somehow only ever covers last month's interest.
+
+- franchise: "Valhalla Saga"
+  earths: ["Valhalla Saga"]
+  drawbacks:
+    - title: "Utgard-Loki's Interest"
+      points: 15
+      text: >-
+        Utgard-Loki has taken a liking to you. Giants of Jotunheim follow you
+        through every realm, his illusions lead you into trap after trap, and he
+        thinks it fair to bring Muspelheim's fire into the game if you ever
+        begin to win.
+    - title: "Corrupted Olympian"
+      points: 10
+      text: >-
+        One of the corrupted gods of Olympus has cursed you. Their monsters and
+        fallen heroes hunt you, Olympus's quests turn against you, and you will
+        never be able to take a quest from the corrupted god's domain without
+        facing the god himself.
+    - title: "Valkyrie's Summons"
+      points: 5
+      text: >-
+        Asgard has registered you as one of its warriors. Valkyries can summon
+        you to any battle at any time, mid-meal or mid-sleep, and refusing their
+        call costs you Asgard's favor and support. The battles they choose for
+        you are rarely ones you would have picked.
+
+- franchise: "Vampire: The Masquerade - Bloodlines"
+  earths: ["Vampire: The Masquerade - Bloodlines"]
+  drawbacks:
+    - title: "Sabbat Kill Order"
+      points: 15
+      text: >-
+        Archbishop Andrei and the Sabbat of Los Angeles have decided you must
+        die. Packs of frenzied Sabbat vampires and Tzimisce shovelheads come
+        after you, your havens are firebombed, and the Sabbat leaders make it
+        known that whoever brings back your head will be rewarded.
+    - title: "Society of Leopold"
+      points: 10
+      text: >-
+        The Society of Leopold has your name. Hunters armed with true faith,
+        holy water and old relics track you through Los Angeles, and Grünfeld's
+        agents are ready to die if it means you burn in the sun with them.
+    - title: "LaCroix's Errand Boy"
+      points: 5
+      text: >-
+        Prince Sebastian LaCroix has spared your life on a technicality and now
+        considers you his property. He sends you on dangerous errands, blames
+        you for his failures, and has the Sheriff stand ready to finish the job
+        if you refuse.
+
+- franchise: "Vanripper Verse"
+  earths: ["Vanripper Verse"]
+  drawbacks:
+    - title: "Judgement's Docket"
+      points: 15
+      text: >-
+        Judgement, the High Prosecutor of Hell, has put you on trial for crimes
+        you have not yet committed. Her chains come for you wherever you go, and
+        every escape adds a charge. She will settle only for a confession, a
+        pardon or an extremely good pancake.
+    - title: "Awaria Shift"
+      points: 10
+      text: >-
+        You are under contract as an expendable worker in Awaria's industrial
+        tunnels. When the generators fail, you must repair them, and ghosts born
+        from old disasters haunt the tunnels while you work. Skipping a shift
+        means they come up to find you.
+    - title: "Pancake Obligation"
+      points: 5
+      text: >-
+        Hell expects your pancakes. Lucifer, Cerberus and an ever-growing crowd
+        of demons arrive weekly for breakfast, and if the pancakes are not
+        perfect, they make their displeasure known in demonic ways. Skipping a
+        week is not an option anyone in Hell will accept.
+
+- franchise: "Versus"
+  earths: ["Versus"]
+  drawbacks:
+    - title: "Demon King's Bounty"
+      points: 15
+      text: >-
+        One of the 47 Demon Kings has put a bounty on you. His armies track you
+        through all thirteen merged worlds, and if you kill him, the Great Demon
+        King notices you. Bandits, mercenaries and desperate humans all know the
+        price on your head.
+    - title: "Natural Enemy"
+      points: 10
+      text: >-
+        Your arrival has given you a natural enemy, just as each of the thirteen
+        worlds was destroyed by its own. Whether kaiju, parasites or Titans, it
+        adapts to your powers and always finds you. Killing one only means its
+        kind sends a larger one.

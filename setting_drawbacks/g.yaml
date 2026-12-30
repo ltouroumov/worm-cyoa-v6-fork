@@ -1,0 +1,379 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Gachiakuta"
+  earths: ["Gachiakuta"]
+  drawbacks:
+    - title: "Raider Recruitment"
+      points: 15
+      text: >-
+        The Raiders have decided your abilities belong in their war against the
+        Sphere. Jabber Wonger and the rest of their Givers come to take you, and
+        they treat refusal as an invitation to keep fighting. Cleaners who see
+        you with them assume you are one of them.
+    - title: "Vital Instrument"
+      points: 10
+      text: >-
+        Your powers work properly only through one cherished object, the way a
+        Giver's power runs through their vital instrument. Lose it, have it
+        stolen or see it broken and your abilities shrink to a sputter until you
+        get it back or spend months bonding with another.
+    - title: "Tribe Folk"
+      points: 5
+      text: >-
+        You are registered as tribe folk, the descendant of a criminal. Sphere
+        citizens throw trash at you and blame you for every theft, and if anyone
+        accuses you of a crime the authorities are happy to throw you into the
+        Pit without a trial.
+
+- franchise: "The Gamer"
+  earths: ["The Gamer (Manhwa)"]
+  drawbacks:
+    - title: "Demon's Contract"
+      points: 5
+      text: >-
+        A minor demon holds a contract with your signature on it, and it will
+        not say how it got it. It appears at inconvenient moments to collect
+        small favors and hands out lies about you to other demons. Breaking the
+        contract means beating it in a fight in its own instant dungeon.
+    - title: "Uninvited Dungeons"
+      points: 10
+      text: >-
+        Instant dungeons form around you uninvited. Every few days the world
+        turns gray, bystanders vanish, and you are trapped in an isolated
+        dimension crawling with zombies, ghosts or worse until you clear it or
+        find the exit. The dungeons grow stronger as you do.
+    - title: "Abyss Auction Lot"
+      points: 15
+      text: >-
+        The Abyss Auction has listed you as merchandise. Its brokers sell your
+        location to slavers and ability-user families, its own enforcers come to
+        collect you, and buyers bid on your powers as well as your body. If one
+        sale falls through, the auction reopens with a higher price.
+
+- franchise: "Gate: Thus the JSDF Fought There"
+  earths: ["Gate: Thus the JSDF Fought There"]
+  drawbacks:
+    - title: "Hardy's Chosen"
+      points: 10
+      text: >-
+        The goddess Hardy has decided you would make an amusing apostle and has
+        no intention of taking no for an answer. She sends Giselle and her other
+        servants to collect you, stirs up monsters along your path, and treats
+        every refusal as a reason to make the game harder.
+    - title: "Zorzal's Grudge"
+      points: 10
+      text: >-
+        Crown Prince Zorzal El Caesar has decided you insulted him. His
+        Oprichnina secret police arrest anyone who helps you, imperial legions
+        are sent to your last known location, and he is cruel and stubborn
+        enough to keep doing this after it stops making sense.
+    - title: "Foreign Interest"
+      points: 5
+      text: >-
+        Tokyo knows what you can do, and so does everyone else. The Diet summons
+        you to hearings, reporters follow you, and American, Chinese and Russian
+        agents keep trying to recruit you, or failing that, to get you into a
+        car.
+
+- franchise: "Gears of War"
+  earths: ["Gears of War"]
+  drawbacks:
+    - title: "Queen's Prize"
+      points: 15
+      text: >-
+        Queen Myrrah wants you brought to Nexus. The Locust Horde tunnels up
+        beneath you wherever you stay, with Kantus priests, Boomers and Skorge
+        leading the raids. In the years before Emergence Day, Locust scouts
+        stalk you from the Hollow; in the Swarm era, the Hive takes up the hunt.
+    - title: "Imulsion-Tainted"
+      points: 10
+      text: >-
+        Your body is saturated with Imulsion. You suffer from rust lung, Lambent
+        creatures are drawn to you, and the glow in your veins grows brighter
+        every year. Healing powers slow it down, but they do not cure it.
+    - title: "Draft Evader"
+      points: 5
+      text: >-
+        The Coalition of Ordered Governments has you on file as a draft evader.
+        COG patrols arrest you on sight, Jacinto refuses you shelter, and the
+        Stranded you are left with are as likely to rob you as help you.
+
+- franchise: "Generator Rex"
+  earths: ["Generator Rex"]
+  sources:
+    - "https://axebps-redlib.hf.space/r/JumpChain/comments/1jl2d8a/drawbacks_for_fun_and_profit"
+  drawbacks:
+    - title: "Van Kleiss's Harvest"
+      points: 15
+      text: >-
+        Van Kleiss wants to drain the nanites out of you and add your abilities
+        to his own. The Pack, Biowulf, Breach, Skalamander and Circe, keeps
+        coming after you, and Abysus is a fortress where he is nearly
+        untouchable. If Van Kleiss is gone, the Consortium buys your capture
+        instead.
+    - title: "Unstable Nanites"
+      points: 10
+      text: >-
+        Your nanites are on the edge of going active. When you are badly hurt,
+        furious or exhausted, you risk turning into an EVO for a few minutes,
+        and nobody, including you, controls what you do. Providence has a cure
+        in development, but it is always months away.
+    - title: "Providence Watchlist"
+      points: 5
+      text: >-
+        Providence has classified you as a potential EVO. White Knight wants
+        regular reports, Doctor Holiday wants regular blood samples, and Agent
+        Six turns up whenever you do something interesting. Skipping a check-up
+        brings a containment team.
+
+- franchise: "Genshin Impact"
+  earths: ["Genshin Impact"]
+  drawbacks:
+    - title: "Dottore's Subject"
+      points: 15
+      text: >-
+        Il Dottore, Second of the Fatui Harbingers, wants your abilities on his
+        operating table. Fatui agents, Cicin Mages and Ruin Guards are sent to
+        capture you, and he keeps spare copies of himself around in case you
+        kill one. Snezhnaya's diplomatic immunity protects his men in every
+        nation.
+    - title: "Abyss Herald's Eye"
+      points: 10
+      text: >-
+        The Abyss Order has noticed you and wants you either as a weapon against
+        Celestia or as a corpse. Abyss Heralds and Lectors open portals near
+        you, Hilichurls swarm the roads you travel, and the Order keeps
+        escalating until it gets one or the other.
+    - title: "Fading Record"
+      points: 10
+      text: >-
+        The Irminsul has recorded you wrong. People who meet you forget you
+        after a few days, documents with your name blur, and friends must be won
+        over again and again. Only beings who stand outside the Irminsul's
+        records remember you reliably.
+    - title: "Northland Bank Debt"
+      points: 5
+      text: >-
+        You owe the Northland Bank a large sum of Mora, and Pantalone's people
+        are patient but thorough. Fatui collectors take your earnings, appear at
+        your lodgings and remind everyone in Liyue that breaking a contract is a
+        serious matter.
+
+- franchise: "Ghost of Tsushima"
+  earths: ["Ghost of Tsushima"]
+  drawbacks:
+    - title: "Khotun's Prize"
+      points: 15
+      text: >-
+        Khotun Khan has heard of you and wants you either kneeling before him or
+        dead. The Mongol host sends hunters, archers and Eagle Tribe shamans
+        after you, and he burns villages and executes prisoners to lure you out,
+        studying every fight you win to beat you at the next.
+    - title: "Shogun's Writ"
+      points: 10
+      text: >-
+        The shogun in Kamakura has learned how you fight and declared it a
+        threat to the order of the samurai. Samurai sent by the shogunate, and
+        in time Lord Shimura himself, hunt you without mercy, and no clan on
+        Tsushima can openly take you in.
+    - title: "Straw Hat Contract"
+      points: 5
+      text: >-
+        The Straw Hat ronin have taken a contract on your life. They are
+        expensive mercenaries who know the island's roads, and they keep testing
+        you in ambushes and duels, mostly for the money, partly for the
+        reputation.
+
+- franchise: "The God of High School"
+  earths: ["The God of High School"]
+  drawbacks:
+    - title: "Tournament Entrant"
+      points: 5
+      text: >-
+        You are registered in the God of High School tournament, and the
+        organizers enforce the contract. Every fight is broadcast across Korea,
+        opponents are matched to push you as hard as possible, and forfeiting
+        brings enforcers to drag you back to the ring. Your obligation ends when
+        you are eliminated or win your wish.
+    - title: "Park Mujin's Piece"
+      points: 10
+      text: >-
+        Park Mujin has decided you are a weapon worth having. He arranges your
+        fights, feeds your enemies information to test you, puts your friends in
+        danger to force your hand and smiles while doing it. Defy him openly and
+        the Human Cultural Organization turns its full weight against you.
+    - title: "Nox Vessel"
+      points: 15
+      text: >-
+        Nox has decided your body is the perfect vessel for one of its gods. Its
+        priests and their Charyeok-armed fanatics hunt you, kidnap your friends
+        as bait and plot rituals around you. If they take you, you will wake up
+        as a passenger in your own body.
+
+- franchise: "God of War"
+  earths: ["God of War"]
+  drawbacks:
+    - title: "Odin's Eye"
+      points: 15
+      text: >-
+        Odin has seen you through his ravens and does not like what he sees. He
+        sends Baldur, who feels nothing and cannot be harmed, and if Baldur
+        fails, Thor follows. In the Greek age, Zeus sends his champions and the
+        wrath of Olympus instead.
+    - title: "Valkyrie's Grudge"
+      points: 10
+      text: >-
+        A cursed Valkyrie has fixed on you as the source of her torment. She
+        hunts you across the realms with spears, wings and a scream that
+        shatters stone, and she only rests when you are dead or her curse is
+        broken. In the Greek age, the Furies take her place.
+    - title: "Dwarven Debt"
+      points: 5
+      text: >-
+        You owe Brok and Sindri a great deal of Hacksilver. Brok reminds you
+        loudly, Sindri reminds you politely, and they refuse to upgrade or
+        repair your gear until you pay. In the Greek age, Hephaestus holds the
+        debt and is just as grumpy.
+
+- franchise: "Grand Theft Auto"
+  earths: ["Grand Theft Auto"]
+  drawbacks:
+    - title: "Five Stars"
+      points: 15
+      text: >-
+        Every cop in the state knows your face. The smallest crime makes a crowd
+        of patrol cars appear, and each escalation brings SWAT, the FIB,
+        helicopters and finally the army with tanks. Hiding until the heat dies
+        down works, but it takes longer every time.
+    - title: "Haines's Asset"
+      points: 10
+      text: >-
+        FIB agent Steve Haines has dirt on you, and he uses it to send you on
+        jobs that get his rivals killed and give him the credit. Refuse, and
+        your file goes public. In earlier decades, a crooked cop like Officer
+        Tenpenny or a federal spook like Mike Toreno takes his place.
+    - title: "Owed to the Family"
+      points: 5
+      text: >-
+        You owe money to a crime family, the Leones in Liberty City or whichever
+        mob runs your city. Their collectors visit, your car gets set on fire,
+        and the interest grows faster than you can steal, so you keep doing
+        small favors.
+
+- franchise: "Gravity Falls"
+  earths: ["Gravity Falls"]
+  drawbacks:
+    - title: "Bill's Interest"
+      points: 15
+      text: >-
+        Bill Cipher has noticed you and wants your powers on his side when
+        Weirdmageddon comes. He haunts your dreams, possesses people close to
+        you and offers you deals that are always worse than they look. Saying no
+        makes him laugh and try harder.
+    - title: "Blind Eye Regular"
+      points: 10
+      text: >-
+        The Society of the Blind Eye has decided you saw too much. Their memory
+        gun erases whatever you learned about the town every few weeks, so you
+        keep forgetting allies, clues and weaknesses. Only a carefully hidden
+        journal lets you rebuild what you lose.
+    - title: "Gideon's Rival"
+      points: 5
+      text: >-
+        Lil Gideon has decided you are his enemy. He smears you from the stage
+        of the Tent of Telepathy, turns the townsfolk against you and, if he has
+        his amulet, throws furniture at you with his mind. He is twelve and very
+        petty.
+
+- franchise: "The Greatest Estate Developer"
+  earths: ["The Greatest Estate Developer"]
+  drawbacks:
+    - title: "Frontera Debt"
+      points: 5
+      text: >-
+        You owe Lloyd Frontera money, and he charges interest that compounds
+        daily. He turns up whenever you earn anything, finds clauses you never
+        noticed and keeps renting your powers out as cheap construction labor.
+        The debt can be paid off, but Lloyd is very good at adding new terms.
+    - title: "Doomed Extra"
+      points: 10
+      text: >-
+        In the original novel, you were a minor character who died early, and
+        fate is trying to keep it that way. Monsters, accidents and assassins
+        keep finding you on schedule, and every time you dodge your death, the
+        next attempt arrives sooner and harder. It ends only when the story
+        moves past your chapter.
+    - title: "Necromancers' Harvest"
+      points: 15
+      text: >-
+        The kingdom's necromancer cult wants your powers bound into an undead
+        servant. Its cultists raise the dead near wherever you stay, its leaders
+        send corpse armies and assassins after you, and its agents within the
+        nobility slander you to the crown. Wiping out one cell only reveals
+        another.
+
+- franchise: "Guilty Gear"
+  earths: ["Guilty Gear"]
+  drawbacks:
+    - title: "Universal Will's Target"
+      points: 15
+      text: >-
+        The Universal Will has decided you are an error to be corrected. Its
+        Valentine bodies come after you in person and its agents within the
+        Conclave turn governments against you. If you arrive before it shows
+        itself, the Conclave hunts you on its own account instead.
+    - title: "Gear Suspect"
+      points: 10
+      text: >-
+        Everyone believes you are a Gear. The Sacred Order of Holy Knights,
+        bounty hunters and frightened mobs come for you, and the scars of the
+        Crusades make few people willing to listen. In later years the laws
+        soften, but the hatred does not.
+    - title: "Assassin's Contract"
+      points: 10
+      text: >-
+        The Assassin's Guild has accepted a contract on your life. Shadow-users,
+        needle-throwers and Venom's billiard-ball tricks come at you from
+        rooftops and crowds, and the Guild does not return fees, so it keeps
+        sending killers until one of them collects.
+    - title: "Black Tech Ban"
+      points: 5
+      text: >-
+        Everything mechanical you carry counts as black tech, which the United
+        Nations banned after the Crusades. The Post-War Administration Bureau
+        confiscates it, police arrest you for owning it, and black marketeers
+        keep trying to steal it from you.
+
+- franchise: "Gundam"
+  earths: ["Gundam"]
+  drawbacks:
+    - title: "Newtype Research"
+      points: 15
+      text: >-
+        A military laboratory has decided you are a Newtype and wants to take
+        you apart to learn how. The Flanagan Institute, the Augusta labs or your
+        timeline's equivalent sends kidnappers, mobile suit teams and
+        brainwashed cyber-Newtypes after you, and the side that loses its lab
+        simply builds another.
+    - title: "Ace's Rival"
+      points: 10
+      text: >-
+        A masked ace pilot in the mold of Char Aznable has decided you are his
+        destined rival. He appears in every battle you fight, in a custom mobile
+        suit three times as fast as anything else, and always escapes to try
+        again.
+    - title: "Pressed into Service"
+      points: 5
+      text: >-
+        You were on the wrong colony on the wrong day and are now crew on a
+        warship like the White Base. The captain gives you orders, the brass
+        treats you as property, and leaving means being listed as a deserter.

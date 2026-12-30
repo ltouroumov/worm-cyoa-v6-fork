@@ -9,6 +9,57 @@
 # 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
 # drawbacks are based on; the build ignores it.
 
+- franchise: "Omniscient Reader's Viewpoint"
+  earths: ["Omniscient Reader's Viewpoint"]
+  drawbacks:
+    - title: "Nebula's Enemy"
+      points: 15
+      text: >-
+        A Great Nebula such as Olympus or the Vedas sees your story as a threat.
+        Its Constellations sponsor incarnations to kill you, spend probability
+        to tilt scenarios against you, and once the Star Stream allows it, send
+        avatars of their own. The grudge lasts until the Nebula falls or you are
+        worth more to it alive.
+    - title: "Dokkaebi Ratings"
+      points: 10
+      text: >-
+        A greedy dokkaebi has decided your channel is its best show. It adds
+        hidden conditions to your scenarios, throws extra monsters at you when
+        viewership dips, and makes sure the Constellations who enjoy suffering
+        get front-row seats.
+    - title: "Stingy Incarnation"
+      points: 5
+      text: >-
+        The Constellations find you dull to watch. You earn coins at a fraction
+        of the normal rate, sponsorship offers dry up, and the Dokkaebi Bag
+        charges you more than anyone else for the same items.
+
+- franchise: "Once and Future"
+  earths: ["Once and Future"]
+  drawbacks:
+    - title: "The Old King"
+      points: 15
+      text: >-
+        The resurrected King Arthur, a dead king who wants Britain for the old
+        Britons alone, has marked you as an invader. His undead knights and the
+        creatures of legend he wakes come for you, and each fight pulls a new
+        story into the open. It ends only when his story is put back in the
+        ground.
+    - title: "Cast as Mordred"
+      points: 10
+      text: >-
+        The story has cast you as the traitor of this retelling. Every Arthur
+        who rises sees you as the one who will betray him, your allies slowly
+        grow suspicious, and events keep steering you toward a final battle
+        where, by tradition, king and traitor kill each other.
+    - title: "Gran's Suspicion"
+      points: 5
+      text: >-
+        Bridgette McGuire, retired monster hunter, is convinced you are one of
+        the things she used to hunt. She keeps a gun in her handbag, turns up
+        wherever stories wake, and treats you as a suspect until you prove
+        yourself several times over.
+
 - franchise: "One Piece"
   sources:
     - "https://www.tumblr.com/cyoagame/173018454623/one-piece-jumpchainpdf"
@@ -33,3 +84,212 @@
         You carry the weakness of a Devil Fruit user, whether or not you ate
         one. Seawater and seastone drain your strength and your powers, and you
         sink like a stone.
+
+- franchise: "One-Punch Man"
+  earths: ["One-Punch Man"]
+  drawbacks:
+    - title: "Monster Material"
+      points: 15
+      text: >-
+        The Monster Association wants you, as a recruit or a corpse.
+        Dragon-level executives come after you, Psykos plots ways to break you,
+        and its monsters stage disasters to draw you out. If the Association has
+        yet to form, Dr. Genus and the House of Evolution want your body for
+        their experiments instead.
+    - title: "Hero Hunter"
+      points: 10
+      text: >-
+        Garou has added you to his hero hunt, whether or not you are a hero. He
+        shows up when you're tired, studies every technique you use and comes
+        back stronger each time. He won't stop until he beats you or you break
+        his spirit.
+    - title: "Rank 389, C-Class"
+      points: 5
+      text: >-
+        The Hero Association registered you at the bottom of C-Class. You must
+        meet a weekly activity quota or lose your license, the public mocks you,
+        and the Tank Top brotherhood picks fights with you to prove a point.
+
+- franchise: "Other World, Even"
+  earths: ["Other World (Even)"]
+  drawbacks:
+    - title: "Native Rival"
+      points: 10
+      text: >-
+        One of this world's strongest natives sees you as an intruder on their
+        turf. They test you, interfere with your plans, and turn their allies
+        against you, and they get more serious the more you show what you can
+        do. It ends when you beat them decisively or make peace on their terms.
+    - title: "Clueless Arrival"
+      points: 5
+      text: >-
+        You arrive knowing nothing about this world: its history, its powers,
+        its factions or its rules. Every local can tell you're not from here,
+        prices go up when you ask questions, and your first mistakes will be
+        expensive.
+
+- franchise: "Other World, Stronger"
+  earths: ["Other World (Stronger)"]
+  drawbacks:
+    - title: "Claimed"
+      points: 15
+      text: >-
+        One of the great powers of this stronger world has decided you belong to
+        it. Its agents, far stronger than anything you have faced, come to
+        collect you, and every other faction now sees you as a bargaining chip.
+        It ends when you make that power regret the claim or find a stronger
+        patron.
+    - title: "Small Fish"
+      points: 10
+      text: >-
+        In this world your powers make you barely average. Local threats that
+        others brush off are deadly to you, the strong ignore you or use you as
+        a tool, and you will have to grow fast or stay out of sight.
+
+- franchise: "Other World, Weaker"
+  earths: ["Other World (Weaker)"]
+  drawbacks:
+    - title: "Biggest Fish"
+      points: 10
+      text: >-
+        In this weaker world you are a walking disaster, and the people in
+        charge know it. Governments and secret groups that would never cooperate
+        unite against you, and they would gladly trade a city to see you sealed,
+        poisoned or exiled.
+    - title: "Fragile World"
+      points: 5
+      text: >-
+        This world was not built for someone like you. Your powers break roads,
+        buildings and machines at the slightest slip, every mess is blamed on
+        you, and the bills, lawsuits and angry locals follow you wherever you
+        go.
+
+- franchise: "Otherverse"
+  earths: ["Otherverse"]
+  drawbacks:
+    - title: "A Demon's Shadow"
+      points: 15
+      text: >-
+        A demon slipped in through the seam of your arrival and follows you.
+        Little by little it erases things from history, your possessions, your
+        memories of friends, eventually the friends themselves, and every
+        practitioner who notices it wants you gone before it spreads. Binding it
+        takes rare knowledge and a terrible price.
+    - title: "The Lord's Displeasure"
+      points: 10
+      text: >-
+        The Lord of the territory where you arrive sees you as an intruder who
+        never paid their respects. Their Others harass you, local practitioners
+        refuse to help you, and every bargain you strike there is quietly turned
+        against you until you make amends on the Lord's terms.
+    - title: "Ill Repute"
+      points: 5
+      text: >-
+        You carry bad karma like an inheritance. Spirits find excuses not to
+        help you, Others treat your word as cheap, and small misfortunes follow
+        you: lost keys, stalled cars, the one witness who saw nothing.
+
+- franchise: "Outlast"
+  earths: ["Outlast"]
+  drawbacks:
+    - title: "Murkoff's Subject"
+      points: 15
+      text: >-
+        The Murkoff Corporation wants you as a test subject for the Morphogenic
+        Engine. Armed security teams, crooked police and doctors with sedatives
+        try to bring you in, and if they catch you, you end up somewhere like
+        Mount Massive Asylum. In eras before Murkoff, a government program in
+        the spirit of MKUltra takes its place.
+    - title: "Engine Dreams"
+      points: 10
+      text: >-
+        You have been through Morphogenic conditioning. Vivid hallucinations hit
+        you at the worst moments, friends wearing strangers' faces, rooms that
+        aren't there, and while a vision lasts your powers falter. Stress makes
+        it worse, and this world has a lot of stress.
+    - title: "Inconvenient Witness"
+      points: 5
+      text: >-
+        You saw too much of what Murkoff does. Its lawyers spread stories that
+        you are unstable, police on its payroll pull you over for nothing, and
+        anyone you try to tell the truth to is quietly visited the next day.
+
+- franchise: "Overlord"
+  earths: ["Overlord (Anime)"]
+  drawbacks:
+    - title: "Demiurge's Curiosity"
+      points: 15
+      text: >-
+        Ainz Ooal Gown has heard of you, and Demiurge has written a plan for
+        you. Shadow Demons report your every move, Nazarick's agents test your
+        powers with staged crises, and the end goal is a cell next to
+        Neuronist's interrogation chamber. If the Great Tomb of Nazarick has not
+        yet arrived, it arrives within your first year with you high on its
+        list.
+    - title: "Heretic of the Six"
+      points: 10
+      text: >-
+        The Slane Theocracy has declared you a threat to humanity and an affront
+        to the Six Great Gods. Sunlight Scripture squads ambush you with
+        summoned angels, Windflower Scripture spies poison your allies, and now
+        and then a member of the Black Scripture comes to finish the job
+        personally.
+    - title: "Copper Plate"
+      points: 5
+      text: >-
+        The Adventurers' Guild has registered you as a copper plate and refuses
+        to reconsider. Clerks hand you sewer jobs and goblin culls,
+        better-ranked teams take credit for your work, and nobles who hear of
+        your deeds assume you are lying. Every promotion takes twice the
+        paperwork and three times the proof.
+
+- franchise: "Overwatch"
+  earths: ["Overwatch"]
+  drawbacks:
+    - title: "Talon's Offer"
+      points: 15
+      text: >-
+        Talon's inner council has decided you will join them or die. Sombra digs
+        up everything about you, Widowmaker takes long shots from rooftops, and
+        Reaper shows up wherever you sleep. Doomfist considers turning you down
+        a personal challenge, and Talon keeps sending better agents until you
+        either sign on or bring the organization down.
+    - title: "Null Sector Priority"
+      points: 10
+      text: >-
+        Null Sector's omnic soldiers have flagged you as a threat to omnic
+        liberation. Their combat units target your location first in every
+        attack, hack nearby machines to report on you, and Ramattra personally
+        studies footage of your fights to design countermeasures.
+    - title: "Petras Act Violator"
+      points: 5
+      text: >-
+        Under the Petras Act, using your abilities in public counts as an
+        illegal vigilante operation. Each time you are caught on camera, Helix
+        Security and local police open a new file, your bank accounts get frozen
+        for review, and United Nations officials refuse to work with you.
+
+- franchise: "The Owl House"
+  earths: ["The Owl House"]
+  drawbacks:
+    - title: "Boiling Rain"
+      points: 5
+      text: >-
+        Storm clouds follow you around the Boiling Isles. Scalding rain falls on
+        you at the worst times, ruining your supplies and soaking you in burning
+        water, and the locals refuse to let you in once they notice the pattern.
+        Proper umbrellas cost far more than they should for you.
+    - title: "Wild Witch Warrant"
+      points: 10
+      text: >-
+        The Emperor's Coven has listed you as a wild witch who refuses a coven
+        sigil. Coven guards and abominations patrol for you, the Golden Guard
+        leads raids on any house that shelters you, and if caught you are
+        petrified and hung in the Conformatorium.
+    - title: "Belos's Interest"
+      points: 15
+      text: >-
+        Emperor Belos has learned what you are and wants it for the Day of
+        Unity. The full weight of the Emperor's Coven hunts you, his agents
+        infiltrate your friendships, and Belos himself takes the field when he
+        can. If his plan reaches completion, you are drained first.

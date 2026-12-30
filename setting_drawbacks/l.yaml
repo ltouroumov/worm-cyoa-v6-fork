@@ -1,0 +1,245 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "League of Legends"
+  earths: ["Runeterra (League of Legends)"]
+  drawbacks:
+    - title: "Bilgewater Bounty"
+      points: 5
+      text: >-
+        Someone in Bilgewater has posted a bounty on your head. Bounty hunters,
+        pirates and drunks with harpoons take their shot wherever you go near
+        the sea, and every port has a poster with your face. The bounty only
+        grows each time someone fails to collect it.
+    - title: "Mageseeker Warrant"
+      points: 10
+      text: >-
+        Demacia has decided that your powers are magic, and magic is forbidden.
+        Mageseekers armed with petricite shackles and blades hunt you across the
+        continent, and Demacia's allies are pressured to hand you over. If
+        caught, you face a lifetime in a petricite cell.
+    - title: "Thresh's Lantern"
+      points: 10
+      text: >-
+        Thresh the Chain Warden wants your soul for his lantern. Every year
+        during the Harrowing he comes for you with the Black Mist, and between
+        Harrowings his whispers follow you in the dark. Being dead does not save
+        you; that is just when his collection begins.
+    - title: "Bel'Veth's Appetite"
+      points: 15
+      text: >-
+        Bel'Veth, Empress of the Void, has tasted something of you and wants the
+        rest. Voidborn swarms burrow toward you from Icathia and beyond, and her
+        lesser creations hunt you everywhere in Runeterra. If she has yet to
+        emerge in your timeline, another Void-born herald hunts you on behalf of
+        the Watchers.
+
+- franchise: "Legend of The Galactic Heroes"
+  earths: ["Legend of The Galactic Heroes"]
+  drawbacks:
+    - title: "Inferior Genes"
+      points: 5
+      text: >-
+        The Empire's Inferior Genes Exclusion Law has your name on it. Imperial
+        nobles and officials treat you as defective and block every promotion,
+        and in the Alliance, Job Trünicht's Patriotic Knights Corps call you an
+        Imperial plant and vandalize your home.
+    - title: "Oberstein's File"
+      points: 10
+      text: >-
+        Paul von Oberstein has calculated that you are a danger to the
+        Lohengramm dynasty, or to its future. He does not hate you; he simply
+        arranges, with perfect patience, for you to be framed, isolated or
+        quietly removed. Before Reinhard's rise, the Social Order Maintenance
+        Bureau plays this role.
+    - title: "Terraist Target"
+      points: 15
+      text: >-
+        The Church of Terra has decided you stand in the way of humanity's
+        return to Earth. Its drugged faithful strike at banquets and hospitals,
+        its agents fund your enemies on both sides of the war, and the Grand
+        Bishop prays for your death. Its reach runs through Fezzan into every
+        capital.
+
+- franchise: "Legend of Zelda"
+  earths: ["Legend of Zelda"]
+  drawbacks:
+    - title: "Yiga Marked"
+      points: 5
+      text: >-
+        The Yiga Clan has put your name beside the hero's on its kill list. Its
+        footsoldiers pose as travelers and friendly merchants, and Blademasters
+        ambush you on lonely roads. In eras before the Yiga, another Sheikah
+        splinter cult does the job.
+    - title: "Gloom Wounds"
+      points: 10
+      text: >-
+        Wounds from Ganon's servants, Malice or Gloom no longer close on their
+        own. They stay raw, sapping your strength, until you find a Great Fairy,
+        a blessed spring or a Lightroot's glow. Long fights against monsters
+        leave you weaker each time.
+    - title: "Demise's Curse"
+      points: 15
+      text: >-
+        Demise's curse now falls on you as well as on Hylia's chosen. In every
+        era, his reborn hatred, Ganondorf, Ganon or Calamity Ganon, sees you as
+        an enemy to destroy, and his monsters patrol the roads for you. Even
+        when sealed, he sends dreams to your enemies.
+
+- franchise: "The Legendary Mechanic"
+  earths: ["The Legendary Mechanic"]
+  drawbacks:
+    - title: "Player Bait"
+      points: 5
+      text: >-
+        The Players have decided you are a quest-giver worth farming. They
+        follow you around, beg for missions, steal from you, and sometimes
+        attack just to see what drops. When killed they respawn and come back
+        with friends, and their forums argue about how to farm your favor.
+    - title: "Germinal Escapee"
+      points: 10
+      text: >-
+        The Germinal Organization believes you are one of its escaped
+        experiments and wants you back in the vat. Its assassins, enhanced
+        soldiers and informants hunt you across Planet Aquamarine and beyond. If
+        Germinal has already fallen, a Beyond Grade A mercenary takes the bounty
+        instead.
+    - title: "World Tree's Prey"
+      points: 15
+      text: >-
+        The World Tree Civilization has marked you for assimilation. Its
+        tree-soldiers and corrupted Beyond Grade A Supers track you between star
+        systems, and every planet you shelter on becomes a target for its
+        expansion. The Three Universal Civilizations will not rush to help you.
+
+- franchise: "Lego Ninjago"
+  earths: ["Lego Ninjago"]
+  drawbacks:
+    - title: "Collateral Citizen"
+      points: 5
+      text: >-
+        Your home, job and favorite noodle shop are always in the path of
+        whatever villain is attacking Ninjago City this season. Your apartment
+        is destroyed every few months, your insurer has stopped returning calls,
+        and the Ninja keep apologizing.
+    - title: "Vengestone Weakness"
+      points: 10
+      text: >-
+        Vengestone, the ore that blocks elemental power, now blocks your powers
+        too. Every villain in Ninjago seems to know it, and they come prepared
+        with chains, cuffs and blades of it. Whole prisons are built from the
+        stuff.
+    - title: "Chen's Staff"
+      points: 15
+      text: >-
+        Master Chen wants your power for his Staff of Elements. His Anacondrai
+        cultists kidnap you, invite you to rigged tournaments and wait at every
+        exit, and he will steal your abilities in a single duel if he can. If
+        Chen is out of the picture, another power thief carries on the hunt.
+
+- franchise: "Life is Strange"
+  earths: ["Life is Strange"]
+  drawbacks:
+    - title: "Prescott Problem"
+      points: 5
+      text: >-
+        The Prescott family owns Arcadia Bay, and they have decided you are a
+        problem. Police ignore your complaints, landlords evict you, and
+        Blackwell's principal finds reasons to expel you. Outside Arcadia Bay, a
+        local dynasty or mining company plays the same part.
+    - title: "Dark Room"
+      points: 10
+      text: >-
+        Mark Jefferson, a respected photography teacher, has chosen you as his
+        next subject. He drugs, kidnaps and photographs his victims in a hidden
+        bunker, and he is good at not being suspected. Outside Arcadia Bay,
+        another quiet predator with a camera and a respectable job takes his
+        place.
+    - title: "Storm Warning"
+      points: 15
+      text: >-
+        Every time your powers change something important, nature pushes back.
+        Omens follow: dead whales on the beach, snow on a sunny day, a doubled
+        eclipse. Keep going and a storm builds toward wherever you live, one
+        that will flatten the town unless you give up what you changed.
+
+- franchise: "Log Horizon"
+  earths: ["Log Horizon"]
+  drawbacks:
+    - title: "Briganteers' Prey"
+      points: 5
+      text: >-
+        Demiglas and the Briganteers of Susukino see you as easy prey.
+        Player-killers harass you in the field, steal your loot at every respawn
+        point they can reach, and Susukino's guards look the other way whenever
+        you complain.
+    - title: "Memory Toll"
+      points: 10
+      text: >-
+        If you can revive like an Adventurer, every death takes a memory with
+        it. Small ones at first, a song or a friend's face, then larger ones,
+        and the more you lose, the more the Genius monsters seem drawn to you.
+    - title: "Plant Hwyaden's Claim"
+      points: 15
+      text: >-
+        Plant Hwyaden, the guild that rules Minami under Nureha and Indicus, has
+        decided you will serve them or no one. Its spies, assassins and
+        Adventurer raids pursue you across Yamato, and any town that shelters
+        you finds its trade cut off.
+
+- franchise: "Lord of The Mysteries"
+  earths: ["Lord of The Mysteries"]
+  drawbacks:
+    - title: "Unregistered Beyonder"
+      points: 5
+      text: >-
+        Every orthodox church in Loen keeps a file on you as an unregistered
+        Beyonder. Nighthawks, Mandated Punishers and Machinery Hivemind teams
+        take turns bringing you in for questioning and searching your lodgings
+        for Sealed Artifacts.
+    - title: "Loss of Control"
+      points: 10
+      text: >-
+        Your powers now behave like an undigested potion. Overuse fills your
+        head with whispers and your body tries to change into something else.
+        Unless you take time to act in keeping with your abilities, you risk
+        losing control, and the Nighthawks deal with that the usual way.
+    - title: "True Creator's Gaze"
+      points: 15
+      text: >-
+        The Aurora Order has received a revelation that you matter to the True
+        Creator's return. Its fanatics, some of them high-Sequence, hunt you to
+        deliver you as a sacrifice, and any careless prayer near you might be
+        answered by something that wants you.
+
+- franchise: "Lore"
+  earths: ["Lore (Adventure Quest Worlds)"]
+  drawbacks:
+    - title: "Artix's Suspicion"
+      points: 5
+      text: >-
+        Artix von Krieger is sure you are undead, or about to be. The paladin
+        shows up with his axe and cheerful lectures, makes you sit through
+        blessings, and tells everyone in Battleon to watch you. He is wrong, but
+        very persistent.
+    - title: "Chaorruption"
+      points: 10
+      text: >-
+        Chaos has a foothold in you. When you lose your temper, your powers grow
+        wild and your body sprouts eyes, horns or tentacles, and the Lords of
+        Order's champions treat you as a Chaos Lord in waiting. Drakath sends
+        invitations.
+    - title: "Soul Contract"
+      points: 15
+      text: >-
+        You owe Nulgath the Archfiend a soul, and he has decided it is yours.
+        His Nation's fiends hunt you across Lore with contracts in hand, and
+        Dage the Evil wants you for his Undead Legion just to spite Nulgath.

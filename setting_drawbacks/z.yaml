@@ -1,0 +1,35 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Zootopia"
+  earths: ["Zootopia"]
+  drawbacks:
+    - title: "Night Howler Target"
+      points: 10
+      text: >-
+        Someone has a supply of Night Howler serum and wants to use it on you.
+        If they hit you with a dart, you go savage and lose control in front of
+        the city, and the ZPD and media assume the worst. If Bellwether is in
+        jail, a copycat from her old lab carries on.
+    - title: "Mr. Big's Displeasure"
+      points: 5
+      text: >-
+        You have offended Mr. Big, the arctic shrew crime boss. His polar bear
+        enforcers keep showing up to bring you in for a chat, his associates
+        make your business difficult, and he never forgets to threaten to ice
+        you.
+    - title: "Predator Stigma"
+      points: 5
+      text: >-
+        Whatever species you are, the city treats you as a dangerous predator.
+        Shopkeepers refuse to serve you, police officers stop and search you,
+        and prey residents carry fox repellent when you are near. Even Chief
+        Bogo assumes you started any trouble you are near.

@@ -1,0 +1,357 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Fairy Tail"
+  earths: ["Fairy Tail"]
+  drawbacks:
+    - title: "Property Damage"
+      points: 5
+      text: >-
+        Every building you damage is billed to you by the Magic Council, and you
+        damage a lot of buildings. Your guild takes it out of your job rewards,
+        mayors refuse you work, and Rune Knights show up after every fight with
+        paperwork and a growing list of complaints.
+    - title: "Dragon Seed"
+      points: 10
+      text: >-
+        Your powers carry the seed that turns Dragon Slayers into dragons. Every
+        time you push them hard, scales spread, your temper shortens and your
+        thoughts turn draconic. Push far enough and you become something
+        Acnologia would gladly hunt.
+    - title: "Book of Zeref"
+      points: 15
+      text: >-
+        Tartaros believes you are a living Book of Zeref, or that your powers
+        can wake one. Its Nine Demon Gates hunt you across Fiore, and Mard Geer
+        means to dissect you for the secret. If Tartaros has fallen, the
+        Spriggan 12 of the Alvarez Empire inherit the hunt.
+
+- franchise: "Fallout"
+  earths: ["Fallout"]
+  drawbacks:
+    - title: "Ghoulified"
+      points: 5
+      text: >-
+        Radiation has given you the ruined skin and rasping voice of a ghoul.
+        Diamond City, the NCR and plenty of settlements refuse you entry,
+        raiders treat you as target practice, and everyone half expects you to
+        go feral. Rad-X and stimpaks still work on you.
+    - title: "Rad Sponge"
+      points: 10
+      text: >-
+        Your body absorbs radiation like a sponge. A glowing puddle makes you
+        sick, Rad-X barely helps, and the Glowing Sea would kill you in an hour.
+        Most of the wasteland is mildly radioactive, so you spend much of your
+        life rationing RadAway.
+    - title: "Caesar's Mark"
+      points: 15
+      text: >-
+        Caesar's Legion has marked you as a profligate enemy. Frumentarii spies
+        sell your location, Legion assassins with machetes and bad manners come
+        for you, and Legate Lanius would love to display your body. If the
+        Legion is not active in your era, the Enclave hunts you instead.
+
+- franchise: "Familiar of Zero"
+  earths: ["Familiar of Zero"]
+  drawbacks:
+    - title: "Summoned Familiar"
+      points: 5
+      text: >-
+        A struggling student of the Tristain Academy of Magic summoned you as
+        her familiar, and the runes on your hand say so. Nobles treat you as her
+        property, servants are unsure where you fit in, and she expects you to
+        wash her laundry and step in front of fireballs.
+    - title: "Heretic of Brimir"
+      points: 10
+      text: >-
+        The Church of Romalia has declared you a heretic against Brimir. Pope
+        Vittorio's holy knights hunt you across Halkeginia, priests preach
+        against you, and devout commoners close their doors to you. Every nation
+        needs Romalia's goodwill, so no one is willing to protect you openly.
+    - title: "Joseph's Game"
+      points: 15
+      text: >-
+        King Joseph de Gallia, a bored Void mage, has made you a piece in his
+        game. His familiar Sheffield sends magical golems and assassins after
+        you, Gallian knights hunt you, and he will burn a city to watch your
+        reaction. He finds your powers interesting, which is the worst thing he
+        can find.
+
+- franchise: "Fate/Grand Order"
+  earths: ["Fate/Grand Order"]
+  drawbacks:
+    - title: "Reserve Master"
+      points: 5
+      text: >-
+        Chaldea has listed you as a reserve Master. You are called to briefings
+        at odd hours, sent on dangerous Rayshifts at short notice, and audited
+        constantly by Clock Tower inspectors who see you as a security risk. If
+        you refuse a mission, you hear about it for months.
+    - title: "Crypter's Project"
+      points: 10
+      text: >-
+        One of the Crypters has made you a personal project, backed by the
+        Lostbelt King they serve. Their Servants harass you, their schemes
+        target your allies, and they treat every encounter as an experiment.
+        Before the Lostbelts, an ambitious Clock Tower Lord takes their place.
+    - title: "King of Demon Pillars"
+      points: 15
+      text: >-
+        Goetia, the King of Demon Pillars, sees you as a flaw in his plan to
+        incinerate humanity. Demon Pillars disguised as people track you through
+        every Singularity, and Demon God Pillars rise from the earth to crush
+        you. If Goetia is gone, the Alien God takes up the grudge.
+
+- franchise: "Fate/Stay Night"
+  earths: ["Fate/Stay Night"]
+  drawbacks:
+    - title: "Kotomine's Interest"
+      points: 5
+      text: >-
+        Kirei Kotomine finds your suffering interesting. He nudges events so
+        that you suffer, tells other Masters useful things about you, and offers
+        you warm advice and very spicy mapo tofu at the church. He never attacks
+        you directly, which makes him impossible to stop.
+    - title: "Command Seals"
+      points: 10
+      text: >-
+        Command Seals have appeared on your hand, entering you in the Fifth Holy
+        Grail War. Other Masters know who you are, their Servants hunt you, and
+        you get no Servant unless you summon one. The war ends only when one
+        Master remains.
+    - title: "Sealing Designation"
+      points: 15
+      text: >-
+        The Mages' Association has declared you a Sealing Designation. Enforcers
+        come to preserve you, which means putting your brain in a jar and your
+        abilities in a collection. Executors of the Church may also come, and
+        they are less interested in preserving anything.
+
+- franchise: "Final Fantasy IX"
+  earths: ["Gaia (Final Fantasy IX)"]
+  drawbacks:
+    - title: "Garland's Concern"
+      points: 15
+      text: >-
+        Garland already knows you do not belong to Gaia's soul cycle and sees
+        you as a threat to his plan to let Terra's souls replace Gaia's. He
+        sends Genomes and the monsters of Terra after you, and if those fail,
+        Kuja is told to deal with you personally.
+    - title: "Brahne's Weapon"
+      points: 10
+      text: >-
+        Queen Brahne wants your powers as one more weapon for Alexandria's wars.
+        General Beatrix, the Black Mage soldiers and a fleet of airships are
+        sent to bring you back, alive if possible. If Brahne is already dead,
+        Kuja inherits the interest.
+    - title: "Mist-Sick"
+      points: 5
+      text: >-
+        The Mist affects you the way it affects monsters. Every hour you spend
+        breathing it on the Mist Continent makes you more irritable and
+        aggressive, and you have to travel above it by airship or hold your
+        temper with your teeth clenched.
+
+- franchise: "Final Fantasy VII"
+  earths: ["Gaia (Final Fantasy VII)"]
+  drawbacks:
+    - title: "Hojo's Specimen"
+      points: 15
+      text: >-
+        Professor Hojo has seen a sample of you and wants the rest. Shinra's
+        Science Department sends the Turks to bring you in, with SOLDIER and its
+        private army as backup. If Hojo is already dead, his successors in the
+        Science Department and his Deepground projects take over the file.
+    - title: "Jenova Cells"
+      points: 10
+      text: >-
+        You carry Jenova cells. Sephiroth can reach into your mind, plant false
+        memories and pull you north toward the Reunion, and in the years after
+        Meteorfall the cells give you Geostigma. Mako exposure makes all of it
+        worse.
+    - title: "AVALANCHE Suspect"
+      points: 5
+      text: >-
+        Shinra's Public Safety department lists you as an AVALANCHE terrorist.
+        Your face is on wanted posters across Midgar, the MPs stop you at every
+        train checkpoint, and anything that blows up while you are nearby gets
+        added to your record.
+
+- franchise: "Fire Emblem"
+  earths: ["Fire Emblem"]
+  drawbacks:
+    - title: "Branded"
+      points: 5
+      text: >-
+        You bear a Brand, the mark of mixed beorc and laguz blood. Both peoples
+        shun you, inns refuse you, and anyone who sees the mark assumes you are
+        cursed. Outside Tellius, people react to your mark with the same
+        suspicion.
+    - title: "Those Who Slither"
+      points: 10
+      text: >-
+        Those Who Slither in the Dark want your blood for their Crest
+        experiments. Their agents wear stolen faces, appear wherever you rest,
+        and are willing to destroy a town to capture you. Outside Fódlan, a
+        similar sorcerous cabal takes their place.
+    - title: "Fell Vessel"
+      points: 15
+      text: >-
+        The Grimleal believe you are the vessel for the Fell Dragon Grima.
+        Plegian dark mages hunt you, their rituals pull at your mind, and they
+        will sacrifice whole villages to bring you to their altar. If you are
+        not in Ylisse's era, the cult of whatever dark god rules your chosen
+        world takes the role.
+
+- franchise: "Five Nights at Freddy's"
+  earths: ["Five Nights at Freddy's"]
+  drawbacks:
+    - title: "Afton's Curiosity"
+      points: 15
+      text: >-
+        William Afton has noticed you and wants to know what your abilities
+        would do once sealed inside one of his machines. He stalks you through
+        Fazbear locations, lures you with friendly faces and sends his
+        animatronics after you at night. If he is already dead, he comes back as
+        Springtrap or a digital ghost carrying the same fascination.
+    - title: "The Mimic's Echo"
+      points: 10
+      text: >-
+        The Mimic has studied you and can wear your voice and a rough copy of
+        your shape. It turns up wherever Fazbear technology is stored, ambushes
+        you with your own words and leaves witnesses blaming you for what it
+        does. Destroying one body only sends it looking for another
+        endoskeleton.
+    - title: "Night Shift"
+      points: 5
+      text: >-
+        You are signed on as the night guard at a Freddy Fazbear's Pizza, and
+        Fazbear Entertainment's lawyers make sure you cannot quit. From midnight
+        to six the animatronics wander the halls, take you for an endoskeleton
+        without its suit, and try to stuff you into one. The pay is terrible.
+
+- franchise: "For Honor"
+  earths: ["For Honor"]
+  drawbacks:
+    - title: "Apollyon's Wolf"
+      points: 15
+      text: >-
+        Apollyon has decided you are a wolf among sheep and wants to see how
+        much war it takes to break you. The Blackstone Legion sends warlords,
+        champions and whole war parties to test you, and burns the villages that
+        shelter you to make the point. If Apollyon has already fallen, her
+        surviving loyalists carry on in her name.
+    - title: "Blood Price"
+      points: 10
+      text: >-
+        You killed the son of a Warborn chieftain, and the clan has sworn a
+        blood feud. Every raiding season a longship of Raiders, Berserkers and
+        Shaman lands wherever you are, and each crew that fails is replaced by
+        one that has learned from its mistakes.
+    - title: "Duelist's Code"
+      points: 5
+      text: >-
+        You cannot refuse a formal challenge. Any Knight, Viking, Samurai or Wu
+        Lin warrior who calls you out gets a fair one-on-one duel, fought with
+        blades and without help. Word of this spreads, and a steady trickle of
+        heroes comes to prove themselves against you.
+
+- franchise: "Freedom Planet"
+  earths: ["Freedom Planet"]
+  drawbacks:
+    - title: "Brevon's Specimen"
+      points: 15
+      text: >-
+        Lord Brevon has learned of your abilities and wants them for his
+        conquest of Avalice. General Serpentine, his robot armies and his
+        brainwashing labs are pointed at you, and Brevon is happy to take a few
+        kingdoms apart to get you. If Brevon is already defeated, Merga takes up
+        the hunt in his place.
+    - title: "Kingdom Stone Thief"
+      points: 10
+      text: >-
+        Shang Tu, Shang Mu and Shuigang are all convinced you stole or tampered
+        with the Kingdom Stone. The Royal Magister's guards have a warrant,
+        Shuigang's army has orders to bring you in, and Shang Mu wants you as a
+        bargaining chip. Proving otherwise means finding the real culprit first.
+    - title: "Red Scarves' Mark"
+      points: 5
+      text: >-
+        The Red Scarves thieves' guild has put you on its list of easy marks.
+        Your belongings, money and anything shiny go missing on a regular basis,
+        and the gang treats getting caught as part of the fun. Their hideouts
+        are full of traps if you go to get things back.
+
+- franchise: "Frieren: Beyond Journey's End"
+  earths: ["Frieren: Beyond Journey's End"]
+  drawbacks:
+    - title: "Remnants of the Demon King"
+      points: 15
+      text: >-
+        The demons who survived the Demon King's fall have marked you as the
+        greatest threat since Himmel's party. Generals like Aura the Guillotine
+        and the Sages of Destruction send their retainers after you, then come
+        in person, each with centuries of study in a single spell and a voice
+        that lies as easily as it breathes.
+    - title: "Mana Laid Bare"
+      points: 10
+      text: >-
+        You cannot suppress or disguise your mana the way Frieren does. Every
+        trained mage and demon reads your full strength at a glance, so demons
+        never fight you when they cannot win and always ambush you when they
+        think they can, and nobody underestimates you.
+    - title: "Unlicensed"
+      points: 5
+      text: >-
+        The Continental Magic Association does not recognize you. Without a
+        First-Class Mage license you are barred from the Northern Plateau and
+        turned away at border forts, and passing the exam means a dungeon full
+        of rivals and an interview with Serie, who may fail you on a whim.
+    - title: "Chest Weakness"
+      points: 5
+      text: >-
+        You cannot walk past an unopened treasure chest. Even when every
+        detection spell says it is a mimic, you open it anyway, and you spend a
+        lot of time with your head inside a monster's mouth while your
+        companions pull you out by the legs.
+
+- franchise: "Fullmetal Alchemist: Brotherhood"
+  earths: ["Fullmetal Alchemist: Brotherhood"]
+  drawbacks:
+    - title: "Sacrifice Candidate"
+      points: 15
+      text: >-
+        Father has chosen you as one of the sacrifices for the Promised Day. The
+        Homunculi need you alive, so they watch and herd rather than kill: Pride
+        listens from every shadow, Envy wears the faces of your friends, and
+        when the day comes they will drag you to the center of the nationwide
+        transmutation circle.
+    - title: "Toll of the Gate"
+      points: 10
+      text: >-
+        You have already stood before Truth and paid a toll: an arm, a leg or
+        one of your senses. Your powers cannot restore it and nothing will grow
+        it back. Automail helps, but it rusts in the cold, aches in the rain and
+        needs constant expensive repairs.
+    - title: "Dog of the Military"
+      points: 10
+      text: >-
+        You hold a State Alchemist's silver watch. The stipend is generous, but
+        you must obey every order from Central and King Bradley, Ishvalans call
+        you a dog of the military, and Scar, who has killed a long list of State
+        Alchemists, has added your name to it.
+    - title: "Red Eyes"
+      points: 5
+      text: >-
+        You have the dark skin and red eyes of an Ishvalan. Amestrian soldiers
+        stop and search you, inns turn you away, and in the years around the
+        Ishval war you are treated as a rebel by default. Proving you are not
+        one rarely helps.

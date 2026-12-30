@@ -1,0 +1,80 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Yoko Tsuno"
+  earths: ["Yoko Tsuno"]
+  drawbacks:
+    - title: "Vinean Remnant"
+      points: 10
+      text: >-
+        A remnant faction of Vineans believes your abilities could restore their
+        lost power. Their agents, hidden among humans and in secret bases, try
+        to capture you with advanced weapons and machines, and they are patient
+        enough to wait years between attempts.
+    - title: "The Devil's Organ"
+      points: 5
+      text: >-
+        A scientist obsessed with the Devil's Organ, the medieval instrument of
+        torture under the castle on the Rhine, wants to test its lethal
+        resonance on you. He follows you across Europe and keeps finding new
+        allies to help him lure you into the cathedral.
+
+- franchise: "Youjo Senki"
+  earths: ["Youjo Senki"]
+  drawbacks:
+    - title: "Being X's Lesson"
+      points: 15
+      text: >-
+        Being X has taken an interest in your lack of faith. He arranges for
+        wars to break out wherever you go, steers enemy armies into your path
+        and promises it will stop once you sincerely pray. He does not care how
+        many others die in the process.
+    - title: "Assigned to the 203rd"
+      points: 10
+      text: >-
+        You have been drafted into the Imperial Army's 203rd Aerial Mage
+        Battalion under Major Tanya Degurechaff. She sends you to the deadliest
+        fronts, expects you to excel and treats desertion as a capital crime.
+        She also volunteers the battalion for every suicidal operation the
+        General Staff dreams up.
+    - title: "Enemy Nickname"
+      points: 5
+      text: >-
+        Enemy newspapers have given you a frightening nickname. The Republic,
+        the Entente and the Federation prioritize you in battle, put bounties on
+        your head and plan ambushes around your known routines. Your own side
+        uses the name in its propaganda, which only makes things worse.
+
+- franchise: "Yu-Gi-Oh!"
+  earths: ["Yu-Gi-Oh!"]
+  drawbacks:
+    - title: "Seal of Orichalcos"
+      points: 15
+      text: >-
+        Dartz has decided your soul would feed the Great Leviathan well. Doma's
+        Swordsmen challenge you to duels under the Seal of Orichalcos, where
+        losing means your soul is taken, and they also target your friends to
+        force you into duels. If Doma has not risen, the Dark Signers or
+        Iliaster take over.
+    - title: "Rare Hunters' Mark"
+      points: 10
+      text: >-
+        The Rare Hunters believe you hold a priceless card. They ambush you with
+        rigged duels, mind-controlled minions and Shadow Games, and stealing
+        your deck is only the beginning. If Marik is not active, another gang of
+        card thieves takes their place.
+    - title: "Kaiba's Rival"
+      points: 5
+      text: >-
+        Seto Kaiba has decided you are a rival worth crushing. He challenges you
+        publicly, hacks your records, bans you from Kaiba Corporation events and
+        reminds everyone that his Blue-Eyes White Dragon is better than anything
+        you have.

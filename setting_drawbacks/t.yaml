@@ -1,0 +1,340 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "The Talen Universe"
+  earths: ["The Talen Universe"]
+  drawbacks:
+    - title: "Spiked Hunter"
+      points: 15
+      text: >-
+        A Dalki commander has decided you are the fight that will earn its next
+        spike. It and its war party track you across planets, growing stronger
+        with every battle they survive, and when one falls a more heavily spiked
+        Dalki takes over the hunt. If the Dalki war has not begun in your era, a
+        vampire family's elite knights hunt you instead.
+    - title: "Settlement Blood Feud"
+      points: 10
+      text: >-
+        One of the vampire families of the Vampire Settlement blames you for the
+        death of their kin. Their leader sends knights and blood-skilled hunters
+        after you, and the other families quietly refuse to shelter you lest
+        they be dragged into the feud.
+    - title: "Level One"
+      points: 5
+      text: >-
+        Every ability registry rates you as a level one user, whatever you can
+        actually do. The original families sneer at you, the military academy
+        treats you as cannon fodder, and every promotion, contract or ability
+        book you want costs twice the effort to get.
+
+- franchise: "Tensura"
+  earths: ["Tensura"]
+  drawbacks:
+    - title: "Imperial Target"
+      points: 15
+      text: >-
+        The Eastern Empire wants your powers for Emperor Rudra's war. Its
+        armored corps, otherworlder agents and Kondo Tatsuya come for you, and
+        the Empire's spies watch every city where you stay. If the Empire has
+        already fallen, its surviving commanders carry on.
+    - title: "Holy Church Heretic"
+      points: 10
+      text: >-
+        The Western Holy Church has declared you a monster to be purged. Hinata
+        Sakaguchi and her Holy Knights hunt you, their Holy Field cripples your
+        abilities, and any Western nation must turn you over. If Hinata has made
+        peace, the Seven Luminaries keep up the hunt.
+    - title: "Summoner's Curse"
+      points: 5
+      text: >-
+        You were summoned by Farmus's court mages, and they put a binding curse
+        on your soul. They can always find you and cause you pain whenever you
+        defy their orders. The curse breaks when every caster is dead or a
+        strong enough Analysis skill removes it.
+
+- franchise: "The Terminator"
+  earths: ["The Terminator"]
+  drawbacks:
+    - title: "Termination Order"
+      points: 15
+      text: >-
+        Skynet has identified you as a threat to its future and sends
+        Terminators back in time to kill you. Each failure is followed by a
+        newer model, from T-800s to liquid-metal infiltrators that wear the
+        faces of people you trust. If Skynet never exists in your timeline,
+        Legion takes up the order.
+    - title: "Fixed Judgment Day"
+      points: 10
+      text: >-
+        Judgment Day cannot be stopped, only delayed, and it comes within your
+        first few years here. Whatever you do, the bombs fall, and you spend the
+        rest of your stay in the ruins with Hunter-Killers overhead and a
+        starving human Resistance around you.
+    - title: "Pescadero Patient"
+      points: 5
+      text: >-
+        You were committed to Pescadero State Hospital for raving about killer
+        machines, and you start as an escaped patient. The police have your
+        file, doctors like Silberman treat your every warning as a delusion, and
+        no one in authority believes a word you say about the future.
+
+- franchise: "Terragen Sphere"
+  earths: ["Terragen Sphere (Orion's Arm)"]
+  drawbacks:
+    - title: "Perversity's Notice"
+      points: 15
+      text: >-
+        A Perversity, an AI that has drifted into madness, has decided you would
+        be an interesting experiment. Its nanoswarms and stolen ships follow
+        you, and its traps reshape whole habitats. Only an archailect strong
+        enough to destroy it will end the hunt.
+    - title: "Memetic Exposure"
+      points: 10
+      text: >-
+        Your mind has no memetic shielding. Every advertisement, cult or
+        ideology designed by a transapient mind works on you, and an enemy can
+        turn you against yourself with a well-made song. Polities that notice
+        your weakness will quietly use it to steer you.
+    - title: "Baseline Status"
+      points: 5
+      text: >-
+        Every polity rates you as a baseline. Transapients treat you as a
+        curiosity, citizens treat you as a child, and you are bound by
+        Sephirotic laws designed to protect baselines from the dangerous tech
+        around them.
+
+- franchise: "Terraria"
+  earths: ["Terraria"]
+  drawbacks:
+    - title: "Blood Moon Magnet"
+      points: 5
+      text: >-
+        Whenever a Blood Moon rises, it rises over you. Zombies, Dripplers and
+        blood-crazed fish converge on wherever you stand, they open doors as if
+        they were never locked, and the townsfolk near you turn sour and raise
+        their prices. Each Blood Moon ends at dawn, but the next is never more
+        than a week away.
+    - title: "Voodoo Effigy"
+      points: 10
+      text: >-
+        The Voodoo Demons of the Underworld carry a doll made in your image.
+        Whenever one of them drops it into lava, the Wall of Flesh tears loose
+        from the depths and chases you sideways across the world until one of
+        you dies. Killing it does not end the matter: the world grows harsher,
+        and the demons simply make another doll.
+    - title: "Lunatic Sacrifice"
+      points: 15
+      text: >-
+        The Lunatic Cultists are convinced your death on the Dungeon steps will
+        wake the Moon Lord. Robed devotees stalk you, the Lunatic Cultist
+        himself leads ambushes with ancient dragons and phantasm magic, and when
+        they lose a battle the celestial pillars rain their armies down near
+        you. The cult only collapses once the Moon Lord is slain.
+
+- franchise: "Tokyo Ghoul"
+  earths: ["Tokyo Ghoul"]
+  drawbacks:
+    - title: "Dove's Dossier"
+      points: 15
+      text: >-
+        The CCG has given you an S-rating and a codename. Special Class
+        Investigators with squads and custom quinques hunt you through Tokyo's
+        wards, your face is printed in every CCG office, and the Washuu family
+        has taken a personal interest in why you exist.
+    - title: "RC Hunger"
+      points: 10
+      text: >-
+        Your body now runs like a ghoul's. Human food tastes like rot and makes
+        you sick, and only human flesh or coffee keeps you going. Go too long
+        without eating and the hunger takes over, and Anteiku's way of finding
+        corpses is the gentlest option on offer.
+    - title: "Gourmet's Obsession"
+      points: 5
+      text: >-
+        Shuu Tsukiyama has caught your scent and decided you are the finest dish
+        in Tokyo. He follows you, invites you to the Ghoul Restaurant, sends
+        flowers and appears at the worst moments. He is harmless only until he
+        gets hungry.
+
+- franchise: "The Tomorrow War"
+  earths: ["Tomorrow War, Zorich"]
+  drawbacks:
+    - title: "Concordian Dossier"
+      points: 10
+      text: >-
+        Great Concordia's intelligence service has marked you as a foreign
+        agent. Its operatives watch you, plant false reports against you, and
+        try to abduct you whenever you set foot in Concordian space, and their
+        clone soldiers are not the kind who give up.
+    - title: "Quarantine Flag"
+      points: 5
+      text: >-
+        You carry an alien disease picked up near the frontier. Every port's
+        medical services flag you, you are held in quarantine for weeks before
+        docking, and crews refuse to share a ship with you until someone proves
+        you are not contagious.
+
+- franchise: "Touhou Project"
+  earths: ["Touhou Project"]
+  drawbacks:
+    - title: "Lunar Impurity"
+      points: 15
+      text: >-
+        The Lunar Capital has judged you to be impure. The Watatsuki sisters'
+        Moon Rabbits carry out raids against you, Lunarian plans spread across
+        Gensokyo to remove you, and the Moon is willing to bend reality and
+        break the rules of the Spell Card system to clean you away.
+    - title: "Incident Suspect"
+      points: 10
+      text: >-
+        Reimu Hakurei believes you are behind the latest Incident and the next
+        one. She, Marisa Kirisame and whoever else is bored come after you in
+        danmaku duels, and every strange event in Gensokyo is blamed on you
+        until you prove otherwise.
+    - title: "Fading Belief"
+      points: 10
+      text: >-
+        Like Gensokyo's youkai and gods, your powers now depend on being
+        remembered. If the Human Village forgets about you, your strength fades,
+        and you must keep up your reputation through fear, faith or spectacle. A
+        season spent hiding in the Bamboo Forest leaves you noticeably weaker.
+    - title: "Spell Card Rules"
+      points: 5
+      text: >-
+        The Sages of Gensokyo hold you strictly to the Spell Card Rules. Every
+        serious quarrel must be settled by a danmaku duel that you can lose, and
+        if you break the rules, Yukari Yakumo shows up personally to explain
+        them again.
+
+- franchise: "Tower of God"
+  earths: ["The Tower (Tower of God)"]
+  drawbacks:
+    - title: "Irregular Rumor"
+      points: 15
+      text: >-
+        The Tower believes you are an Irregular who opened the Gate from
+        outside. King Zahard's law says Irregulars must die, so the Zahard Army
+        and its princesses come for you, while FUG's Slayers want to recruit you
+        as their weapon whether you agree or not.
+    - title: "Headon's Amusement"
+      points: 10
+      text: >-
+        Headon, Guardian of the first floor, finds you entertaining. Your tests
+        become stranger and deadlier than anyone else's, test administrators
+        bend the rules against you, and on every floor you climb, someone
+        mentions that the rabbit-headed Guardian asked them to make things
+        interesting.
+    - title: "Thin Resistance"
+      points: 5
+      text: >-
+        Your body handles Shinsu poorly. The thicker Shinsu of the upper floors
+        leaves you short of breath and sluggish, every Baang or Shinsu attack
+        aimed at you hits harder than it should, and a lighthouse operator or
+        ranker will need to keep a protective field around you on high floors.
+
+- franchise: "Transformers"
+  earths: ["Transformers"]
+  drawbacks:
+    - title: "Decepticon Priority"
+      points: 15
+      text: >-
+        Megatron has made you a priority target. Soundwave monitors all
+        communications for you, Starscream's Seekers scramble the moment you
+        appear, and Shockwave wants your body for study. If Megatron has yet to
+        rise, another warlord of Cybertron takes up the order.
+    - title: "Quintesson Court"
+      points: 10
+      text: >-
+        The Quintessons have put you on trial in absentia. Their bounty hunters
+        and Sharkticons bring you before their court, where the innocent and the
+        guilty share the same fate, and escaping only means the trial starts
+        again in another galaxy.
+    - title: "Energon Dependence"
+      points: 5
+      text: >-
+        Your powers now run on Energon. Exert yourself and you need to refuel,
+        and Energon is scarce, guarded by both factions and sometimes stolen
+        from your stores. Run dry and you are left as sluggish as a Cybertronian
+        in stasis lock.
+
+- franchise: "Trinity Continuum"
+  earths: ["Trinity Continuum"]
+  drawbacks:
+    - title: "Aberrant Designation"
+      points: 15
+      text: >-
+        You are officially classed as an aberrant. In the Nova Age, Project
+        Utopia's Team Tomorrow hunts you, and in the Aeon era, every Psi Order
+        and the Aeon Trinity treat you as a threat to humanity. Bounties, strike
+        teams and psions come after you wherever you settle.
+    - title: "Quantum Taint"
+      points: 10
+      text: >-
+        Every time you push your powers hard, you accumulate Taint. Your body
+        grows strange deformities, your mind develops dangerous obsessions, and
+        over the years you start to resemble the monsters the world fears.
+        Holding back slows the Taint but never reverses it.
+    - title: "N! Celebrity"
+      points: 5
+      text: >-
+        The N! network has made you a star. Cameras follow you everywhere, your
+        private life is speculated upon on the evening news, and fans, stalkers
+        and would-be rivals show up uninvited. In eras without N!, the tabloids
+        of the time fill the role.
+
+- franchise: "Tsukihime"
+  earths: ["Tsukihime"]
+  drawbacks:
+    - title: "Serpent's Vessel"
+      points: 15
+      text: >-
+        Michael Roa Valdamjong, the Serpent of Akasha, has chosen you as his
+        next host. He sends Dead Apostles to wear you down and prepare you for
+        his reincarnation, and if that fails, he simply tries to kill you. If
+        Roa has been finally destroyed, another Dead Apostle Ancestor takes an
+        interest.
+    - title: "Burial Agency File"
+      points: 10
+      text: >-
+        The Holy Church's Burial Agency has filed you as a heretic. Executors
+        like Ciel and Narbareck's hand-picked agents carry Black Keys and Holy
+        Scripture against you, and churches across the world are told you must
+        be buried.
+    - title: "Mixed Blood"
+      points: 5
+      text: >-
+        You carry a trace of demon blood, like the Tohno line. In moments of
+        fury, the Inversion Impulse pulls at you, and the old families who know
+        the signs keep you watched and ready to put you down.
+
+- franchise: "TV World"
+  earths: ["TV World"]
+  drawbacks:
+    - title: "Evil Twin"
+      points: 10
+      text: >-
+        You have an evil twin with your face, your voice and a soul patch. They
+        frame you for crimes, steal your relationships and fake your death, and
+        no matter how many times they are exposed, the next season reveals they
+        survived.
+    - title: "Sweeps Week"
+      points: 10
+      text: >-
+        Every few months your life gets a ratings stunt. Amnesia, a surprise
+        pregnancy for someone close, a wedding crashed by a dead ex, a bus
+        crash: the writers see to it that nothing in your life stays calm for
+        long.
+    - title: "Laugh Track"
+      points: 5
+      text: >-
+        A studio audience laughs whenever something bad happens to you. Nobody
+        takes your pain seriously, your heartfelt speeches get applause instead
+        of answers, and the more you complain, the louder the laughter becomes.

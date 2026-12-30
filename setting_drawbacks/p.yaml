@@ -1,0 +1,495 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "Pacific Rim"
+  earths: ["Pacific Rim"]
+  drawbacks:
+    - title: "Precursor Specimen"
+      points: 15
+      text: >-
+        The Precursors want your body for their breeding vats. Every kaiju that
+        comes through the Breach is grown with a scent for you, and they make
+        landfall wherever you are rather than at the nearest coastal city. The
+        PPDC soon notices the pattern, and some officers would rather use you as
+        bait than protect you.
+    - title: "Kaiju Blue Lungs"
+      points: 10
+      text: >-
+        You breathed in Kaiju Blue and your body never recovered. Hard exertion
+        leaves you coughing blue-tinged blood, your stamina gives out halfway
+        through long fights, and every fresh exposure to a kaiju carcass knocks
+        you down for days. Doctors in the PPDC hospitals can slow it but not
+        cure it.
+    - title: "Bone Slum Debt"
+      points: 5
+      text: >-
+        You owe Hannibal Chau a large sum, and he takes payment in money, favors
+        or organs. His enforcers in the Hong Kong Bone Slums collect a cut of
+        everything you earn, and the black market kaiju dealers who work for him
+        will not sell to you until the debt is cleared.
+
+- franchise: "Pantheon"
+  earths: ["Pantheon"]
+  drawbacks:
+    - title: "Logorhythms Acquisition"
+      points: 15
+      text: >-
+        Logorhythms has learned about your abilities and wants your brain on a
+        scanning table. Corporate security teams with government cover try to
+        abduct you, and Stephen Holstrom believes an uploaded copy of you would
+        be worth any number of lawsuits. If they ever get you scanned, the copy
+        goes to work for them.
+    - title: "Ghost in the Wires"
+      points: 10
+      text: >-
+        A hostile Uploaded Intelligence has taken an interest in you. It runs
+        through every networked device you come near: it locks doors, reroutes
+        cars, empties accounts and leaks your secrets, and it can be anywhere
+        there is a connection. You will have to find where its servers are to
+        end it.
+    - title: "Person of Interest"
+      points: 5
+      text: >-
+        Alliance Telecom and several intelligence agencies have quietly flagged
+        you. Your calls and messages are recorded, your flights are always
+        delayed for secondary screening, and agents in bad suits keep turning up
+        to ask polite questions about what you are and who you work for.
+
+- franchise: "Paradox Space"
+  earths: ["Paradox Space (Homestuck)"]
+  drawbacks:
+    - title: "Doc Scratch's Guest"
+      points: 15
+      text: >-
+        Doc Scratch has written you into his plans for Lord English. He knows
+        what you will do before you do it, and he arranges accidents, betrayals
+        and doomed timelines around you to shape you into a useful piece.
+        Defeating him only works if you do something he did not foresee, and he
+        foresees nearly everything.
+    - title: "Imperial Culling Order"
+      points: 10
+      text: >-
+        Her Imperious Condescension has decided your blood color is a crime.
+        Highblood troll warriors, subjugglators and imperial drones hunt you,
+        and any troll who turns you in earns real status. If the Condescension
+        has not reached your world yet, her loyalists and drones do the work
+        until she arrives.
+    - title: "Obtuse Fetch Modus"
+      points: 5
+      text: >-
+        Your inventory now runs on a Sburb captchalogue deck with a ridiculous
+        fetch modus. You can only get items out in the order of a stack, by
+        solving a puzzle, or after answering trivia, and trying to force them
+        loose ejects everything at once. It never gets easier, and no one will
+        trade you a better modus.
+
+- franchise: "Pathfinder"
+  earths: ["Golarion (Pathfinder)"]
+  drawbacks:
+    - title: "Whispering Tyrant's Gaze"
+      points: 15
+      text: >-
+        Tar-Baphon, the Whispering Tyrant, wants your soul for his undead
+        armies. The Whispering Way's cultists, liches and necromancers follow
+        you everywhere. If he still sleeps in Gallowspire, the Way works to free
+        him and to have you ready as a gift when he wakes.
+    - title: "Hellknight Warrant"
+      points: 10
+      text: >-
+        The Order of the Nail has declared you a breaker of law. Hellknights in
+        plate armor pursue you through Cheliax and beyond, and House Thrune's
+        devil-bound diplomats make sure every lawful nation helps them. The
+        warrant ends only if you surrender or reform in front of an order's
+        tribunal.
+    - title: "Pathfinder Society Dues"
+      points: 5
+      text: >-
+        You are a field agent of the Pathfinder Society. Your venture-captain
+        keeps sending you on expeditions into ruins full of traps, the
+        Decemvirate's orders are never explained, and the Aspis Consortium sends
+        its own agents to get there first.
+
+- franchise: "Percy Jackson and the Olympians"
+  earths: ["Percy Jackson and the Olympians"]
+  drawbacks:
+    - title: "Olympian Grudge"
+      points: 15
+      text: >-
+        One of the major Olympians, likely Hera or Ares, blames you for an
+        insult you never meant. Storms find you on every trip, monsters are sent
+        with personal instructions, and mortals near you start acting strangely
+        hostile. The grudge lasts until you complete a quest that wins the god
+        over or until Zeus overrules them.
+    - title: "Big Three Scent"
+      points: 10
+      text: >-
+        To every monster, you smell like a child of Zeus, Poseidon or Hades.
+        Hellhounds track you across states, the Furies visit at night, and
+        anything from a Chimera to a drakon goes out of its way to attack you.
+        Camp Half-Blood's borders keep them out, but they wait at the edge.
+    - title: "Fatal Flaw"
+      points: 5
+      text: >-
+        Like every hero, you have a hamartia, and the Fates make sure it gets
+        tested. It might be pride, a grudge or too much loyalty, and at every
+        important choice it pushes you toward the wrong one. Gods and Titans can
+        see it at a glance and use it in their offers.
+
+- franchise: "Persean Sector"
+  earths: ["Persean Sector (Starsector)"]
+  drawbacks:
+    - title: "AI Inspection"
+      points: 15
+      text: >-
+        The Hegemony's AI Inspectorate is convinced you either use illegal AI
+        cores or are one. Inspection fleets show up at your colonies and
+        stations, demand searches, and attack when you refuse. Each fleet you
+        beat brings a larger one, and the Hegemony may eventually declare war on
+        anything that shelters you.
+    - title: "Pather Cell"
+      points: 10
+      text: >-
+        The Luddic Path has named you an abomination against the Lord's order. A
+        Pather cell works against you wherever you settle: they sabotage
+        industry, smuggle bombs into your ports, and raid with fleets of crude
+        converted freighters. Wiping out one cell only proves the zealots right,
+        and a new one forms within months.
+    - title: "Tri-Tachyon Loan"
+      points: 5
+      text: >-
+        You owe Tri-Tachyon a large loan at an absurd interest rate. They take a
+        slice of every trade, raise your docking fees in their space, and sell
+        your flight plans to anyone who asks. When payments are late, they hire
+        mercenaries to collect.
+
+- franchise: "Persona"
+  earths: ["Persona"]
+  drawbacks:
+    - title: "A God's Wager"
+      points: 15
+      text: >-
+        A god of humanity's darker wishes, whether Nyarlathotep, Izanami or
+        Yaldabaoth depending on the era, has picked you as the pawn in its game
+        against the Velvet Room. It twists the people around you, sends Shadows
+        tuned to your weaknesses, and offers you deals that seem reasonable. The
+        game ends only when you defeat it in its own domain.
+    - title: "Loose Shadow"
+      points: 10
+      text: >-
+        Your Shadow self has broken free and has every one of your powers. It
+        speaks your secrets aloud, mirrors your fighting style, and appears in
+        the Dark Hour, the TV World or the Metaverse whenever you go in. It
+        cannot be truly killed, only accepted, and it only lets you do that once
+        you admit what it says is true.
+    - title: "Shido's Loose End"
+      points: 10
+      text: >-
+        Masayoshi Shido's conspiracy thinks you know too much. Its people in the
+        police and prosecutors' office build a case against you, and a Black
+        Mask assassin tries to cause a mental shutdown in you through the
+        Metaverse. If Shido has not risen yet, a similar political cabal with a
+        Persona user for hire takes his place.
+    - title: "Student Life"
+      points: 5
+      text: >-
+        You are enrolled at a Japanese high school and have to keep it up. You
+        attend classes, sit exams and meet curfew, or your guardian, homeroom
+        teacher and the police start asking why. Most of your powers have to be
+        used after school, and failing grades come with a very public probation.
+
+- franchise: "Petrichor V"
+  earths: ["Petrichor V"]
+  drawbacks:
+    - title: "King of Nothing"
+      points: 15
+      text: >-
+        Mithrix sees you as the worst of his brother's vermin and comes to
+        finish you himself. Lunar Chimeras patrol your path, his constructs
+        ambush you at teleporters, and he descends from the moon whenever you
+        seem to be winning. If you arrive before he has stirred, his brother's
+        servants stand in until he wakes.
+    - title: "Rising Difficulty"
+      points: 10
+      text: >-
+        The planet escalates around you. Every hour you spend on the surface,
+        the monsters coming after you get stronger, faster and more numerous,
+        and elite variants start to show up. The count only resets when you
+        leave orbit or spend a full week resting in a ship or shelter.
+    - title: "N'kuhana's Faithful"
+      points: 5
+      text: >-
+        A small cell of N'kuhana cultists believes you are meant to be offered
+        to the Void. They leave Void Cradles in your path, chant outside your
+        camp at night, and try to push you into Void portals. They are weak but
+        stubborn, and new converts keep joining.
+
+- franchise: "Pokemon"
+  earths: ["Pokemon"]
+  drawbacks:
+    - title: "Evil Team Asset"
+      points: 15
+      text: >-
+        The region's evil team, whether Rocket, Magma, Aqua, Galactic, Plasma or
+        Flare, believes you are the key to its master plan. First grunts come
+        for you, then admins with trained aces, and finally the boss and their
+        legendary-grade schemes. Beating one team gets you noticed by the next.
+    - title: "Distortion Grudge"
+      points: 10
+      text: >-
+        Giratina blames you for disturbing the balance between worlds. Every few
+        weeks it pulls you into the Distortion World, where gravity and
+        direction follow its rules, and you have to fight or puzzle your way
+        back out. Its shadow shows up in reflections and still water to remind
+        you.
+    - title: "Unlicensed Trainer"
+      points: 5
+      text: >-
+        The Pokémon League has no record of you and won't issue you a trainer
+        card. Pokémon Centers charge you full price or turn you away, Gyms
+        refuse your challenges, and Officer Jenny and her Growlithe stop you to
+        check for stolen Pokémon every time you enter a new town.
+
+- franchise: "Pondsmith's Cyberpunk"
+  earths: ["Pondsmith's Cyberpunk"]
+  sources:
+    - "https://lr.sudovanilla.org/r/JumpChain/comments/1d1vy4p/cyberpunk_2077_pj_edition"
+  drawbacks:
+    - title: "Arasaka Liability"
+      points: 15
+      text: >-
+        Arasaka has decided you are a security risk to be removed.
+        Counterintelligence teams track your net traffic, corporate hit squads
+        come at you from every direction, and Adam Smasher is sent once the
+        others fail. In eras when Arasaka is shut out of Night City, Militech
+        takes the contract instead.
+    - title: "Borderline Humanity"
+      points: 10
+      text: >-
+        Your mind handles stress the way a heavy chrome user does. Long fights,
+        injuries and loss push you closer to cyberpsychosis: you black out,
+        attack whoever is nearest and come to with blood on your hands. Each
+        episode brings a MaxTac squad, and therapy only buys you time.
+    - title: "Trauma Team Debt"
+      points: 5
+      text: >-
+        Trauma Team pulled you out once on credit and you never paid. Collectors
+        call daily, your credit rating has crashed, and your card is flagged, so
+        when you are bleeding out, the AV flies right past you. Clinics on the
+        corporate side of town won't treat you either.
+
+- franchise: "The Power Fantasy"
+  earths: ["The Power Fantasy"]
+  drawbacks:
+    - title: "Telepathic Watch"
+      points: 5
+      text: >-
+        The Superpowers' telepath keeps a permanent line into your head. Your
+        thoughts are read whenever you are near anyone important, your plans
+        leak before you act on them, and every secret you keep becomes a
+        diplomatic incident. The intrusion is polite, persistent and very hard
+        to block.
+    - title: "Hell's Collection"
+      points: 10
+      text: >-
+        Hell believes you owe it something. Devils turn up with contracts in
+        your handwriting, minor fiends harass your allies and collectors try to
+        take what they think is theirs by force. Breaking the claim means
+        proving the contract false, which Hell does not make easy.
+    - title: "Seventh Superpower"
+      points: 15
+      text: >-
+        The world's governments and the six Superpowers have decided you are
+        powerful enough to count as a seventh. Treaties now name you as a
+        weapon, every major country tries to recruit or contain you, and at
+        least one Superpower thinks the safest move is a pre-emptive strike.
+
+- franchise: "Power Rangers"
+  earths: ["Power Rangers"]
+  drawbacks:
+    - title: "Monster of the Week"
+      points: 15
+      text: >-
+        Rita Repulsa and Lord Zedd have made you their main target. Every week
+        Finster builds a monster designed to beat your powers, Putties attack
+        whenever you are out alone, and anything that gets too big gets
+        enlarged. In eras without Rita and Zedd, the current main villain takes
+        over the task.
+    - title: "Drakkon's Collection"
+      points: 10
+      text: >-
+        Lord Drakkon wants your powers for his collection. He crosses into your
+        reality with his Sentries and Ranger Slayer, studies your fights from
+        the shadows, and strikes when you are tired. If he hasn't started his
+        campaign yet, another dark Ranger from the Morphin Grid takes his place.
+    - title: "Zordon's Rules"
+      points: 5
+      text: >-
+        The Morphin Grid holds you to its three rules: never use your powers for
+        personal gain, never escalate a fight, and keep your identity secret.
+        Each time you break one, your powers drain to their weakest for a full
+        day, usually at the worst moment.
+
+- franchise: "Practical Guide to Evil"
+  earths: ["Practical Guide to Evil"]
+  drawbacks:
+    - title: "The Bard's Notice"
+      points: 15
+      text: >-
+        The Wandering Bard has decided your story needs a tragic ending. She
+        brings Heroes to your door, gets your allies to betray you, and pours
+        drinks for your enemies while humming. She never fights herself, and
+        killing her only seems to work for a little while.
+    - title: "Wrong Side of the Story"
+      points: 10
+      text: >-
+        Creation has cast you as the Villain in whatever story is going on.
+        Heroes who fight you gain sudden insight, perfect timing and miraculous
+        rescues, and your first two confrontations with any Hero go badly no
+        matter how prepared you are. You only win the third, and only if you
+        have planned for it.
+    - title: "Eyes of the Empire"
+      points: 5
+      text: >-
+        The Scribe has opened a file on you. Eyes of the Empire follow you
+        between towns, report on your contacts, and leak just enough to keep the
+        Callowan nobility and Praesi High Lords suspicious of you. Imperial
+        officials make every permit and passage cost twice as much.
+
+- franchise: "Problem Children Are Coming From Another World"
+  earths: ["Problem Children Are Coming From Another World"]
+  drawbacks:
+    - title: "Demon Lord's Game"
+      points: 15
+      text: >-
+        A Demon Lord has declared a Gift Game on you, with your powers and your
+        freedom as the prize. Its host community sends challengers and invades
+        your floor to force you to play by its rules. If you win, a stronger
+        Demon Lord picks up the challenge, possibly one backed by Ouroboros.
+    - title: "Lost Geass Roll"
+      points: 10
+      text: >-
+        You lost a Gift Game before you even understood Little Garden, and the
+        Geass Roll binds you to serve the community Perseus. Its members can
+        call on you for anything allowed by the contract, and breaking it costs
+        you your powers. You can buy back your freedom by winning a Gift Game
+        against them.
+    - title: "Nameless"
+      points: 5
+      text: >-
+        You belong to a community without a name or a flag. Shops like Thousand
+        Eyes treat you as a beggar, other communities refuse alliances and send
+        you only rigged games, and every slight goes unanswered until you earn a
+        name of your own.
+
+- franchise: "Project Moon"
+  earths: ["Project Moon"]
+  drawbacks:
+    - title: "Index Prescript"
+      points: 15
+      text: >-
+        The Index has issued a Prescript ordering your death. Proselytes and
+        Proxies come for you with blades and a calm sense of duty, each one more
+        skilled than the last, and a Messenger watches to make sure they follow
+        orders. The Prescript is only lifted once enough of them have failed to
+        make the Index lose interest.
+    - title: "Edge of Distortion"
+      points: 10
+      text: >-
+        Your heart is close to Distorting. When grief, rage or despair reach
+        their peak, your body twists into something monstrous that hurts
+        everyone nearby, and you only partly remember it afterward. Every Fixer
+        office that hears about you starts thinking about the bounty.
+    - title: "Night in the Backstreets"
+      points: 5
+      text: >-
+        You live in the Backstreets and have to keep its rules. At 3:10 in the
+        morning, when the Sweepers come for anyone out on the street, you must
+        be behind a locked door. Local gangs charge you protection money, and
+        rent always goes up when you can least pay it.
+
+- franchise: "The Promised Neverland"
+  earths: ["The Promised Neverland"]
+  drawbacks:
+    - title: "Shipping Number"
+      points: 5
+      text: >-
+        A five-digit shipping number is tattooed on your neck, marking you as
+        farm stock. Demons recognize it as a meal ticket, humans who know of the
+        farms treat you as a liability, and the Ratri Clan's records will flag
+        you as escaped livestock. Covering it never quite works.
+    - title: "Breach of the Promise"
+      points: 10
+      text: >-
+        Peter Ratri, head of the Ratri Clan and keeper of the Promise, sees you
+        as a breach of it. Armed clan agents, Grace Field's Mamas and Sisters
+        and every resource of the farm system are turned toward capturing or
+        killing you. If Peter is gone, the clan's next leader inherits the
+        order.
+    - title: "Premium Stock"
+      points: 15
+      text: >-
+        The demon aristocracy has graded you as premium-grade meat. Lord Bayon
+        and Lady Leuvis want you for their hunts at Goldy Pond, demon noble
+        families bid for your brain, and the farms want you back on their
+        tables. If the aristocracy has fallen in your era, feral demons pick up
+        your scent.
+
+- franchise: "PTJ Verse"
+  earths: ["PTJ Verse"]
+  drawbacks:
+    - title: "Workers' Contract"
+      points: 15
+      text: >-
+        The Workers company has decided you are a threat to its business. Its
+        affiliate leaders send crews to ambush you, buy off the police in your
+        district, and recruit or break anyone close to you. Its best fighters
+        wait until you are tired and then come in person.
+    - title: "Gun Park's Boredom"
+      points: 10
+      text: >-
+        Gun Park has heard you might be a real fight. He shows up without
+        warning, picks fights where you can't hold back, and keeps coming back
+        as long as you are interesting. If he ever gets bored, he goes after
+        your friends to make you interesting again.
+    - title: "Viral Clip"
+      points: 5
+      text: >-
+        A video of you fighting went viral on the fight networks. Every school
+        crew, ranked streamer and gang member with something to prove challenges
+        you on camera, and turning them down only makes the comments worse. Your
+        face is a meme all over Seoul.
+
+- franchise: "Puella Magi Madoka Magica"
+  earths: ["Puella Magi Madoka☆Magica"]
+  sources:
+    - "https://lr.sudovanilla.org/r/JumpChain/comments/1elo07q/puella_magi_tart_magica_jumpchain_v10"
+  drawbacks:
+    - title: "Walpurgisnacht's Path"
+      points: 15
+      text: >-
+        Walpurgisnacht is coming for your city, and you are what it wants. It
+        arrives within a few months of your arrival, crushes everything in its
+        path toward you, and brings a parade of familiars along. If you survive
+        and it is driven off, it comes back stronger the next year.
+    - title: "Clouding Gem"
+      points: 10
+      text: >-
+        Your powers now cloud like a Soul Gem. Every use darkens it, despair
+        darkens it faster, and only Grief Seeds taken from witches can clear it.
+        If it ever goes fully black, something terrible hatches from you. Kyubey
+        would very much like to watch.
+    - title: "Territorial Rival"
+      points: 5
+      text: >-
+        A veteran magical girl believes you are poaching witches on her turf.
+        She ambushes you on rooftops, steals Grief Seeds you earned, and lets
+        familiars grow into witches near your home just to make you pay. She
+        might come around once she sees you mean no harm.

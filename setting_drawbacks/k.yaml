@@ -1,0 +1,314 @@
+# Setting drawbacks: drawbacks tied to one Alternate Earth, by franchise.
+#
+# The drawbacks.alt_earth build step turns them into choices in the Alternate
+# Earth Drawbacks tabs. Each franchise is linked to the Alternate Earth with the
+# same title (case, accents and punctuation aside), or to the titles in `earths`;
+# until such an Alternate Earth exists, its drawbacks are left out of the build.
+#
+# points: the Standard difficulty gain, one of 5, 10, 15, 20, 25, 30. Easy pays
+# 1.5x and Hard 0.5x, as most drawbacks do. `sources` lists the research the
+# drawbacks are based on; the build ignores it.
+
+- franchise: "K-Pop Demon Hunters"
+  earths: ["K-Pop Demon Hunters"]
+  drawbacks:
+    - title: "Fandom Villain"
+      points: 5
+      text: >-
+        A demon-run boy band has set its fans on you. Online, you are the
+        villain of every fandom war; in person, crowds of soul-dimmed fans
+        follow you, film you and mob your appearances. If the Saja Boys have not
+        yet debuted, another demon-made idol group plays the part.
+    - title: "Demon Patterns"
+      points: 10
+      text: >-
+        Your skin bears patterns like a demon's, and they spread whenever you
+        feel shame or anger. Huntr/x and their mentor Celine would take them as
+        proof you belong on the far side of the Honmoon and strike first. Hiding
+        them takes constant effort, and they grow each time you lie about them.
+    - title: "Gwi-Ma's Hunger"
+      points: 15
+      text: >-
+        Gwi-Ma has heard your soul from below and wants it. He whispers to you
+        at your lowest moments and sends his demons, some wearing idol faces, to
+        wear you down and drag you under. Every demon that fails is punished,
+        and the next one tries harder.
+
+- franchise: "Kagurabachi"
+  earths: ["Kagurabachi"]
+  drawbacks:
+    - title: "Kamunabi Registry"
+      points: 5
+      text: >-
+        Kamunabi has registered your powers as unlicensed sorcery. Its agents
+        demand regular check-ins, confiscate any enchanted gear they find on
+        you, and treat you as a suspect whenever a sorcery crime happens nearby.
+        Breaking the terms puts you on their arrest list.
+    - title: "Next Lot"
+      points: 10
+      text: >-
+        The Rakuzaichi auction house has listed you, or something you carry, as
+        an upcoming lot. Its guards and bounty-hunting sorcerers want you
+        delivered alive to the auction hall, and rich bidders send their own
+        retrievers ahead of time. The listing is pulled only when the auction
+        house falls.
+    - title: "Hishaku's Interest"
+      points: 15
+      text: >-
+        Hishaku believes you hold one of Kunishige Rokuhira's Enchanted Blades,
+        or know where one is hidden. Its sorcerers stalk you through Tokyo's
+        underworld, buy the yakuza clans you trust and use anyone close to you
+        as bait. They are patient, and they do not leave witnesses.
+
+- franchise: "Kamen Rider Multiverse"
+  earths: ["Kamen Rider Multiverse"]
+  drawbacks:
+    - title: "Destroyer of Worlds"
+      points: 5
+      text: >-
+        A man in a fedora named Narutaki is certain you will destroy the world.
+        He warns every Rider you meet that you are a menace, ruins your
+        alliances with half-truths, and now and then opens a silver aurora to
+        drop a stray monster in your path. He never stays to face you.
+    - title: "Driver Bound"
+      points: 10
+      text: >-
+        Your powers now answer only through a transformation belt. Without the
+        Driver on your waist and a moment to transform, they stay silent, and
+        the belt can be stolen, jammed, copied or hacked like any Rider's.
+        Villains of every series know to aim for it.
+    - title: "Remodeling Candidate"
+      points: 15
+      text: >-
+        Shocker, or whatever secret organization rules the shadows of your
+        series, has marked you as a perfect subject for remodeling. Combatmen
+        probe you every week, and each failure sends a stronger kaijin built to
+        counter your powers. Foundation X quietly funds whichever group is
+        closest to catching you.
+
+- franchise: "Kantai Collection"
+  earths: ["Kantai Collection (KanColle)"]
+  drawbacks:
+    - title: "Rival Admiral"
+      points: 5
+      text: >-
+        An ambitious Admiral at a rival naval base wants you under his command.
+        He files complaints about you with Naval Command, poaches anyone who
+        helps you and now and then sends his own fleet girls to escort you back
+        to his base, politely at first.
+    - title: "Supply Rations"
+      points: 10
+      text: >-
+        Your powers run on the same supplies as a fleet girl: fuel, ammunition,
+        steel and bauxite. Every serious use drains your stock, and Naval
+        Command rations what it hands out, so you spend your days on
+        expeditions, begging Admirals for supplies or stripping wrecks. Run dry
+        and your powers sputter out.
+    - title: "Princess's Grudge"
+      points: 15
+      text: >-
+        An Abyssal Princess is convinced you sank her in another life. Her fleet
+        of Re-class battleships, Wo-class carriers and endless destroyers hunts
+        you along every coast, and she rises again from the deep, angrier, each
+        time you sink her.
+
+- franchise: "Kekkai Sensen"
+  earths: ["Kekkai Sensen"]
+  drawbacks:
+    - title: "Organ Brokers"
+      points: 5
+      text: >-
+        Your organs are worth a fortune on Hellsalem's Lot's black market, where
+        Beyond surgeons pay well for anything unusual. Petty gangs and brokers
+        try to snatch you whenever you look tired, and you wake up in someone's
+        operating room more often than you would like.
+    - title: "Femt's Audience"
+      points: 10
+      text: >-
+        Femt, the King of Depravity, finds you entertaining. Every few weeks one
+        of his staged disasters breaks out around you, a monster riot, a
+        hijacked subway, an Otherworld beast on a rampage, arranged so that you
+        are both the best audience and the most likely suspect. Libra keeps
+        asking why you are always there.
+    - title: "Blood Breed's Fancy"
+      points: 15
+      text: >-
+        A Blood Breed elder has taken an interest in you. Nothing you own can
+        kill it; it can only be sealed by someone who learns its full name, and
+        until then its blood-rewritten puppets keep finding you. Libra will
+        help, once it is sure you are not the cause.
+
+- franchise: "Kenganverse"
+  earths: ["Kenganverse"]
+  drawbacks:
+    - title: "Fighter's Contract"
+      points: 5
+      text: >-
+        A corporation owns your fighting contract. When its business disputes go
+        to the Kengan Association, you fight in the underground matches, and
+        every loss costs your employer, and you, dearly. Breaking the contract
+        is settled by lawyers and hitmen alike.
+    - title: "Strongest Man's Interest"
+      points: 10
+      text: >-
+        Shen Wulong, the man called the strongest alive, wants to see what you
+        can do. He shows up without warning, in alleys, airports or your living
+        room, and fights you without rules or regard for bystanders. He leaves
+        only when you bore him or nearly kill him.
+    - title: "Kure Removal"
+      points: 15
+      text: >-
+        The Kure Clan, a family of assassins bred for power over thirteen
+        centuries, has been hired to kill you. Its members release their Removal
+        limiters for the job, and each failure sends a stronger relative. If the
+        contract falls through, the Wu Clan or Purgatory's fighters gladly take
+        it up.
+
+- franchise: "Kenshi"
+  earths: ["Kenshi"]
+  drawbacks:
+    - title: "Cannibal Scent"
+      points: 5
+      text: >-
+        The Cannibal tribes of the Cannibal Plains can smell you from miles off
+        and find you delicious. War bands of dozens raid wherever you camp, drag
+        off anyone near you who falls, and never stop coming no matter how many
+        you kill.
+    - title: "Escaped Property"
+      points: 5
+      text: >-
+        You bear a slave brand, and the United Cities record you as escaped
+        property. Samurai stop you at every gate, nobles' guards try to shackle
+        you, and the Slave Traders' bounty grows each time you resist. Your face
+        is on every bounty board between Heng and Stack.
+    - title: "Abomination Before Okran"
+      points: 10
+      text: >-
+        The Holy Nation has declared you an abomination before Okran. Paladin
+        patrols attack you on sight, Inquisitors scour the Border Zone for you,
+        and anyone who shelters you is burned as a heretic. The Phoenix himself
+        mentions you in sermons.
+
+- franchise: "Kill Six Billion Demons"
+  earths: ["Throne (Kill Six Billion Demons)"]
+  drawbacks:
+    - title: "Jagganoth's Memory"
+      points: 15
+      text: >-
+        Jagganoth, the Red Demiurge, remembers you from loops you never lived.
+        He sends his devils and fanatics after you, and when one of them fails,
+        he lets you know he will try something different next time. If the loop
+        resets, he still remembers.
+    - title: "Key Thief"
+      points: 10
+      text: >-
+        Throne is convinced you carry a Key of Kings in your head. Every devil
+        who dreams of royalty, every warlord in the Silver City and several
+        Demiurges want to pry it out, and they are not concerned with the
+        difference between a key and a skull.
+    - title: "Devil's Ledger"
+      points: 5
+      text: >-
+        You owe a devil money, and devils of Throne know how to collect. Debt
+        collectors with four arms show up at your door, your name is posted in
+        gambling dens and cheap taverns, and they add interest whenever they
+        have to travel.
+
+- franchise: "Kingdom Hearts"
+  earths: ["Kingdom Hearts"]
+  drawbacks:
+    - title: "Darkness Within"
+      points: 5
+      text: >-
+        Using your powers in anger lets darkness into your heart. Each time, the
+        pull grows stronger: whispers, a cold weight in your chest, Heartless
+        lingering nearby as if waiting. Keyblade Masters can sense it, and the
+        more cautious ones watch you the way they watched Terra.
+    - title: "Bright Heart"
+      points: 10
+      text: >-
+        Your heart shines so brightly that Heartless smell it across worlds.
+        Swarms appear wherever you rest, and villains like Maleficent mistake
+        you for one of the seven pure lights needed to open the door to Kingdom
+        Hearts. If your heart is ever taken, you will become one of them.
+    - title: "Chosen Vessel"
+      points: 15
+      text: >-
+        Master Xehanort has chosen you as one of his thirteen vessels. His
+        Seekers of Darkness try again and again to plant a fragment of his heart
+        in yours, by force, trickery or time travel. Before his rise, the
+        Foretellers' Union X wars over you instead.
+
+- franchise: "Kirby"
+  earths: ["Kirby"]
+  drawbacks:
+    - title: "Royal Grudge"
+      points: 5
+      text: >-
+        King Dedede is certain you stole his cake, his castle or his dignity,
+        and nothing will change his mind. Waddle Dees spy on you, Bandana Waddle
+        Dee apologizes on his behalf, and the King himself shows up hammer in
+        hand at the worst possible moments.
+    - title: "Hostile Acquisition"
+      points: 10
+      text: >-
+        The Haltmann Works Company has filed paperwork to acquire you. Invader
+        Armor squads and mechanized security drones arrive to collect the asset,
+        and Susie, the president's secretary, oversees the deal personally.
+        Rejecting the offer only prompts a more aggressive bid.
+    - title: "Dark Matter Vessel"
+      points: 15
+      text: >-
+        Dark Matter has decided your body is the perfect host. Its clouds drift
+        after you, possessing friends and wildlife to get close, and each time
+        you resist, Zero takes a little more interest. Possession attempts come
+        in your sleep, when your guard is lowest.
+
+- franchise: "KonoSuba"
+  earths: ["KonoSuba"]
+  drawbacks:
+    - title: "Axis Recruitment"
+      points: 5
+      text: >-
+        The Axis Cult has decided you would make a wonderful believer. Its
+        members ambush you with membership forms in every town, slip signups
+        into your groceries and pester your friends; visiting Arcanletia is a
+        nightmare. Refusing only convinces them you need more saving.
+    - title: "Crushing Debt"
+      points: 10
+      text: >-
+        You owe the Kingdom of Belzerg hundreds of millions of eris for property
+        damage you may or may not have caused. The Adventurer's Guild seizes
+        most of every quest reward, and Sena the prosecutor is eager to charge
+        you with treason the next time anything explodes.
+    - title: "Bounty of the Devil King"
+      points: 15
+      text: >-
+        The Devil King has marked you as a hero worth stopping. His generals
+        take turns with you: Verdia's undead knights, Hans's poisonous slime,
+        Sylvia's chimera troops, and worse. Each one you defeat is replaced, and
+        the Devil King's daughter keeps a scrapbook on you.
+
+- franchise: "Kung Fu Panda"
+  earths: ["Kung Fu Panda"]
+  drawbacks:
+    - title: "Chorh-Gom Escapee"
+      points: 5
+      text: >-
+        You are listed as an escaped prisoner of Chorh-Gom. Rhino guards ask for
+        your papers in every town, bounty hunters try their luck, and Master
+        Shifu insists on keeping an eye on you, which mostly means lectures. The
+        record cannot be cleared without the Emperor's seal.
+    - title: "Inner Peace Required"
+      points: 10
+      text: >-
+        Your powers now flow with your chi, and they only work as well as your
+        inner peace. When you are angry, afraid or ashamed, they sputter and
+        misfire. Masters can sense your imbalance and are glad to exploit it.
+    - title: "Kai's Collection"
+      points: 15
+      text: >-
+        Kai, the spirit warrior who steals the chi of masters, wants yours. His
+        jade zombies, made from masters he already took, come for you even in
+        the mortal realm, and in the Spirit Realm he waits in person. If Kai has
+        not yet escaped, another hungry spirit stalks you from the other side.
