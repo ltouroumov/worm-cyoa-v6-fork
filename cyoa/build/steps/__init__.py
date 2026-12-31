@@ -2,6 +2,7 @@
 
 from cyoa.build.registry import registry
 from cyoa.build.steps.check import CheckStep
+from cyoa.build.steps.earths import AltEarthsStep
 from cyoa.build.steps.export import ExportStep
 from cyoa.build.steps.format import FormatStep
 from cyoa.build.steps.media import MediaCleanStep, MediaExtractStep, MediaOptimizeStep
@@ -23,3 +24,4 @@ registry.register(MediaCleanStep)
 registry.register(PowersStep)
 registry.register(RowsBalanceStep)
 registry.register(RowsSortStep)
+registry.register(AltEarthsStep)

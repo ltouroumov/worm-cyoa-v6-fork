@@ -188,18 +188,6 @@ groups:
   rows:
   - group--dj3w
   - group--22wd1a
-- title: Alternate Earths
-  max_objects: 100
-  prefix: group--
-  rows:
-  - group--ut3t
-  - group--0xd7jq
-  - group--ocn9gp
-  - group--pbcjqa
-  sort:
-    rule: cyoa.sort:lexicographic
-    intervals:
-    - qtxn:head--AltEarDiv
 - title: Alternate Earth Modifiers (Franchise)
   max_objects: 100
   prefix: group--

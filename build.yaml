@@ -26,6 +26,19 @@ steps:
         - cyoa.patch.schema:ApplySchema
         - cyoa.patch:TrimSpaces
 
+  # --- Alternate Earths: data files and categories (before the image download) ---
+  - name: "Alternate Earths"
+    uses: earths.build
+    with:
+      data: alt_earths
+      categories: alt_earth_categories.yaml
+      legacy_title: "Alternate Earths (Page"
+      template: qe04
+      tabs_template: v62t
+      title: "Alternate Earths by Type"
+      image_dir: "${image_dir}"
+      image_url: "${image_url}"
+
   - name: "Fix image links"
     uses: patch
     with:
