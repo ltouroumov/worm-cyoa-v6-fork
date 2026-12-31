@@ -48,6 +48,19 @@ class FixConditionLabels(PatchBase):
         cond["beforeText"] = "Incompatible:"
 
 
+class FixAddonConditionLabels(PatchBase):
+  """Normalize the prefix and suffix of addon requirements.
+
+  The editor cannot change them on addons and fills in default text.
+  """
+
+  @patch(target="object.addon.condition")
+  def patch_labels(self, cond):
+    if cond["type"] in ("id", "or"):
+      cond["beforeText"] = "Required:" if cond["required"] else "Incompatible:"
+      cond["afterText"] = ""
+
+
 class FixMultiSelectCounters(PatchBase):
   """
   {

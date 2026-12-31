@@ -383,6 +383,18 @@ def visit_project(project: dict, visitor: "PatchBase"):
           parents={"project": project, "row": row_data, "obj": object_data},
           context=context,
         )
+        for condition in addon["requireds"]:
+          visitor.visit(
+            node_type="object.addon.condition",
+            node_data=condition,
+            parents={
+              "project": project,
+              "row": row_data,
+              "obj": object_data,
+              "addon": addon,
+            },
+            context=context,
+          )
 
       for points in object_data["scores"]:
         visitor.visit(

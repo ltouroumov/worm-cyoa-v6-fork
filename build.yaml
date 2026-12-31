@@ -62,6 +62,7 @@ steps:
         - cyoa.patch:FixScoreLabels
         - cyoa.patch:FixActiveFlags
         - cyoa.patch:FixConditionLabels
+        - cyoa.patch:FixAddonConditionLabels
         - cyoa.patch:ClearEditingFlag
         - cyoa.patch:FixMultiSelectCounters
         - cyoa.patch:KeyAddons
