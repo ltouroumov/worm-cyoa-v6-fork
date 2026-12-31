@@ -1,0 +1,149 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Jack the Giant Slayer
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/b/b4/Jack_the_Giant_Slayer_poster.jpg
+  origin_of_powers: Magic beans, an enchanted crown forged from a giant's heart.
+  major_threats: Giants of Gantua, led by the two-headed General Fallon, and the traitor Roderick.
+  major_powers: The kingdom of Cloister, King Brahmwell, the giants, the holder of the crown.
+  note: A medieval fairy-tale kingdom where a beanstalk reaches the realm of giants in the
+    sky. As long as the crown that commands the giants is held, they stay above.
+
+- title: James Cameron's Avatar
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg
+  origin_of_powers: Advanced human technology, avatars linked to engineered Na'vi bodies,
+    and Eywa, the planetary neural network of Pandora.
+  major_threats: The Resources Development Administration (RDA) and its soldiers, Pandora's
+    deadly fauna, the Na'vi clans if you anger them.
+  major_powers: The RDA, the Na'vi clans like the Omaticaya and the Metkayina, Eywa.
+  super_abilities: Neural bonds to creatures, avatar link.
+  note: Pandora, a lush moon of Alpha Centauri where humans mine and the native Na'vi resist.
+    The wildlife is dangerous and the forest is alive. You may choose which film you arrive
+    in.
+
+- title: Jentry Chau vs. the Underworld
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/Jentry_Chau_vs_the_Underworld_poster.png
+  origin_of_powers: Ancient Chinese supernatural power, demons and spirits from Chinese mythology.
+  major_threats: Demons and creatures of the underworld who seek Jentry's power.
+  major_powers: Jentry Chau and her family, the demons of the underworld.
+  super_abilities: Fire powers.
+  note: A modern world where a Chinese American teen with dormant fire powers is hunted by
+    demons who want what she carries. The supernatural stays hidden from most people, but
+    it is dangerous for anyone with power.
+
+- title: Jigokuraku
+  category: cultivation
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/4/4e/Jigokuraku_Vol_1.jpg
+  origin_of_powers: Tao, the life force that flows through all things, and the elixir of life
+    pursued on the island of Shinsenkyo.
+  major_threats: The Tensen, immortal beings ruling the island, monstrous creatures and the
+    Doshi, other convicts.
+  major_powers: The Tensen, the Yamada Asaemon clan, the Shogunate, Gabimaru and other convicts.
+  super_abilities: Tao manipulation, regeneration, ninja arts.
+  note: Edo-period Japan, where condemned criminals are sent to a mysterious island to find
+    the elixir of life. The island is beautiful and deadly, and its rulers turn people into
+    flowers.
+
+- title: Jimmy Neutron
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/a/a4/Jimmy_Neutron-_Boy_Genius_film_poster.jpg
+  origin_of_powers: Super-science invented by a boy genius.
+  major_threats: Yokians, Professor Calamitous, failed inventions gone wrong.
+  major_powers: Jimmy Neutron, Retroville, King Goobot and the Yokians.
+  note: A bright cartoon suburb where a boy inventor keeps saving the town from his own experiments
+    and from aliens. Almost nothing is truly lethal.
+
+- title: John Wick
+  category: grounded
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg
+  origin_of_powers: 'No supernatural powers: elite training and weapons.'
+  major_threats: The High Table, crime families, bounty-hunting assassins, the Adjudicator.
+  major_powers: The High Table, the Continental hotels, the crime families, the Bowery King.
+  super_abilities: Elite martial arts and marksmanship.
+  note: A world where the criminal underworld runs on strict rules, gold coins and markers.
+    Breaking them makes you the target of every assassin in the city.
+
+- title: Journey to the West
+  category: cultivation
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/commons/6/6a/Evl53201b_pic.jpg
+  origin_of_powers: Taoist immortality, Buddhist enlightenment, divine and demonic power.
+  major_threats: Demons who want to eat the monk's flesh to gain immortality, Bull Demon King,
+    the dangers of the journey to the West.
+  major_powers: The Jade Emperor and the Celestial Court, the Buddha and the bodhisattvas,
+    Sun Wukong, the Dragon Kings.
+  super_abilities: Shapeshifting, cloud travel, immortality, magic weapons.
+  note: A mythic version of ancient China full of gods, immortals and demons. A monk travels
+    to India for scriptures, guarded by powerful disciples, and every demon on the road wants
+    a piece of him.
+
+- title: Judge Dee
+  category: grounded
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/7/79/DetectiveDee.jpg
+  origin_of_powers: Martial arts, poisons, legendary weapons, and strange mysteries of Tang
+    China.
+  major_threats: Conspiracies in the imperial court, assassins, sea dragons and strange creatures.
+  major_powers: Empress Wu Zetian, the imperial court, the Da Lisi (Supreme Court) investigators,
+    Detective Dee.
+  super_abilities: Wuxia martial arts, sharp deduction.
+  note: Tang dynasty China, a world of political intrigue and baffling crimes where an investigator
+    must solve mysteries that seem supernatural. You may choose the classic mysteries or the
+    more fantastical films.
+
+- title: Jumanji
+  category: isekai
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/b/ba/Jumanji_%28second_logo%29.png
+  origin_of_powers: A magical board game that brings jungle dangers into the world or draws
+    players inside.
+  major_threats: Van Pelt, wild animals, poisonous plants, Zathura's aliens and robots.
+  major_powers: The game itself, the players.
+  super_abilities: Game avatar skills, extra lives.
+  note: Ordinary towns where a cursed board game can trap players or unleash the jungle. Inside
+    the game, players have only a few lives.
+
+- title: Jungle Juice
+  category: superhero
+  cost: 0
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128882-UxgmKbYEjuEz.jpg
+  origin_of_powers: A pesticide that gave some people insect abilities and wings.
+  major_threats: Insect-human gangs and groups who fight over territory, people who want to
+    expose or exploit insect humans.
+  major_powers: Insect-human groups, Su-min Jang, ordinary society.
+  super_abilities: Flight, insect strength, insect venoms and senses.
+  note: Modern South Korea where some people have become humans with insect wings and abilities.
+    They hide their powers from the public while rival groups fight in secret.
+
+- title: Jurassic Park
+  category: creatures
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg
+  origin_of_powers: Genetic engineering that brought back dinosaurs.
+  major_threats: Escaped dinosaurs, hybrid dinosaurs like the Indominus rex, unscrupulous
+    corporations.
+  major_powers: InGen, BioSyn, the dinosaurs, governments.
+  note: A modern world where dinosaurs were brought back to life, first on an island park
+    and later released across the world. You may choose which film you arrive in.

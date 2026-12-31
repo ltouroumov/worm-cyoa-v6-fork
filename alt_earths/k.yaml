@@ -1,0 +1,400 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: K Project
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/1/15/Kprojectpromoimage.jpg
+  origin_of_powers: The Dresden Slate, which grants power to Kings and their clansmen.
+  major_threats: Rival Kings and their clans, Jungle, the Colorless King.
+  major_powers: 'The Seven Kings: Silver, Gold, Red, Blue, Green, Grey, Colorless; HOMRA,
+    Scepter 4.'
+  super_abilities: Clan powers, colored auras.
+  note: Modern Japan, where the Dresden Slate chooses Kings who can grant powers to their
+    clans. The Kings must keep the peace, and if their power runs wild, a Sword of Damocles
+    falls.
+
+- title: Kaiju No. 8
+  category: creatures
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/c/cd/Kaiju_No_8.jpg
+  origin_of_powers: Kaiju biology, and suits and weapons made from kaiju remains.
+  major_threats: Kaiju outbreaks, Kaiju No. 9 and intelligent kaiju.
+  major_powers: The Japan Defense Force, Kafka Hibino, Mina Ashiro.
+  super_abilities: Combat suits, kaiju transformation.
+  note: Japan, where giant monsters appear regularly and the Defense Force fights them with
+    weapons made from their dead. It is dangerous but organized.
+
+- title: Kamen Rider Build
+  category: superhero
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/1/1a/Build_logo.png
+  origin_of_powers: Pandora Box, Fullbottles, Nebula Gas and Rider systems.
+  major_threats: Faust, Evolto, Blood Stalk, Smash monsters.
+  major_powers: Touto, Hokuto, Seito, the Kamen Riders.
+  super_abilities: Rider transformation.
+  note: Japan, split into three nations by the Pandora Box Sky Wall, heading to war. An alien
+    plots to use the box to destroy the planet.
+
+- title: Kamen Rider Ex-Aid
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/f/fd/Kamen_Rider_Ex-Aid_logo.png
+  origin_of_powers: The Bugster virus, Gamer Drivers.
+  major_threats: Bugsters, Genm Corp, Kuroto Dan, Masamune Dan.
+  major_powers: Cyber Rescue, Genm Corp, the Kamen Riders.
+  super_abilities: Rider transformation.
+  note: Japan, where a computer virus makes game characters into Bugster monsters that kill
+    people. Doctors fight back with Rider systems.
+
+- title: Kamen Rider Gavv
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/b/be/KRGavvLogo.png
+  origin_of_powers: Granute from another world, human emotions turned into food.
+  major_threats: The Stomach company and its Granute agents.
+  major_powers: The Stomach family, Kamen Riders, humans.
+  super_abilities: Rider transformation.
+  note: Modern Japan, where a Granute company hunts humans to turn them into sweets. A half-human
+    Rider defends them.
+
+- title: Kamen Rider Geats
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5c/KR-GeatsLogo.jpg
+  origin_of_powers: Desire Drivers, Jamato and the future audience.
+  major_threats: Jamato monsters, the Desire Grand Prix staff, the audience from the future.
+  major_powers: The Desire Grand Prix, Kamen Riders, Ace Ukiyo.
+  super_abilities: Rider transformation.
+  note: Japan, where a secret game called the Desire Grand Prix fights Jamato to protect the
+    world. Winners get any wish.
+
+- title: Kamen Rider Zero-One
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/8/82/KR-01-logo.png
+  origin_of_powers: AI Humagears, Hiden and ZAIA tech.
+  major_threats: Ark, MetsubouJinrai, ZAIA Enterprise.
+  major_powers: Hiden Intelligence, ZAIA, Humagears, Kamen Riders.
+  super_abilities: Rider transformation.
+  note: Near-future Japan, where AI robots called Humagears work alongside people but can
+    be turned against them.
+
+- title: Kane Pixels’ The Backrooms
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/commons/b/bb/HobbyTown_USA_Oshkosh_interior_under_construction_2002_%28The_Backrooms%29.jpg
+  origin_of_powers: A dimension beyond reality, opened by experiments.
+  major_threats: Hostile entities in the Complex, the Complex itself, getting lost forever.
+  major_powers: Async Research Institute.
+  note: An endless network of empty rooms beyond reality, discovered by a 1990s research institute.
+    You may arrive inside the Complex or at Async.
+
+- title: Katalepsis
+  category: urban
+  cost: -20
+  origin_of_powers: Brain math (hyperdimensional mathematics), Outside, mages, and Outsiders.
+  major_threats: The Eye, mage cults, Outsiders, Edward Lilburne.
+  major_powers: Heather Morell and her allies, mages, Outsiders.
+  super_abilities: Brain math, homo abyssus transformation.
+  note: Modern England, where reality is thin and those who touch Outside gain powers and
+    danger.
+
+- title: Katana Zero
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/d/da/Katana_Zero_cover.png
+  origin_of_powers: Chronos, a drug that gives limited foresight and time manipulation.
+  major_threats: Government programs, NULL soldiers, gangs.
+  major_powers: The government, the Chronos program, Zero.
+  super_abilities: Precognition, time slowing.
+  note: A neo-noir city where a drug-fueled samurai assassin carries out hits for a mysterious
+    handler. Chronos lets him see the future, but the drug is deadly.
+
+- title: Katanagatari
+  category: cultivation
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/a/a9/Katanagatari_volume_one.jpg
+  origin_of_powers: Martial arts, sword schools, and the twelve Deviant Blades forged by the
+    swordsmith Shikizaki Kiki, whose blades warp their wielders.
+  major_threats: The Maniwa Ninja Corps, wielders of the Deviant Blades, Princess Hitei and
+    the Owari Shogunate's intrigues, rogue swordsmen
+  major_powers: The Owari Shogunate, the Kyotouryuu school, the Maniwa Ninja Corps, Nanami
+    Yasuri, the Deviant Blade wielders
+  super_abilities: Swordless swordsmanship, superhuman martial techniques, ninjutsu, the unique
+    properties of each Deviant Blade
+  note: A stylized feudal Japan where a handful of martial artists are walking disasters.
+    The Shogunate is quietly hunting the twelve Deviant Blades, and anyone who holds one becomes
+    a target. You may arrive before or during Togame's sword hunt.
+
+- title: Katekyo Hitman Reborn
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e0/Katekyohitmanrebornvolumetwenty.png
+  origin_of_powers: Dying Will Flames, the seven Sky attributes, Mare, Vongola and Arcobaleno
+    Rings, Box Weapons, and illusions.
+  major_threats: The Varia, the Millefiore Family and Byakuran, the Vindice, the Kokuyo gang,
+    Daemon Spade, Checkerface, Mafia wars
+  major_powers: The Vongola Family, the Vindice, the Arcobaleno, Checkerface, the Millefiore
+    Family, the Cavallone and Shimon Families
+  super_abilities: Dying Will Mode, Hyper Dying Will Mode, Flame-based combat, Box Weapons,
+    mist illusions
+  note: A comedic world that hides a brutal underworld of Mafia Families fighting over Flames
+    and Rings. Strong Flames draw recruitment offers and assassination attempts alike, and
+    the Vindice punish anyone who breaks Mafia law. You may start in Namimori around the time
+    Reborn arrives.
+
+- title: Kekkaishi
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/8/83/Kekkaishi_manga_vol._1.png
+  origin_of_powers: Spiritual power, the Hazama-ryu barrier arts, ayakashi blood, and the
+    power-amplifying land of Karasumori.
+  major_threats: Ayakashi drawn to Karasumori, the Kokuboro, the Kokuboro's Kaguro, rogue
+    espers, Shadow Organization infighting
+  major_powers: The Shadow Organization and its Council of Twelve, the Sumimura and Yukimura
+    families, Masamori Sumimura, Tokine Yukimura, Yoshimori Sumimura, Karasumori
+  super_abilities: Kessai barriers, spirit sight, ayakashi transformation, shikigami, telepathy
+  note: Modern Japan, but at night ayakashi gather around Karasumori, a land that feeds them
+    power. Barrier masters guard it while the Shadow Organization watches from behind the
+    scenes. Strong newcomers will be noticed and either recruited or watched closely.
+
+- title: Kengan Ashura
+  category: cultivation
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/7/76/Kengan_Ashura%2C_volume_1.jpg
+  origin_of_powers: Martial arts trained to superhuman levels, secret clan techniques like
+    the Niko Style, and the Kure family's Removal.
+  major_threats: The Kure Clan, the Worm, the Purgatory fighters, ruthless corporate sponsors,
+    assassins
+  major_powers: The Kengan Association and its member corporations, Nogi Group, the Kure Clan,
+    the Worm, Kuroki Gensai, Tokita Ohma
+  super_abilities: Advance, Removal, Possession, the Niko Style, Demon Style, superhuman strength
+    and endurance
+  note: Modern Japan, where corporations settle business disputes through bare-knuckle fights
+    between hired gladiators. The matches are lethal and the stakes are company assets, but
+    outside the arena life is ordinary. You may arrive before the Kengan Annihilation Tournament.
+
+- title: Kengan Ashura/Omega
+  category: cultivation
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/7/76/Kengan_Ashura%2C_volume_1.jpg
+  origin_of_powers: Martial arts, secret clan techniques, the Connector, and the bloodline
+    traits of the Kure Clan and other ancient lineages.
+  major_threats: The Worm and its Connector, the Purgatory, the Kure Clan's rogue branch,
+    Taboo Descendants, corporate assassins
+  major_powers: The Kengan Association, the Purgatory, Nogi Group, the Kure Clan, the Worm,
+    Kuroki Gensai, Raian Kure, Narushima Koga
+  super_abilities: Removal, Advance, Superman Syndrome, the Niko Style, the Connector, superhuman
+    strength and resilience
+  note: 'The full span of Kengan Ashura and Kengan Omega: corporations fight with hired gladiators,
+    and the shadowy Worm is moving against the Kengan Association. Fights can kill and the
+    Worm infiltrates everything. You may arrive in either era.'
+
+- title: Kid Icarus Uprising
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/9/97/Kid_Icarus-Uprising_logo.jpg
+  origin_of_powers: Divine power granted by gods, Sacred Treasures, celestial weapons, and
+    the Rewind Spell and other divine magic.
+  major_threats: Medusa and the Underworld Army, Hades, Viridi and the Forces of Nature, the
+    Aurum, Pandora, the Chaos Kin
+  major_powers: Palutena and the Sacred Treasures, Hades, Viridi, Dark Pit, Pyrrhon, Pit
+  super_abilities: Power of Flight, divine weapons, miracles and powers granted by the gods
+  note: Gods wage open war over humanity, which mostly suffers as collateral damage. The Underworld
+    Army swarms the skies, the Forces of Nature think humans should be wiped out, and the
+    Aurum may invade. Pick a god's patronage or keep your head down.
+
+- title: Kiddy Grade
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/8/81/KG_cover.jpg
+  origin_of_powers: Genetic engineering and nanotechnology that give ES members unique abilities,
+    and advanced galactic technology.
+  major_threats: The Nouvlesse, corrupt GOTT leadership, rogue ES Members, Galactic Union
+    conspiracies, interstellar criminals
+  major_powers: The Galactic Union, GOTT and its ES Force, the Nouvlesse, Eclair and Lumiere,
+    the GOTT Chief
+  super_abilities: ES abilities such as Eclair's blade-like nanotech, Lumiere's electronic
+    hacking, superhuman strength and longevity
+  note: A far-future galactic union policed by GOTT, whose ES Members are enhanced agents
+    behind cheerful smiles. The Union's elite Nouvlesse treat ordinary people as disposable,
+    and the deeper secrets of the ES project are dark. Agents with unusual powers will be
+    recruited or hunted.
+
+- title: Kids Next Door
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/a/a9/KNDLogo.png
+  origin_of_powers: 2x4 Technology built from household junk, adult supervillain gadgets,
+    and occasional strange magic.
+  major_threats: Father, the Delightful Children From Down the Lane, Mr. Boss, Knightbrace,
+    Stickybeard, the Common Cold, Grandfather, teenagers
+  major_powers: The Kids Next Door, Global Command, Father, the Teen Ninjas, the Galactic
+    Kids Next Door
+  super_abilities: Gadgets, treehouse bases, decommissioning (memory erasure at 13)
+  note: A cartoon suburbia where kids fight a secret war against adult tyranny. Villains are
+    absurd and rarely deadly. Arrive as a kid to join the Kids Next Door, but beware of decommissioning
+    on your thirteenth birthday.
+
+- title: Kill La Kill
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/a/a9/Killlakillpromo.jpg
+  origin_of_powers: Life Fibers, alien parasitic threads that power Goku Uniforms and Kamui.
+  major_threats: Ragyo Kiryuin, Nui Harime, REVOCS Corporation, the Primordial Life Fiber,
+    Covers, the Elite Four
+  major_powers: Honnouji Academy, REVOCS Corporation, Nudist Beach, Satsuki Kiryuin, Ryuko
+    Matoi, Ragyo Kiryuin
+  super_abilities: Goku Uniforms, Kamui like Senketsu and Junketsu, Life Fiber regeneration,
+    Scissor Blades
+  note: Life Fibers secretly control human fashion and plan to consume humanity. Honnouji
+    Academy rules its town through ranked uniforms, while REVOCS prepares a world-ending event.
+    Clothing here is dangerous, so watch what you wear.
+
+- title: Killing Bites
+  category: cultivation
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/c/cb/Killing_Bites_volume_1_cover.jpg
+  origin_of_powers: Theriomorphosis surgery, which fuses human and animal genes, and the hidden
+    Theriomorph bloodline.
+  major_threats: The Destruction Game's lethal matches, rival zaibatsu, the Sakura Gang, aggressive
+    Theriomorphs
+  major_powers: The Four Great Zaibatsu, the Theriomorphs (Brutes), Hitomi Uzaki, Taizo Kuruma
+  super_abilities: Animal-hybrid transformation, superhuman strength, animal senses and natural
+    weapons
+  note: Modern Japan, where corporate giants settle disputes through deadly underground fights
+    between human-animal hybrids. Brutes are prized and expendable, and a newcomer with unusual
+    power will be targeted for recruitment.
+
+- title: Kim Possible
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kim_Possible_%28Disney_television_logo%29.svg/500px-Kim_Possible_%28Disney_television_logo%29.svg.png
+  origin_of_powers: Mystical Monkey Power, mad science, gadgets, and rare alien technology.
+  major_threats: Dr. Drakken, Shego, Monkey Fist, Senor Senior, the Lorwardians, Global Justice
+    rogues
+  major_powers: Global Justice, Team Possible, Dr. Drakken, Shego, Wade's tech
+  super_abilities: Mystical Monkey Power, Shego's plasma glow, martial arts, gadgetry
+  note: A bright cartoon world where supervillains are mostly bumbling and a teenage cheerleader
+    saves the day. Threats are real but rarely lethal. You may arrive in Middleton around
+    the start of the series.
+
+- title: King of Fighters
+  category: cultivation
+  cost: 0
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/21627.jpg
+  origin_of_powers: Martial arts, ki, ancient clan powers like the Kusanagi and Yagami flames,
+    the Orochi bloodline, and NESTS cloning science.
+  major_threats: Orochi and the Hakkesshu, NESTS, Those from the Past, Rugal Bernstein, Verse
+  major_powers: The Three Sacred Treasures clans (Kusanagi, Yagami, Yata), the Orochi bloodline,
+    NESTS, Ikari Warriors, Kyo Kusanagi, Iori Yagami
+  super_abilities: Pyrokinesis, psychic powers, ki blasts, superhuman martial arts
+  note: A world of tournaments where the fighting circuit hides ancient powers and global
+    conspiracies. Each tournament tends to draw out a hidden enemy trying to revive Orochi
+    or harvest fighters. You may choose which tournament saga you arrive in.
+
+- title: Kingdom Rush
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/a/a5/Kingdomrush_logo-1.png
+  origin_of_powers: Magic, sorcery, divine blessing, and the blood of mythical creatures.
+  major_threats: Vez'nan and his dark army, demons, orcs, goblins, the Saurians, undead, rogue
+    dragons
+  major_powers: The Kingdom of Linirea, King Denas, the Elves, the Wizard towers, Vez'nan
+  super_abilities: Sorcery, holy magic, elemental magic, necromancy
+  note: A high-fantasy kingdom constantly besieged by waves of monsters. Linirea depends on
+    its fortified towers and heroes to hold the roads. Expect frequent invasions and plenty
+    of work for a capable fighter.
+
+- title: Kingkiller Chronicles
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/TheNameoftheWind_cover.jpg
+  origin_of_powers: Sympathy, naming, sygaldry, alchemy, and the old powers of the Fae.
+  major_threats: The Chandrian, the Amyr, the Fae, the scrael, draccus, power-hungry nobles
+  major_powers: The University, the Amyr, the Chandrian, the Maer, the Adem, the Fae
+  super_abilities: Sympathy, naming, sygaldry, Ketan combat, alchemy
+  note: A medieval world where magic is learned through study, and the University is the center
+    of arcane learning. The Chandrian erase anyone who looks into them too closely. You may
+    arrive during Kvothe's time at the University.
+
+- title: Knight and Magic
+  category: isekai
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/5/5e/Knight%27s_%26_Magic_volume_1.jpg
+  origin_of_powers: Magic based on spell carving and magic circuits, magical beasts, and the
+    mechanical Silhouette Knights.
+  major_threats: Behemoth-class magical beasts, the Kingdom of Jaloudeck, the Bocuse Wilds,
+    rival nations
+  major_powers: The Fremmevira Kingdom, the Silver Phoenix Knight Order, the Kingdom of Jaloudeck,
+    Ernesti Echevalier
+  super_abilities: Magic spells, Silhouette Knight piloting, enchantment, magical engineering
+  note: A fantasy kingdom where giant magical robots protect towns from enormous beasts. Engineering
+    talent is worth as much as combat skill, and nations race to build better Silhouette Knights.
+    You may start in Fremmevira.
+
+- title: Knights of Sidonia
+  category: scifi
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/3/3b/Knights_of_Sidonia_vol._1.png
+  origin_of_powers: Bioengineering, Kabizashi spears, Heigus particle technology, and Gauna
+    hybrids.
+  major_threats: The Gauna, internal politics aboard Sidonia, Ochiai, the Benisuzume
+  major_powers: The Sidonia Defense Force, Captain Kobayashi, the Immortal Ship Committee,
+    the Gauna
+  super_abilities: Garde piloting, photosynthesis, enhanced humans, Gauna-hybrid abilities
+  note: Earth is gone, destroyed by the Gauna, and humanity survives aboard the massive colony
+    ship Sidonia. The Gauna are near-indestructible and can kill entire squadrons. A capable
+    pilot is invaluable, but survival odds are low.
+
+- title: Konjiki No Wordmaster
+  category: isekai
+  cost: -5
+  origin_of_powers: Magic, races' innate traits, Word Magic, and powers granted to summoned
+    heroes.
+  major_threats: The Demon Lord and the Evila, warring nations, monsters, rival summoned heroes
+  major_powers: The human kingdom of Victorias, the Evila (demons), the Gabranth (beastmen),
+    the Demon Lord, the summoned heroes
+  super_abilities: Word Magic, combat magic, racial traits
+  note: A fantasy world locked in war between humans, beastmen and demons. Summoned heroes
+    are exploited as weapons. The player may arrive as a fellow summoned hero or as an outsider.
+
+- title: Kuma Kuma Kuma Bear
+  category: isekai
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/9/90/Kuma_Kuma_Kuma_Bear_light_novel_volume_1_cover.jpg
+  origin_of_powers: Magic, game-like skills, and the overpowered bear equipment.
+  major_threats: Monsters, bandits, wyverns, scheming nobles
+  major_powers: Kingdom of Erfeuille, Adventurers Guild, Yuna, the Merchant Guild
+  super_abilities: Magic, skills, Summon Bears
+  note: A gentle fantasy world that feels like a game. Monsters exist but are manageable,
+    and adventurers can make a comfortable living. You may arrive at Crimonia.
+
+- title: Kyou Kara Maou!
+  category: isekai
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/0/02/Kyo_Kara_Maoh_light_novel_vol_1.png
+  origin_of_powers: Maryoku (demon magic), Houryoku (human holy magic), elemental spirits,
+    and the Forbidden Boxes.
+  major_threats: The Forbidden Boxes, Dai Shimaron, the Original King's lingering soul, human
+    kingdoms prejudiced against demons
+  major_powers: Shin Makoku, Dai Shimaron, Small Shimaron, Shou Shimaron, the Great Sage,
+    the Original King
+  super_abilities: Elemental magic, holy magic, Maou mode
+  note: A fantasy world where the demon kingdom Shin Makoku tries to keep peace with suspicious
+    human nations. Its Maou is a Japanese teenager who wants peace. Watch out for the Forbidden
+    Boxes, sealed horrors that tempt everyone.

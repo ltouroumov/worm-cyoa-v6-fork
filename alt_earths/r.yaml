@@ -1,0 +1,219 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Ra by qntm
+  category: scifi
+  cost: 0
+  origin_of_powers: Magic, discovered in the 1970s to be a real, rigorous engineering discipline,
+    cast through spoken incantations processed by a hidden system in orbit.
+  major_threats: Rogue mages, the Abolitionists, hostile actors seeking to seize control of
+    the magic system, the hidden truth behind magic itself
+  major_powers: National governments and militaries, academic magic departments, the Ferno
+    family, the Abolitionists
+  super_abilities: Spell casting, flight, force fields, matter transmutation, energy projection
+  note: A modern Earth where magic is an academic and industrial science, taught at universities
+    and used like any other technology. The origins of magic are not what anyone thinks, and
+    digging into them leads to conflicts on a planetary scale. You arrive in the present day
+    of the story.
+
+- title: Ragna Crimson
+  category: fantasy
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/f/f5/Ragna_Crimson_vol._1.png
+  origin_of_powers: Dragon biology, silverine weapons and the hybrid powers of those who merge
+    with dragon nature.
+  major_threats: Dragons, the Dragon Kings and their Ultimate dragons, Ultimate dragon familiars,
+    mass slaughter of human cities
+  major_powers: The Dragon Kings, Ultimate dragons, dragon hunters, Ragna, Crimson, human
+    kingdoms
+  note: Dragons rule the skies and humanity survives only through dragon hunters armed with
+    silverine. The strongest dragons are far beyond ordinary hunters and can wipe out entire
+    nations. Expect constant war with no safe place to hide.
+
+- title: Randy Cunningham 9th Grade Ninja
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/7/71/Randy_Cunnigham_title_card.jpg
+  origin_of_powers: The Ninja suit and the Nomicon, an ancient book of ninja knowledge; dark
+    magic from the Sorcerer; robotics.
+  major_threats: The Sorcerer, Hannibal McFist, Willem Viceroy, McFist robots, students stanked
+    into monsters
+  major_powers: The Ninja, McFist Industries, the Sorcerer, the Nomicon
+  super_abilities: Ninja martial arts, ninja gear, monster transformation from stanking
+  note: A cartoon version of the town of Norrisville, where an 800-year-old Ninja tradition
+    protects the town from a sealed Sorcerer. Threats are frequent but rarely lethal. You
+    arrive while Randy is in ninth grade.
+
+- title: Ratatouille
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/RatatouillePoster.jpg
+  origin_of_powers: None; the world has no powers beyond talking, cooking rats.
+  major_threats: Food critics, restaurant rivalries, health inspectors, exterminators
+  major_powers: Gusteau's restaurant, Anton Ego, the Paris culinary scene
+  note: A charming version of modern Paris where food is an art and a rat can become a great
+    chef. There is almost no danger. You may arrive at any point around the events of the
+    film.
+
+- title: Rave Master
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d6/Rave_Master%2C_Volume_1.jpg
+  origin_of_powers: Rave and Dark Bring stones, magic, and Etherion.
+  major_threats: Demon Card, King, Lucia Raregroove, Doryu, Endless, Mother Dark Bring, the
+    Oracion Seis
+  major_powers: The Rave Master, Demon Card, the Symphonia kingdom, Shiba Roses
+  super_abilities: Dark Bring powers, Rave powers, sword techniques, magic
+  note: A fantasy world scarred by the Overdrive, a catastrophe caused by the clash of Rave
+    and Dark Bring. Criminal syndicates armed with Dark Brings spread chaos while the Rave
+    Master tries to reunite the Rave stones. You may start around the time Haru begins his
+    journey.
+
+- title: RE:Monster
+  category: isekai
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d2/Re%2CMonster_light_novel_volume_1_cover.jpg
+  origin_of_powers: Monster evolution, absorption of what is eaten, divine protections from
+    gods, magic.
+  major_threats: Hostile monsters, adventurers, human kingdoms, rival monster clans, the Hero
+  major_powers: Rou's monster clan, human kingdoms, the gods, adventurer guilds
+  super_abilities: Absorbing abilities by eating, evolution into higher monster races, magic
+  note: A harsh fantasy world where monsters evolve by surviving and killing, and humans hunt
+    them for profit. Food chains are literal and everyone fights for survival. You may start
+    as a human or alongside Rou's goblin clan.
+
+- title: Reborn as a Space Mercenary
+  category: isekai
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx116552-JbPItoiWK3cS.jpg
+  origin_of_powers: Advanced technology, starships, cybernetics and psionic abilities.
+  major_threats: Space pirates, crystal lifeforms, hostile empires, criminal syndicates
+  major_powers: The Grakkan Empire, the Verthalz Empire, the mercenary guild, imperial nobility
+  note: A space opera galaxy like a game, where a skilled pilot with a good ship can get rich
+    as a mercenary hunting pirates. Danger is real but rewards are high. You may start with
+    a ship and mercenary credentials.
+
+- title: Record of Ragnarok
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/3/37/Record_of_Ragnarok_volume_1_cover.jpg
+  origin_of_powers: Divinity, Valkyrie Völundr weapons, human martial arts and legendary feats.
+  major_threats: The gods who voted to exterminate humanity, Zeus, Odin, Shiva, Hades, Beelzebub
+  major_powers: The gods of all pantheons, the Valkyries, Brunhilde, the human champions of
+    history
+  super_abilities: Divine powers, Völundr weapon forms, superhuman martial arts
+  note: 'The gods have decided to end humanity, and its only hope is Ragnarok: thirteen one-on-one
+    duels between gods and the greatest humans in history. If humanity loses, everyone dies.
+    You may arrive as the tournament begins.'
+
+- title: Red Rising
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/9/9b/Red_Rising_%282014%29.jpg
+  origin_of_powers: Genetic engineering, advanced technology, pulse armor, razors and gravBoots.
+  major_threats: The Society's Golds, the Sovereign, the Jackal, the Ash Lord, civil war,
+    rigid caste oppression
+  major_powers: The Society, Gold houses, the Sons of Ares, the Rising, the Rim Dominion
+  super_abilities: Engineered physiques of the color castes, Gold peerless combat skills
+  note: A far future solar system ruled by a brutal color caste system with Golds at the top
+    and Reds slaving in the mines of Mars. Rebellion turns into a war across the planets.
+    Your color and status shape everything; you may choose one.
+
+- title: Remembrance of Earth's Past
+  category: scifi
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/4/43/Remembrance_of_Earth%27s_Past_trilogy_book_covers.png
+  origin_of_powers: Technology only, from human science to Trisolaran sophons and cosmic weapons.
+  major_threats: The Trisolarans, sophons, the Droplet, the Earth-Trisolaris Organization,
+    dimensional strikes, the dark forest
+  major_powers: Trisolaris, the Planetary Defense Council, the Wallfacers, human space fleets,
+    unseen higher civilizations
+  note: An alien fleet is coming to conquer Earth, and sophons lock human physics in place.
+    The universe is a dark forest where revealing yourself invites annihilation by civilizations
+    that can collapse dimensions. Humanity's long-term survival is very much in doubt.
+
+- title: 'Remnant: From the Ashes'
+  category: apocalypse
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/e/ec/Remnant_cover_art.jpg
+  origin_of_powers: Dragon Heart relics, Root corruption, and traits and archetype skills
+    learned through survival.
+  major_threats: The Root, Root-infested creatures, the Dreamer's Nightmare, hostile otherworldly
+    beings
+  major_powers: Ward 13, Founder's Ward, the Iskal Queen, the Undying King
+  note: A post-apocalyptic Earth overrun by the Root, an interdimensional plague that has
+    consumed many worlds. Survivors hold out in small bunkers and travel through World Stones
+    to fight it. You may arrive at Ward 13.
+
+- title: Rise of the Teenage Mutant Ninja Turtles
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Nickelodeon_Rise_of_the_Teenage_Mutant_Ninja_Turtles.svg/500px-Nickelodeon_Rise_of_the_Teenage_Mutant_Ninja_Turtles.svg.png
+  origin_of_powers: Mutagen, mystic ninpō, Hidden City magic and Kraang technology.
+  major_threats: The Shredder, the Foot Clan, Baron Draxum, Big Mama, the Kraang
+  major_powers: The Hamato Clan, the Foot Clan, the Hidden City, Baron Draxum
+  super_abilities: Mystic ninpō, mutant abilities, martial arts
+  note: A bright, chaotic New York with a hidden city of yokai beneath it. Villains are colorful
+    and dangers are real but usually survivable. You arrive while the turtles are teenagers.
+
+- title: Risk of Rain
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/6/6c/Risk_of_Rain_Cover.png
+  origin_of_powers: Artifacts and items scattered across the planet, survivor training and
+    technology.
+  major_threats: Native monsters, Providence, endless waves of wurms and colossi, the difficulty
+    that rises over time
+  major_powers: Providence, the UES Contact Light survivors, the planet's native life
+  note: You crash on Petrichor V, a hostile alien planet whose life grows more dangerous the
+    longer you stay. Items with strange effects stack into great power for those who survive
+    long enough. Escape requires defeating Providence.
+
+- title: Risk of Rain 2
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/c/c1/Risk_of_Rain_2.jpg
+  origin_of_powers: Artifacts and items scattered across the planet, lunar technology, survivor
+    training.
+  major_threats: Mithrix, the Void, endless monster waves, rising difficulty over time
+  major_powers: Mithrix, the Void Fields, the UES Safe Travels rescue team
+  note: Petrichor V again, now ruled from the moon by Mithrix, with the Void creeping in from
+    beyond. Danger escalates the longer you stay, but items stack into huge power. You may
+    arrive with the rescue crew.
+
+- title: Rosario Vampire
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/4/4b/Rosario_%2B_Vampire_1.png
+  origin_of_powers: Monster species (yokai), vampire blood, magic and alchemy.
+  major_threats: Fairy Tale, Alucard, the Anti-Thesis, hostile monsters, monster students
+  major_powers: Yokai Academy, the Three Great Dark Lords, the Shuzen family, Fairy Tale
+  super_abilities: Vampire strength and regeneration, yokai forms, magic
+  note: Monsters live hidden among humans, and Yokai Academy teaches them to coexist. Students
+    fight often and some monsters want humanity destroyed. You may start as a student at Yokai
+    Academy.
+
+- title: Ruroni Kenshin
+  category: cultivation
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/c/cc/Rurouni_Kenshin_28.png
+  origin_of_powers: Sword styles and martial arts at superhuman skill levels.
+  major_threats: Shishio Makoto and the Juppongatana, Enishi Yukishiro, former Bakumatsu assassins
+  major_powers: The Meiji government, the Oniwabanshu, Hiko Seijuro, Himura Kenshin
+  super_abilities: Hiten Mitsurugi-ryu, superhuman swordsmanship
+  note: Japan in the early Meiji era, recovering from civil war, where master swordsmen still
+    roam. Most people are ordinary, but a few fighters can take on armies. You may arrive
+    when Kenshin settles in Tokyo.

@@ -1,0 +1,699 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: D.Gray-man
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/d/d3/D.Gray-man_1.png
+  origin_of_powers: Innocence (fragments of God's crystal), the Noah memories, Dark Matter,
+    Akuma creation.
+  major_threats: The Millennium Earl, the Noah Family, Akuma, the Fourteenth, Central Agency's
+    inhumane experiments.
+  major_powers: The Black Order and its Exorcists, the Vatican, the Noah Family, the Earl,
+    the Bookmen.
+  super_abilities: Innocence weapons, crystal-type Innocence, Noah abilities, Ark travel.
+  note: An alternate late 19th century where the Millennium Earl turns the grieving into Akuma
+    to end the world. Only Innocence can destroy Akuma, and the Black Order is not much kinder
+    to its own members. You may arrive as Allen Walker joins the Order.
+
+- title: Danganronpa
+  category: grounded
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/2/22/Danganronpaboxart.jpg
+  origin_of_powers: Ultimate Talents, the Hope's Peak Academy experiments, advanced technology.
+  major_threats: Junko Enoshima, Ultimate Despair, Monokuma killing games, the Tragedy, Despair
+    Remnants.
+  major_powers: Hope's Peak Academy, the Future Foundation, Ultimate Despair, Towa Group,
+    the Ultimates.
+  super_abilities: 'Ultimate-level skill in a single field: Ultimate Analyst, Ultimate Hope
+    and more.'
+  note: A world built around exceptionally talented students, which collapses into the Tragedy
+    when Junko Enoshima spreads despair. Killing games trap the talented, so beware anyone
+    who wants to lock you in a school. You may choose to arrive before or after the Tragedy.
+
+- title: Darksiders
+  category: apocalypse
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/4/42/Darksiders_Cover.jpg
+  origin_of_powers: Angelic and demonic power, the Charred Council, Nephilim heritage, Makers'
+    craft, Corruption.
+  major_threats: Absalom, Abaddon, the Destroyer, Lilith, Corruption, Hell's legions, the
+    Lord of Hollows.
+  major_powers: Heaven, Hell, the Charred Council, the Four Horsemen, the Makers, the Lord
+    of Bones.
+  super_abilities: Horseman forms, Chaoseater, reaper form, Void Walking.
+  note: Earth has been destroyed in a premature apocalypse; Heaven and Hell fight over the
+    ruins while the Charred Council enforces the balance. Humanity is all but extinct. You
+    may arrive a hundred years after the End War begins.
+
+- title: Darkstalkers
+  category: urban
+  cost: -10
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1952-7B9JqC6wOzt0.jpg
+  origin_of_powers: Demonic nature, vampirism, curses, alien power, the Majigen.
+  major_threats: Pyron, Jedah Dohma, Belial's successors in Makai, Demitri Maximoff, monster
+    hunters.
+  major_powers: Makai's noble houses (Aensland, Maximoff, Dohma), Pyron, the Darkhunters,
+    the Darkstalkers.
+  note: Monsters of the night live hidden alongside humanity, and fights for supremacy in
+    Makai and on Earth spill into human cities. Pyron's arrival from space threatens to consume
+    the world. You may arrive at Pyron's first invasion.
+
+- title: Darling in the Franxx
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/dc/DARLING_in_the_FRANXX%2C_second_key_visual.jpg
+  origin_of_powers: Magma energy, FRANXX mecha piloted in pairs, Klaxosaur technology, VIRM
+    technology.
+  major_threats: Klaxosaurs, VIRM, APE and Papa, the gradual loss of humanity in the Plantations.
+  major_powers: APE, the Plantations, the Klaxosaur Princess, the Nines, Dr. Franxx, the VIRM.
+  note: A far future where humans live in mobile Plantations, kept immortal and emotionless
+    by APE, while child pilots fight Klaxosaurs in FRANXX. The truth behind APE is far worse
+    than the Klaxosaurs. You may arrive as Hiro meets Zero Two.
+
+- title: Darwin's Game
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Darwin%27s_Game%2C_volume_1.jpg
+  origin_of_powers: The Darwin's Game app grants each player a Sigil, a unique supernatural
+    ability.
+  major_threats: Rival clans, Eighth Prince, Wang's ring, game moderators, the hidden organizers.
+  major_powers: Sunset Rain, Eighth Prince, the game's operators, powerful Sigil users.
+  super_abilities: 'Sigils: telekinesis, combat sense, creation, regeneration and more.'
+  note: Modern Japan where a mysterious death-game app pits Sigil users against each other
+    for points. Logging in once means you can't quit, and the players kill each other in public.
+    You may arrive as Kaname downloads the app.
+
+- title: DC Comics
+  category: superhero
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/f/f2/JLA-AlexRoss.jpg
+  origin_of_powers: Metagenes, alien biology, magic, the Speed Force, emotional spectrum rings,
+    advanced technology, divinity.
+  major_threats: Darkseid, the Anti-Monitor, Brainiac, Lex Luthor, the Joker, the Legion of
+    Doom, crises that reset reality.
+  major_powers: The Justice League, the Green Lantern Corps, Apokolips and New Genesis, Themyscira,
+    LexCorp, the Endless.
+  super_abilities: Flight, super strength, super speed, magic, power rings.
+  note: A universe full of superheroes, villains and cosmic threats, where the world is endangered
+    regularly and saved just as often. Heroes will notice you, as will villains looking for
+    leverage. You may choose your era of comics.
+
+- title: 'DC Comics: Absolute Superman'
+  category: superhero
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/c/cb/Absolute_Superman%2C_November_2024.webp
+  origin_of_powers: Kryptonian biology under a yellow sun, Kryptonian technology, metahumans,
+    Darkseid's energy.
+  major_threats: Lazarus Corp and its Peacemakers, Darkseid, corporate-backed militaries.
+  major_powers: Lazarus Corp, Superman, Absolute Batman, Absolute Wonder Woman, Darkseid.
+  note: A harsher version of the DC universe, empowered by Darkseid, where the heroes have
+    fewer advantages and corporations hold the power. Kal-El grew up on Krypton and arrives
+    as an outsider among the working poor. Powerful corporations treat super-powered people
+    as assets.
+
+- title: 'DC Comics: Animated Universe'
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/DC_Comics_logo.svg/500px-DC_Comics_logo.svg.png
+  origin_of_powers: Alien biology, metagenes, magic, technology, the Speed Force.
+  major_threats: Darkseid, Brainiac, Lex Luthor, Cadmus, the Legion of Doom, the Joker, Vandal
+    Savage.
+  major_powers: The Justice League and Watchtower, Apokolips, Cadmus, Batman, Superman, the
+    Green Lantern Corps.
+  note: 'The world of Batman: The Animated Series through Justice League Unlimited and Batman
+    Beyond. You may choose which point in the timeline you arrive. Cadmus and the government
+    worry about powerful newcomers.'
+
+- title: 'DC Comics: Arrowverse'
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/2/2c/DC_on_The_CW.jpg
+  origin_of_powers: Particle accelerator metahumans, the Speed Force, magic, aliens, the Lazarus
+    Pit, totems.
+  major_threats: The League of Assassins, Reverse-Flash, Damien Darhk, Savitar, the Dominators,
+    the Anti-Monitor.
+  major_powers: Team Arrow, Team Flash, the Legends, Supergirl and the DEO, the League of
+    Assassins, A.R.G.U.S.
+  note: A shared TV universe of vigilantes, speedsters, time travelers and aliens, mostly
+    centered in Star City and Central City. Crises regularly threaten all of reality. You
+    may arrive as Oliver Queen returns from the island.
+
+- title: 'DC Comics: Batman Beyond'
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Batman_Beyond_%28logo%29.svg/500px-Batman_Beyond_%28logo%29.svg.png
+  origin_of_powers: Advanced technology, splicing, metahuman abilities, the Batsuit.
+  major_threats: Jokerz gang, Derek Powers (Blight), Inque, Spellbinder, Shriek, Kobra.
+  major_powers: Neo-Gotham's Batman, Bruce Wayne, Wayne-Powers, the Justice League Unlimited.
+  note: A neon future Gotham decades after the original Batman retired. Gangs and corporate
+    villains thrive, but the city is far from hopeless. You may arrive as Terry McGinnis takes
+    up the suit.
+
+- title: 'DC Comics: CW Flash'
+  category: superhero
+  cost: -5
+  origin_of_powers: The particle accelerator explosion, the Speed Force, dark matter, Firestorm,
+    technology.
+  major_threats: Reverse-Flash, Zoom, Savitar, DeVoe, metahuman criminals.
+  major_powers: Team Flash and S.T.A.R. Labs, Central City Police, Earth-2's metahumans.
+  super_abilities: Super speed, Vibe's breaches, Firestorm, Killer Frost.
+  note: Central City after the S.T.A.R. Labs particle accelerator exploded and created dozens
+    of metahumans. Speedster villains come with time travel and multiverse incursions. You
+    may arrive just before the explosion.
+
+- title: 'DC Comics: DCEU'
+  category: superhero
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/DC_Comics_logo.svg/500px-DC_Comics_logo.svg.png
+  origin_of_powers: Kryptonian biology, Amazonian and divine heritage, Mother Boxes, magic,
+    the Speed Force.
+  major_threats: Darkseid, Steppenwolf, General Zod, Doomsday, the Enchantress, Black Adam.
+  major_powers: The Justice League, A.R.G.U.S., Task Force X, Atlantis, Themyscira, Apokolips.
+  note: A darker, grounded version of the DC universe where Superman's arrival forces the
+    world to confront aliens and gods. You may arrive before the Black Zero event. Governments
+    are wary of any powered person.
+
+- title: 'DC Comics: DCU'
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/DC_Studios_logo.svg/500px-DC_Studios_logo.svg.png
+  origin_of_powers: Kryptonian biology, metahumans, technology, magic, monsters.
+  major_threats: Lex Luthor and LuthorCorp, the Hammer of Boravia, rogue metahumans, monsters.
+  major_powers: Superman, the Justice Gang, A.R.G.U.S., LuthorCorp, Peacemaker, the Creature
+    Commandos.
+  note: A world where metahumans have been known for centuries and Superman is already working.
+    The government and corporations take an interest in any powered newcomer. You may arrive
+    shortly before Superman.
+
+- title: 'DC Comics: Hellblazer'
+  category: urban
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/d0/Hellblazer_1.jpg
+  origin_of_powers: Magic, occult rituals, demonic and angelic power, deals with the infernal.
+  major_threats: The First of the Fallen, Nergal, Heaven's agents, the Brujería, the Mnemoth,
+    ruthless occultists.
+  major_powers: Hell's ruling demons, Heaven, John Constantine, occult societies, ghosts and
+    spirits.
+  note: A grimy, modern Britain where magic is real but always costs something. Demons and
+    angels both play dirty, and the people around a magician tend to suffer for it. You may
+    arrive in the late 1980s London of John Constantine.
+
+- title: 'DC Comics: Lucifer'
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/6/60/Lucifer16.jpg
+  origin_of_powers: Divinity, angelic and demonic nature, the Creator's will, magic, and the
+    power of gods from many pantheons
+  major_threats: Rebel angels, the Basanos, Fenris and the end of creation, hostile pantheons,
+    the Lilim, demons of Hell
+  major_powers: Heaven and the Silver City, Hell, Lucifer Morningstar, the archangel Michael,
+    the Endless, Mazikeen and the Lilim
+  super_abilities: Creation and unmaking, angelic flight and fire, sorcery, prophecy
+  note: The Creator has withdrawn and creation itself is fraying, while Lucifer has abandoned
+    Hell and opened a door to a cosmos of his own. Gods, angels and demons treat mortals as
+    pieces in their games. Any power you show will draw the notice of beings who can unmake
+    you.
+
+- title: 'DC Comics: My Adventures With Superman'
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/6/62/My_Adventures_with_Superman_%282023%29.png
+  origin_of_powers: Kryptonian biology, alien technology, Kryptonite, and Kryptonian-tech
+    power suits
+  major_threats: Brainiac, Intergang, Task Force X, General Zod and Kryptonian invaders, Parasite
+  major_powers: Superman, Supergirl, Task Force X, the Daily Planet, Lex Luthor, Brainiac
+  super_abilities: Flight, super strength, heat vision, invulnerability, powered suits
+  note: A young Clark Kent has just started working at the Daily Planet in Metropolis alongside
+    Lois Lane and Jimmy Olsen, and the age of heroes is only beginning. Government agencies
+    are eager to capture or study anything super, and alien threats are growing in the background.
+
+- title: 'DC Comics: Smallville'
+  category: superhero
+  cost: 10
+  image: https://images.wikia.com/smallville/images/b/bc/Wiki.png
+  origin_of_powers: Kryptonite meteor mutations, Kryptonian biology, magic, alien technology
+  major_threats: Meteor freaks, Lex Luthor and LuthorCorp, Phantom Zone escapees, General
+    Zod, Brainiac, Doomsday, Darkseid
+  major_powers: Clark Kent, LuthorCorp, the Justice League, Checkmate, the Kandorians
+  super_abilities: Super speed, strength, heat and X-ray vision, meteor-induced powers
+  note: The meteor shower that brought Clark Kent to Earth seeded the small town of Smallville,
+    Kansas with Kryptonite, and people exposed to it develop strange and often dangerous powers.
+    Anyone showing unusual abilities attracts the attention of Lex Luthor and his father Lionel.
+    You may choose which season you arrive in.
+
+- title: 'DC Comics: Teen Titans'
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Teen_Titans.svg/500px-Teen_Titans.svg.png
+  origin_of_powers: Alien biology, magic, cybernetics, mutation, and training
+  major_threats: Slade, the Brotherhood of Evil, Trigon, the H.I.V.E., Brother Blood, the
+    Gordanians
+  major_powers: The Teen Titans, Titans East, the Brotherhood of Evil, Slade, Trigon
+  super_abilities: Starbolts and flight, dark magic, shapeshifting, cybernetic weapons, hex
+    magic
+  note: Jump City is protected by Robin, Starfire, Raven, Beast Boy and Cyborg from their
+    T-shaped tower, while villain academies train young criminals like Jinx. The tone is mostly
+    light, but Trigon's prophesied coming through Raven threatens the whole world.
+
+- title: 'DC Comics: Young Justice'
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/commons/3/3d/Young_Justice_title.png
+  origin_of_powers: Alien biology, magic, metagene activation, cloning, technology, and training
+  major_threats: The Light, the Reach, Darkseid and Apokolips, Project Cadmus, the League
+    of Shadows, Kobra cult
+  major_powers: The Justice League, the Team, the Light, the Reach, Apokolips, New Genesis
+  super_abilities: Kryptonian powers, speed force, magic, Martian shapeshifting and telepathy,
+    bio-ships
+  note: A world of covert operations where the young sidekicks of the Justice League run secret
+    missions while the Light manipulates governments and alien powers from the shadows. Metahuman
+    trafficking and alien invasion escalate across the seasons. Expect to be manipulated,
+    cloned or recruited if you stand out.
+
+- title: Dead Cells
+  category: fantasy
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/1/1f/Dead_cells_cover_art.png
+  origin_of_powers: Alchemy, the Malaise, cell parasites, and magic
+  major_threats: The Malaise plague, the King, the Collector, the Hand of the King, Malaise-infected
+    monsters
+  major_powers: The King, the Collector, the Hand of the King, the Queen
+  note: An island kingdom has been ravaged by the Malaise, a plague that turns people into
+    twisted monsters and has left the castle, prisons and villages full of hostile creatures.
+    The Collector experiments with cells and immortality. Survivors are few and nowhere is
+    safe.
+
+- title: Deadman's Wonderland
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Deadman_Wonderland_vol_01.png
+  origin_of_powers: The Branch of Sin, the blood manipulation of Deadmen, derived from the
+    Wretched Egg
+  major_threats: Deadman Wonderland's warden and staff, the Wretched Egg, the Undertakers,
+    Carnival Corpse fights, the Worm Eggs
+  major_powers: Deadman Wonderland prison, Tamaki Gengo, the Undertakers, Scar Chain, the
+    Japanese government
+  super_abilities: Branch of Sin blood weapons
+  note: Ten years after a great earthquake devastated Tokyo, the privately run prison Deadman
+    Wonderland sells executions and prisoner deathmatches as entertainment. Deadmen with blood
+    powers are forced into Carnival Corpse fights. Anyone with odd abilities risks being imprisoned
+    and experimented on.
+
+- title: Death Note
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/6/6f/Death_Note_Vol_1.jpg
+  origin_of_powers: Death Notes and Shinigami
+  major_threats: Kira, Shinigami, the Death Note, organized crime, investigators who will
+    hunt any supernatural killer
+  major_powers: Light Yagami, L, the Japanese task force, the Shinigami Realm, the Mafia
+  super_abilities: Shinigami Eyes, writing a name to kill
+  note: An ordinary modern world except for the Death Notes dropped by bored Shinigami. Kira
+    kills anyone who opposes him once he learns their name and face, so keep your real name
+    private. You may arrive before or after Light finds the notebook.
+
+- title: Deltora Quest
+  category: fantasy
+  cost: -5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/39482-YvHlt2IzwolS.jpg
+  origin_of_powers: The Belt of Deltora and its seven gems, sorcery, and magical creatures
+  major_threats: The Shadow Lord, the Grey Guards, the Ols, the Ak-Baba, the guardians of
+    the gems
+  major_powers: The Shadow Lord, the heir of Adin, the Resistance, the Shadowlands, the Seven
+    Tribes
+  note: The kingdom of Deltora has fallen under the tyranny of the Shadow Lord after the Belt
+    of Deltora was broken and its gems scattered. Spies, shape-shifting Ols and monsters guard
+    the lands. You may start as the quest to recover the gems begins.
+
+- title: Demon Accords
+  category: urban
+  cost: 0
+  origin_of_powers: Vampirism, lycanthropy, witchcraft, demonic possession, and divine gifts
+  major_threats: Rogue vampires, demons, dark witches and covens, rogue werewolves, hostile
+    supernatural factions
+  major_powers: Vampire clans, werewolf packs, witch covens, Chris Gordon, human authorities
+    aware of the supernatural
+  super_abilities: Vampiric strength and speed, shapeshifting, spellcasting
+  note: A modern Earth where vampires, werewolves, witches and other supernatural beings live
+    hidden under the Demon Accords, the treaty that keeps them secret from humanity. Breaking
+    the secret or the treaty draws enforcement from every side.
+
+- title: Demon's Souls
+  category: fantasy
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg
+  origin_of_powers: Souls, the Old One, the Deep Fog, soul arts, and faith miracles
+  major_threats: The Deep Fog, demons, the Old One, King Allant, soulless hollows, the Old
+    Monk
+  major_powers: The Old One, King Allant, the Maiden in Black, the Nexus, the archdemons
+  super_abilities: Soul arts magic, miracles, soul absorption
+  note: The northern kingdom of Boletaria has been swallowed by a colorless Deep Fog unleashed
+    when King Allant awakened the Old One, and demons feed on the souls of its people. The
+    fog is spreading to the rest of the world. Death here can leave you a soulless husk.
+
+- title: Demonbane
+  category: horror
+  cost: -30
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/4609.jpg
+  origin_of_powers: Grimoires, sorcery, Deus Machina, and the Outer Gods
+  major_threats: The Black Lodge, Master Therion, the Anticross, Nyarlathotep, Outer Gods
+    and Great Old Ones
+  major_powers: Hadou Financial Group, the Black Lodge, Al Azif, Demonbane, Liber Legis
+  super_abilities: Magic through grimoires, summoning and piloting Deus Machina
+  note: Arkham City is a metropolis under constant assault by the Black Lodge, a cult of sorcerers
+    with giant robots and a link to the Cthulhu Mythos. Grimoires grant great power at the
+    cost of sanity, and Nyarlathotep manipulates events toward an endless loop. Only Demonbane
+    stands against them.
+
+- title: Desolate Era
+  category: cultivation
+  cost: -20
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/56482-gVe6A20pIdaM.jpg
+  origin_of_powers: Cultivation, the Daos, Fiendgod bloodlines, and treasures
+  major_threats: Fiendgods, Immortals, demon sects, the Nether Underworld, rival cultivators,
+    Chaos Primordial beasts
+  major_powers: The Three Realms, immortal sects, Fiendgod clans, the Primal Chaos, Ancestors
+  super_abilities: Sword arts, Dao comprehension, magical treasures, immortal bodies
+  note: A xianxia world following Ji Ning, a reincarnated soul who rises from a mortal kingdom
+    to the Primal Chaos. Power is everything, the strong do as they please, and weaker cultivators
+    are killed for their treasures. The scale of power grows to the level of beings that create
+    worlds.
+
+- title: Devilman Series
+  category: horror
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/0/07/Devilman_Volume_1.png
+  origin_of_powers: Demons, demonic possession, Satan
+  major_threats: Demons, Satan (Ryo Asuka), human mobs and witch hunts, Demon Hunt
+  major_powers: Satan, the demons, Devilman, human governments, God
+  super_abilities: Demonic fusion, shapeshifting, flight, monstrous strength
+  note: Ancient demons are reawakening and fusing with humans, and Satan plans to wipe humanity
+    from the Earth. Paranoia turns humans against each other in brutal witch hunts against
+    anyone suspected of being a demon. The world is heading for an apocalypse.
+
+- title: Dexter’s Laboratory
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/commons/a/a3/Dexter-logo.png
+  origin_of_powers: Super-science and boy genius inventions
+  major_threats: Mandark, Dee Dee, failed experiments, occasional alien invasions
+  major_powers: Dexter, Mandark, Monkey, the Justice Friends
+  super_abilities: Inventions, robots, transformation rays
+  note: A cartoon suburb where boy genius Dexter runs a vast secret laboratory behind his
+    bedroom, which his sister Dee Dee keeps wrecking. Dangers are mostly comedic, and a sufficiently
+    clever inventor can build almost anything.
+
+- title: Diablo
+  category: fantasy
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/3/3a/Diablo_Coverart.png
+  origin_of_powers: Nephalem heritage, angelic and demonic power, sorcery, and the Worldstone
+  major_threats: The Prime Evils (Diablo, Mephisto, Baal), the Lesser Evils, Lilith, demonic
+    cults, the undead
+  major_powers: The Burning Hells, the High Heavens, the Angiris Council, the Horadrim, Nephalem
+    heroes
+  super_abilities: Sorcery, necromancy, holy magic, druidic shapeshifting
+  note: Sanctuary was created by an angel and a demon and is a battlefield in the Eternal
+    Conflict between Heaven and Hell. The Prime Evils keep returning to corrupt and slaughter
+    its people. You may choose which game you arrive in.
+
+- title: Dino Crisis
+  category: horror
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/3/38/Dino_Crisis.jpg
+  origin_of_powers: Third Energy and time distortion technology
+  major_threats: Dinosaurs, Dr. Kirk, Third Energy experiments, rival military forces
+  major_powers: S.O.R.T., Borginian military, Dr. Kirk, Regina
+  note: A secret research facility on Ibis Island has been overrun by dinosaurs pulled through
+    time by Third Energy experiments. Velociraptors and a Tyrannosaurus hunt anyone left alive.
+    Later events open time rifts that spread the problem further.
+
+- title: Dirk Gently
+  category: urban
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/5/59/Dirk_Gently_UK_front_cover.jpg
+  origin_of_powers: Time machines, ghosts, gods, and the fundamental interconnectedness of
+    all things
+  major_threats: Salaxala ghosts, the Norse gods, the Electric Monk, causal paradoxes
+  major_powers: Dirk Gently, the Norse gods, Professor Chronotis, St. Cedd's College
+  super_abilities: Holistic deduction, time travel
+  note: A mostly ordinary England where the strange and absurd keep happening to people around
+    Dirk Gently, a detective who believes in the fundamental interconnectedness of all things.
+    Events are rarely lethal on a global scale, but causality here is deeply odd.
+
+- title: Discworld
+  category: fantasy
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/4d/The_Colour_of_Magic_%28cover_art%29.jpg
+  origin_of_powers: Magic, narrative causality, belief, and the gods
+  major_threats: Things from the Dungeon Dimensions, the Auditors of Reality, elves, petty
+    gods, Ankh-Morpork's criminals
+  major_powers: Lord Vetinari, the City Watch, Unseen University, the witches of Lancre, Death,
+    the gods of Dunmanifestin
+  super_abilities: Wizardry, witchcraft, Headology
+  note: A flat world carried on the backs of four elephants on the turtle Great A'Tuin, where
+    belief shapes gods and stories shape reality. Ankh-Morpork is chaotic but run surprisingly
+    well under Lord Vetinari. Magic in excess attracts the Things from the Dungeon Dimensions.
+
+- title: Disgaea
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/d/d2/Disgaea_Hour_of_Darkness.jpg
+  origin_of_powers: Demonic biology, mana, item worlds, and level grinding
+  major_threats: Rival Overlords, demons, Celestia's angels, Earth Defense Force, Baal
+  major_powers: Overlords of the Netherworlds, Celestia, Laharl, Baal, the Prinny Corps
+  super_abilities: Skills and spells with absurd level scaling
+  note: The Netherworlds are ruled by Overlords whose power can reach ridiculous heights through
+    endless leveling. It is comedic but violent, with demons fighting constantly for the throne.
+    You may choose which Netherworld you arrive in.
+
+- title: Dishonored
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/65/Dishonored_box_art_Bethesda.jpg
+  origin_of_powers: The Void and the Mark of the Outsider
+  major_threats: The rat plague, the Overseers, Delilah Copperspoon, the Lord Regent, assassins,
+    the Whalers
+  major_powers: The Empire of the Isles, the Abbey of the Everyman, the Outsider, Daud's Whalers
+  super_abilities: Blink, possession, Dark Vision, bone charms and runes
+  note: An industrial empire powered by whale oil, where Dunwall is collapsing under a rat
+    plague and political conspiracy. Anyone with supernatural power is hunted as a heretic
+    by the Overseers. You may choose which game you arrive in.
+
+- title: 'Disney: Frozen'
+  category: fantasy
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg
+  origin_of_powers: Elemental spirits and nature magic
+  major_threats: Hans, the Duke of Weselton, the Earth Giants, uncontrolled ice magic
+  major_powers: Arendelle, Elsa, the trolls, the Northuldra, the elemental spirits
+  super_abilities: Ice magic
+  note: A peaceful Nordic kingdom where Elsa's ice powers and the spirits of the enchanted
+    forest are the main magical forces. Threats are mostly political or come from imbalances
+    in nature.
+
+- title: 'Disney: Hercules'
+  category: fantasy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/6/65/Hercules_%281997_film%29_poster.jpg
+  origin_of_powers: Divinity and Greek mythology
+  major_threats: Hades, the Titans, the Hydra, monsters of myth
+  major_powers: Zeus, the Olympian gods, Hades, Hercules, the Fates
+  super_abilities: Godly strength, divine powers
+  note: A comedic version of ancient Greece where the gods are real and Hades plots to free
+    the Titans and overthrow Zeus. Monsters attack Thebes often, and heroes are celebrities.
+
+- title: 'Disney: Moana'
+  category: fantasy
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg
+  origin_of_powers: Gods and demigods, the ocean, and the Heart of Te Fiti
+  major_threats: Te Ka, the Kakamora, Tamatoa, the darkness spreading across the islands
+  major_powers: Te Fiti, Maui, the ocean, Motunui
+  super_abilities: Shapeshifting via Maui's fish hook
+  note: A Polynesian-inspired ocean world of islands, where demigods and the ocean itself
+    take part in events. A curse spreads from the stolen Heart of Te Fiti until it is returned.
+
+- title: 'Disney: Tangled'
+  category: fantasy
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/a/a8/Tangled_poster.jpg
+  origin_of_powers: The Sundrop Flower and magical healing
+  major_threats: Mother Gothel, the Stabbington Brothers, thieves
+  major_powers: The Kingdom of Corona, Rapunzel, Mother Gothel
+  super_abilities: Healing and youth-restoring magic
+  note: A small and mostly peaceful fairy-tale kingdom. Magic is rare and tied to the power
+    of the Sundrop Flower, which some will kill to possess.
+
+- title: 'Disney: Wreck it Ralph'
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/1/15/Wreckitralphposter.jpeg
+  origin_of_powers: Video game code
+  major_threats: Cy-Bugs, Turbo, game unplugging, viruses on the internet
+  major_powers: Litwak's Arcade, the game characters, Sugar Rush royalty
+  super_abilities: Game abilities, glitching
+  note: Video game characters live their own lives inside an arcade and can travel between
+    games through the power strip. Dying outside your home game is permanent, so be careful
+    where you wander.
+
+- title: Dofus
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/f/f1/Dofus_logo.png
+  origin_of_powers: Wakfu, Stasis, the Twelve gods, Dofus eggs
+  major_threats: Ogrest, Nox, Qilby, Count Harebourg, monsters
+  major_powers: The Twelve gods, Bonta, Brakmar, the Eliatropes, the Brotherhood of the Tofu
+  super_abilities: Class-based magic, Wakfu manipulation, portals
+  note: The World of Twelve is a colorful fantasy world shaped by twelve gods and the dragon
+    eggs called Dofus. Bonta and Brakmar are in endless rivalry, and catastrophes like Ogrest's
+    Chaos have flooded the land. You may choose the Dofus or Wakfu era.
+
+- title: Doki Doki Literature Club
+  category: horror
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/7/7c/Doki_Doki_Literature_Club_Cover.jpg
+  origin_of_powers: Self-awareness and the ability to edit the game's files
+  major_threats: Monika, the game's script, deletion
+  major_powers: Monika, the Literature Club
+  note: A cheerful high school literature club that is secretly a visual novel controlled
+    by a self-aware Monika. She can rewrite reality and delete anyone. It starts as a harmless
+    dating game and quickly becomes psychological horror.
+
+- title: Don’t Starve/Don’t Starve Together
+  category: horror
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/d2/Don%27t_Starve_cover.jpg
+  origin_of_powers: Nightmare Fuel, the Shadows, ancient magic
+  major_threats: Starvation, insanity, the Shadows, Them, Hounds, Deerclops, the Ancient Fuelweaver
+  major_powers: Maxwell, Charlie, the Ancients, the Celestial Champion
+  super_abilities: Survivor perks, shadow magic
+  note: The Constant is a harsh wilderness world ruled by mysterious forces, where survival
+    is the main challenge. Food, light and sanity are scarce, and nights are lethal. Seasons
+    bring giant monsters and monster attacks.
+
+- title: Doraemon
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/c/c8/Doraemon_volume_1_cover.jpg
+  origin_of_powers: 22nd Century gadgets
+  major_threats: Time criminals, alien invasions, occasional villains in movies
+  major_powers: The Time Patrol, Doraemon, Nobita's friends
+  super_abilities: Futuristic gadgets
+  note: A comfortable suburban Tokyo where the robot cat Doraemon pulls fantastic gadgets
+    out of his 4D Pocket. Dangers are mostly comedic, though the movies bring larger adventures.
+
+- title: Dr Stone
+  category: apocalypse
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/2/29/Doctor_stone.jpg
+  origin_of_powers: Science, Medusa petrification devices
+  major_threats: Petrification, the Why-Man, the Tsukasa Empire, Ibara, wild animals
+  major_powers: The Kingdom of Science, the Tsukasa Empire, the Why-Man
+  super_abilities: Petrification, revival fluid
+  note: Thousands of years after humanity was turned to stone, Senku is rebuilding civilization
+    from scratch through science. Technology is primitive and resources scarce. You may start
+    when Senku wakes.
+
+- title: Dragon's Dogma
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/6c/DragonsDogma.jpg
+  origin_of_powers: The Arisen and pawns, magick, and the Dragon
+  major_threats: Grigori the Dragon, Salvation cult, chimeras, cyclopes, griffins, the Seneschal
+  major_powers: The Duke of Gransys, the Arisen, pawns, Salvation, the Seneschal
+  super_abilities: Vocations and magick
+  note: Gransys is a fantasy land threatened by the Dragon, which picks the Arisen by stealing
+    their heart. Monsters are giant and deadly, and the world is caught in a cycle the Seneschal
+    oversees.
+
+- title: Dreamworks
+  category: fantasy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg/500px-DreamWorks_Animation_SKG_logo_with_fishing_boy.svg.png
+  origin_of_powers: Fairy-tale magic, chi, dragons, wishes
+  major_threats: Death, Lord Farquaad, Tai Lung, Drago Bloodfist, Pitch Black
+  major_powers: Shrek's Far Far Away, the Valley of Peace, Berk, the Guardians
+  super_abilities: Kung fu, dragon riding, magic
+  note: 'You may choose which DreamWorks film world you enter: Shrek, Kung Fu Panda, How to
+    Train Your Dragon, Puss in Boots or others. Each is a lighthearted adventure with occasional
+    dangers.'
+
+- title: Dumbbell Nan-Kilo
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/d/d1/Dumbbell_Nan-Kilo_Moteru%3F_volume_1_cover.jpg
+  origin_of_powers: Training
+  major_threats: None
+  major_powers: Silverman Gym, its members
+  note: A comedic modern Japan where a high schooler joins a gym and learns about fitness.
+    There are no supernatural threats; the toughest challenges are workouts.
+
+- title: Dune
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/b/be/Dune_by_Frank_Herbert_first_edition_cover.jpg
+  origin_of_powers: The spice melange, Bene Gesserit training, Mentat discipline, genetic
+    programs
+  major_threats: House Harkonnen, the Emperor's Sardaukar, sandworms, the Bene Gesserit, the
+    Spacing Guild
+  major_powers: The Padishah Emperor, the Landsraad, House Atreides, the Bene Gesserit, the
+    Spacing Guild, the Fremen
+  super_abilities: Prescience, the Voice, Mentat calculation
+  note: A feudal interstellar empire in which the spice on the desert planet Arrakis enables
+    space travel. Assassinations and plots are everywhere, and Arrakis itself is deadly. You
+    may start at the arrival of House Atreides on Arrakis.
+
+- title: Dungeon Fighter Online
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/3/32/Dfo_new_logo.jpg
+  origin_of_powers: Martial arts, magic, Nen, weapon mastery, and curses such as the Kazan
+    Syndrome and the Kartel's devil power.
+  major_threats: The Apostles (Hilder, Bakal, Anton, Luke, Prey, Siroco, Cassillas), dragons,
+    demons, Kartel, ghost plagues.
+  major_powers: Delezie Kingdom, Belmyre Kingdom, the Empire, the Apostles, adventurer guilds.
+  super_abilities: Ghostblade arts, berserker blood frenzy, demon summoning, elemental magic,
+    gunplay.
+  note: Arad is a fantasy world of dungeons and adventurers, shaken by the descent of the
+    Apostles. Ghost-touched fighters wield curses like Kazan's ghost arm. Expect raids against
+    world-ending monsters.
+
+- title: Durarara!!
+  category: urban
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/Durarara%21%21_vol01_Cover.jpg
+  origin_of_powers: 'Rare supernatural beings and objects: a dullahan, the cursed blade Saika,
+    and freakish human strength.'
+  major_threats: Izaya Orihara, Saika's slashers, the Awakusu-kai, gang wars, Nebula and other
+    shady corporations.
+  major_powers: The Dollars, the Yellow Scarves, the Blue Squares, the Awakusu-kai, Shizuo
+    Heiwajima, Celty Sturluson.
+  note: Modern Ikebukuro, Tokyo, a city where urban legends walk the streets and gangs, information
+    brokers and yakuza scheme against each other. Danger is mostly human and local. Keep out
+    of Izaya's games.
+
+- title: 'Dust: An Elysian Tail'
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/7/78/DustAETbox.jpg
+  origin_of_powers: Ancient sentient blades, Nimbat guardians, Moonblood magic, and the lost
+    arts of a past war.
+  major_threats: General Gaius and the Moonblood Army, monsters across the land, bandits.
+  major_powers: The Moonblood Army, the free villages, Ahrah's line, Fidget's Nimbat kin.
+  note: Falana is a world of anthropomorphic animals, scarred by the genocide of the Moonbloods.
+    Villages are threatened by Gaius's army and wild beasts. It is beautiful but at war.

@@ -1,0 +1,822 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Sabrina the Teenage Witch
+  category: urban
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Sabrina_the_Teenage_Witch_%281996_TV_series%29_official_logo.svg/500px-Sabrina_the_Teenage_Witch_%281996_TV_series%29_official_logo.svg.png
+  origin_of_powers: Witchcraft from the Other Realm, inherited by witches and warlocks.
+  major_threats: Magic gone wrong, the Witches' Council, rival witches, Libby
+  major_powers: The Witches' Council, the Other Realm, the Spellman family
+  super_abilities: Spellcasting, transformation, teleportation, conjuration
+  note: A sitcom suburb where a teenage witch learns magic while hiding it from mortals. Problems
+    are mostly comedic and rarely dangerous. You may arrive in Westbridge.
+
+- title: Samurai Deeper Kyo
+  category: cultivation
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e3/Samurai_Deeper_Kyo_1.png
+  origin_of_powers: Martial arts, ki and the bloodline of the Mibu clan.
+  major_threats: The Mibu clan, the Crimson King, Oda Nobunaga
+  major_powers: The Mibu clan, the Crimson King, the Tokugawa shogunate, Demon Eyes Kyo
+  super_abilities: Superhuman sword techniques, ki attacks, Mibu regeneration
+  note: Japan after the Battle of Sekigahara, where legendary swordsmen fight and the secretive
+    Mibu clan rules from the shadows. Powerful warriors are everywhere and fights are deadly.
+    You may arrive soon after Sekigahara.
+
+- title: Samurai Jack
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e9/Samurai_Jack_Season_5_DVD.jpeg
+  origin_of_powers: Magic, demon power, gods' blessings and futuristic technology.
+  major_threats: Aku, robot armies, bounty hunters, the Daughters of Aku
+  major_powers: Aku, Jack, the Scotsman, alien empires
+  note: A future ruled by the shape-shifting demon Aku, full of robots, aliens and monsters.
+    Aku is nearly invincible to anything but Jack's sword. You may choose to arrive in Jack's
+    past or Aku's future.
+
+- title: Schedule 1
+  category: grounded
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/3/31/Schedule_1_Video_Game_Banner.jpg
+  origin_of_powers: None; no supernatural powers exist.
+  major_threats: Police, the Benzies Family cartel, rival dealers, debt
+  major_powers: The Benzies Family cartel, local police, your own drug business
+  note: A grimy small city called Hyland Point where you build a drug empire from nothing.
+    Danger comes from cops and cartels, not monsters. You may start in a run-down motel room.
+
+- title: Scissor Seven
+  category: cultivation
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/d/dd/Scissor_Seven.png
+  origin_of_powers: Martial arts, assassin techniques and the Stan bloodline.
+  major_threats: Rival assassins, foreign empires and their elite warriors
+  major_powers: The Stan clan, rival empires, assassin agencies
+  super_abilities: Superhuman martial arts, shape-shifting, Stan powers
+  note: A comedic island world where a bumbling assassin takes cheap jobs. Behind the comedy
+    lies a war between powerful nations and deadly assassins. You may arrive on Chicken Island.
+
+- title: Scooby Doo
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/commons/9/9a/Scooby_doo_logo.png
+  origin_of_powers: Mostly none; most monsters are people in masks, though some versions have
+    real ghosts and magic.
+  major_threats: Criminals in monster costumes, occasional real ghosts and supernatural beings
+  major_powers: Mystery Inc., local police
+  note: A cartoon world of small towns and haunted places where most monsters turn out to
+    be crooks in disguise. Danger is mild and often comedic. You may choose which version
+    you arrive in.
+
+- title: Scott Pilgrim
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/f/fa/ScottPilgrimColored.jpg
+  origin_of_powers: Video game logic, vegan powers, psychic and martial arts abilities.
+  major_threats: The League of Evil Exes, Gideon Graves
+  major_powers: The League of Evil Exes, Gideon Graves, Scott Pilgrim
+  super_abilities: Superhuman fighting, power of love, power of self-respect
+  note: A version of Toronto that runs on video game rules, where battles drop coins and defeated
+    opponents vanish. Danger is mostly personal and comic. You may arrive when Scott meets
+    Ramona.
+
+- title: SCP Foundation
+  category: horror
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/SCP_Foundation_%28emblem%29.svg/500px-SCP_Foundation_%28emblem%29.svg.png
+  origin_of_powers: 'Anomalies of countless kinds: reality benders, memetics, magic, divinity
+    and alien technology.'
+  major_threats: Keter-class SCPs, the Scarlet King, SCP-682, the Chaos Insurgency, Sarkic
+    cults, the Serpent's Hand, hostile groups of interest
+  major_powers: The SCP Foundation, the O5 Council, the Global Occult Coalition, the Chaos
+    Insurgency, Marshall, Carter and Dark Ltd.
+  super_abilities: Reality bending, memetic effects, thaumaturgy, anomalous objects
+  note: A world where countless anomalies threaten reality, held back by a secret organization
+    that contains them. Anything anomalous, including you, risks being captured and contained.
+    Many anomalies can end the world.
+
+- title: Scribblenauts
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/3/3a/Scribblenauts_cover.jpg
+  origin_of_powers: Maxwell's magic notebook that summons anything written in it.
+  major_threats: Summoned objects and creatures gone wrong, Doppelganger, Lily
+  major_powers: Maxwell, Lily, Doppelganger
+  note: A cheerful cartoon world full of puzzles where anything written in the notebook becomes
+    real. Danger is light and mostly comic. You may arrive alongside Maxwell.
+
+- title: Second Coming of Gluttony
+  category: isekai
+  cost: -15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114198-0qSpHmfzpv5K.jpg
+  origin_of_powers: Classes and abilities gained in Paradise, divine blessings and magic.
+  major_threats: The Parasites, the Queen of Parasites, the Seven Sins
+  major_powers: The Federation, the human kingdoms of Paradise, the Earthlings, the gods
+  super_abilities: Class abilities, magic, divine powers
+  note: Paradise is a world invaded by the Parasites, and Earthlings are summoned to fight
+    them. Humanity in Paradise is losing ground. You may start as a new Earthling arriving
+    in Paradise.
+
+- title: Sekiro
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg
+  origin_of_powers: Dragon's Heritage, the Rejuvenating Waters, shinobi arts, prosthetic tools.
+  major_threats: The Interior Ministry, Genichiro Ashina, Isshin, Owl, the Divine Dragon,
+    monsters, corruption from the Rejuvenating Waters
+  major_powers: The Ashina clan, the Interior Ministry, Senpou Temple, the Divine Heir
+  super_abilities: Shinobi techniques, combat arts, resurrection
+  note: A war-torn Ashina in the Sengoku period, on the brink of invasion. Immortality is
+    both a curse and a weapon. You may arrive as the Interior Ministry attacks.
+
+- title: Sense8
+  category: scifi
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Sense8_Title.png
+  origin_of_powers: Homo sensorium, a human subspecies linked psychically in clusters of eight.
+  major_threats: The Biologic Preservation Organization, Whispers
+  major_powers: The BPO, sensate clusters, the Archipelago
+  super_abilities: Shared skills, emotions and senses across a cluster
+  note: A modern world where people born in the same instant can share minds across the planet.
+    A secret organization hunts them. You may arrive as part of a cluster.
+
+- title: Seraph of the End
+  category: apocalypse
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/4/49/Seraph_of_the_End.jpg
+  origin_of_powers: Vampirism, demon weapons, Seraph experiments, angels.
+  major_threats: Vampire progenitors, the Horsemen of John, demon possession, Hyakuya Sect
+  major_powers: Vampire Kingdom, Japanese Imperial Demon Army, Hiiragi family, First Progenitor
+  super_abilities: Vampire strength, demon weapons, Seraph powers
+  note: A post-apocalyptic world where a virus wiped out most adults and vampires rule the
+    survivors. Humanity fights back with cursed demon weapons. You may start with the Imperial
+    Demon Army in Shinjuku.
+
+- title: Shadow of War
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/8/8f/MiddleEarthShadowOfWar.jpg
+  origin_of_powers: Rings of Power, Celebrimbor's spirit, wraith powers.
+  major_threats: Sauron, the Nazgul, orc captains and warchiefs, the Balrog
+  major_powers: Sauron, the Bright Lord, Gondor, orc armies
+  super_abilities: Wraith powers, domination of orcs, elven light
+  note: Mordor during Sauron's rise, overrun by orc armies with a hierarchy of captains who
+    remember you. You may arrive at the fall of Minas Ithil.
+
+- title: Shadowhunters
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/9/97/The_Mortal_Instruments_boxed_set.jpg
+  origin_of_powers: Angelic blood and runes, demonic blood, Downworlder heritage, warlock
+    magic, and fey magic.
+  major_threats: Demons, Valentine Morgenstern and the Circle, Sebastian Morgenstern, Lilith,
+    rogue Downworlders, and the Clave's own prejudice.
+  major_powers: The Clave and the Shadowhunters of Idris, the Silent Brothers, the Seelie
+    Court, warlocks such as Magnus Bane, vampire clans, and werewolf packs.
+  super_abilities: Runes granting speed, strength, healing and glamours, warlock spellcasting,
+    vampire and werewolf physiology, and fey glamour.
+  note: A hidden Shadow World lies beneath modern New York and the rest of the mundane world,
+    where Nephilim hunt demons under the strict and often cruel Law of the Clave. Anyone with
+    obvious supernatural power will be pressed to declare themselves a Shadowhunter or Downworlder
+    and follow the Accords. You may arrive just before Clary Fray learns what she is.
+
+- title: Shaman King
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/0/04/Shaman_King_vol._32.png
+  origin_of_powers: 'Shamanism: bonding with spirits through oversoul, furyoku, and the Great
+    Spirit.'
+  major_threats: Hao Asakura and his followers, the X-Laws, ruthless Shaman Fight contestants,
+    and vengeful spirits.
+  major_powers: The Patch Tribe, the Asakura family, the Tao family, the X-Laws, Hao's team,
+    and the Great Spirit itself.
+  super_abilities: Spirit possession, oversoul weapons, mediums, curses, onmyodo, and spirit
+    control.
+  note: Spirits walk alongside the living, and only shamans can see and work with them. Every
+    500 years the Shaman Fight decides who will merge with the Great Spirit and become Shaman
+    King, and this time Hao Asakura intends to win and wipe out ordinary humanity. You may
+    arrive as the tournament is about to begin.
+
+- title: Shikkakumon no Saikyō Kenja
+  category: isekai
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/a/ad/The_Strongest_Sage_With_the_Weakest_Crest_light_novel_volume_1_cover.jpg
+  origin_of_powers: Magic shaped by crests people are born with, swordsmanship, and demonic
+    power.
+  major_threats: Demons and their hidden infiltrators, archdemons, monsters, and a world whose
+    magical knowledge has decayed.
+  major_powers: The Kingdom of Ales, the Second Royal Academy, the demon factions, and Mathias
+    Hildesheimer, the reincarnated sage.
+  super_abilities: Crest-based magic, enchantment, magic-enhanced swordsmanship, and dark
+    magic.
+  note: Centuries after a legendary sage reincarnated to escape the limits of his crest, the
+    world's magic and swordsmanship have fallen far below their old level, much of it twisted
+    by demons who spread false teachings. A powerful newcomer will stand out quickly and draw
+    the demons' attention.
+
+- title: 'Shin Megami Tensei: Digital Devil Saga'
+  category: apocalypse
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/a/a5/Shin_Megami_Tensei_-_Digital_Devil_Saga_Coverart.png
+  origin_of_powers: The Atma virus that turns people into demons, and digital magic.
+  major_threats: Rival tribes of the Junkyard, the Karma Society, demon-infected humans hungry
+    for flesh, and the petrifying Sun.
+  major_powers: The Embryon, the Vanguards, the Maribel and other Junkyard tribes, the Karma
+    Society, Lady Sera, and the Sun.
+  super_abilities: Demon transformation, devouring others to gain power, elemental and almighty
+    magic.
+  note: The Junkyard is a rain-drenched battlefield where tribes fight to the end for the
+    promise of Nirvana, and the Atma virus forces its hosts to eat others or lose themselves
+    to hunger. Beyond it lies a dying world where the Sun turns people to stone and the Karma
+    Society hunts the infected. You may arrive in the Junkyard or the real world.
+
+- title: Shinka no Mi
+  category: isekai
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/a/ad/Shinka_no_Mi%2C_Shiranai_Uchi_ni_Kachigumi_Jinsei_light_novel_volume_1_cover.jpg
+  origin_of_powers: Levels and skills granted by the world's game-like system, magic, and
+    evolution through rare items such as the Fruit of Evolution.
+  major_threats: Demon king forces, monsters, ambitious nobles and summoned heroes, and stronger
+    beings that grow with time.
+  major_powers: The Kingdom of Winburg, the Barbadoll Academy, the Adventurers' Guild, the
+    demon realm, and Seiichi Hiiragi.
+  super_abilities: Skills, titles and magic leveled through the status system.
+  note: A light-hearted fantasy world with a game-like status system, where an entire class
+    of students was summoned and scattered. Danger is real but most threats are comedic or
+    manageable for the strong, and absurd growth is entirely possible with the right items.
+
+- title: Shovel Knight
+  category: fantasy
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg
+  origin_of_powers: Magic relics, alchemy, enchanted armor, and the Enchantress's dark sorcery.
+  major_threats: The Enchantress, the Order of No Quarter, and monsters across the land.
+  major_powers: The Enchantress and the Tower of Fate, the Order of No Quarter, the Troupple
+    King, and wandering knights such as Shovel Knight and Black Knight.
+  note: A cheerful retro fantasy land of knights, relics and treasure. The Enchantress rules
+    from the Tower of Fate with her eight knights, but none of them are beyond a determined
+    hero.
+
+- title: Sifu
+  category: cultivation
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/e/e3/Sifu_cover_art.jpg
+  origin_of_powers: Kung fu training and the magical talismans that resurrect their bearers
+    at the cost of age.
+  major_threats: Yang and his four assassins, their gangs and private guards.
+  major_powers: Yang, Fajar, Sean, Kuroki, and Jinfeng.
+  super_abilities: Martial arts mastery.
+  note: A grounded modern city where a small circle of killers hunts the talismans of a martial
+    arts school. The threats are human and few, but they are skilled and organized. You may
+    arrive on the night of the school's massacre.
+
+- title: Simon Stålenhag
+  category: scifi
+  cost: -10
+  origin_of_powers: Experimental physics, abandoned machines, neural networks, and strange
+    anomalies.
+  major_threats: Rogue robots and machines, dangerous anomalies, secretive authorities, and
+    in The Electric State, a collapsing society addicted to neural headsets.
+  major_powers: The Loop research facility and its government, the military, the corporations
+    behind the neural network, and the giant drones of the Electric State.
+  note: A quiet alternate 1980s and 1990s in Sweden and America, haunted by the ruins of an
+    advanced physics experiment and huge machines in the countryside. Most days are calm,
+    but the technology is poorly understood and things go wrong in eerie ways. You may choose
+    which book you arrive in.
+
+- title: Sirius the Jaeger
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/4/46/Sirius_the_Jaeger_promotional_art.jpg
+  origin_of_powers: Vampirism, werewolf blood of the Sirius, and the Ark of Sirius.
+  major_threats: Vampires led by the Seven Vampires, their human allies, and the Soviet army
+    chasing the Ark.
+  major_powers: The Jaegers, the vampire clans, the Imperial Japanese Army, the Soviet Union,
+    and the Sirius werewolves.
+  super_abilities: Vampire strength and regeneration, werewolf transformation, and Jaeger
+    anti-vampire weapons.
+  note: Tokyo in 1930, where vampires hunt in secret and a small band of Jaegers hunts them
+    back. Several powers are racing to claim the Ark of Sirius, a relic said to hold godlike
+    power.
+
+- title: 'Skul: The Hero Slayer'
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/c/cd/SkulTheHeroSlayer_cover.png
+  origin_of_powers: Demonic magic, holy magic of Carleon, the Dark Quartz, and the many skulls
+    of past heroes.
+  major_threats: The Carleon army, the First Hero and his party, the Adventurers who hunt
+    demons, and the Dark Quartz's corruption.
+  major_powers: The Kingdom of Carleon, the Demon King, the Witch, and the First Hero.
+  super_abilities: Swapping skulls for new abilities, magic, and monster forms.
+  note: The Demon King's castle has fallen to a human crusade, and the surviving demons are
+    hunted while Carleon's heroes and adventurers march on. Taking a side means facing either
+    the human empire or a desperate remnant of demons.
+
+- title: Skulduggery Pleasant
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/4/4f/Skulduggery_Pleasant_series.jpg
+  origin_of_powers: Elemental magic, Adept magic, necromancy, and Sorcerer true names.
+  major_threats: The Faceless Ones, Mevolent's followers, Darquesse, the Diablerie, vampires,
+    and countless criminal sorcerers.
+  major_powers: The Irish Sanctuary and other Sanctuaries, the Necromancers, the Midnight
+    Hotel, and legendary sorcerers such as Skulduggery Pleasant.
+  super_abilities: Elemental and Adept disciplines, necromancy, and Sensitive abilities.
+  note: A hidden magical community lives beside ordinary Ireland and the world, ruled by Sanctuaries
+    and plagued by would-be gods and plotters bent on bringing back the Faceless Ones. Taking
+    a chosen name protects you from people who could control you through your true name.
+
+- title: Skyforge
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/8/83/Skyforge_cover.jpg
+  origin_of_powers: Immortality, divinity through faith, and advanced technology mixed with
+    magic.
+  major_threats: Invading alien gods and their armies, Sphere-born creatures, and Aelion's
+    internal enemies.
+  major_powers: The Pantheons of Aelion, the Immortals, the Order of Defenders, and the invading
+    gods.
+  super_abilities: Immortal resurrection, many combat classes, and godhood.
+  note: On the world of Aelion, immortals who rise to godhood defend humanity from wave after
+    wave of invading gods and their armies. The world has lost its old protector and depends
+    on new divinities like you.
+
+- title: Skylanders
+  category: fantasy
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/5/59/Skylanders_logo.png
+  origin_of_powers: Elemental magic, Portal Masters, and the Core of Light.
+  major_threats: Kaos and his minions, the Darkness, and the Doom Raiders.
+  major_powers: Master Eon, the Skylanders, Portal Masters, and Kaos.
+  super_abilities: Elemental attacks, shapeshifting, and Portal Master magic.
+  note: Skylands is a bright floating-island realm at the center of the universe, protected
+    by the Skylanders. Kaos is persistent but rarely a serious threat to someone with real
+    power.
+
+- title: Skyrim Mod
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/15/The_Elder_Scrolls_V_Skyrim_cover.png
+  origin_of_powers: Magic, the Thu'um, Dragon blood, Daedric gifts, and vampirism and lycanthropy.
+  major_threats: Alduin and the returning dragons, the Thalmor, the civil war, vampires, draugr,
+    and Daedric Princes.
+  major_powers: The Empire, the Stormcloaks, the Aldmeri Dominion, the Greybeards, the College
+    of Winterhold, and the Companions.
+  super_abilities: Shouts, magic of every school, and enchanting.
+  note: The modded province of Skyrim, where the Dragonborn and a host of colorful followers
+    such as Inigo walk the land. Civil war and the return of the dragons make it dangerous,
+    but adventuring is profitable and power is easy to earn.
+
+- title: Slay The Princess
+  category: horror
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/0/09/Slay_the_Princess_logo.svg/500px-Slay_the_Princess_logo.svg.png
+  origin_of_powers: The Princess, the Shifting Mound, and the powers of perception and death.
+  major_threats: The Princess, the Narrator's manipulation, and the end of the world.
+  major_powers: The Princess, the Narrator, and the Long Quiet.
+  note: You arrive at a cabin in the woods at the end of the world, where you are told that
+    the Princess in the basement will destroy everything unless she is killed. Every choice
+    reshapes both of you, and the world outside the cabin may not exist at all.
+
+- title: Sonic Underground
+  category: lighthearted
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/f/f1/Sonic_Underground_logo.png
+  origin_of_powers: Medallions, Chaos Emeralds, superhuman speed, and Robotnik's technology.
+  major_threats: Dr. Robotnik, Sleet and Dingo, the roboticization process, and SWATbots.
+  major_powers: Robotnik's Robotropolis, Queen Aleena, the Resistance, and Sonic, Sonia, and
+    Manic.
+  super_abilities: Speed, roboticization, and Medallion-based weapons.
+  note: Robotnik rules Mobius from his industrial capital, turning citizens into robots while
+    the hedgehog siblings and the Resistance search for their mother. Be warned that roboticization
+    is everywhere, and the tyranny is real.
+
+- title: Sonnie’s Edge
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/c/cb/Love%2C_Death_%26_Robots_Logo.png
+  origin_of_powers: Bio-engineered beasts controlled by their pilots and illegal bio-tech.
+  major_threats: Criminal promoters, gangsters, and the brutality of the beastie fights.
+  major_powers: The underground beastie-fighting circuit, crime bosses, and rich patrons.
+  note: A grim near-future city where people mind-link with engineered monsters for underground
+    death-fights. The scene is ruthless and lawless, but its dangers are human.
+
+- title: Sora no Otoshimono
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/4d/Sora_no_Otoshimono_vol01.jpg
+  origin_of_powers: Angeloids built by Synapse and Synapse technology.
+  major_threats: The Master of Synapse, rogue Angeloids, and Synapse's hostility to Earth.
+  major_powers: Synapse and its Master, Angeloids such as Ikaros, Nymph and Astraea, and the
+    residents of Sorami Town.
+  note: A comedic small-town Japan where a floating land called Synapse watches from the sky.
+    Angeloids are weapons capable of destroying the world, but most days are comedic chaos.
+    You may arrive when Ikaros first falls to Earth.
+
+- title: Sorcerer’s Apprentice
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/Sorcerers_apprentice_poster.jpg
+  origin_of_powers: Merlinean sorcery passed down from Merlin.
+  major_threats: Morgana le Fay, Horvath and the Morganians.
+  major_powers: The Merlineans, the Morganians, Balthazar Blake, and the Prime Merlinean.
+  super_abilities: Plasma bolts, elemental magic, illusions, and animation spells.
+  note: Modern New York, where a hidden war between Merlin's heirs and Morgana's followers
+    comes to a head. The threats are few and focused, and anyone with power will be pulled
+    into it.
+
+- title: Soul Eater
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/f/fe/Soul_Eater_volume_1.png
+  origin_of_powers: Souls, Weapons and Meisters, witchcraft, black blood, and madness.
+  major_threats: The Kishin Asura, Medusa Gorgon, witches, Kishin Eggs, Arachnophobia, and
+    the madness spreading through the world.
+  major_powers: The DWMA and Lord Death, the Witches' Assembly, Arachnophobia, and Death Scythes.
+  super_abilities: Soul resonance, weapon transformation, witchcraft, soul perception, and
+    black blood.
+  note: A strange world of grinning suns and gothic cities, kept in balance by Lord Death
+    and his academy of weapons and meisters. The release of the Kishin Asura spreads madness
+    everywhere, and even allies may lose their minds. You may arrive before the Kishin awakens.
+
+- title: Soulcalibur
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/4/45/Soulcalibur_flyer.png
+  origin_of_powers: The cursed sword Soul Edge, the holy sword Soul Calibur, martial arts,
+    and occult magic.
+  major_threats: Nightmare and Soul Edge, the Evil Seed, malfested beings, and Soul Calibur's
+    own fanaticism.
+  major_powers: Nightmare, Siegfried, the Holy Stone, the Aval Organization, and powerful
+    warriors from across the world.
+  super_abilities: Weapon mastery, malfestation, and divine sword arts.
+  note: The 16th-century world of warriors chasing two legendary swords. Soul Edge consumes
+    souls and corrupts its wielders, and Soul Calibur demands its own price. You may choose
+    which game you arrive in.
+
+- title: Soulsborne
+  category: fantasy
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg
+  origin_of_powers: Souls, sorcery, miracles, pyromancy, blood ministration, and Great Ones.
+  major_threats: Hollowing, the Abyss, Lords of Cinder, Great Ones, beasts, and corrupted
+    kingdoms.
+  major_powers: The Lords of Cinder, the old gods, the Healing Church, the Great Ones, and
+    the dying kingdoms.
+  super_abilities: Sorcery, miracles, pyromancy, hexes, and resurrection through bonfires.
+  note: Decaying worlds where every kingdom has fallen to curse, plague or cosmic horror,
+    and nearly everyone is mad or hostile. Survival is possible but bleak, and death may not
+    be the end. You may choose which game you arrive in.
+
+- title: Soushuu Senshinkan Gakuen Hachimyoujin
+  category: urban
+  cost: -15
+  origin_of_powers: 'Kantan: the dream techniques that draw power from the dream world.'
+  major_threats: Rogue dream users, monsters of the Kamakura Barrier, and the god-like Kantan
+    users at the top.
+  major_powers: The Senshinkan Academy, the noble houses and the government of the alternate
+    Taisho-era Japan, and the strongest Kantan users.
+  super_abilities: Kantan, Harirankyu, Kyudan, and Rosei, the dream techniques.
+  note: An alternate Japan where the Taisho era never ended, and students of the military
+    academy fight with the power of dreams. Dream users at the top of the scale hold godlike
+    power, and some have dangerous goals.
+
+- title: Sousou no Frieren
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/6/60/Frieren_Beyond_Journey%27s_End.jpg
+  origin_of_powers: Magic, the Goddess's holy magic, and demonic magic.
+  major_threats: Demons and the Demon Lords, Macht and Aura, monsters, and ancient magic.
+  major_powers: The Continental Magic Association, Serie, the Church of the Goddess, the remaining
+    Demon Lords, and Frieren.
+  super_abilities: Mage magic, holy magic, and demonic curses.
+  note: A gentle fantasy world after the Demon King's death, where adventurers and mages wander
+    quietly while demons remain cunning and deadly. You may arrive when Frieren begins her
+    journey to Aureole.
+
+- title: Space Engineers
+  category: scifi
+  cost: 5
+  image: https://images.wikia.com/spaceengineers/images/b/bc/Wiki.png
+  origin_of_powers: Technology, construction, and the whims of Klang.
+  major_threats: Space pirates, rogue drones, meteor storms, and engineering failure.
+  major_powers: Space factions, traders, pirates, and the engineers themselves.
+  note: An open universe of planets, moons and asteroid fields where engineers build ships
+    and stations from raw resources. Danger is limited but constant, and physics is unforgiving.
+
+- title: Space Station 13, 14, & Decompressed
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/commons/7/7a/Spacestation13_logo.png
+  origin_of_powers: Technology, chemistry, genetics, and alien biology.
+  major_threats: Traitors, nuclear operatives, xenomorphs, blobs, cultists, changelings, and
+    the crew itself.
+  major_powers: Nanotrasen, the Syndicate, and the crew of the station.
+  super_abilities: Genetic mutations, chemistry, and alien powers.
+  note: A research station run by a megacorporation, where every shift may be sabotaged and
+    everyone suspects everyone. Accidents and murder are common, and most shifts end in evacuation
+    or disaster.
+
+- title: Spirit Island
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Game_in_progress%2C_Spirit_Island.jpg
+  origin_of_powers: Spirits of the island and their elemental powers.
+  major_threats: Colonial invaders from European empires, their settlements, and the blight
+    spreading through the land.
+  major_powers: The Spirits of the island, the Dahan, and the invading empires.
+  super_abilities: Elemental spirit powers.
+  note: An island of spirits and the Dahan people under attack by colonial invaders whose
+    settlements spread blight through the land. You may help the spirits drive out the invaders
+    or try to broker a peace.
+
+- title: Splicer RPG
+  category: scifi
+  cost: -40
+  origin_of_powers: Biotechnology, genetic engineering, and living weapons.
+  major_threats: N.E.X.U.S. and its robot armies, the Metal Plague, and rival human Houses.
+  major_powers: N.E.X.U.S., the great Houses and their Splicers, and the scattered human survivors.
+  super_abilities: Bio-armor, organic weapons, and genetic modification.
+  note: A ruined world where a mad AI controls all metal through nanobots, so humanity must
+    fight with living biotechnology. Death and starvation are everywhere, and the machines
+    never stop.
+
+- title: SpongeBob SquarePants
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/2/22/SpongeBob_SquarePants_logo_by_Nickelodeon.svg/500px-SpongeBob_SquarePants_logo_by_Nickelodeon.svg.png
+  origin_of_powers: Cartoon physics, magic items, and Plankton's inventions.
+  major_threats: Plankton, the Flying Dutchman, and the absurd chaos of Bikini Bottom.
+  major_powers: Bikini Bottom, the Krusty Krab, the Chum Bucket, King Neptune, and Mermaid
+    Man and Barnacle Boy.
+  note: A cheerful underwater town of cartoon absurdity, where nothing is ever truly dangerous
+    and the biggest threat is Plankton's latest scheme for the Krabby Patty formula.
+
+- title: Spy Kids
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/b/b4/Spy_Kids_logo.png
+  origin_of_powers: Advanced spy technology and mad science.
+  major_threats: Fegan Floop's minions, the Toymaker, Romero's creatures, and rogue spy gadgets.
+  major_powers: The OSS, the Spy Kids, the Cortez family, and various villains.
+  note: A colorful world of family spies and outlandish gadgets. The threats are comedic,
+    and the technology is fantastic.
+
+- title: SSS Class Suicide Hunter
+  category: isekai
+  cost: -20
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128067-wnLBg6Cy1ncs.jpg
+  origin_of_powers: The Tower and its system of skills, and special skills of awakeners.
+  major_threats: The Tower's monsters and trials, the Demon Lords, and cults of the other
+    world.
+  major_powers: The guilds of the Tower, the Demon Lords, and awakeners such as Kim Gongja.
+  super_abilities: Skills, regression through death, and skill-copying.
+  note: A modern world where a monster-filled Tower appears and awakens hunters with skills.
+    The Tower is merciless, and death is common for the unprepared.
+
+- title: Star Blazers & Space Battleship Yamato
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/9/94/Cosmoship_Yamato_vol_1.JPG
+  origin_of_powers: Advanced technology and the Wave Motion Engine.
+  major_threats: The Gamilas Empire and its planet bombs, the White Comet Empire, and other
+    alien empires.
+  major_powers: The Earth Defense Force, the Yamato and its crew, the Gamilas Empire, and
+    Iscandar.
+  note: Earth has been irradiated by Gamilas planet bombs and has one year left, and humanity's
+    hope lies with the Yamato on its voyage to Iscandar. Every later war threatens Earth again.
+    You may choose which series you arrive in.
+
+- title: Star Fox
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/5/52/Star_Fox_SNES.jpg
+  origin_of_powers: Advanced technology, Krazoa spirits, and Andross's science.
+  major_threats: Andross and his forces, the Aparoids, the Anglar, and Star Wolf.
+  major_powers: The Cornerian Army, Star Fox, Star Wolf, and the Lylat System's planets.
+  note: The Lylat System of animal pilots and space wars, where mercenary teams decide the
+    fates of entire planets. The wars are dangerous, but the Cornerian Army is strong.
+
+- title: Star Ocean
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/5/52/Star_Ocean_SFC.jpg
+  origin_of_powers: Symbology, runology, advanced technology, and the powers of the Creators.
+  major_threats: The Ten Wise Men, the Executioners, the Founders, the Grigori, and wars between
+    star empires.
+  major_powers: The Pangalactic Federation, the Aldian Empire, the Vendeeni, and various planetary
+    kingdoms.
+  super_abilities: Symbology, runology, and special arts.
+  note: A galaxy-spanning universe of space federations and underdeveloped planets, where
+    heroes are drawn into conflicts that may decide the whole universe. You may choose which
+    game you arrive in.
+
+- title: Starbound
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/commons/0/06/Starbound_Logo.png
+  origin_of_powers: Technology, Ancient artifacts, and the Ruin's power.
+  major_threats: The Ruin, Asra Nox and the Occasus, the Miniknog, and hostile planets.
+  major_powers: The Terrene Protectorate, the Floran, the Hylotl, the Avian, the Apex, the
+    Glitch, and the Novakid.
+  note: A vast universe of procedurally varied planets, alien civilizations and endless exploration,
+    after the destruction of Earth by the Ruin. Danger is common but manageable.
+
+- title: Stardust, the Super Wizard
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/commons/8/89/FantasticComics14_page.jpg
+  origin_of_powers: Interplanetary science and Stardust's super-science.
+  major_threats: Gangsters, spies, and interplanetary villains.
+  major_powers: Stardust, the Super Wizard, and the villains he punishes.
+  note: The Golden Age comic world of Fletcher Hanks, where Stardust watches from his star
+    and punishes criminals with bizarre and terrifying science. Ordinary people are rarely
+    safe from the villains, but Stardust always wins.
+
+- title: Starfinder
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/a/a8/Starfinder_2e_Player_Core.png
+  origin_of_powers: Magic, divine power from the gods, solar mysticism of the solarians, technology
+    and cybernetics, the Drift.
+  major_threats: The Swarm, the Corpse Fleet of Eox, the Azlanti Star Empire, Devourer cultists,
+    space pirates, the mystery of the Gap.
+  major_powers: The Pact Worlds, Absalom Station, the Stewards, the Starfinder Society, the
+    Veskarium, the Azlanti Star Empire, the gods.
+  super_abilities: Spellcasting, solarian solar weapons and armor, mysticism, technomancy,
+    cybernetic and biotech augmentations.
+  note: A science fantasy galaxy where magic and starships exist side by side, centuries after
+    the Gap erased everyone's memory of the past. Drift travel makes the galaxy open to explorers,
+    mercenaries and traders, but wars with the Swarm and the Azlanti are never far off. You
+    start on Absalom Station in the Pact Worlds.
+
+- title: Stellar Blade
+  category: scifi
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/6/63/Stellar_Blade_Pre_Order_Box.png
+  origin_of_powers: Advanced technology, nanomachine-enhanced bodies, Beta and Tachy combat
+    systems, the Naytiba's alien biology.
+  major_threats: The Naytiba, Alpha and Elder Naytiba, the Elder Naytiba's hive network, Mother
+    Sphere's hidden agenda.
+  major_powers: Mother Sphere, the Airborne Squads, Xion, the last human city on Earth, Raven,
+    Adam and his scavengers, the Elder Naytiba.
+  super_abilities: Superhuman speed and strength, blade combat, Beta and Burst skills, Tachy
+    Mode, hacking drones.
+  note: Earth has been overrun by the monstrous Naytiba and humanity survives in an orbital
+    colony and in Xion, a single desert city. Most of the surface is ruins full of monsters,
+    and the truth about the war and about Mother Sphere is darker than the colony admits.
+    You arrive on Earth around the time EVE's squad makes its landing.
+
+- title: Stellaris
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/b/bd/Stellaris_cover.png
+  origin_of_powers: Advanced technology, psionics and the Shroud, genetic modification, synthetic
+    ascension.
+  major_threats: The Prethoryn Scourge, the Unbidden, the Contingency, the Gray Tempest, Awakened
+    Empires, Shroud entities, fanatical purifiers.
+  major_powers: Fallen Empires, Awakened Empires, the Galactic Community and Imperium, the
+    great galactic empires, the Shroud's patrons, space leviathans.
+  super_abilities: Psionic powers from the Shroud, cybernetic and synthetic bodies, gene-modded
+    species, jump drives and megastructures.
+  note: A vast galaxy full of hundreds of species, from peaceful federations to genocidal
+    hive minds and machine empires. Exploring is rich with wonders, but late in history extragalactic
+    invaders arrive that can wipe out everyone. You may choose to start on a newly spacefaring
+    world or anywhere in the galaxy, with the start of the space age as the default time.
+
+- title: Stephen King Universe
+  category: horror
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/5/54/Thedarktower7.jpg
+  origin_of_powers: The Shine, psychic gifts, the Beams and the Dark Tower, ancient evil entities,
+    cursed places, government experiments.
+  major_threats: Pennywise, the Crimson King, Randall Flagg, the True Knot, vampires of 'Salem's
+    Lot, the Shop, the Low Men, haunted places like the Overlook Hotel.
+  major_powers: The Dark Tower and the Beams, the Gunslingers of Gilead, the Crimson King,
+    the Shop, the Turtle, the Tet Corporation.
+  super_abilities: The Shine, telekinesis, pyrokinesis, precognition, psychic vampirism, touching
+    other worlds.
+  note: Looks like ordinary small-town America, mostly Maine, but evil things lurk under the
+    surface and hunt people with gifts like the Shine. The Dark Tower links every world in
+    Stephen King's books, and the Crimson King wants to topple it. Keep away from towns like
+    Derry and from anyone who notices how strongly you shine.
+
+- title: Subnautica/Natural Selection
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/6/6d/Subnautica_cover_art.png
+  origin_of_powers: 'Technology: fabricators, PDAs, Precursor technology, the alien Kharaa
+    bacterium.'
+  major_threats: The Kharaa bacterium, Reaper and Ghost Leviathans, the Sea Dragon, the Precursor
+    quarantine weapon, the Kharaa alien hives and their lifeforms.
+  major_powers: The Alterra Corporation, the Trans-Sector Federation, the Frontiersmen marines,
+    the Precursors (Architects), the Sea Emperor.
+  super_abilities: Fabricators that build anything from raw materials, submersibles and Prawn
+    Suits, Precursor teleporters, Kharaa evolution and gestation.
+  note: A far-future frontier ruled by corporations, where the Kharaa, an alien plague and
+    its monstrous hives, threatens colonies across space. Planet 4546B is a beautiful alien
+    ocean full of predators, alien ruins and the original source of the plague. You may start
+    as a crash survivor on 4546B or as a Frontiersman on a colony fighting the Kharaa.
+
+- title: Super Fuzz
+  category: superhero
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/3/31/Super-Fuzz-Poster.jpg
+  origin_of_powers: Radiation from a nuclear test turned one rookie cop into a superhuman.
+  major_threats: Counterfeiters, gangsters and crooked businessmen in Miami, disbelieving
+    superiors.
+  major_powers: The Miami police, organized crime, the U.S. military, Dave Speed.
+  super_abilities: Super strength, invulnerability, flight by jumping, telekinesis, mind reading,
+    x-ray vision.
+  note: A lighthearted 1980 Miami of car chases, brawls and comedy crime. The only known superhuman
+    is Officer Dave Speed, whose powers vanish whenever he sees the color red. You start in
+    Miami around the time of the film.
+
+- title: Super Gene
+  category: cultivation
+  cost: -15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx146404-4mfn3bNgGuPo.png
+  origin_of_powers: Geno points and beast souls gained by hunting creatures in the God Sanctuaries,
+    plus genetic arts.
+  major_threats: Sacred-blood and super creatures of the Sanctuaries, rival shelters, hostile
+    alien races in the higher Sanctuaries.
+  major_powers: The Alliance, the human shelters and their families, the military, the higher
+    Sanctuary races.
+  super_abilities: Hyper Geno Arts, beast soul weapons, armor and mounts, raised geno points,
+    evolution to higher bodies.
+  note: In the future humans can teleport into the God Sanctuaries, a dangerous world of creatures
+    whose meat raises a person's geno points and whose souls become weapons, armor and companions.
+    Power decides status on the outside world as well. You start as a new arrival in the First
+    God Sanctuary.
+
+- title: Super Robot Monkey Team Hyperforce Go!
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/c/c6/Logo_of_Super_Robot_Monkey_Team_Hyperforce_Go%21_on_Disney%2B.webp
+  origin_of_powers: The Power Primate, the Dark One's energy, robotics and alien technology.
+  major_threats: Skeleton King, the Dark One, the Formless, Mandarin, monsters attacking Shuggazoom.
+  major_powers: The Hyperforce, the Super Robot, Skeleton King, the Dark One.
+  super_abilities: The Power Primate, monkey cyborg weapons, the Super Robot's transformations.
+  note: A colorful sci-fi world centered on Shuggazoom City, defended by a boy named Chiro
+    and his team of robot monkeys from the Super Robot. Skeleton King and his master, the
+    Dark One, are bent on consuming the universe. You arrive in Shuggazoom when Chiro first
+    finds the Super Robot.
+
+- title: Super Sentai
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/a/ac/Super_Sentai_%28logo%29.png
+  origin_of_powers: Technology, magic, martial arts, animal spirits, alien and ancient powers,
+    depending on the season.
+  major_threats: 'Evil organizations of each season: alien empires, demon clans, monster armies,
+    giant monsters.'
+  major_powers: The Sentai teams, their mentors and giant robots, the evil organizations of
+    each season.
+  super_abilities: Transformation into Sentai suits, team weapons, giant combining robots,
+    mystic or beast-based techniques.
+  note: Japan is under near constant attack by evil organizations whose monsters grow giant
+    when defeated, and each time a team of color-coded heroes rises to stop them. The danger
+    is real, but the heroes nearly always win. You may choose which season you arrive in.
+
+- title: Supergod
+  category: superhero
+  cost: -40
+  origin_of_powers: 'Nations creating artificial gods through science: fungus, nanotechnology,
+    engineered bodies.'
+  major_threats: Krishna and the other supergods, nations using supergods as weapons, the
+    end of human civilization.
+  major_powers: The supergods of India, Britain, the United States, China, Russia, Iran and
+    others, and the nations that built them.
+  super_abilities: Godlike powers far beyond human comprehension, with alien goals.
+  note: A nuclear-age arms race where countries build superhumans to be their gods, only to
+    find they cannot control them. The supergods act on their own reasoning, and their clash
+    brings the world to ruin. You start as the race begins.
+
+- title: Symphogear
+  category: superhero
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d2/Senki_Zessh%C5%8D_Symphogear_Blu-ray_vol_1.jpg
+  origin_of_powers: Relics from the age of the gods activated by song, Symphogear armor, alchemy,
+    the Anunnaki.
+  major_threats: The Noise, Finé, Carol Malus Dienheim and the Autoscorers, the Bavarian Illuminati,
+    Shem-Ha, the Custodians.
+  major_powers: S.O.N.G. (formerly Section 2), the Japanese government, the U.S. government,
+    the alchemists of the Bavarian Illuminati, the Anunnaki.
+  super_abilities: Symphogear armor powered by songs, Swan Song, alchemy, Relic weapons.
+  note: Modern Japan, where the Noise, monsters that turn people to carbon on touch, attack
+    cities and only singing girls in Symphogear armor can fight them. Every season brings
+    a larger threat drawn from ancient myth. You arrive around the start of the first season.

@@ -1,0 +1,52 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Xenoblade Chronicles
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d9/Xenoblade_box_artwork.png
+  origin_of_powers: Ether, the Monado, the Bionis and Mechonis titans, Telethia transformation.
+  major_threats: The Mechon and Faced Mechon, Zanza, Telethia, Egil's forces, monsters.
+  major_powers: Colony 9 and the Homs, the High Entia, the Machina, the Nopon, Zanza and Meyneth.
+  note: All life exists on the bodies of two dead titans, Bionis and Mechonis, frozen in battle.
+    The Homs are being hunted by the Mechon, and something bigger than the war is pulling
+    the strings. You may choose which Xenoblade game's world you arrive in.
+
+- title: Xenosaga
+  category: scifi
+  cost: -15
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b184-KnONynUVG1aV.jpg
+  origin_of_powers: Advanced technology, U-DO and the Zohar, realians, the Song of Nephilim.
+  major_threats: The Gnosis, the U-TIC Organization, Albedo, Ormus and the Patriarch, Wilhelm
+    and Testament.
+  major_powers: The Galaxy Federation, Vector Industries, the Kukai Foundation, the U-TIC
+    Organization, KOS-MOS.
+  note: Thousands of years in the future, humanity has spread across the galaxy and lost Earth.
+    Ghostly Gnosis attack ships and colonies and are immune to most weapons. Ancient forces
+    fight over the Zohar while the universe moves toward a planned end.
+
+- title: Xiaolin Showdown
+  category: cultivation
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/b/b5/Xiaolin_Showdown_Logo.png
+  origin_of_powers: 'Shen Gong Wu: mystical artifacts that grant powers, martial arts, Heylin
+    magic, elemental Xiaolin powers.'
+  major_threats: Jack Spicer, Wuya, Chase Young, the Heylin side, rogue Shen Gong Wu.
+  major_powers: The Xiaolin Temple and Master Fung, Omi, Kimiko, Raimundo, Clay, Chase Young,
+    Wuya.
+  note: Magical artifacts keep activating around the world, and the Xiaolin monks race their
+    enemies to them in Xiaolin Showdowns. The stakes are high but the tone is light. Most
+    fights end with a rival winning or losing an item, not with death.

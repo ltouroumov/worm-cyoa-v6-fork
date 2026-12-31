@@ -1,0 +1,207 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Nano Machine
+  category: cultivation
+  cost: -5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx120980-RZ9WLd0o9hyo.jpg
+  origin_of_powers: Martial arts and internal energy, futuristic nanomachines
+  major_threats: Demonic Cult succession wars, the Orthodox Sects, assassins, rival Cult princes
+  major_powers: The Demonic Cult, the Murim Alliance, Orthodox Sects, Sapa factions
+  super_abilities: Martial arts, qi techniques, nanomachine augmentation
+  note: A murim world where an illegitimate prince of the Demonic Cult is helped by nanomachines
+    from his descendant in the future. Factional politics inside the Cult are deadly, and
+    the Orthodox and Unorthodox factions are always close to war. Being strong attracts both
+    allies and assassins.
+
+- title: Negima
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/3/3a/Negima%21_Magister_Negi_Magi_1.png
+  origin_of_powers: Western and Eastern magic, ki, pactio contracts, artifacts, the Magic
+    World
+  major_threats: The Life Maker, Cosmo Entelecheia, Fate Averruncus, demons, the Magic World's
+    collapse
+  major_powers: Mahora Academy, the Magic Council of Megalomesembria, Ala Rubra, Evangeline
+    A.K. McDowell, the Hellas Empire
+  super_abilities: Spellcasting, ki techniques, pactio artifacts, vampirism
+  note: A cheerful school-comedy world that grows into an epic fantasy, centered on Mahora
+    Academy and the hidden Magic World. Mages hide their abilities from ordinary people. The
+    Magic World itself is less stable than it looks.
+
+- title: Neon White
+  category: other
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/c/ce/Neon_White_cover_art.jpg
+  origin_of_powers: Soul Cards, divine weapons, angelic and demonic power
+  major_threats: Demons infesting Heaven, the Believers, the Hand of God's competitions, Heaven's
+    politics
+  major_powers: God (Mr. Hand), the Believers, the Neons, angels such as Raz
+  super_abilities: Soul Card weapons and discard abilities, high-speed parkour
+  note: You arrive in Heaven as one of the Neons, sinners given a chance to earn a permanent
+    place by exterminating demons in timed competitions. The winner earns a permanent stay,
+    everyone else returns to Hell. Heaven is hiding something.
+
+- title: Next Gen
+  category: scifi
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/5/52/Next_Gen.png
+  origin_of_powers: Robotics and artificial intelligence
+  major_threats: Justin Pin, Q-Bots, rogue robots, IQ Robotics' plans
+  major_powers: IQ Robotics, the robot 7723, the police
+  super_abilities: Robotic weaponry, robot companions
+  note: A futuristic city where robots are everywhere and IQ Robotics dominates daily life.
+    A corporate plot to control all the robots is underway. Most people are friendly and the
+    world is bright and colorful.
+
+- title: 'NieR: Replicant'
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/Nier_%28game_box_art%29.jpg
+  origin_of_powers: Maso and magic, Shades, Gestalts, Grimoires
+  major_threats: Shades, the Shadowlord, Grimoire Noir, the Black Scrawl, White Chlorination
+    Syndrome
+  major_powers: The Shadowlord, Grimoire Weiss, the Aerie, the Facade, the village and its
+    few defenders
+  super_abilities: Magic, sealed verses, possession by Shades
+  note: A melancholic world over a thousand years after humanity's collapse, where scattered
+    villages fight off Shades and a deadly illness called the Black Scrawl. Things are rarely
+    what they seem here. You may choose to arrive in the Replicant or Gestalt version.
+
+- title: Night Angel
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/6f/The_Way_of_Shadows.jpg
+  origin_of_powers: Talent (magic), the ka'kari, the vir, divine relics
+  major_threats: Godking Garoth Ursuul and Khalidor, Vürdmeisters, the Sa'kage, wetboys, Khali
+  major_powers: Khalidor, Cenaria, the Sa'kage, the Chantry, Sethi, the Night Angel
+  super_abilities: Talent, ka'kari powers, wetboy magic, the vir
+  note: A dark fantasy world of assassins called wetboys, criminal guilds and magic-wielding
+    empires. Cenaria is rotting from within as Khalidor prepares to invade. Life is cheap
+    and betrayal is common.
+
+- title: Night at the Museum
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/3/34/Night_at_the_Museum_poster.jpg
+  origin_of_powers: The Tablet of Ahkmenrah
+  major_threats: Kahmunrah, the old night guards, the tablet's corruption, Lancelot
+  major_powers: The museum exhibits, Teddy Roosevelt, the Natural History Museum, the Smithsonian
+  super_abilities: Bringing exhibits to life at night
+  note: A modern New York where an ancient Egyptian tablet brings museum exhibits to life
+    after dark. The world is gentle and mostly safe. The animated exhibits turn back to wax
+    and stone at sunrise.
+
+- title: Nightside
+  category: urban
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/6/6a/Inthenightsideclipseemperor.jpg
+  origin_of_powers: Magic, gods, extradimensional beings, weird science, time travel
+  major_threats: Lilith, the Authorities, the Walking Man, gods and monsters of the Street
+    of the Gods, endless criminals
+  major_powers: The Authorities, Walker, Lilith, the Collector, the Street of the Gods, Strangefellows
+  super_abilities: 'Practically everything: magic, divine power, psionics, time travel'
+  note: A hidden, perpetually dark city at the heart of London where it is always three in
+    the morning and anything can be bought. Gods and monsters walk the streets, and the wrong
+    deal can cost your soul. Few people come here for good reasons.
+
+- title: Nikke Goddess of Victory
+  category: apocalypse
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/commons/2/24/Nikke_%E2%80%93_Goddess_of_Victory_logo.png
+  origin_of_powers: Nikke technology, Rapture technology, brain-transplanted android bodies
+  major_threats: The Raptures, Heretics, the Ark's corrupt leadership, the Central Government
+  major_powers: The Ark, the Nikkes, the Central Government, Elysion, Missilis, Tetra Line,
+    Pilgrims
+  super_abilities: Nikke combat bodies, advanced weaponry
+  note: Earth's surface has been conquered by the Raptures, machine invaders that drove humanity
+    underground into the Ark. Combat androids called Nikkes fight to retake the surface under
+    human Commanders. The surface is extremely dangerous.
+
+- title: No. 1 Sentai Gozyuger
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/2/20/Gozyuger_logo.png
+  origin_of_powers: Sentai Rings holding the power of past hero teams, transformation devices,
+    and alien technology.
+  major_threats: Invading alien villains, rival ring holders willing to kill for the prize,
+    and monsters of the week.
+  major_powers: The Gozyuger team, the other ring-holding warriors, and the invading alien
+    forces.
+  super_abilities: Henshin transformation, borrowed powers of earlier Sentai teams, giant
+    robo combat.
+  note: A tokusatsu world where warriors bearing the rings of past Sentai teams compete in
+    a battle royale whose winner is said to be granted any wish. Holding a ring makes you
+    a target for every other contestant. You may choose to start as a ring holder or as an
+    outsider.
+
+- title: Noblesse
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/0/07/Noblesse_%28manhwa%29_Cover.jpg
+  origin_of_powers: Noble blood and lineage powers, werewolf biology, and the Union's body
+    modification science.
+  major_threats: The Union and its Elders, modified humans, rogue Nobles, Crombel and his
+    experiments, Ragar Kertia.
+  major_powers: The Lord and the Noble Clans, the Noblesse Cadis Etrama Di Raizel, Frankenstein,
+    the Werewolf Lord and clans, the Union Elders.
+  super_abilities: Mind control, blood manipulation, soul weapons, regeneration, werewolf
+    transformation.
+  note: Modern Korea hides a secret world of long-lived Nobles, werewolves and the shadow
+    organization called the Union. Ordinary humans are fodder for the Union's experiments.
+    Staying near Ye Ran High School puts you under strong protection, but also at the center
+    of every conflict.
+
+- title: Noita
+  category: fantasy
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/a/aa/Noita_game_logo.jpg
+  origin_of_powers: Wand-crafted spells, alchemical liquids, perks granted by the Holy Mountain,
+    and ancient magic of the Gods.
+  major_threats: Hiisi gangs, liquid hazards and fire, polymorphine and chaotic transmutation,
+    Kolmisilmä, the Gods' wrath, your own spells.
+  major_powers: The Gods and Kolmisilmä, the Hiisi clans, the Alchemists, the Steve guardians
+    of the Holy Mountain.
+  super_abilities: Spellcasting through wands, alchemy, perk-based mutations.
+  note: A Finnish-folklore pixel world where every pixel is simulated, and a single misplaced
+    spell can burn, flood or explode an entire cave. The Mountain hides vast secrets and the
+    Work, but nearly everyone who goes down dies. Angering the Gods brings relentless pursuit.
+
+- title: Nowhere Stars
+  category: urban
+  cost: -15
+  origin_of_powers: Contracts with Keepers that turn humans into magical girls.
+  major_threats: Nightmares spawning from beyond the world, corrupted magical girls, the toll
+    that the work takes on the mind.
+  major_powers: The Keepers, organized magical girl teams, the larger and stronger Nightmares.
+  super_abilities: Magical girl transformations with personal weapons and themed powers.
+  note: A modern world where magical girls, empowered by contracts with Keepers, secretly
+    fight Nightmares that would otherwise devour reality. The fights are lethal and the casualty
+    rate is high. A Keeper may offer you a contract.
+
+- title: Nurarihyon no Mago
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/7/7e/Nura_Rise_of_the_Yokai_Clan_1.png
+  origin_of_powers: Yokai blood and Fear (Osore), onmyodo, and ancient curses.
+  major_threats: Hagoromo Gitsune and Nue, rival yokai clans like the Shikoku Hakkyaku, Sanmoto
+    Gorōzaemon, Hyakumonogatari Clan.
+  major_powers: The Nura Clan and its Hyakki Yakō, the Keikain onmyoji family, the Kyoto yokai,
+    the Tōno village.
+  super_abilities: Meikyō Shisui, Matoi, onmyoji shikigami, yokai transformations.
+  note: Modern Japan with a hidden yokai society organized like clans of the night. Power
+    comes from inspiring Fear, and yokai war over territory and humans' attention. You may
+    join the Nura Clan's night parade or the Keikain onmyoji.

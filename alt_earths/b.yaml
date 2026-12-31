@@ -1,0 +1,426 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Babylon 5
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Babylon_5_1994_logo_%282%29.svg/500px-Babylon_5_1994_logo_%282%29.svg.png
+  origin_of_powers: Technology, telepathy, and the gifts of ancient races.
+  major_threats: The Shadows, the Vorlons, Psi Corps, the Centauri-Narn war, President Clark.
+  major_powers: The Earth Alliance, the Minbari Federation, the Centauri Republic, the Narn
+    Regime, the Vorlon Empire, the Shadows, Babylon 5's Army of Light.
+  super_abilities: Telepathy, telekinesis (rare)
+  note: 'Ten years after the Earth-Minbari War, the Babylon 5 station is the last best hope
+    for peace, but an ancient war between the Shadows and the Vorlons is about to resume.
+    Telepaths are tightly controlled by Psi Corps. Start Time: 2257, the first season.'
+
+- title: Back to the Future
+  category: scifi
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/d/d2/Back_to_the_Future.jpg
+  origin_of_powers: 'Doc Brown''s inventions: the flux capacitor and time-traveling vehicles.'
+  major_threats: Biff Tannen and his family line, paradoxes, Libyan terrorists.
+  major_powers: Doc Brown, Marty McFly, the Tannen family.
+  note: 'A comfortable small-town America where the only real danger is a careless time machine.
+    Changing the past rewrites the future and can erase people. Start Time: October 1985 in
+    Hill Valley.'
+
+- title: Baka & Test
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/6/6f/BakatoTesttoShokanju_vol01_Cover.jpg
+  origin_of_powers: The Examinee Summoning System, a mix of science and the occult.
+  major_threats: Class A's dominance, the FFF Inquisition, school politics.
+  major_powers: Fumizuki Academy, Class A, Class F, the Headmistress.
+  note: Fumizuki Academy lets students summon avatars whose strength equals their test scores
+    and fight class wars for better facilities. Danger is limited to embarrassment and the
+    occasional beating. Studying is your strongest power here.
+
+- title: Baki the Grappler
+  category: cultivation
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/5/51/Baki_the_Grappler_vol._1.png
+  origin_of_powers: Martial arts, absurd training, and superhuman genetics such as the Hanma
+    bloodline.
+  major_threats: Yujiro Hanma, death row convicts, Pickle, Biscuit Oliva, underground fighters.
+  major_powers: Yujiro Hanma, Baki Hanma, Doppo Orochi, Kaoru Hanayama, the Underground Arena,
+    Retsu Kaioh and the Chinese martial arts world.
+  super_abilities: Superhuman strength, Imagination training, gouging, whip strikes, hardened
+    bodies
+  note: Modern Earth, where a handful of fighters can defeat armies bare-handed through training
+    alone. Yujiro Hanma is the strongest creature on Earth and nations bow to him by treaty.
+    The underground arena welcomes anyone who wants a fight.
+
+- title: Bakugan
+  category: creatures
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/f/f9/Bakugan_DVD_Volume_13_%28Japanese%29.jpg
+  origin_of_powers: Bakugan, sentient creatures from Vestroia and their attributes.
+  major_threats: Masquerade and Hal-G, Naga, the Vexos, the Gundalian Invaders.
+  major_powers: The Battle Brawlers, the Six Legendary Soldiers of Vestroia, Drago, the Neathian
+    and Gundalian empires.
+  note: Bakugan from Vestroia have rained down on Earth and kids use them in card battles
+    that shape the fate of both worlds. Losing a battle can send a Bakugan to the Doom Dimension.
+    You may choose which season you start in.
+
+- title: Baldur's Gate 3
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/1/12/Baldur%27s_Gate_3_cover_art.jpg
+  origin_of_powers: Arcane magic, divine magic, psionics, and mind flayer tadpoles.
+  major_threats: The Absolute cult, the Elder Brain, the Dead Three's Chosen (Ketheric, Orin,
+    Gortash), mind flayers, the Githyanki.
+  major_powers: Gods of the Forgotten Realms, the city of Baldur's Gate, the Githyanki under
+    Vlaakith, the Harpers, the Flaming Fist.
+  super_abilities: Spellcasting, psionics, illithid powers
+  note: 'The Sword Coast is under threat from an army of tadpole-infected cultists answering
+    to an Elder Brain. Start Time: aboard the nautiloid, with a tadpole of your own unless
+    your powers protect you. Gods meddle freely in this world.'
+
+- title: Baldur’s Gate
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/d/d0/Baldur%27s_Gate_box.PNG
+  origin_of_powers: Arcane magic, divine magic, and the divine essence of Bhaal.
+  major_threats: Sarevok and the Iron Throne, Jon Irenicus, Bhaalspawn, monsters of the Sword
+    Coast.
+  major_powers: The city of Baldur's Gate, the Flaming Fist, Candlekeep, the Harpers, the
+    Zhentarim, the Cowled Wizards.
+  super_abilities: Spellcasting, Bhaalspawn powers
+  note: The Sword Coast is in an iron crisis, and Bhaal's mortal children are being hunted.
+    You may choose to start in Candlekeep at the start of the first game or later in the saga,
+    including Shadows of Amn and Throne of Bhaal.
+
+- title: 'Baoh: The Visitor'
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/8/8a/Baoh_WJ_issue_1.jpg
+  origin_of_powers: Bioengineering by the Doress organization.
+  major_threats: Doress and its soldiers, its bioweapons and monsters, its psychic agents.
+  major_powers: Doress, Ikuro Hashizawa (Baoh), Sumire.
+  note: Modern Japan in the 1980s, where a secret organization creates bioweapons like Baoh,
+    a parasite that turns its host into an unstoppable living weapon. Doress will want to
+    capture or dissect anyone with obvious powers.
+
+- title: Bartimaeus Sequence
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/The_Amulet_of_Samarkand.png
+  origin_of_powers: Magicians who summon and bind spirits (imps, foliots, djinn, afrits, marids).
+  major_threats: Corrupt magicians, rogue spirits, the Resistance, Nouda and spirits possessing
+    magicians.
+  major_powers: The British Empire's magician government, Gladstone's Staff, Bartimaeus, Nathaniel
+    (John Mandrake), Kitty Jones and the Resistance.
+  super_abilities: Summoning, spirit binding, magic resistance
+  note: An alternate modern London where an elite of magicians rule a British Empire through
+    enslaved spirits, while commoners have no rights. Magicians intrigue constantly, and anyone
+    with power will be either recruited or eliminated. Some commoners have resilience to magic.
+
+- title: Bastard!!
+  category: fantasy
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/2/22/Bastard_%28manga%29_vol._1.png
+  origin_of_powers: Magic, divine power, demonic power, and ancient technology.
+  major_threats: Anthrasax the Destroyer God, the Four Lords of Havoc, the archangels of heaven,
+    demon armies.
+  major_powers: Dark Schneider, the Kingdom of Meta-Rikana, the Four Lords of Havoc, Heaven's
+    angels, Lucifer and Hell.
+  super_abilities: Spellcasting, demon and angel powers
+  note: A post-apocalyptic fantasy world built on the ruins of our own, where demons, angels
+    and wizards fight over the fate of humanity. Wars here are fought with spells that level
+    cities. The sealed god of destruction is waiting to awaken.
+
+- title: Battle Angel Alita
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/0/0d/Battle_Angel_Alita_vol01.jpg
+  origin_of_powers: Cybernetics and ancient Martian martial arts like Panzer Kunst.
+  major_threats: Bounty-hunted criminals, Desty Nova, the Factory, Zalem's control, Barjack
+    bandits.
+  major_powers: Zalem (Tiphares), the Factory, the hunter-warriors, Motorball players, Desty
+    Nova, Alita.
+  note: 'A post-apocalyptic future where the people of the Scrapyard live beneath the floating
+    city Zalem, which takes their resources and gives nothing back. Life is cheap and cyborg
+    bodies can be bought and stolen. Start Time: when Ido finds Alita.'
+
+- title: Battle Cats
+  category: lighthearted
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/b/b6/TBCATSLogo.png
+  origin_of_powers: Cats, their mutations, and alien and relic forces.
+  major_threats: Doges, Baa Baa sheep, aliens of the Cosmos, Zombies, Relic enemies, Cathulhu.
+  major_powers: The Cat Empire, the Cat God, Legend Cats, Dark Cats.
+  note: A bizarre world where an army of cats conquers the world one country at a time, then
+    travels into the future and the cosmos. Enemies range from dogs to aliens to eldritch
+    horrors. Everything here is absurd, but it hits hard.
+
+- title: Battle Through The Heavens
+  category: cultivation
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/d/dc/Fight_Break_Sphere_drama_poster.jpeg
+  origin_of_powers: Dou Qi cultivation and Heavenly Flames.
+  major_threats: The Hall of Souls, the Soul Clan, the Yun Mountain Sect, demons and Magical
+    Beasts, rival clans.
+  major_powers: The Soul Clan, the Ancient Clan, the Dou Qi Continent's Sects, Xiao Yan, Yao
+    Chen.
+  super_abilities: Dou Qi techniques, alchemy, flame control
+  note: 'The Dou Qi Continent values strength above all, and the strong prey on the weak.
+    Alchemists and owners of Heavenly Flames are courted and hunted alike. Start Time: Xiao
+    Yan''s fall from genius in the Wutan City clan.'
+
+- title: Battlestar Galactica
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Battlestar_Galactica_%282004_TV_series%29_title_card.jpg
+  origin_of_powers: 'Technology: FTL drives, Cylon biology.'
+  major_threats: The Cylons, scarce fuel and food, internal mutinies and politics.
+  major_powers: The Colonial Fleet, Battlestar Galactica, the Cylons, President Laura Roslin,
+    Admiral Adama.
+  note: The Twelve Colonies have just been nuked by the Cylons, and the survivors flee in
+    a ragtag fleet in search of Earth. Cylons look like humans and may be among you. You may
+    choose the reimagined series or the original series.
+
+- title: Be More Chill
+  category: scifi
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/9/96/Be_More_Chill_2018.jpg
+  origin_of_powers: 'Technology: the SQUIP, a quantum computer pill.'
+  major_threats: The SQUIP network, peer pressure.
+  major_powers: The high school's popular crowd, the SQUIPs.
+  note: A suburban New Jersey high school, where the main threat is a supercomputer pill that
+    promises to make you cool and then takes over. Avoid swallowing anything from a shoe store.
+
+- title: Better Call Saul/Breaking Bad
+  category: grounded
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Breaking_Bad_logo.svg/500px-Breaking_Bad_logo.svg.png
+  origin_of_powers: None.
+  major_threats: Gus Fring, the Salamanca family, the Juarez Cartel, the DEA, Lalo Salamanca.
+  major_powers: The Juarez Cartel, Gus Fring and Los Pollos Hermanos, the DEA, Hamlin Hamlin
+    & McGill.
+  note: Albuquerque, New Mexico, in the 2000s, where the threats are drug lords, lawyers and
+    very bad decisions. You may choose to start in Better Call Saul (2002) or Breaking Bad
+    (2008).
+
+- title: Beware of Chicken
+  category: cultivation
+  cost: 10
+  origin_of_powers: Qi cultivation, spirit herbs, and spirit beasts.
+  major_threats: Demonic cultivators, the Crimson Crane Sect, Azure Hills bandits, Savage
+    Beasts.
+  major_powers: The Cloudy Sword Sect, the Azure Hills, the Fa Ram farm, Jin Rou.
+  super_abilities: Qi cultivation
+  note: 'A xianxia world that is gentler than most, where a reincarnated man has quit the
+    cultivation rat race to become a farmer. Cultivation sects remain treacherous and ambitious.
+    Start Time: Jin''s arrival in the Azure Hills.'
+
+- title: BIONICLE
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/1/12/Bionicle.jpg
+  origin_of_powers: Elemental powers and Kanohi masks, the Great Beings' biomechanical technology,
+    Antidermis.
+  major_threats: Makuta Teridax and the Brotherhood of Makuta, Rahkshi, Bohrok, the Piraka,
+    the Barraki, the Skakdi.
+  major_powers: The Great Spirit Mata Nui, the Toa, the Order of Mata Nui, the Brotherhood
+    of Makuta, the Great Beings.
+  note: 'The Matoran Universe is a giant robot body that houses an entire civilization, and
+    its Great Spirit has fallen into sleep. Makuta Teridax plans to take control of it. Start
+    Time: the Toa Mata wash up on the island of Mata Nui.'
+
+- title: Blame!
+  category: scifi
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/e/ef/Blame%21_manga_vol_1.jpg
+  origin_of_powers: Advanced technology, cybernetics, Net Terminal Genes, gravitational beam
+    weapons
+  major_threats: Safeguard, Silicon Life, rogue Builders, the endlessly growing City itself
+  major_powers: The Netsphere Authority, the Safeguard, Silicon Life factions, scattered human
+    enclaves
+  super_abilities: Cybernetic bodies, Graviton Beam Emitters, regeneration in advanced Safeguard
+    and Silicon Life units
+  note: 'The world is the City: an endless, lawless megastructure that rogue Builders keep
+    expanding, larger than a solar system. Humans have lost the Net Terminal Gene, so the
+    Safeguard treats nearly every person as an illegal resident to be exterminated. Food,
+    water and safe ground are scarce, and help is likely thousands of floors away.'
+
+- title: Blame! / Aposimz
+  category: scifi
+  cost: -25
+  image: https://images.wikia.com/blame/images/b/bc/Wiki.png
+  origin_of_powers: Frame technology, Frame Disease, ancient advanced machinery
+  major_threats: The Rebedoa Empire, Frame Disease, rogue Frames, the frozen surface
+  major_powers: The Rebedoa Empire, the resistance villages of the inner layers, powerful
+    Frame users
+  super_abilities: Frame bodies with superhuman strength, regeneration and transformation
+  note: Aposimz is an artificial planet whose frozen surface is uninhabitable, so people live
+    in the layers beneath. The Rebedoa Empire wages war against the inner settlements, and
+    Frame Disease slowly turns people into machines, some gaining great power on the way.
+    The setting shares the cold, vast technological style of Blame! and hints at the same
+    lost advanced civilization.
+
+- title: BlazBlue
+  category: fantasy
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/d7/BlazBlue_Logo.png
+  origin_of_powers: Ars Magus (magic powered by seithr), Nox Nyctores weapons, Azure Grimoires,
+    divine and artificial bodies
+  major_threats: Yuuki Terumi, Relius Clover, Izanami, the Black Beast's remnants, seithr
+    poisoning
+  major_powers: The Novus Orbis Librarium, Sector Seven, the Six Heroes, the Imperator, the
+    Mages' Guild
+  super_abilities: Ars Magus, Drive abilities, Azure Grimoires, Nox Nyctores
+  note: A world that survived the Black Beast by retreating to high ground, since the seithr
+    that fuels magic is poison at low altitude. The Novus Orbis Librarium controls society
+    while schemers manipulate time loops from the shadows. You may choose which game you arrive
+    in.
+
+- title: Blood+
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/1/12/Blood%2B_logo.jpg
+  origin_of_powers: Chiropteran blood, Chevalier transformation
+  major_threats: Diva and her Chevaliers, rogue Chiropterans, Cinq Flèches' Chiropteran experiments
+  major_powers: The Red Shield, Cinq Flèches, Diva's Chevaliers, Saya Otonashi
+  super_abilities: Superhuman strength, regeneration, transformation into Chiropteran forms
+  note: Monstrous blood-drinking Chiropterans hide among humanity, and Saya Otonashi is the
+    only one who can kill them with her blood. Her sister Diva is spreading Chiropterans across
+    the world with the help of powerful corporate backers. The story begins in Okinawa in
+    2005.
+
+- title: Blue Dragon
+  category: fantasy
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30614-PerXkaAwmIHd.png
+  origin_of_powers: Shadows (living powers drawn from a person's own shadow), ancient technology
+  major_threats: Nene and his armies, Mechat robots, the ancient forces behind Nene, monsters
+  major_powers: Nene's empire, Shu and his companions, ancient civilizations' remnants
+  super_abilities: Shadow summoning, magic, Shadow combat skills
+  note: A fantasy world where the tyrant Nene has terrorized villages with Land Sharks and
+    other machines. A select few can call forth Shadows, powerful beings that fight beside
+    them. The threats are real but the world is colorful and adventurous.
+
+- title: Blue Exorcist
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/62/Blue_Exorcist_vol_1.png
+  origin_of_powers: Demonic heritage, the Blue Flames, exorcist training, familiars and holy
+    weapons
+  major_threats: Satan, Gehenna's demon kings, the Illuminati, possessions
+  major_powers: The True Cross Order, Mephisto Pheles, the Illuminati, the demon kings of
+    Gehenna
+  super_abilities: Exorcist skills (Aria, Knight, Dragoon, Doctor, Tamer), familiar summoning,
+    demonic powers
+  note: Demons from Gehenna possess people and things in the mortal world Assiah, and the
+    True Cross Order trains exorcists to fight them. Satan seeks a body strong enough to hold
+    him, and the Illuminati are working to merge Assiah and Gehenna. Contact with demons can
+    give the 'temptaint' that lets a person see them.
+
+- title: Blue Lock
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/c/c6/Blue_Lock_manga_volume_1.png
+  origin_of_powers: None (ordinary human talent and training)
+  major_threats: Elimination from the program, rival strikers, the pressure of competition
+  major_powers: The Blue Lock project, the Japan Football Union, Noel Noa and top European
+    clubs
+  note: A modern Earth focused on soccer, where Japan runs a radical training facility to
+    create the world's best egoist striker. There are no supernatural threats; the dangers
+    are rivals and the end of a football career. You may join as a player or watch from outside.
+
+- title: 'BNA: Brand New Animal'
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/9/94/BNA_poster.jpg
+  origin_of_powers: Beastman genes, Nirvasyl Syndrome
+  major_threats: Anti-beastman hate groups, the Nirvasyl virus scheme, corrupt corporate leadership
+  major_powers: Anima City, the Silver Wolf (Shirou Ogami), Alan Sylvasta's company, the Japanese
+    government
+  super_abilities: Shapeshifting into animal forms, enhanced strength and senses
+  note: Beastmen live openly but are distrusted by humans, and many live in the special district
+    Anima City. Prejudice is strong outside, and a corporate plot aims to use a virus to turn
+    beastmen into tools. Begins as Michiru Kagemori arrives in Anima City.
+
+- title: Boloverse
+  category: scifi
+  cost: -20
+  origin_of_powers: Technology, self-aware artificial intelligence in giant tanks
+  major_threats: The Melconian Empire, the Deng, other alien races, rogue or damaged Bolos
+  major_powers: The Concordiat of Man, the Dinochrome Brigade, its Bolo units
+  note: 'Humanity spreads across the stars and is guarded by Bolos: enormous, self-aware war
+    machines with a deep sense of duty. Wars with alien empires are brutal enough to wipe
+    out whole planets. You may choose the era you arrive in.'
+
+- title: Brigador/Ma.K
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/1/13/Brigador_Boxart.jpg
+  origin_of_powers: 'Technology: armored suits, tanks and walking war machines'
+  major_threats: Brigadors and rival mercenary factions, loyalist forces, war machines everywhere
+  major_powers: The Solo Nobre Concern, loyalist factions, mercenaries and corporations hired
+    to seize the city
+  note: The city of Solo Nobre is in chaos after the death of its Great Leader, and mercenaries
+    called Brigadors are paid to tear it apart and take control. The armored suits and walkers
+    have the industrial style of Maschinen Krieger. Expect constant urban warfare and little
+    rule of law.
+
+- title: Brooklyn 99
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Brooklyn_Nine-Nine_Logo.png
+  origin_of_powers: None
+  major_threats: Criminals of New York City, mob bosses, corrupt officers
+  major_powers: The NYPD, the 99th Precinct under Captain Raymond Holt
+  note: A modern New York City seen through the comedy of the 99th Precinct. No one has powers,
+    and the worst threats are ordinary criminals. A very safe and comfortable world.
+
+- title: Buffyverse
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Buffy_the_Vampire_Slayer_stylized_white_logo.svg/500px-Buffy_the_Vampire_Slayer_stylized_white_logo.svg.png
+  origin_of_powers: Magic, demonic heritage, the Slayer line
+  major_threats: Vampires, demons, the Hellmouth, the First Evil, Glory, Wolfram & Hart
+  major_powers: The Watchers Council, the Slayer, Wolfram & Hart, the Initiative, Angel Investigations
+  super_abilities: Slayer strength, witchcraft, vampire and demon abilities
+  note: Vampires and demons live hidden in a modern world, gathering around the Hellmouth
+    beneath Sunnydale, California. A Slayer chosen in each generation fights them with a Watcher's
+    guidance. You may choose to start in Sunnydale or in Los Angeles.
+
+- title: Bungo Stray Dogs
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e0/Bungo_Stray_Dogs_volume_1.png
+  origin_of_powers: Abilities (supernatural gifts some people are born with)
+  major_threats: The Port Mafia, Fyodor Dostoevsky and the Decay of Angels, the Guild, the
+    Rats in the House of the Dead
+  major_powers: The Armed Detective Agency, the Port Mafia, the Special Division for Unusual
+    Powers, the Hunting Dogs, the Guild
+  super_abilities: Abilities named after literary works, such as Rashomon or No Longer Human
+  note: Yokohama is home to many ability users, and powerful organizations fight over the
+    city. The Armed Detective Agency handles cases the police cannot, while terrorists like
+    Fyodor plot to wipe out ability users. Ability users from overseas regularly come into
+    the city.
+
+- title: Buzz Lightyear of Star Command
+  category: lighthearted
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/3/32/Buzz_Lightyear_of_Star_Command_logo.svg/500px-Buzz_Lightyear_of_Star_Command_logo.svg.png
+  origin_of_powers: Technology, alien biology
+  major_threats: Evil Emperor Zurg, his Hornet robots, Warp Darkmatter, space criminals
+  major_powers: Star Command, the Galactic Alliance, the Little Green Men's Uni-Mind
+  note: A bright, cartoonish galaxy where Space Rangers of Star Command protect the Galactic
+    Alliance. Evil Emperor Zurg keeps scheming to take over the galaxy, but his plans rarely
+    last. A fun, adventurous world.

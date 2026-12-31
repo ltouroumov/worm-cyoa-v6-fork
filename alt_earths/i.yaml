@@ -1,0 +1,293 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: I was reincarnated as the 7th prince
+  category: isekai
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx123265-T0EoJsmqzWf9.jpg
+  origin_of_powers: Magic and spellcasting, holy magic, demons.
+  major_threats: Demons and demonic beings, cults, rival magicians and nobles.
+  major_powers: The Kingdom of Saloum, the church, demons, Lloyd and his allies.
+  note: A fantasy kingdom where a magic-obsessed prince toys with powerful enemies. Danger
+    is real but the tone is light, and magic is endlessly worth studying.
+
+- title: I'm the Evil Lord of an Intergalactic Empire!
+  category: isekai
+  cost: 0
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183274-zqrwevS4PBJF.jpg
+  origin_of_powers: Advanced technology, mobile knights, and the mysterious Guide.
+  major_threats: The Guide, corrupt aristocrats, pirates, rival noble houses.
+  major_powers: The Algrand Empire, House Banfield, the imperial court, pirate fleets.
+  super_abilities: Mobile knight piloting, swordsmanship, lifespan extension.
+  note: A galactic empire run by decadent nobles, where a lord who aims to be evil ends up
+    being admired. Political intrigue is more dangerous than space battles.
+
+- title: Ice Cream Man
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/1/15/Ice_Cream_Man_poster.jpg
+  origin_of_powers: Malevolent cosmic beings and the supernatural.
+  major_threats: Rick the Ice Cream Man, Caleb, cosmic horrors, monsters, cursed objects.
+  major_powers: Rick the Ice Cream Man, Caleb.
+  note: A horror anthology world where an ice cream man meddles in lives and ruins them. Bizarre
+    and unhappy endings are common.
+
+- title: Idaten
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Heion_Sedai_no_Idaten-tachi_volume_1_cover.jpg
+  origin_of_powers: Divinity, demons, and humans' modern weapons and technology.
+  major_threats: Returning demons, human militaries, wartime atrocities, the Idaten themselves.
+  major_powers: The Idaten gods, the demons, human nations and armies.
+  super_abilities: Divine strength, regeneration, flight.
+  note: A world that the Idaten defended from demons 800 years ago is now at peace and has
+    an awakening of new Idaten. The demons are coming back, and they and the Idaten are equally
+    brutal.
+
+- title: Illwinter's Dominions
+  category: fantasy
+  cost: -15
+  origin_of_powers: Magic paths (fire, air, water, earth, astral, death, nature, blood), divinity,
+    and the gods.
+  major_threats: Pretender gods, rival nations, armies, magical monsters, apocalyptic rituals.
+  major_powers: The Pretender gods and their nations, prophets and mages.
+  super_abilities: Spellcasting, summoning, enchantment, divine blessings.
+  note: A world in which the old God is gone and many Pretender gods fight to be the next.
+    Nations wage war on behalf of gods.
+
+- title: Image Comics
+  category: superhero
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/d/d9/Spawn_Classic.jpg
+  origin_of_powers: Hellspawn of Hell, angels of Heaven, magic, technology, and superpowers.
+  major_threats: Malebolgia and Hell, Heaven's warriors, the Violator, the Redeemer, mobsters.
+  major_powers: Heaven and Hell, Spawn, Angela, the Redeemer, Cogliostro.
+  super_abilities: Necroplasm, angelic weapons, regeneration, superhuman strength.
+  note: A dark, violent shared world where Heaven and Hell fight a war for souls. Mortals
+    are drawn into their war. You may choose the era or setting.
+
+- title: In Stars and Time
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/3/31/In_Stars_and_Time_cover.png
+  origin_of_powers: 'Craft: magic that draws on the stars, including time Craft and wish Craft.'
+  major_threats: The King, the frozen Kingdom of Vaugarde, an endless time loop.
+  major_powers: The King, the House of Change, Siffrin and his party.
+  super_abilities: Craft, time Craft, wish Craft.
+  note: A cozy but sad fantasy kingdom where everything is frozen in time. A small party sets
+    out to defeat the King, and a time loop drags on. You may arrive at the start of their
+    journey.
+
+- title: In/Spectre
+  category: urban
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/f/f5/In-Spectre-novel.jpg
+  origin_of_powers: Yokai, spirits and other apparitions, divine bargains, and curses born
+    of human belief.
+  major_threats: Malevolent yokai, imaginary monsters made real by mass belief (like Steel
+    Lady Nanase), and people who would exploit the supernatural.
+  major_powers: Kotoko Iwanaga as Goddess of Wisdom for the yokai, Kuro Sakuragawa, the Sakuragawa
+    family, the many minor yokai and spirits of Japan.
+  super_abilities: Immortality and future selection from eating mermaid and kudan flesh, yokai
+    sight, spirit possession.
+  note: Modern Japan, where yokai and spirits quietly live alongside humans and bring their
+    disputes to a one-eyed, one-legged young woman to arbitrate. Most problems are solved
+    with clever reasoning rather than force, but rumors that enough people believe can take
+    on a dangerous life of their own.
+
+- title: Independence Day
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/b/bb/Independence_day_movieposter.jpg
+  origin_of_powers: Alien technology, personal shields, and telepathy of the Harvesters.
+  major_threats: The alien Harvesters, their city destroyers, fighters, and Queen; their later
+    return with a far larger mothership.
+  major_powers: Human militaries of the world, the United States government, Area 51, the
+    later Earth Space Defense.
+  note: An alien armada arrives over Earth's major cities and wipes them out in a single day,
+    leaving humanity to fight back from the ruins. You may arrive just before the invasion
+    or in the reverse-engineered, rebuilt world twenty years later, when the aliens come back
+    in force.
+
+- title: Indian in the Cupboard
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/6/67/The_Indian_in_the_Cupboard.jpg
+  origin_of_powers: A magic cupboard and its key, which bring plastic toys to life as real
+    people from their time and place.
+  major_threats: 'Mostly the moral dangers of the cupboard itself: bringing living people
+    into a world not their own, and accidents with toys that can be hurt or killed.'
+  major_powers: Ordinary modern society; the cupboard and its keeper.
+  note: 'An ordinary, quiet world with one small, wondrous secret: a cupboard that turns toys
+    into living people. There is almost no danger beyond what you choose to bring to life.'
+
+- title: Indivisible
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/6/64/Indivisible_Cover_Art.jpg
+  origin_of_powers: Incarnations, people and spirits absorbed into the inner realm of a host,
+    divine power, and the creator goddess Kala's world cycle.
+  major_threats: Lord Ravannavar and his armies, the Dhar, monsters, Kala's plan to destroy
+    and remake the world.
+  major_powers: Ravannavar's empire, the city of Kaanpur, Tai Krung, Iron Kingdom, the goddess
+    Kala and the gods of the world.
+  super_abilities: Absorbing others into an inner realm, divine and elemental fighting arts,
+    Heruka form.
+  note: A world inspired by Southeast Asian and other cultures, where a young woman named
+    Ajna can absorb people into her mind and call on them in battle. Warlords hunt for power
+    and a goddess watches over a world she may decide to end.
+
+- title: Infinite Stratos
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/d/d3/IS_%28Infinite_Stratos%29_Vol01_Cover.jpg
+  origin_of_powers: Infinite Stratos powered exoskeletons, built around a limited number of
+    cores created by Tabane Shinonono.
+  major_threats: Phantom Task terrorist organization, rogue IS units, political competition
+    between nations over IS cores.
+  major_powers: IS Academy, Japan, the nations holding IS cores, Tabane Shinonono, Chifuyu
+    Orimura.
+  super_abilities: IS piloting, energy shields, beam weapons, high-speed flight.
+  note: A near future where the Infinite Stratos suits made every other weapon obsolete, and
+    since only women could pilot them, the world's balance of power shifted. Life centers
+    on the IS Academy, which is lively but full of rival representatives and occasional terrorist
+    attacks.
+
+- title: Inkheart
+  category: urban
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Inkheart_book.jpg
+  origin_of_powers: Silvertongues, people who can read characters and objects out of books,
+    and the magic of the Inkworld itself.
+  major_threats: Capricorn and his gang, the Shadow, the Adderhead, Orpheus, men brought out
+    of books who do not belong in this world.
+  major_powers: Silvertongues like Mo and Orpheus, the author Fenoglio, the Adderhead and
+    the princes of the Inkworld.
+  super_abilities: Reading things into and out of books.
+  note: An ordinary modern world where reading aloud can bring things out of books, and send
+    people into them. Villains pulled from stories cause havoc, and the Inkworld beyond the
+    page is a medieval fantasy realm of fairies, minstrels and cruel lords.
+
+- title: Inside Out
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/0/0a/Inside_Out_%282015_film%29_poster.jpg
+  origin_of_powers: Personified emotions who run every mind from a Headquarters, and the inner
+    landscapes of memory and imagination.
+  major_threats: Being lost in the mind's forgotten depths, the Memory Dump, emotional crises
+    that shake a person's islands of personality.
+  major_powers: Joy, Sadness, Anger, Fear, Disgust, and later Anxiety and the other new emotions,
+    inside every person's head.
+  note: An ordinary, gentle modern world where every person has a crew of emotions guiding
+    them from inside their head. You may visit the mind world of Riley or of others, where
+    the worst danger is losing a memory or getting stuck in the subconscious.
+
+- title: Inspector Gadget
+  category: lighthearted
+  cost: 20
+  origin_of_powers: Cyborg gadgets, mad science, and advanced spy technology.
+  major_threats: Dr. Claw and his criminal organization M.A.D., M.A.D. agents and their traps.
+  major_powers: Inspector Gadget, Chief Quimby, Penny and Brain, the police.
+  super_abilities: Built-in gadgets, from extending limbs to helicopter hats.
+  note: A cartoonish world of spy plots where a bumbling cyborg inspector foils a shadowy
+    villain mostly by luck. The danger is real but rarely deadly, and the villain always escapes
+    to try again.
+
+- title: Inuyasha
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/6/67/Inuyasha_1.png
+  origin_of_powers: Yokai, half-demons, spiritual power of priestesses and monks, cursed and
+    demonic weapons, and the Shikon Jewel.
+  major_threats: Naraku and his incarnations, powerful daiyokai, demon hordes drawn by Shikon
+    shards, the Band of Seven.
+  major_powers: Sesshomaru, Inuyasha and his companions, Kikyo, Koga's wolf tribe, great yokai
+    lords.
+  super_abilities: Demon strength, spiritual barriers and purification, sword techniques like
+    the Wind Scar.
+  note: Feudal Japan, during the Warring States era, overrun with yokai and torn by war, where
+    the shattered Shikon Jewel draws every demon in the land. A well connects it to modern
+    Tokyo.
+
+- title: Inuyashiki
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/b/ba/Inuyashiki_v1_cover.jpg
+  origin_of_powers: Advanced alien technology that rebuilt two humans as mechanical bodies
+    with immense powers.
+  major_threats: Hiro Shishigami and his killing sprees, organized crime, a giant asteroid
+    heading toward Earth.
+  major_powers: Ichiro Inuyashiki, Hiro Shishigami, the Japanese police and government.
+  super_abilities: Flight, built-in weapons, healing, and control of electronic networks.
+  note: Modern Japan, where an alien accident turned a timid old man and a teenage boy into
+    nearly unstoppable machines in human form. One chooses to heal and save people, the other
+    to kill. You may arrive just before the alien accident.
+
+- title: Iron Harvest
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/1/1b/Iron_Harvest_cover_art.jpg
+  origin_of_powers: 'Dieselpunk technology: giant walking mechs, Tesla''s inventions, and
+    rare factory technology.'
+  major_threats: Fenris and its secret plan for global domination, war between the great powers,
+    Rasputin.
+  major_powers: Polania, Saxony, Rusviet, Usonia, Togawa Shogunate, Nikola Tesla's legacy.
+  super_abilities: Mech piloting, animal companions, heroes with unique weapons.
+  note: An alternate 1920s Europe in the aftermath of a Great War fought with walking mechs,
+    whose wrecks still litter the fields. Tensions rise again as a shadowy organization pulls
+    the strings toward a second war.
+
+- title: Iron Kingdoms
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/1/1d/Iron_Kingdoms_Core_Rules.jpg
+  origin_of_powers: Arcane magic, warcasters who command steam-powered warjacks through a
+    mental link, warlocks bonded to beasts, and divine miracles.
+  major_threats: Cryx and the dragon Lord Toruk, the Infernals, Everblight's legions, the
+    Protectorate of Menoth's crusades, endless wars between nations.
+  major_powers: Cygnar, Khador, the Protectorate of Menoth, Cryx, the Retribution of Scyrah,
+    Circle Orboros, the Skorne Empire.
+  super_abilities: Warcasting, gun magic, bonded warbeasts, alchemy.
+  note: A steam-and-sorcery continent of Immoren, where nations fight with giant war machines
+    and magic. Wars never truly end here, and undead fleets and dragons lurk at the edges.
+
+- title: Irredeemable
+  category: superhero
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/f/fe/Irredeemable_Cassaday_cover_art.jpg
+  origin_of_powers: Superhuman abilities of heroes and villains, alien and magical in origin.
+  major_threats: The Plutonian, a godlike former hero turned mass murderer, desperate supervillains,
+    the collapse of world order.
+  major_powers: The Paradigm, the Plutonian, the world's governments and militaries, Qubit.
+  super_abilities: Flight, super strength, invulnerability, teleportation and technopathy.
+  note: The world's greatest hero has snapped and begun destroying cities, killing millions
+    and his former friends. No one can stop him, and the survivors scramble in fear. You may
+    arrive before or after his fall.
+
+- title: Ishura
+  category: fantasy
+  cost: -10
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161476-ukTxAPHib1Fg.jpg
+  origin_of_powers: Magic through Word Arts, exceptional talents, demon and mythic creatures,
+    and the remnants of the True Demon King's legacy.
+  major_threats: Shura, champions with overwhelming power, schemes in the capital, the lingering
+    fear of the True Demon King.
+  major_powers: The Aureatia Kingdom, its Twenty-Nine Officials, the many shura vying to be
+    named the Hero.
+  super_abilities: Word Arts, superhuman martial skill, monstrous biology.
+  note: A fantasy world just after the True Demon King's death, now crowded with dangerously
+    powerful individuals who could each threaten nations. Aureatia holds a tournament to name
+    the Hero, and everyone plots for advantage.

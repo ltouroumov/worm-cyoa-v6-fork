@@ -1,0 +1,564 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: A Record of a Mortal's Journey to Immortality
+  category: cultivation
+  cost: -15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b120412-xtWfQuyu3Wsn.jpg
+  origin_of_powers: Cultivation of spiritual qi, spiritual roots, pills, magic treasures,
+    formations and demonic arts.
+  major_threats: Demonic sects, devil cultivators, old monsters hunting for treasure, Spirit
+    Realm beasts, heavenly tribulations, the Devil Dao Six Sects.
+  major_powers: The Seven Great Sects of Yue State, the Devil Dao, the Scattered Star Seas
+    sects, Nascent Soul and Deity Transformation ancestors, the Spirit Realm races.
+  super_abilities: A harsh xianxia world where cultivators fight and kill each other over
+    herbs, pills and treasures, and trust is a luxury. Mortals are beneath notice and caution
+    is the best way to survive. You start in the mortal lands of the Heavenly South region.
+  note: Flying swords, spells, talismans, puppets, body refinement, spirit insects.
+
+- title: A Returner’s Magic Should Be Special
+  category: isekai
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/8/8a/A_Returner%27s_Magic_Should_Be_Special_manhwa_volume_1.jpg
+  origin_of_powers: Magic based on mana and spell formulas, swordsmanship and aura, artifacts
+    from the Shadow World.
+  major_threats: The Shadow World and its Shadow Labyrinth, shadow monsters, a destined end
+    of humanity, cults and traitors working for the shadows, rival nations.
+  major_powers: Hebrion Academy, the Hebrion Kingdom and other kingdoms, noble houses, the
+    archmagi, Desir Arman and his party.
+  super_abilities: A world of magic academies and kingdoms that, in thirteen years, will be
+    swallowed by the Shadow World, which ends with the death of humanity. You arrive around
+    the start of Desir Arman's second chance, when the future can still be changed by preparing
+    the right people in time.
+  note: Spellcasting, swordsmanship, aura, mana manipulation.
+
+- title: Ace Attorney
+  category: grounded
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/9/99/Ace_Attorney_Logo.png
+  origin_of_powers: Spirit channeling by the Kurain and Khura'in mediums, otherwise none.
+  major_threats: Murderers, corrupt prosecutors and judges, forged evidence, the dark age
+    of the law, scheming politicians.
+  major_powers: The courts and prosecutor's office, the police, the Kurain Village and Khura'in
+    Kingdom, defense attorneys such as Phoenix Wright.
+  super_abilities: A slightly exaggerated modern world where trials are short and dramatic
+    and murders are common, but life is safe for those who avoid being framed. If you are
+    accused, find a good defense attorney. You may choose which game you arrive in.
+  note: Spirit channeling, magatama that see psyche-locks, perceiving lies.
+
+- title: Adventure Of Conrad Stargard
+  category: grounded
+  cost: -10
+  origin_of_powers: Modern engineering knowledge brought to the past, no true supernatural
+    powers.
+  major_threats: The coming Mongol invasion of 1241, Teutonic Knights, feudal wars, plague,
+    assassins, the backwardness of the age.
+  major_powers: The Polish dukes and nobles, the Church, the Teutonic Order, the Mongol Empire,
+    Conrad Stargard's industrial and military forces.
+  note: Thirteenth-century Poland, a few years before the Mongols ride into Europe and destroy
+    everything in their path. Life is rough and violent, but a newcomer with modern knowledge
+    and the will to build can change history as Conrad Stargard did.
+
+- title: Age of Wonders
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Aowboxart.jpg
+  origin_of_powers: Wizardly magic, spheres of magic, racial gifts, divine beings and summoned
+    creatures.
+  major_threats: The Cult of Storms, undead legions, dragons, warring wizard kings, wild monsters
+    roaming the land.
+  major_powers: The Keepers, the Elven Court, the Commonwealth, the Court of the Wizard Kings,
+    the races of elves, dwarves, orcs, humans, goblins and draconians.
+  super_abilities: A high fantasy land of constant war between races and wizard kings, each
+    with armies and cities. Powerful mages shape the world, and anyone with power soon gets
+    drawn into the struggles. You may choose which game you arrive in.
+  note: Spellcasting, summoning, enchanting armies, hero abilities.
+
+- title: 'Age of Wonders: Planetfall'
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/3/3d/Age_of_Wonders_Planetfall_cover_art.jpg
+  origin_of_powers: Advanced technology, psionics, cybernetics, xenobiology and Void energy.
+  major_threats: The Autonom, the Heritor xenoplague, warlords, hostile native fauna, Star
+    Union remnants, rival colonist factions.
+  major_powers: The Vanguard, the Amazons, the Dvar, the Kir'ko, the Syndicate, the Assembly,
+    the Oathbound, the Star Union legacy.
+  super_abilities: Two hundred years after the fall of the galactic Star Union, its successor
+    factions fight over shattered planets, ancient tech and the secrets behind the Collapse.
+    Power and Star Union relics are everywhere for those who can hold them.
+  note: Psionics, cybernetic upgrades, genetic engineering.
+
+- title: Agoraphobia / Homestuck
+  category: isekai
+  cost: -30
+  origin_of_powers: The game Sburb, its classpect powers, Skaia, the Medium, time travel and
+    alien biology.
+  major_threats: Lord English, Jack Noir, the Condesce, the Black King, meteors falling on
+    Earth, game sessions that end in doom.
+  major_powers: The Felt, Prospit and Derse, the Alternian Empire, the Horrorterrors, the
+    players of Sburb, the Alpha and Beta kids.
+  super_abilities: A world where a children's video game, Sburb, ends the world and moves
+    its players into a deadly cosmic game whose prize is the creation of a new universe. Many
+    sessions are doomed. You may choose to arrive before the game is played or join a session.
+  note: Sylladex captchalogue, God Tier abilities, time travel, alchemy, troll psionics.
+
+- title: 'AI: The Somnium Files'
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/46/AI_The_Somnium_Files.png
+  origin_of_powers: 'Technology: AI-Ball implants, Psync dream exploration and advanced AI.'
+  major_threats: Serial killers such as the Cyclops Killer, criminal syndicates, corrupt politicians,
+    hackers.
+  major_powers: ABIS (Advanced Brain Investigation Squad), the Tokyo police, the Japanese
+    government, the Yakuza.
+  super_abilities: A near-future Tokyo where crime is investigated by entering the dreams
+    of witnesses and suspects. The danger is mostly murder and conspiracy, not war. You may
+    choose which game you arrive in.
+  note: Psync into dreams, X-ray and thermal vision through the AI-Ball.
+
+- title: Air Gear
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/e/ef/Air_Gear_1.png
+  origin_of_powers: 'Technology: motorized inline skates called Air Treks, Regalia, and extraordinary
+    athletic skill.'
+  major_threats: Genesis, Behemoth, Sleeping Forest, the Gravity Children, the Trophaeum Tower,
+    violent Storm Rider gangs.
+  major_powers: The Storm Rider teams, the eight Kings and their Roads, the government and
+    corporations behind the Tower.
+  super_abilities: A modern Japan where street gangs fly through the city on high-tech skates
+    and fight in Parts Wars for territory and the Regalia. Fights are brutal, but most of
+    the danger can be avoided by staying out of the skating world.
+  note: 'Air Trek Roads: Wind, Flame, Thorn, Gravity, Bloody Road and more.'
+
+- title: 'Ajin: Demi-Human'
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5a/Ajin_Demi-Human_Manga_Cover.png
+  origin_of_powers: Ajin, immortal humans who revive after death and can project invisible
+    black ghosts.
+  major_threats: Sato and his terrorist group, the government experiments on captured Ajin,
+    the bounty on unknown Ajin.
+  major_powers: The Japanese government, the Ministry of Health, Labour and Welfare, Tosaki,
+    Sato, Kei Nagai.
+  super_abilities: A modern world where people who come back after death are hunted and tested
+    on as research subjects. A newcomer with powers of their own will be noticed by both the
+    government and Sato.
+  note: Immortality through revival, IBM black ghosts, the flood of ghosts.
+
+- title: AKIRA
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/7/70/Akira_Volume_1_Cover_Japanese_Version_%28Manga%29.jpg
+  origin_of_powers: Psychic powers awakened through government experiments.
+  major_threats: Tetsuo, Akira, biker gangs, terrorists, military coups, the destruction of
+    Neo-Tokyo.
+  major_powers: The Japanese army under the Colonel, the Espers, the Capsules gang, the resistance,
+    Lady Miyako's cult.
+  super_abilities: Neo-Tokyo in 2019, a gritty and corrupt city built over the ruins of Tokyo,
+    which was destroyed in the last war. Government experiments on children with psychic powers
+    are close to causing another catastrophe.
+  note: Telekinesis, psychic powers, precognition.
+
+- title: 'Alice: Madness Returns'
+  category: horror
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/d/d8/AliceMadnessReturns.jpg
+  origin_of_powers: 'Madness and imagination: the inner world of Wonderland, where Alice wields
+    weapons born of her mind.'
+  major_threats: The Dollmaker, the Infernal Train, Ruin, the Red Queen, the predators of
+    Victorian London.
+  major_powers: Dr. Angus Bumby, the Hatter, the Cheshire Cat, the Duchess, the institutions
+    of Victorian London.
+  super_abilities: Grim Victorian London in 1875, with poverty, cruelty and predators. Wonderland
+    exists as a twisted inner world that is falling apart. You start near Alice Liddell after
+    her release from the asylum.
+  note: Vorpal Blade, shrinking, floating, hysteria.
+
+- title: Alien
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/c/c3/Alien_movie_poster.jpg
+  origin_of_powers: Technology and alien biology, especially the Engineers' black goo.
+  major_threats: Xenomorphs, facehuggers, Weyland-Yutani, the Engineers, rogue androids.
+  major_powers: Weyland-Yutani, the Colonial Marines, the United Systems Military, the Engineers.
+  note: A future of interstellar colonies where a single xenomorph can wipe out a ship or
+    a settlement, and the corporation that owns everything wants it captured as a weapon,
+    whatever the cost in lives. You may choose which film or game you arrive in.
+
+- title: All Tomorrows
+  category: scifi
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/2/2a/All_tomorrows_cover.jpg
+  origin_of_powers: Genetic engineering and evolution over a billion years.
+  major_threats: The Qu, who reshape humanity into twisted forms, posthuman hostiles, alien
+    predators, extinction events.
+  major_powers: The Qu, the Star People, the Asteromorphs, the Gravitals, the Ruin Haunters,
+    the final human species.
+  note: A billion-year history of humanity's descendants. Early on, a galactic human civilization
+    is crushed by the Qu, who make its survivors into strange new species. You may choose
+    which era you arrive in, but most are hostile to a lone human.
+
+- title: Alphas
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/2/27/Alphasintertitle.png
+  origin_of_powers: Alphas, humans whose brains work differently from birth, granting enhanced
+    abilities.
+  major_threats: Red Flag, Stanton Parish, rogue Alphas, government prisons like Binghamton.
+  major_powers: The US Department of Defense, Dr. Lee Rosen's team, Red Flag, Stanton Parish.
+  super_abilities: A modern world where people with powers live hidden, while the government
+    arrests them and Red Flag plans a revolt. A newcomer with powers will be recruited or
+    hunted.
+  note: Hyperkinetics, hypercognition, enhanced senses, mind control, electromagnetic sight.
+
+- title: Altered Carbon
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/7/79/Altered_Carbon_cover_1_%28Amazon%29.jpg
+  origin_of_powers: 'Technology: cortical stacks, sleeves, Envoy training and alien artifacts.'
+  major_threats: Meths, corrupt corporations, organic damage, Elder alien relics, stack wipes.
+  major_powers: The Meths, the UN interstellar government, the Envoy Corps, the Quellist resistance.
+  super_abilities: Centuries in the future, minds are stored in cortical stacks and moved
+    into new bodies called sleeves, so death is rare for the rich. Society is a corrupt hierarchy
+    ruled by the near-immortal Meths.
+  note: Envoy intuition, resleeving, combat sleeves.
+
+- title: American Vampire
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/3/3e/American_Vampire_Cover_-1.jpg
+  origin_of_powers: Vampirism of many bloodlines, each with its own strengths and weaknesses.
+  major_threats: Skinner Sweet, the old European vampires, the Gray Trader, rogue vampires.
+  major_powers: The Vassals of the Morning Star, the Carpathian vampire bloodline, Pearl Jones,
+    Skinner Sweet.
+  super_abilities: An alternative history of the US from the Wild West to the 1960s, where
+    new vampire bloodlines rise and clash with the old ones, and a secret order hunts them.
+    You may choose your starting era.
+  note: American vampire strains, sunlight immunity, strength and speed.
+
+- title: Ane Naru Mono
+  category: urban
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b114441-DkWOy3ykZxmt.png
+  origin_of_powers: Eldritch gods, yokai and the supernatural powers of rural Japan.
+  major_threats: Other gods and spirits, mysterious beings drawn to Chiyo.
+  major_powers: Chiyo, the local gods, spirit hunters.
+  note: A quiet rural town in Japan where an orphan boy lives with an eldritch being that
+    takes the form of his elder sister. Danger comes from other spirits, but life is calm
+    and warm.
+
+- title: Angel Beats
+  category: other
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/a/a5/Angel_Beats%21_DVD_Complete_Collection_cover.jpg
+  origin_of_powers: The afterlife itself and its program, the Angel Player.
+  major_threats: Shadows, the program of the afterlife, disappearance by passing on.
+  major_powers: The Afterlife Battlefront (SSS), Kanade the Angel, the student council, the
+    NPCs.
+  super_abilities: An afterlife shaped like a Japanese high school, where young people who
+    died with regrets stay until they pass on. You cannot die permanently here.
+  note: Angel Player, harmonics, Hand Sonic.
+
+- title: Animaniacs
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/8/8a/Animaniacs.png
+  origin_of_powers: Toon physics and cartoon logic.
+  major_threats: Pinky and the Brain's plots, toon mayhem, Dr. Scratchansniff's therapy.
+  major_powers: The Warner siblings, Pinky and the Brain, Warner Bros. Studios.
+  super_abilities: A cartoon world where the Warner siblings run wild on the studio lot and
+    toon logic rules. You will not die but you may be hit by a frying pan.
+  note: Hammerspace, toon durability, slapstick.
+
+- title: Animator vs. Animation
+  category: lighthearted
+  cost: 0
+  origin_of_powers: The computer world and the code of programs, plus animation tools.
+  major_threats: The Dark Lord, the Animator, viruses, other stick figures.
+  major_powers: The Second Coming, the Chosen One, the Animator, the Dark Lord.
+  super_abilities: A world inside a computer and the desktop, where stick figures fight their
+    animator and each other with tools and code. You arrive in the computer realm.
+  note: Toolbar powers, code manipulation, combat.
+
+- title: Animorphs
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/c/c9/The_Invasion_Front_Cover.jpg
+  origin_of_powers: Andalite morphing technology, alien technology and the powers of the Ellimist
+    and Crayak.
+  major_threats: The Yeerks, Visser Three, the Howlers, Crayak, human-controllers.
+  major_powers: The Andalites, the Yeerk Empire, the Animorphs, the Ellimist, Crayak, the
+    Chee.
+  super_abilities: Modern Earth is secretly invaded by parasitic Yeerks that take over human
+    hosts. Anyone could be a controller, and a small group of teens fights back.
+  note: Morphing, Andalite tail blades, thought-speak.
+
+- title: Anthem
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/4/49/Cover_Art_of_Anthem.jpg
+  origin_of_powers: The Anthem of Creation, Javelins, and the relics of the Shapers.
+  major_threats: The Dominion, the Scars, Cataclysms, the Urgent Hart, wild beasts.
+  major_powers: Fort Tarsis, the Freelancers, the Sentinels, the Dominion, the Arcanists.
+  super_abilities: A wild world left unfinished by the gods called Shapers, whose Anthem of
+    Creation still reshapes the land. Humans survive in walled cities, while Freelancers in
+    Javelin suits venture out.
+  note: Javelin exosuits, Anthem magic.
+
+- title: Apex Legends/Titanfall
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/Apex_legends_cover.jpg
+  origin_of_powers: 'Advanced technology: Titans, pilot gear, jump kits and genetic research.'
+  major_threats: The IMC, mercenary syndicates, the Apex Games, frontier warlords, Spectre
+    and Stalker robots.
+  major_powers: The IMC, the Frontier Militia, the Apex Games, the Mercenary Syndicate.
+  super_abilities: The Frontier is a lawless region of space colonies, where the corporate
+    IMC wars against the Militia and later the Apex Games entertain the masses. You may choose
+    which game you arrive in.
+  note: Pilot abilities, Titans.
+
+- title: APOSIMZ
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/2/2f/Aposimz_manga_vol._1.png
+  origin_of_powers: Frame bodies and the Frame Plague.
+  major_threats: The Rebedoa Empire, Frame Plague, monsters, the cold.
+  major_powers: The Rebedoa Empire, the White Diamond, the Frame people, the Regular Frames.
+  super_abilities: A frozen artificial planet where people live in a cold, harsh world and
+    the Rebedoa Empire hunts the frame people. Survival is hard.
+  note: Frame powers.
+
+- title: Appleseed
+  category: scifi
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/9/9a/Appleseed1-cover.jpg
+  origin_of_powers: Advanced technology, bioroids and cybernetics.
+  major_threats: Terrorists, rogue governments, Gaia's control.
+  major_powers: Olympus, ESWAT, Gaia, Deunan Knute, Briareos.
+  super_abilities: After World War III, the utopian city of Olympus rebuilds society with
+    bioroids and advanced tech. The world outside is still dangerous.
+  note: Cybernetics, landmates.
+
+- title: Aquarion
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/b/b1/Genesis_of_Aquarion_vol_1.jpg
+  origin_of_powers: Ancient Atlantean technology, Vector machines, the Wings of Light.
+  major_threats: The Shadow Angels, Deava's enemies, the Great Cataclysm.
+  major_powers: Deava, the Shadow Angels, Atlantis.
+  super_abilities: After the Great Cataclysm, the Shadow Angels harvest humans for their life
+    force, and Deava's pilots fight back with the giant robot Aquarion.
+  note: Element powers, merging into Aquarion.
+
+- title: Archdemon's Dilemma
+  category: fantasy
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101722-pHTO1BXLLMf6.png
+  origin_of_powers: Sorcery, the Sigil of the Archdemons, and holy power.
+  major_threats: Rival archdemons, the Church and its Angelic Knights, sorcerers hunting each
+    other.
+  major_powers: The Thirteen Archdemons, the Church, the Angelic Knights, Zagan.
+  super_abilities: A fantasy world where sorcerers kill each other for power, and the Church
+    hunts them. Zagan, a feared archdemon, has bought the elf Nephy and is learning to love
+    her.
+  note: Sorcery, magic circles, curses.
+
+- title: Arifureta
+  category: isekai
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Arifureta%2C_volume_1.jpg
+  origin_of_powers: Magic, divine blessings, Ancient Magic from the Liberators' labyrinths,
+    and monster flesh.
+  major_threats: Ehit and his Apostles, the Demon Race army, the Holy Church, monsters of
+    the Great Labyrinths.
+  major_powers: The Holy Church of Ehit, the Kingdom of Heiligh, the Demon Kingdom of Garland,
+    the Hero's party, Hajime Nagumo and his companions.
+  super_abilities: Magic aptitudes, Ancient Magic, monster-eating mutation, alchemy (Synergist)
+  note: The world of Tortus is a playground for the god Ehit, who stages wars between humans
+    and demons for his amusement. The Seven Great Labyrinths hold Ancient Magic that can rival
+    the gods, but they are brutal to clear. You may arrive alongside the summoned class or
+    on your own.
+
+- title: 'Ark Survival: Evolved'
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/2/2b/ArkSurvivalEvolved.png
+  origin_of_powers: 'Technology: Tek implants, the ARKs'' Element-based tech, and Element
+    itself.'
+  major_threats: Wild dinosaurs and megafauna, Alpha creatures, the corrupted Overseers, Element
+    corruption, Rockwell.
+  major_powers: The Overseers (Guardians of each ARK), Tribes of survivors, Helena Walker,
+    Rockwell.
+  note: You wake on a giant artificial island biome with nothing but your powers, surrounded
+    by prehistoric and mythological beasts that can be tamed. The ARKs orbit a ruined Earth
+    and are part of a project to restore it, but Element corruption is spreading. You may
+    choose which ARK you start on.
+
+- title: Armored Core
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/ArmoredCorePS1.jpg
+  origin_of_powers: 'Technology: Armored Cores, Next AC, Kojima particles, Coral.'
+  major_threats: Megacorporations, rogue AIs (the Controller, IBIS series), corporate wars,
+    environmental collapse from Kojima particles or Coral.
+  major_powers: Megacorporations (Arquebus, Balam, Kisaragi, GA, Omer), Raven's Nest and mercenary
+    agencies, the Order Directive AIs, top-ranked Ravens and Lynxes.
+  note: A grim future where corporations rule a ruined world and mercenary mech pilots fight
+    their wars for pay. Every faction will try to use you and loyalty is rare. You may choose
+    which game you arrive in, from the original Armored Core to Fires of Rubicon.
+
+- title: Artix Entertainment
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/5/59/Artix_Entertainment_Logo.jpg
+  origin_of_powers: Magic, elemental power, Chaos, necromancy, dragon bonds, and divine favor.
+  major_threats: Drakath and the Chaos Lords, Sepulchure and the Shadowscythe, undead hordes
+    of Doomwood, the Void, rampaging monsters.
+  major_powers: Artix and the Paladins, Warlic and the mages of the Magesterium, the Kingdom
+    of Swordhaven, the Guardians, Lord Akriloth and other dragons.
+  note: The world of Lore is bright and goofy on the surface, but world-ending villains appear
+    with alarming regularity. Heroes are common and well loved, and nearly anyone can learn
+    a class. You may choose to arrive in the setting of AdventureQuest, DragonFable, MechQuest,
+    or AdventureQuest Worlds.
+
+- title: Assassination Classroom
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/3/3c/Assassination_Classroom_Volume_1.jpg
+  origin_of_powers: Anti-matter experiments, tentacle cell technology, and trained assassination
+    skill.
+  major_threats: Korosensei's threat to destroy Earth at the end of the school year, the Reaper,
+    Shiro and his tentacle experiments, professional assassins.
+  major_powers: Korosensei, Class 3-E of Kunugigaoka Junior High, the Japanese Ministry of
+    Defense, Gakuho Asano, hired assassins.
+  note: 'The Moon was just blown into a crescent, and the creature responsible is teaching
+    a class of misfit students how to kill him before the year ends. He is kind, impossibly
+    fast, and protective of his students. Starting Point: the beginning of the school year
+    in Class 3-E.'
+
+- title: Asterix The Gaul
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Asterix.svg/500px-Asterix.svg.png
+  origin_of_powers: Druidic magic, chiefly Getafix's magic potion of superhuman strength.
+  major_threats: The Roman legions, Julius Caesar's schemes, pirates, the occasional rival
+    tribe.
+  major_powers: Julius Caesar and the Roman Empire, the indomitable Gaulish village, Getafix
+    the druid, Asterix and Obelix.
+  note: The year is 50 BC and all Gaul is occupied by the Romans, except one small village
+    that holds out thanks to a magic potion. Danger is real but cartoonish, and the Romans
+    mostly suffer bruises. Expect boar feasts and a lot of travel.
+
+- title: Astroboy
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/a/a6/Astro_Boy-08.jpg
+  origin_of_powers: Advanced robotics and science.
+  major_threats: Anti-robot bigots, rogue and weaponized robots, mad scientists, militarist
+    politicians.
+  major_powers: The Ministry of Science, Dr. Tenma, Professor Ochanomizu, Astro Boy, powerful
+    robots like Atlas and Pluto.
+  note: A future Metro City where humans and robots live side by side, and the question of
+    robot rights shapes politics and crime alike. Most threats are local and Astro Boy usually
+    handles them. You may choose the manga, the 1980s anime, or the 2003 anime version.
+
+- title: Asura's Wrath
+  category: scifi
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/d/d8/Asura%27s_Wrath_Cover_Art.png
+  origin_of_powers: Mantra, the energy of human prayers and emotions, and cybernetic divinity.
+  major_threats: The Gohma, the Seven Deities, Chakravartin the Creator.
+  major_powers: The Seven Deities of Shinkoku Trastrium, the Demigods, Chakravartin, Asura.
+  note: Gaea is ruled by cybernetic demigods who harvest human souls for Mantra to fight the
+    Gohma, a planet-scale infestation. Gods fight at planetary scale and humans are fuel.
+    Chakravartin is testing the world for a successor and will notice anyone who stands out.
+
+- title: 'Atlantis: The Lost Empire'
+  category: fantasy
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/d/de/Atlantis_The_Lost_Empire_poster.jpg
+  origin_of_powers: The Heart of Atlantis, a living crystal consciousness, and Atlantean crystal
+    technology.
+  major_threats: Commander Rourke and his mercenaries, the Leviathan, deep-sea dangers.
+  major_powers: The Atlanteans and their royal line, the Heart of Atlantis, Preston Whitmore's
+    expedition.
+  note: The year is 1914 and the lost city of Atlantis lies hidden beneath the Atlantic, its
+    people slowly forgetting their own technology. Outside of the expedition's betrayal, this
+    is a world of adventure and discovery. You may join the expedition or start in Atlantis
+    itself.
+
+- title: Atomic Heart
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/d3/Atomic_Heart_cover.jpg
+  origin_of_powers: 'Soviet technology: polymer, neuro-interfaces, and robotics.'
+  major_threats: Rogue robots of Facility 3826, mutant plant and polymer creatures, Kollektiv
+    network ambitions, Dmitry Sechenov.
+  major_powers: The Soviet Union, Dmitry Sechenov and Facility 3826, the Twins, Major Nechayev.
+  note: An alternate 1955 where the USSR won the Second World War with polymer technology
+    and robots that do all labor. At Facility 3826 the robots have turned on their masters
+    and the facility is full of killer machines and mutated life. The Kollektiv neural network
+    is about to link every mind in the Union.
+
+- title: Avalon Code
+  category: fantasy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Avalon_Code.jpg
+  origin_of_powers: Mind Codes, the Book of Prophecy, and the elemental Spirits.
+  major_threats: Monsters spreading across the land, the doomed world's end, ambitious rulers
+    who want the book.
+  major_powers: The Kingdom of Rubinus, the Spirits of the Book, the Hero and Heroine chosen
+    by the Book.
+  note: The world is about to end and be remade, and the Book of Prophecy records what is
+    worthy of being saved into the new world. Mind Codes can be rewritten to change the nature
+    of people, monsters and items. Most dangers are monsters and the coming end.
+
+- title: 'Avatar: Legend of Korra'
+  category: fantasy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/8/85/Legend_of_Korra_logo.png
+  origin_of_powers: Bending of the four elements, spirit energy, and the Avatar Spirit.
+  major_threats: Amon and the Equalists, Unalaq and Vaatu, the Red Lotus, Kuvira and the Earth
+    Empire, rogue spirits.
+  major_powers: The United Republic, the Fire Nation, the Water Tribes, the Earth Kingdom,
+    the Air Nation, Avatar Korra, Future Industries.
+  note: Seventy years after Aang's war, Republic City is an industrial metropolis with radios,
+    cars and probending. Each season brings a new threat that can topple governments. Non-benders
+    are the majority, but chi blocking and technology level the field.
+
+- title: Azumanga Daioh
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/c/c4/AzumangaDaioh-vol1cover-jp.jpg
+  origin_of_powers: None.
+  major_threats: None.
+  major_powers: Yukari-sensei's driving, Chiyo-chan's genius.
+  note: 'An ordinary Japanese high school following a group of girls over three years of classes,
+    festivals and summer trips. There is no danger beyond exams. Start Time: the first year
+    of high school.'
+
+- title: Azure Striker Gunvolt
+  category: superhero
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/1/14/Azure_Striker_Gunvolt_cover_artwork.jpg
+  origin_of_powers: 'Septimas: superhuman abilities of Adepts, plus Glaives and Sumeragi technology.'
+  major_threats: The Sumeragi Group, rogue Adept terrorists, the Muse project.
+  major_powers: The Sumeragi Group and its Swords, QUILL, Gunvolt, Copen, Joule.
+  note: In near-future Japan, people born with Septimas are called Adepts and are hunted,
+    controlled or experimented on by the Sumeragi Group. Adepts with an obvious power will
+    be tracked down. You may choose which game you start in.

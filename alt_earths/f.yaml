@@ -1,0 +1,284 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: F.E.A.R.
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/1/15/FEAR_DVD_box_art.jpg
+  origin_of_powers: Psychic power from the Origin and Perseus projects.
+  major_threats: Alma Wade, Paxton Fettel, Replica soldiers, Armacham black ops, psychic manifestations.
+  major_powers: Armacham Technology Corporation, the F.E.A.R. team, the U.S. military.
+  note: A near-future Fairport where Alma Wade's psychic rage has been unleashed. Replica
+    clone soldiers and nightmare visions fill the streets. You may choose when you arrive.
+
+- title: Fable - The Lost Chapters
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5b/Fablebox.jpg
+  origin_of_powers: Will, strength and skill, often from the Heroes' Guild.
+  major_threats: Jack of Blades, the Court, bandits, balverines, hobbes, trolls.
+  major_powers: The Heroes' Guild, the Archon's bloodline, Bowerstone, the Court.
+  note: Albion is a fairy-tale land of heroes, villages and monsters. Your deeds shape your
+    reputation and body. Jack of Blades seeks the Sword of Aeons.
+
+- title: Factorio & Satisfactory
+  category: scifi
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/0/08/Factorio_cover.png
+  origin_of_powers: Industrial technology, automation, and alien artifacts.
+  major_threats: Biters, spitters, and hostile alien fauna.
+  major_powers: FICSIT Inc., the engineers, the hostile natives.
+  note: You arrive as a pioneer on an alien planet with a toolkit. Build factories, mine resources
+    and fight the local wildlife. You may choose either world.
+
+- title: Fafner In The Azure
+  category: scifi
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/2/24/Fafner_DVD1.jpg
+  origin_of_powers: Festum biology and the Fafner mecha.
+  major_threats: The Festum, assimilation, the Neo UN and Human Army.
+  major_powers: Tatsumiya Island, the Neo UN, the Festum, Azure Festum.
+  note: Earth is being assimilated by the Festum, alien silicon life that absorbs minds. Tatsumiya
+    Island hides the last Fafners. You may choose which season to start in.
+
+- title: Fairly Odd Parents
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/5/55/The_Fairly_OddParents_logo.svg/500px-The_Fairly_OddParents_logo.svg.png
+  origin_of_powers: Fairy magic, granted through wands and rules.
+  major_threats: Anti-Fairies, Pixies, the Darkness, Vicky.
+  major_powers: Fairy World, Jorgen Von Strangle, Pixies, Anti-Fairies.
+  note: A cartoon world where fairy godparents grant wishes. Magic is bound by Da Rules. It
+    is mostly safe.
+
+- title: 'FAITH: The Unholy Trinity'
+  category: horror
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/8/8d/Faith_cover.jpg
+  origin_of_powers: Faith and exorcism versus demonic possession.
+  major_threats: Demons, possessed people, cultists.
+  major_powers: The church, the demonic cult, the Martin family's haunted legacy.
+  note: A 1980s American backwoods town during the Satanic Panic, where possessions and demonic
+    cults are real. Your faith and a crucifix may save you.
+
+- title: Fallen London
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/Fallen_London_promotional.jpeg
+  origin_of_powers: The Correspondence, the Neath, and strange alchemy.
+  major_threats: Devils of Hell, the Masters of the Bazaar, Mr Eaten, the Judgements.
+  major_powers: The Masters of the Bazaar, Hell, the Admiralty, the Revolutionaries.
+  note: London has been stolen into a vast cave beneath the earth. Death is rarely permanent,
+    but madness is common. Everything is for sale.
+
+- title: Farscape
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/Farscape_Logo.jpg
+  origin_of_powers: Advanced alien biology and technology, wormholes.
+  major_threats: Peacekeepers, Scarrans, bounty hunters, Scorpius.
+  major_powers: Peacekeepers, Scarran Empire, Luxans, Nebari.
+  note: The Uncharted Territories, a lawless region of space where humans are unknown and
+    look like weak Sebaceans. The Peacekeepers and Scarrans edge toward open war over wormhole
+    technology. You may arrive aboard Moya.
+
+- title: 'Fate: The Winx Saga'
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/commons/1/10/Fate_The_Winx_Saga_Logo.png
+  origin_of_powers: Fairy magic tied to the elements.
+  major_threats: Burned Ones, Blood Witches, Rosalind.
+  major_powers: Alfea College, the Specialists, Solaria.
+  note: The Otherworld, home to fairies and specialists, separated from the human world. Alfea
+    teaches young fairies. Burned Ones lurk.
+
+- title: Fear & Hunger
+  category: horror
+  cost: -60
+  image: https://upload.wikimedia.org/wikipedia/en/6/69/Fear_%26_Hunger.jpg
+  origin_of_powers: Old gods, new gods, rituals and dark magic.
+  major_threats: Gro-goroth, Sylvian, Rher, Vinushka, the God of the Depths, those seeking
+    to become New Gods, cultists, ghouls and monstrous abominations.
+  major_powers: The old gods, the would-be New Gods, the kingdom of Rondon, the city of Prehevil.
+  note: A grimdark low-fantasy world where cruel old gods feed on suffering and mortals scheme
+    to ascend as new gods. Mutilation, disease and madness are everyday dangers, and the Dungeons
+    of Fear and Hunger devour almost everyone who enters. Survival is in serious doubt.
+
+- title: Final Fantasy VI
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg
+  origin_of_powers: Magic from Espers, Magitek, and summoned spirits.
+  major_threats: Kefka Palazzo, the Gestahlian Empire, monsters.
+  major_powers: The Empire, the Returners, Figaro, the Espers.
+  note: A world where magic returns through Espers. Kefka becomes a god and ruins the world.
+    You may arrive before or after the collapse.
+
+- title: Final Fantasy XIII
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/4/47/Final_Fantasy_XIII_EU_box_art.jpg
+  origin_of_powers: fal'Cie and l'Cie bonds, crystals and magic.
+  major_threats: fal'Cie, Sanctum, PSICOM, Cie'th.
+  major_powers: Cocoon's Sanctum, Gran Pulse, the l'Cie.
+  note: A world of Cocoon and Gran Pulse ruled by fal'Cie. Becoming l'Cie means fulfilling
+    a Focus or turning into Cie'th.
+
+- title: Final Fantasy XIV
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/a/a1/Final_Fantasy_XIV%2C_A_Realm_Reborn_box_cover.jpg
+  origin_of_powers: Aether, the Echo, crystals, primal summoning, Allagan and Garlean technology
+  major_threats: The Ascians, primals and their tempered followers, the Garlean Empire, Dravanian
+    dragons, voidsent, the Final Days
+  major_powers: Grand Companies of Eorzea, the Scions of the Seventh Dawn, the Garlean Empire,
+    the Ascians, the great wyrms, the Twelve
+  super_abilities: Aetherial magic (black, white, summoner and more), combat jobs, the Echo,
+    limit breaks
+  note: You arrive on Hydaelyn shortly before the events of A Realm Reborn. Primals are summoned
+    by desperate beastmen and can temper the minds of anyone without the Blessing of Light.
+    The Ascians work behind the scenes toward a world-ending Rejoining, so expect to be drawn
+    into their plans if you show real power.
+
+- title: Final Fantasy XVI
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/0/00/Final_Fantasy_XVI_cover_art.png
+  origin_of_powers: Mothercrystals, Bearers' innate magic, Dominants channeling the Eikons,
+    Ultima and the Akashic
+  major_threats: The Blight, warring nations, Eikon battles, Ultima and his Akashic, the cruelty
+    of the Bearer slave system
+  major_powers: The Grand Duchy of Rosaria, the Holy Empire of Sanbreque, the Iron Kingdom,
+    the Kingdom of Waloed, the Dhalmekian Republic, the Crystalline Dominion, Cid's Hideaway
+  super_abilities: Elemental magic, Eikon transformation, priming
+  note: Valisthea is a dying continent where the Blight spreads as the Mothercrystals drain
+    the land, and nations wage war over what remains. Bearers born with magic are branded
+    and enslaved, so using magic openly will mark you as one. Dominants are the living weapons
+    of their nations, and any clash between Eikons can level a city.
+
+- title: Fire Force
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/0/06/Fire_Force%2C_Volume_1.jpg
+  origin_of_powers: Pyrokinesis from Adolla Bursts, Adolla Links, Infernal transformation
+  major_threats: Infernals, the Evangelist and the White Clad, Haijima Industries' experiments,
+    the Great Cataclysm
+  major_powers: The Special Fire Force Companies, the Holy Sol Temple, the Tokyo Empire, Haijima
+    Industries, the Evangelist
+  super_abilities: First, Second and Third Generation pyrokinesis, Adolla Bursts
+  note: Tokyo is the last major city left after the Great Cataclysm, and any person may spontaneously
+    combust into a burning Infernal at any time. The Special Fire Force puts Infernals to
+    rest while the White Clad cult plots to recreate the Cataclysm. A strong pyrokinetic will
+    draw attention from both sides.
+
+- title: Firebreather
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/14/Firebreathertpb.jpg
+  origin_of_powers: Kaiju biology and the inheritance of kaiju parentage
+  major_threats: Belloc and other kaiju, the military, monster hunters, hostile kaiju factions
+  major_powers: The kaiju of the Monster Isles, Belloc, the US military, Duncan Rosenblatt
+  note: A world much like our own where giant monsters exist and occasionally rampage across
+    the land. Duncan, the half-kaiju son of Belloc, is trying to survive high school while
+    being pulled into his father's war. Anyone with unusual power will catch the eye of both
+    the government and the kaiju.
+
+- title: Fist Of The North Star
+  category: apocalypse
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/c/ce/Fist_of_the_North_Star_1.png
+  origin_of_powers: 'Martial arts that manipulate the body''s pressure points and ki: Hokuto
+    Shinken, Nanto Seiken and other schools'
+  major_threats: Raoh and his army, the Holy Emperor Souther, raider gangs, warlords, tyrants
+    hoarding water and food
+  major_powers: Raoh (Ken-Oh), Kenshiro, the Nanto Six Sacred Stars, the Holy Emperor army,
+    the Gento Imperial Army
+  super_abilities: Hokuto Shinken, Nanto Seiken, Gento Koken, ki manipulation
+  note: The world is a wasteland after a nuclear war, where water and food are scarce and
+    the strong rule the weak. Masters of the deadly martial arts schools can cause a body
+    to explode from the inside with a touch. You arrive in the early days after the war, as
+    Kenshiro begins his journey.
+
+- title: Forgotten Realms
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/5/5e/Forgotten_Realms_-_Demon_Stone_Coverart.png
+  origin_of_powers: Arcane magic from the Weave, divine magic granted by gods, psionics, innate
+    magic of many races
+  major_threats: The Red Wizards of Thay, the Zhentarim, the Cult of the Dragon, drow, mind
+    flayers, liches, dragons, demons and devils
+  major_powers: The gods of Faerun, the Harpers, the Lords' Alliance, Waterdeep, Thay, Netheril's
+    remnants, Elminster and the Chosen of Mystra
+  super_abilities: Spellcasting, divine miracles, psionics
+  note: You arrive in Faerun on the world of Toril, a high fantasy setting full of adventurers,
+    dungeons and gods who walk the land. Danger is everywhere but so is opportunity, and adventuring
+    is an accepted profession. You may choose your starting year and region.
+
+- title: Fossil Fighters
+  category: creatures
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/8/80/Fossil_Fighters_logo.png
+  origin_of_powers: Vivosaurs revived from fossils through cleaning and revival technology,
+    Dinaurian biology
+  major_threats: The BB Bandits, Guhnash, rogue Dinaurians, wild vivosaurs
+  major_powers: Vivosaur Island's Fighter Area, the Fossil Center, the Dinaurians, the top
+    Fossil Fighters
+  note: A cheerful world where people dig up fossils and revive them as vivosaurs to battle
+    in friendly competitions on Vivosaur Island. The BB Bandits cause trouble, and an ancient
+    alien threat lies beneath the island. You may choose which game you arrive in.
+
+- title: 'FTL: Faster Than Light'
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/FTL_Faster_Than_Light_Logo.svg/500px-FTL_Faster_Than_Light_Logo.svg.png
+  origin_of_powers: Advanced technology, alien biology, Zoltan energy and Mantis and Slug
+    psychic traits
+  major_threats: The Rebellion and its flagship, pirates, slavers, hostile alien patrols,
+    the Lanius
+  major_powers: The Galactic Federation, the Rebellion, the Engi, the Mantis, the Rockmen,
+    the Zoltan, the Slugs
+  note: The Federation is losing a civil war against the human-supremacist Rebellion, and
+    a single ship carries the data that could turn the tide. Space is full of pirates, slavers
+    and warring species, and the Rebel fleet sweeps sectors behind you. You may start aboard
+    the Kestrel or another ship.
+
+- title: Full Metal Panic
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/d/d7/Lightfmpanic.jpg
+  origin_of_powers: Black Technology from the Whispered, Arm Slave mecha, the Lambda Driver
+  major_threats: Amalgam, terrorists, mercenaries, rogue Arm Slave pilots, Leonard Testarossa
+  major_powers: Mithril, Amalgam, the United States, the Soviet Union, the Whispered
+  super_abilities: Whispered knowledge, Lambda Driver
+  note: An alternate late 20th century where the Cold War never ended and giant Arm Slave
+    mecha dominate the battlefield. Hidden geniuses called Whispered unconsciously receive
+    knowledge of impossible technology, and secret organizations will kidnap or kill to control
+    them. You start in Japan near Jindai High School, around the time Sousuke is assigned
+    to protect Kaname.
+
+- title: Futurama
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Futurama_1999_logo.svg/500px-Futurama_1999_logo.svg.png
+  origin_of_powers: Technology of the year 3000, alien biology, occasional cosmic oddities
+  major_threats: Mom's Friendly Robot Company, the Brainspawn, the Omicronians, Zapp Brannigan's
+    incompetence, killer robots
+  major_powers: Earth's government, the Democratic Order of Planets (DOOP), MomCorp, Planet
+    Express, the Nibblonians
+  note: You arrive in New New York in the year 3000, a cheerful and absurd future where aliens,
+    robots and humans live together. Threats are frequent but rarely stick, and the world
+    bends toward comedy. Professor Farnsworth will gladly hire you, though the death rate
+    of his crews is high.

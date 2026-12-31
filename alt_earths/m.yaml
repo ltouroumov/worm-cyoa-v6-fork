@@ -1,0 +1,635 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+
+- title: Mabinogi
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Mabinogi.svg/500px-Mabinogi.svg.png
+  origin_of_powers: Magic, alchemy, martial arts, divine blessings, and the Milletians' gift
+    of rebirth from Soul Stream.
+  major_threats: The Fomors, Cichol, dark knights, dungeon monsters, the gods' own schemes.
+  major_powers: The Kingdom of Aliech, the Church of Lymilark, the Goddess Morrighan, Fomor
+    lords, the Milletians.
+  note: Erinn is a Celtic-inspired fantasy world of peaceful villages like Tir Chonaill, surrounded
+    by dungeons and Fomor raids. It is quite livable, and it rewards learning many skills.
+    As a Milletian, you may revive after death.
+
+- title: Magi Craft Meister
+  category: isekai
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/56459-XDSirqWvumIp.jpg
+  origin_of_powers: 'Magic and magic craft: enchanting materials, building golems, and magic
+    tools.'
+  major_threats: Monsters, ambitious nobles and kingdoms who want a master craftsman's creations,
+    thieves of lost technology.
+  major_powers: The kingdoms of the continent, the craftsmen of the lost magical age, Jin's
+    golem servants.
+  note: A fantasy world after the decline of a great age of magic craft, where much knowledge
+    has been lost. A skilled crafter can build a comfortable life with golems and workshops,
+    but rulers will try to claim anyone who can rebuild the old arts. Keep a low profile until
+    you can protect yourself.
+
+- title: 'Magi: The Labyrinth of Magic'
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/3/31/MagiCover01.png
+  origin_of_powers: Rukh, magoi, Djinn from Dungeons bound to Metal Vessels, magic, and the
+    Fanalis bloodline.
+  major_threats: Al-Thamen and the Organization, Dark Djinn, Fallen Rukh, wars between the
+    great empires, Dungeons.
+  major_powers: The Kou Empire, the Sindria Kingdom and Seven Seas Alliance, the Reim Empire,
+    Magnostadt, the Magi, Al-Thamen.
+  super_abilities: Djinn Equip, Household Vessels, Borg barriers, elemental magic, Fanalis
+    strength.
+  note: An Arabian Nights inspired world where Dungeons rise from the earth and whoever conquers
+    one gains a Djinn's power. Great empires fight wars of unification while Al-Thamen pushes
+    the world toward ruin. Conquering a Dungeon is the fastest way to power.
+
+- title: Magic Kaito
+  category: grounded
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/8/8e/MagicKaito1.jpg
+  origin_of_powers: Mundane skill and gadgets, with a little real magic from the Red Witch.
+  major_threats: The Organization hunting Kaito Kid and the Pandora gem, police task forces,
+    rival thieves and detectives.
+  major_powers: Kaito Kid, Inspector Nakamori and the police, the Organization (Snake), Akako
+    Koizumi, Hakuba Saguru.
+  note: A modern Japan of heists, magicians and detectives, close to ordinary life. The only
+    real danger comes from the criminal Organization seeking the immortality gem Pandora.
+    Very safe for a powerful newcomer.
+
+- title: Magicka
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/b/ba/Magicka_box.jpg
+  origin_of_powers: 'Magicka: combining the elements (water, life, shield, cold, lightning,
+    arcane, earth, fire) into spells, and magical staffs.'
+  major_threats: Goblins, trolls, orcs, the Dark Wizard and Assatur, rogue wizards, your own
+    friendly fire.
+  major_powers: The Order of wizards, Vlad, Grimnir, the King of Midgård, Assatur.
+  note: 'Midgård is a comedic Nordic fantasy world full of monsters, gods and pop culture
+    jokes. The main danger is magic itself: spells combine in powerful and very lethal ways.
+    A careful wizard can thrive here.'
+
+- title: 'Magicka: The Ninth Element'
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/b/ba/Magicka_box.jpg
+  origin_of_powers: Magicka, the elemental magic of Midgård, and enchanted staffs.
+  major_threats: Goblins, trolls, orcs, rogue and dark wizards, unstable spell combinations.
+  major_powers: The Order of wizards, Grimnir, the kingdoms of Midgård.
+  note: A side story of Midgård, the comedic Nordic fantasy world of Magicka, where wizards
+    weave the elements into spells. Monsters and rival wizards are common, but a competent
+    mage can live well. Watch out for what happens when spells collide.
+
+- title: 'Magnagothica: Maleghast'
+  category: horror
+  cost: -30
+  origin_of_powers: Necromancy and soul manipulation after death itself was broken, dark sciences,
+    and heretical faith.
+  major_threats: Rival necromancer houses, undead armies, abominations, heretics, the collapse
+    of the soul cycle.
+  major_powers: The great necromancer houses (Carcass, Goregrinders, Gargamox, Deadsouls,
+    Abhorrers, Igorri) and their Necromancer lords.
+  note: A gothic dead world where death has been broken and necromancers wage endless war
+    over souls and corpses. The living are few and serve as raw material for the houses. Expect
+    to be hunted as a resource the moment your powers are noticed.
+
+- title: MapleStory
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/MapleStory.svg/500px-MapleStory.svg.png
+  origin_of_powers: Magic, combat training, the Transcendence of Life, and the Black Mage's
+    power.
+  major_threats: The Black Mage and his Commanders, the Black Wings, monsters, Grandis threats.
+  major_powers: The Heroes of Maple, the Cygnus Knights, the Resistance, Ereve, Leafre, Grandis
+    nations.
+  note: Maple World is a colorful fantasy world full of monsters to fight and towns to settle
+    in. Most areas are safe, but the Black Mage threatens all worlds. You may choose which
+    era of the story you arrive in.
+
+- title: Martial World
+  category: cultivation
+  cost: -10
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145699-uIthlAtq5lEp.png
+  origin_of_powers: Martial arts cultivation, True Essence, and heavenly laws, plus inheritances
+    like the Magic Cube.
+  major_threats: Rival sects and martial artists, demon races, the Asura Road, ancient tyrants,
+    the Holy Lord and Demon God.
+  major_powers: The great sects and martial families, the empires of the Sky Spill Continent,
+    the Divine Realm, the Asura Road.
+  note: A cultivation world where strength is everything and the strong prey on the weak.
+    Martial artists climb a long ladder of realms, from mortals to beings who shape the laws
+    of the universe. You start on a remote continent and can climb into ever larger worlds.
+
+- title: 'Marvel: MCU'
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg
+  origin_of_powers: Technology, the Super Soldier Serum, Infinity Stones, mystic arts, alien
+    biology, mutation, and cosmic entities.
+  major_threats: Thanos and the Black Order, HYDRA, Kang, Ultron, Dormammu, Chitauri and Kree
+    invasions, Ten Rings.
+  major_powers: The Avengers, S.H.I.E.L.D., Wakanda, Asgard, Kamar-Taj, the Nova Corps, the
+    Time Variance Authority.
+  note: A world of superheroes on the brink of cosmic war, as the Infinity Stones draw invaders
+    to Earth again and again. Heroes are plentiful, and so are threats that could kill half
+    the universe. You may choose where in the timeline you arrive.
+
+- title: 'Marvel: Spiderverse'
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png
+  origin_of_powers: Radioactive spider bites, the collider-driven multiverse, and technology.
+  major_threats: Kingpin, the Spot, the Prowler, multiverse collapses and canon events, the
+    Spider Society.
+  major_powers: Miles Morales, Gwen Stacy, Peter B. Parker, Miguel O'Hara and the Spider Society,
+    Kingpin.
+  note: A multiverse of Spider-People, each guarding a version of New York. Interfering with
+    a world's canon events can bring the Spider Society down on you. You may choose which
+    universe you arrive in.
+
+- title: Mary Poppins
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/7/78/Marypoppins.jpg
+  origin_of_powers: Mary Poppins' whimsical magic, chalk drawings, and fantasy worlds.
+  major_threats: Strict bankers, bad weather, a stern employer, nothing truly dangerous.
+  major_powers: Mary Poppins, Bert, the Banks family, the Fidelity Fiduciary Bank.
+  note: 'Edwardian London with a touch of magic: tea parties on the ceiling, adventures inside
+    chalk paintings, and chimney sweeps dancing on rooftops. There is no real danger here.
+    A perfect place for a rest.'
+
+- title: Maryoku Cheat na Majo ni Narimashita
+  category: isekai
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136865-tJugzzvj2OMP.jpg
+  origin_of_powers: Magic, divine blessings granted to reincarnated people, and creation magic.
+  major_threats: Monsters, greedy nobles and merchants, those who want to exploit a witch's
+    talents.
+  major_powers: The kingdom's nobility, the adventurer's guild, the witch Chise and her companions.
+  note: A gentle isekai fantasy world focused on slow living, crafting and running a shop.
+    Monsters exist but are rarely a serious threat to a capable witch. You can live a quiet
+    life making potions and wonders.
+
+- title: Mashle
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Mashle%2C_volume_1_cover.jpg
+  origin_of_powers: Magic, which almost everyone is born with, and the Birthmarks of the gifted.
+  major_threats: Innocent Zero and his sons, magic supremacists, the purge of the magicless.
+  major_powers: The Magic Bureau, the Divine Visionaries, Easton Magic Academy, Innocent Zero.
+  note: A world where magic decides your social standing, and people without it are hunted
+    down. Easton Magic Academy is the center of the story. If you lack magic, or seem to,
+    expect trouble.
+
+- title: 'Massive-verse: Radiant Black'
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/3/30/Radiant_Black.jpg
+  origin_of_powers: Radiant cosmic artifacts, mysterious alien beings, and power-granting
+    technology.
+  major_threats: Rival Radiants, the Order, monsters from beyond, hostile cosmic entities.
+  major_powers: The Radiants (Black, Red, Yellow, Pink and more), Rogue Sun, Inferno Girl
+    Red, government agencies.
+  note: A modern America where ordinary people are chosen by mysterious cosmic objects and
+    become superheroes. Powers come with a price and mysterious forces behind them. You may
+    become one more Radiant in a growing war.
+
+- title: 'Massive-verse: Rogue Sun'
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/e/e9/MassiveVerse2023Poster.jpeg
+  origin_of_powers: The Sun Stone, occult magic, and demonic power.
+  major_threats: Demons, occult cults, enemies of the previous Rogue Sun, rival magic users.
+  major_powers: Dylan Siegel as Rogue Sun, the Radiants, occult factions, demonic lords.
+  note: A modern superhero world with a dark occult underside. Holding a powerful artifact
+    will make you the target of demons and cults who want it. Shares its world with the Radiants.
+
+- title: Master Of Orion
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/5/55/Master_of_Orion_cover.jpg
+  origin_of_powers: Technology and the psionic and biological gifts of alien species.
+  major_threats: Interstellar wars, the Antarans, the Guardian of Orion, rival empires bent
+    on conquest.
+  major_powers: Humans, Psilons, Klackons, Darloks, Mrrshan, Alkari, Bulrathi, Sakkra, Meklars,
+    Silicoids.
+  note: A galaxy of competing alien empires racing to colonize, research and conquer. Planets
+    fall to fleets and invasions, and only one empire can win. You may start with a colony
+    or a home world of your own.
+
+- title: Max Steel
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/9/91/Max_Steel_intertitle.png
+  origin_of_powers: T.U.R.B.O. energy, Ultralink alien technology, and N-Tek technology.
+  major_threats: Makino and the Ultralinks, Miles Dredd, Dread Industries, TURBO-energy monsters.
+  major_powers: N-Tek, Max Steel and Steel, Makino, Dread Industries.
+  note: A modern Earth where a secret organization guards against alien Ultralinks and corporate
+    villains. A teenager with T.U.R.B.O. energy is the main defender. Manageable dangers,
+    with lots of tech to gain.
+
+- title: Mazinger
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/0/06/Mazinger_Z_manga_vol_1.png
+  origin_of_powers: Photon Power, Japanium, Super Alloy Z, giant robots, and ancient Mycenaean
+    technology.
+  major_threats: Dr. Hell and his Mechanical Beasts, Baron Ashura, Count Brocken, the Mycenae
+    Empire, the Vega Star Empire.
+  major_powers: The Photon Power Laboratory, Mazinger Z, Great Mazinger, Grendizer, the Mycenae
+    Empire.
+  note: A Japan of super robots defending humanity from mad scientists and ancient empires.
+    Battles with giant machines wreck cities regularly. You may choose which Mazinger series
+    you arrive in.
+
+- title: Mazinger Z
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/0/06/Mazinger_Z_manga_vol_1.png
+  origin_of_powers: Photon Power, Japanium, Super Alloy Z, and Mycenaean technology.
+  major_threats: Dr. Hell, Baron Ashura, Count Brocken, the Mechanical Beasts, the Mycenae
+    Empire.
+  major_powers: The Photon Power Laboratory, Koji Kabuto and Mazinger Z, Dr. Hell's army.
+  note: Koji Kabuto pilots Mazinger Z to stop Dr. Hell's mechanical beasts from conquering
+    the world. Giant robot battles are common, and Dr. Hell is relentless. A world of super
+    robots and the tech to build them.
+
+- title: Medabots
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/3/30/Medabots_logo.png
+  origin_of_powers: Medabots built from Medals (ancient alien technology) and the Medaforce.
+  major_threats: The Rubberobo Gang, Dr. Meta-Evil, rogue Medabots, Medaforce abuse.
+  major_powers: The Medabot World Robattle Association, Dr. Aki, the Rubberobo Gang, the Mysterious
+    Phantom Renegade.
+  note: A cheerful modern world where kids battle their robot partners in Robattles. Danger
+    is low and mostly comes from comic villains. A safe, playful world.
+
+- title: Medaka Box
+  category: superhero
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/6/64/Medaka_Box_1.png
+  origin_of_powers: Abnormal talents, Minus traits, Skills, and the Flask Plan's experiments.
+  major_threats: The Flask Plan, Kumagawa and the Minuses, Ajimu Najimi, the Jet Black Bride,
+    the Ten Unsmart.
+  major_powers: Hakoniwa Academy's Student Council, the Flask Plan, Ajimu Najimi, the Kurokami
+    family.
+  note: A school world where gifted students have absurd powers and the student council fights
+    increasingly odd threats. Most conflicts are school battles, not world-ending wars. You
+    can start as a student at Hakoniwa Academy.
+
+- title: Mega Man X
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/f/f1/Mega_Man_X_Coverart.png
+  origin_of_powers: Reploid technology derived from X, Dr. Light's designs, and the Sigma
+    Virus.
+  major_threats: Sigma, the Mavericks, the Sigma Virus, Repliforce, Dr. Doppler, Lumine.
+  major_powers: The Maverick Hunters, X and Zero, Repliforce, human governments.
+  note: In the 22nd century, humans and Reploids share the world while virus-infected Mavericks
+    wage war again and again. Cities and space colonies are regular battlefields. You may
+    choose which game you arrive in.
+
+- title: Mega Man Zero
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/9/92/Mega_Man_Zero_cover.jpg
+  origin_of_powers: Reploid technology, Cyber-elves, and energy crystals.
+  major_threats: Neo Arcadia, Copy X, the Four Guardians, Dr. Weil, Ragnarok, energy shortages.
+  major_powers: Neo Arcadia, the Resistance led by Ciel, Zero, Dr. Weil.
+  note: A century after the Elf Wars, the world is scarred and energy is scarce, and Neo Arcadia
+    hunts Reploids as Mavericks to spare humanity. The Resistance fights for survival. Expect
+    constant warfare and few safe places.
+
+- title: Megamind
+  category: superhero
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/8/89/Megamind2010Poster.jpg
+  origin_of_powers: Alien biology, super-genius technology
+  major_threats: Megamind's schemes, Titan (Hal Stewart), the occasional rogue invention
+  major_powers: Megamind and Minion, Metro Man, Metro City Police, the Brainbots
+  super_abilities: Kryptonian-style strength, flight and invulnerability, alien super-intellect,
+    gadgetry
+  note: A bright, cartoonish Metro City where the battles between hero and villain are more
+    show than slaughter. The real danger only appears if someone irresponsible gets real power.
+    You may arrive before or after Metro Man's 'death'.
+
+- title: Megaton Rainfall
+  category: superhero
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/b/b0/Megaton_Rainfall_cover.jpg
+  origin_of_powers: Alien technology and an unknown cosmic gift
+  major_threats: Xenosphere alien invaders, their giant war machines, cosmic-scale collateral
+    damage
+  major_powers: The invaders, the cosmic entity that empowered the protagonist, Earth's helpless
+    militaries
+  super_abilities: Flight at faster-than-light speeds, energy blasts, invulnerability, cosmic
+    travel
+  note: Earth is under sudden attack by an alien force whose spheres and machines level cities,
+    and conventional militaries can do almost nothing. Whoever stands against them must also
+    avoid destroying the cities they are trying to save. The wider universe is vast and full
+    of strange things.
+
+- title: Men in Black
+  category: scifi
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/f/fb/Men_in_Black_Poster.jpg
+  origin_of_powers: Alien biology and alien technology
+  major_threats: Bugs, Boglodites (Boris the Animal), Kylothians, illegal alien criminals,
+    interstellar wars that spill onto Earth
+  major_powers: Men in Black, Arquillians, Baltians, the many alien refugees living secretly
+    on Earth
+  super_abilities: Alien species traits, advanced weaponry, neuralyzers, time travel devices
+  note: Earth is a neutral zone and refuge for thousands of aliens living in disguise, policed
+    by the secret Men in Black agency. Most people never learn the truth, because anyone who
+    sees too much gets neuralyzed. Expect the MIB to notice you quickly and either recruit
+    you or register you.
+
+- title: Merlin
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/8/84/Merlin_-_Screen_Capture.jpg
+  origin_of_powers: Magic, the Old Religion, dragons, the Triple Goddess
+  major_threats: Morgana, Morgause, Mordred, Uther's purge of magic, sorcerers seeking revenge,
+    magical creatures
+  major_powers: Camelot and its knights, Kilgharrah the Great Dragon, the High Priestesses
+    of the Old Religion, rival kingdoms
+  super_abilities: Spellcasting, prophecy, dragonlord command over dragons
+  note: A legendary Britain where magic is outlawed in Camelot on pain of death. Using magic
+    openly in Uther's reign is a fast way to the pyre. You may arrive at any point during
+    Merlin's time in Camelot.
+
+- title: Metal Slug & Advance Wars
+  category: grounded
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/a/ab/MetalSlugLogo.png
+  origin_of_powers: Military technology, alien technology, Commanding Officer powers
+  major_threats: General Morden's Rebel Army, the Martians, Black Hole army, Sturm, zombies
+    and mutants
+  major_powers: Regular Army and the Peregrine Falcon Squad, Orange Star, Blue Moon, Yellow
+    Comet, Green Earth, Black Hole
+  super_abilities: CO Powers that boost whole armies, superhuman soldiers, Metal Slug tanks
+  note: A cartoonish world of endless war, where armies clash with tanks, bombers and absurd
+    superweapons, and alien invasions keep breaking out. Violence is bright and goofy but
+    still real. Commanders with special talents can turn a battle by sheer force of personality.
+
+- title: Metarunner
+  category: scifi
+  cost: -5
+  origin_of_powers: Cybernetics and advanced technology
+  major_threats: TAS Corporation, Derek Lucks, corporate cyborg enforcers, unstable experimental
+    cybernetics
+  major_powers: TAS Corporation, professional Meta Runners, rival gaming corporations
+  super_abilities: Cybernetic augmentations that boost reflexes and strength for competitive
+    gaming
+  note: A near future where competitive video gaming rules the world economy and the best
+    players, Meta Runners, are cybernetically enhanced. Behind the glamor, TAS Corporation
+    runs secret and deadly experiments. Its CEO does not tolerate anyone who threatens his
+    plans.
+
+- title: Mieruko-chan
+  category: horror
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/e/e1/Mieruko-chan_volume_1_cover.jpg
+  origin_of_powers: Spirit sight, spiritual power, shrine blessings
+  major_threats: Grotesque ghosts and spirits that notice anyone who reacts to them, malevolent
+    apparitions, cursed places
+  major_powers: Strong spirits, shrine deities, the rare people with spiritual power
+  super_abilities: Seeing spirits, spiritual cleansing aura
+  note: An ordinary modern Japanese town that is secretly crawling with horrifying ghosts
+    that almost nobody can see. If you can see them, the safest course is to pretend you cannot.
+    Most spirits are harmless as long as they think you are ignoring them.
+
+- title: Minions
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/1/19/Minions_%282015_film%29.jpg
+  origin_of_powers: Gadgetry and mad science
+  major_threats: Supervillains such as Vector, El Macho, Scarlet Overkill and Balthazar Bratt,
+    the Vicious 6, petty heists
+  major_powers: Gru and his family, the Anti-Villain League, the Vicious 6, the Minions
+  super_abilities: Freeze rays, shrink rays, mutagenic serums, the Minions' cheerful indestructibility
+  note: A cartoonish world where supervillainy is a career with conventions, rankings and
+    loans from the Bank of Evil. Threats are colorful and rarely lethal. Minions will happily
+    follow whoever they decide is the biggest villain around.
+
+- title: Miraculous Ladybug
+  category: superhero
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/commons/8/80/Miraculous_%28franchise_logo%29.png
+  origin_of_powers: Miraculous jewels and the kwamis bound to them
+  major_threats: Hawk Moth (Gabriel Agreste), Akumatized and Amokized villains, Monarch, misuse
+    of the Miraculous
+  major_powers: Ladybug and Cat Noir, the Order of the Guardians, the Miracle Box, Mayura
+  super_abilities: Miraculous transformations such as Lucky Charm, Cataclysm and Akumatization
+  note: Paris looks like a normal city, but strong negative emotions can turn anyone into
+    a supervillain for a day. Ladybug's Miraculous Cure repairs almost all damage after each
+    battle, so the world stays bright and safe. Secret identities matter a great deal here.
+
+- title: Misfits
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/4/40/MisfitsIntertitle.png
+  origin_of_powers: A strange storm that gave random people powers tied to their personalities
+  major_threats: Other storm-powered people, power dealers, probation workers, the police,
+    the community service crew's own bad choices
+  major_powers: Ordinary British police and government, scattered superpowered individuals,
+    the power dealer Seth
+  super_abilities: 'Highly varied and often strange powers: invisibility, time travel, immortality,
+    mind reading, and much odder ones'
+  note: A gritty, darkly comic modern Britain where a freak storm handed out powers that are
+    as likely to be a curse as a gift. Many of the empowered are unstable and violent. Powers
+    can be bought and sold.
+
+- title: MiSide
+  category: horror
+  cost: -10
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221641-Zr1SQBpUGNxS.jpg
+  origin_of_powers: The game world itself and the control of its characters
+  major_threats: Crazy Mita, the game's twisted versions and broken levels, being trapped
+    forever as a cartridge
+  major_powers: Crazy Mita, the other versions of Mita, the game's core
+  super_abilities: Manipulating the game's code and world
+  note: 'A cute dating-sim world that is a trap: a yandere version of its heroine pulls players
+    inside and never lets them leave. Other versions of Mita may help you escape. Everything
+    here runs on game logic.'
+
+- title: Mission Impossible/James Bond/Kingsman
+  category: grounded
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/e/e1/MissionImpossiblePoster.jpg
+  origin_of_powers: Technology and elite training
+  major_threats: SPECTRE, the Syndicate, the Entity, Valentine, the Golden Circle, rogue agents,
+    arms dealers, megalomaniac billionaires
+  major_powers: IMF, MI6, Kingsman, the CIA, Statesman, global terrorist networks
+  super_abilities: Spy gadgets, peak human training, masks and disguise tech
+  note: A world of secret agents where a new mastermind threatens global catastrophe every
+    few years. Spy agencies are paranoid and will notice anyone with unusual abilities. You
+    may choose which of the three spy worlds, or a merged version, you arrive in.
+
+- title: MobuSeka
+  category: isekai
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/f/fd/Trapped_in_a_Dating_Sim_The_World_of_Otome_Games_is_Tough_for_Mobs_Volume_1_Japanese_Cover.jpg
+  origin_of_powers: Magic, lost ancient technology, the Saint's relics
+  major_threats: The Principality of Fanoss, sky monsters, demonic artifacts, a corrupt matriarchal
+    nobility, ancient AI from the old human civilization
+  major_powers: Kingdom of Holfort, Principality of Fanoss, the Holy Kingdom of Rachel, Luxion,
+    the Redgrave house
+  super_abilities: Magic, Armor mecha, ancient airships
+  note: A world based on an otome game, made of floating islands connected by airships, where
+    women hold most social power and men must compete for marriage. Ancient human technology
+    lies buried in the ruins and can make an adventurer very powerful. Wars with the Principality
+    are coming.
+
+- title: Monty Python and the Holy Grail
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/0/08/Monty-Python-1975-poster.png
+  origin_of_powers: Absurdity, God, wizardry
+  major_threats: The Rabbit of Caerbannog, the Black Knight, the French taunters, the Knights
+    Who Say Ni, the Bridge of Death, the Legendary Black Beast of Aaaaarrrrrrggghhh
+  major_powers: King Arthur and the Knights of the Round Table, God, Tim the Enchanter, the
+    French
+  note: An absurd medieval Britain where logic is optional and coconut halves stand in for
+    horses. Most dangers are silly, but a few are lethal. Mind the rabbit, know your swallow
+    airspeeds, and watch out for the modern police.
+
+- title: Mortal Instruments
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/9/97/The_Mortal_Instruments_boxed_set.jpg
+  origin_of_powers: Angelic blood, demonic blood, runes, Downworlder biology, warlock magic
+  major_threats: Valentine Morgenstern and the Circle, Sebastian (Jonathan Morgenstern), Lilith,
+    demons, rogue Downworlders
+  major_powers: The Clave and Shadowhunters, the Seelie Court, warlocks such as Magnus Bane,
+    vampire clans, werewolf packs, the Silent Brothers
+  super_abilities: Angelic runes, warlock magic, vampirism, lycanthropy, faerie glamour
+  note: A hidden world beneath modern New York and beyond, where angel-blooded Shadowhunters
+    hunt demons and police an uneasy peace with Downworlders. The Clave is rigid and suspicious
+    of anything it cannot classify. You may arrive at any point in the series.
+
+- title: Mother Of Learning
+  category: fantasy
+  cost: 0
+  image: https://static.wikia.nocookie.net/mother-of-learning/images/0/0d/Mother_of_Learning_Act_1_by_Zilch_1.jpg/revision/latest?cb=20200514052231
+  origin_of_powers: Structured magic, soul magic, bloodline gifts, primordials
+  major_threats: The Red Robe, Quatach-Ichl the lich, the Cult of the Dragon Below, the Ibasan
+    invasion, the primordial Panaxeth, mind mages
+  major_powers: Eldemar and the city of Cyoria, Ulquaan Ibasa, the noble Houses, the mages'
+    guild, ancient Ikosian magic
+  super_abilities: Spellcasting, shaping skills, mind magic, golems and simulacrums
+  note: A world of rigorous, learnable magic set around the city of Cyoria, which is about
+    to suffer a coordinated invasion during its summer festival. Behind it lies a plan to
+    free a primordial. You may arrive at the start of the school year, possibly inside the
+    time loop.
+
+- title: Mothra Franchise
+  category: creatures
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/c/c0/Mothra_%2761_Theatrical_Poster.jpg
+  origin_of_powers: Ancient divine kaiju, the Elias and Shobijin, alien origins
+  major_threats: Desghidorah, Ghidorah, Dagahra, Godzilla, human greed and exploitation of
+    the kaiju
+  major_powers: Mothra and her larva, the Shobijin and Elias, Infant Island, the Cosmos, national
+    militaries
+  super_abilities: Kaiju biology, fairy magic, telepathic songs
+  note: Earth is guarded by the benevolent giant moth Mothra and her tiny priestesses, but
+    ancient monsters keep awakening to destroy life. Kaiju battles flatten cities. You may
+    choose which era of Mothra films you arrive in.
+
+- title: Mr. Robot
+  category: grounded
+  cost: 5
+  image: https://static.wikia.nocookie.net/mrrobot/images/8/81/Season_4_Mr._Robot.jpg/revision/latest?cb=20240127174830
+  origin_of_powers: Technology and hacking
+  major_threats: E Corp, the Dark Army, Whiterose, Washington Township power plant project,
+    the FBI
+  major_powers: E Corp, the Dark Army, fsociety, the FBI, Chinese state interests
+  note: A realistic modern New York where one megacorporation controls much of the global
+    economy and a hacker collective plans to erase its debt records. There are no supernatural
+    threats, but the Dark Army kills anyone who becomes inconvenient. You may arrive before
+    or after the 5/9 hack.
+
+- title: Mugen Gacha Level 9999
+  category: isekai
+  cost: -5
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184322-rRkaMQ7J1zOI.jpg
+  origin_of_powers: Gifts granted at birth, magic, monster cores, gacha summons
+  major_threats: The Abyss and its monsters, the Concord of the Tribes, racist human hatred,
+    betrayal by former allies
+  major_powers: Light and his gacha-summoned army, the Concord of the Tribes, human kingdoms,
+    the beast and elf tribes
+  super_abilities: Gifts, Level ups, magic, summoned servants with extreme levels
+  note: A fantasy world where humans are the weakest race, scorned by the other tribes and
+    treated as disposable. The Abyss is a deadly dungeon where those who fail die. Gacha Gift
+    holders can summon absurdly strong servants and items.
+
+- title: Mulawin / Encantadia
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/4/43/Encantadia_2016_title_card.jpg
+  origin_of_powers: Elemental gems, Encantadia magic, winged bloodlines, divine blessings
+  major_threats: Hagorn and the Hathors, Pirena, Ravena, the Ravena bird-people, Etheria,
+    dark deities
+  major_powers: Lireo and the Sang'gre sisters, Hathoria, Sapiro, Adamya, the Mulawin bird-people,
+    Bathalumang Cassiopea
+  super_abilities: Elemental gem powers (fire, water, air, earth), flight, shapeshifting,
+    healing
+  note: A Philippine fantasy world where elemental kingdoms fight over the four gems of Encantadia,
+    and winged guardians, the Mulawin, battle the dark Ravena. Wars between kingdoms are constant.
+    You may choose to arrive in Encantadia or the Mulawin world.
+
+- title: My House of Horror
+  category: horror
+  cost: -15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx204097-wKNdQKpjfsaL.jpg
+  origin_of_powers: Ghosts, red specters, the black phone and its missions
+  major_threats: Red-robed specters, malevolent ghosts, haunted places, the dark world behind
+    the doors, murderers and cults
+  major_powers: Chen Ge and his haunted house staff, strong red specters, the black phone,
+    the police
+  super_abilities: Ghostly abilities, specter possession, yin eyes
+  note: A modern Chinese city where real ghosts hide behind urban legends and haunted places,
+    and a horror theme park may be the safest place to face them. The worst specters are extremely
+    dangerous. Kind ghosts can become loyal allies.
+
+- title: My Neighbor Totoro
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/0/02/My_Neighbor_Totoro_-_Tonari_no_Totoro_%28Movie_Poster%29.jpg
+  origin_of_powers: Forest spirits
+  major_threats: None, really. Illness and getting lost
+  major_powers: Totoro and the forest spirits, the Catbus
+  super_abilities: Spirit magic, accelerated plant growth, flight
+  note: Rural Japan in the 1950s, gentle and peaceful, where friendly forest spirits appear
+    to those with innocent hearts. There are no villains. A quiet life in the countryside
+    awaits.
+
+- title: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  category: isekai
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/a/a7/My_Next_Life_as_a_Villainess%2C_All_Routes_Lead_to_Doom%21_light_novel_volume_1_cover.jpg
+  origin_of_powers: Magic tied to the elements, dark magic, light magic
+  major_threats: Dark magic users, the Doom flags of the otome game, Sophia's and Mary's rivals,
+    kidnappers, court intrigue
+  major_powers: Kingdom of Sorcié, the Magic Ministry, noble houses such as Claes and Stuart
+  super_abilities: Elemental magic, light magic, dark magic
+  note: A gentle otome-game kingdom where noble life is comfortable and magic is common but
+    mostly weak. The greatest danger is dark magic, which requires a human life to obtain.
+    If you take Katarina's place, avoid the routes that end in exile or death.
