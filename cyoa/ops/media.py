@@ -14,6 +14,7 @@ on errors rather than printing to console.
 import base64
 import functools
 import io
+import time
 import urllib.parse
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -709,6 +710,35 @@ def extract_embedded_image(
   )
 
 
+USER_AGENT = "cyoa-tools/1.0 (image download for the build)"
+
+# Answers worth asking again for: rate limits, Fandom's bot check (an occasional
+# 403 for a request that works a moment later) and server errors
+RETRY_STATUS = {403, 429, 500, 502, 503, 504}
+RETRY_ATTEMPTS = 5
+
+
+def get_with_retry(url: str) -> requests.Response:
+  """GET a URL, waiting and asking again while the host refuses for the moment.
+
+  Waits as long as the host's Retry-After says, otherwise 5, 10, 20 and 40 seconds.
+  Returns the last response; raises the last connection error.
+  """
+  for attempt in range(RETRY_ATTEMPTS):
+    last = attempt == RETRY_ATTEMPTS - 1
+    try:
+      response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=60)
+    except requests.ConnectionError:
+      if last:
+        raise
+      time.sleep(5 * 2**attempt)
+      continue
+    if response.status_code not in RETRY_STATUS or last:
+      return response
+    retry_after = response.headers.get("Retry-After", "")
+    time.sleep(int(retry_after) if retry_after.isdigit() else 5 * 2**attempt)
+
+
 def download_external_image(
   project: dict, image_info: ImageInfo, dest_dir: Path, base_url: str
 ) -> DownloadResult:
@@ -734,7 +764,8 @@ def download_external_image(
     )
 
   try:
-    response = requests.get(str.strip(image_info.image_data))
+    # Some hosts, like Wikimedia, refuse requests without a user agent
+    response = get_with_retry(str.strip(image_info.image_data))
     if not response.ok:
       parsed_url = urllib.parse.urlparse(str.strip(image_info.image_data))
       return DownloadResult(
