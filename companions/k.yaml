@@ -1,0 +1,1110 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Anna Kushina
+  franchise: K Project
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/64627.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '12'
+  power: A Strain with strong perception powers who can sense people's auras and find them
+    through a red marble. She is deeply loved by HOMRA and later becomes a King herself.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kuroh Yatogami
+  franchise: K Project
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b64599-VxC3Xua4HSQ0.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: A clansman of the former Colorless King and a superb swordsman who wields the sword
+    Kotowari. He follows his late master's teachings strictly and is also an excellent cook.
+  appearance: Handsome
+  civilian_identity: Wandering swordsman
+  quality_of_life: Okay
+
+- name: Mikoto Suoh
+  franchise: K Project
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b64597-ca6IDjwKbOkZ.png
+  alias: Red King
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: The Red King and leader of HOMRA. He commands overwhelming destructive red flames
+    and can grant powers to his clansmen. His power is so unstable that his Sword of Damocles
+    could fall at any moment and devastate a whole region.
+  appearance: Handsome
+  civilian_identity: Bar regular, gang leader
+  quality_of_life: Poor (his power is slowly destroying him)
+
+- name: Misaki Yata
+  franchise: K Project
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b64631-wUzOdn7rPI6R.png
+  alias: Yata-chan
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A HOMRA clansman and vanguard who fights with red flames wrapped around a skateboard
+    and a bat. Hot-headed and fiercely loyal.
+  appearance: Attractive
+  civilian_identity: HOMRA member
+  quality_of_life: Okay
+
+- name: Neko
+  franchise: K Project
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/64595.jpg
+  alias: Kitty
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A Strain who can manipulate the perception of people around her, creating illusions
+    and changing how others see and remember things. She can also take the form of a cat.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Reisi Munakata
+  franchise: K Project
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b64593-IpWJlAfaZcF8.png
+  alias: Blue King
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: The Blue King and captain of Scepter 4. He is an elite swordsman whose blue aura
+    creates sanctuaries and enforces order, and he can grant powers to his clansmen. Calm,
+    orderly and fond of puzzles.
+  appearance: Handsome
+  civilian_identity: Captain of Scepter 4
+  quality_of_life: Good
+
+- name: Saruhiko Fushimi
+  franchise: K Project
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b64621-mC3KL5Bpqb2M.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A former HOMRA member who joined Scepter 4. He is a skilled fighter with thrown knives
+    and a sword, and a sharp tactician with both red and blue powers.
+  appearance: Handsome
+  civilian_identity: Scepter 4 officer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yashiro Isana
+  franchise: K Project
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b64591-8wPvsPK3hzOw.png
+  alias: Shiro, Silver King, Adolf K. Weismann
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenager (in truth about 90)
+  power: 'A cheerful student who is secretly Adolf K. Weismann, the Silver King. His power
+    is immutability: his own being cannot be changed or destroyed, which makes him effectively
+    immortal. He also grants powers to his clan and has access to advanced knowledge of the
+    Slate.'
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs (hunted for a crime he did not commit)
+
+- name: Gen Narumi
+  franchise: Kaiju No. 8
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b241577-Sx4ZUByR8tE2.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: Captain of the First Division and the strongest officer of the Defense Force. His
+    weapon, made from a Numbers kaiju, lets him read the signals of opponents' movements before
+    they act. Lazy and childish off duty, terrifying in battle.
+  appearance: Handsome
+  civilian_identity: Defense Force captain
+  quality_of_life: Good
+
+- name: Kafka Hibino
+  franchise: Kaiju No. 8
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b180692-rPGXuxhcKw5N.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '32'
+  power: A kaiju cleanup worker who became Kaiju No. 8 after a small kaiju entered his body.
+    In his kaiju form he has enormous strength, speed and regeneration, with a fortitude rating
+    close to the strongest kaiju ever recorded. He now fights as a Defense Force officer while
+    hiding or controlling his transformation.
+  appearance: Average (Inhuman in kaiju form)
+  civilian_identity: Defense Force officer
+  quality_of_life: It Has its Ups and Downs (feared as a kaiju)
+
+- name: Kaiju No. 9
+  franchise: Kaiju No. 8
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b259598-UBuXfyAD1M2I.jpg
+  alignment: Neutral Evil
+  gender: Male
+  sex: None
+  age: Unknown
+  power: An intelligent kaiju that can disguise itself as a human, create new kaiju and absorb
+    the abilities of the kaiju and people it consumes. It schemes against humanity and grows
+    stronger with every body it takes.
+  appearance: Inhuman
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Kikoru Shinomiya
+  franchise: Kaiju No. 8
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b183889-2Ar6AHPx2mre.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A prodigy of the Defense Force and daughter of its director. She fights with a huge
+    axe and later wields a Numbers weapon suit.
+  appearance: Beautiful
+  civilian_identity: Defense Force officer
+  quality_of_life: Good
+
+- name: Mina Ashiro
+  franchise: Kaiju No. 8
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b180693-i9RZuHTDwXov.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '27'
+  power: Captain of the Third Division and one of the strongest officers of the Defense Force.
+    She uses giant cannon-like weapons able to kill enormous kaiju in one shot and has a tiger
+    kaiju companion.
+  appearance: Beautiful
+  civilian_identity: Defense Force captain
+  quality_of_life: Good
+
+- name: Reno Ichikawa
+  franchise: Kaiju No. 8
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b180694-Q0Ocr4aqBu4k.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Kafka's junior colleague and friend who joined the Defense Force. A skilled officer
+    who later becomes compatible with a Numbers weapon capable of freezing attacks.
+  appearance: Attractive
+  civilian_identity: Defense Force officer
+  quality_of_life: Good
+
+- name: Soshiro Hoshina
+  franchise: Kaiju No. 8
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b205579-FRvVyrOIG8Yz.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: Vice-captain of the Third Division and the heir to a clan of sword-fighters. He is
+    one of the best blade users against kaiju and excels at fighting in close quarters.
+  appearance: Handsome
+  civilian_identity: Defense Force vice-captain
+  quality_of_life: Good
+
+- name: The Dragon
+  franchise: Katana Zero
+  cost: 15
+  image: https://katanazero.wiki.gg/images/EA3GS3PU8AEZ2Hp.png?c90d57
+  alias: Fifteen
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A masked swordsman and fellow Chronos user, fast and deadly.
+  appearance: Attractive
+  civilian_identity: Assassin
+  quality_of_life: Poor
+
+- name: Zero
+  franchise: Katana Zero
+  cost: 15
+  image: https://katanazero.wiki.gg/images/ZeroSteamCard.png?d03364
+  alias: Subject Zero, The Samurai
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A samurai assassin and veteran super-soldier. The drug Chronos lets him slow time,
+    see outcomes of his actions and retry them. He is very skilled with his katana, but the
+    drug is killing him.
+  appearance: Handsome
+  civilian_identity: Assassin
+  quality_of_life: Bad (drug addict)
+
+- name: Hakuhei Sabi
+  franchise: Katanagatari
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/30309.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: The strongest swordsman in Japan and wielder of the Deviant Blade Hakutou Kanna,
+    a blade so light that only he can use it well.
+  appearance: Handsome
+  civilian_identity: Swordsman
+  quality_of_life: Okay
+
+- name: Shichika Yasuri
+  franchise: Katanagatari
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b28522-g3nv3s2jXCTE.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: '24'
+  power: The seventh head of the Kyotouryuu school, a martial art that turns the user's own
+    body into a sword. He is immensely strong and fast, and has many secret techniques.
+  appearance: Handsome
+  civilian_identity: Sword hunter
+  quality_of_life: Okay
+
+- name: Togame
+  franchise: Katanagatari
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b28523-edwT9MBnaIfm.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Mid 20s
+  power: The Shogunate's brilliant strategist who hunts the Deviant Blades. She has no combat
+    ability, but is a cunning planner.
+  appearance: Beautiful
+  civilian_identity: Strategist of the Shogunate
+  quality_of_life: Okay
+
+- name: Byakuran
+  franchise: Katekyo Hitman Reborn
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b10752-fIvre0wvwXns.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: The boss of the Millefiore Family who can share knowledge with his parallel selves
+    across worlds. He is very strong with Sky Flames and wings.
+  appearance: Handsome
+  civilian_identity: Mafia boss
+  quality_of_life: Good
+
+- name: Dino
+  franchise: Katekyo Hitman Reborn
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1854.jpg
+  alias: Bucking Horse Dino
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '22'
+  power: The boss of the Cavallone Family and Tsuna's senior. He fights with a whip but is
+    clumsy without his men.
+  appearance: Handsome
+  civilian_identity: Mafia boss
+  quality_of_life: Good
+
+- name: Hayato Gokudera
+  franchise: Katekyo Hitman Reborn
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1535-C3xPsU0krlGb.jpg
+  alias: Smoking Bomb Hayato
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: Tsuna's right-hand man and Guardian of the Storm. He fights with dynamite and later
+    with Storm Flame weapons.
+  appearance: Handsome
+  civilian_identity: Middle school student
+  quality_of_life: Okay
+
+- name: Kyoya Hibari
+  franchise: Katekyo Hitman Reborn
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1858-eqEEzEUEzAkH.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The Guardian of the Cloud and leader of the Namimori disciplinary committee. He fights
+    with tonfas and is extremely strong.
+  appearance: Handsome
+  civilian_identity: Middle school student
+  quality_of_life: Good
+
+- name: Mukuro Rokudo
+  franchise: Katekyo Hitman Reborn
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1853-kEdoYjW3BmNc.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The Guardian of the Mist and a master of illusions. He can possess others and use
+    six paths of skills.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Poor (imprisoned by the Vindice)
+
+- name: Reborn
+  franchise: Katekyo Hitman Reborn
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b671-G7Z01vwnpbxS.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Adult (cursed infant body)
+  power: The world's best hitman and the Arcobaleno of the Sun. He is a master of combat,
+    guns and training, and his chameleon Leon can change into weapons.
+  appearance: Cute (infant)
+  civilian_identity: Home tutor, hitman
+  quality_of_life: Good
+
+- name: Ryohei Sasagawa
+  franchise: Katekyo Hitman Reborn
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1861-mjcnbnpixWjR.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The Guardian of the Sun and a boxer with Sun Flames that heal and strengthen.
+  appearance: Attractive
+  civilian_identity: Middle school student, boxer
+  quality_of_life: Good
+
+- name: Takeshi Yamamoto
+  franchise: Katekyo Hitman Reborn
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1556-4N3lWv9VUJj4.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: The Guardian of the Rain and a natural swordsman of the Shigure Soen style.
+  appearance: Handsome
+  civilian_identity: Middle school student, baseball player
+  quality_of_life: Good
+
+- name: Tsunayoshi Sawada
+  franchise: Katekyo Hitman Reborn
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b670-ZK5VTiy59C1M.png
+  alias: Tsuna, Dame-Tsuna, Vongola Decimo
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: The heir to the Vongola Family. In Hyper Dying Will Mode he controls Sky Flames,
+    flies and fires the X-Burner, and can freeze foes with Zero Point Breakthrough. He grows
+    from a clumsy boy into a powerful boss.
+  appearance: Cute
+  civilian_identity: Middle school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Xanxus
+  franchise: Katekyo Hitman Reborn
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b4373-n26pLDw7hpaZ.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: The boss of the Varia, the Vongola's assassins. He wields the Flames of Wrath and
+    twin guns.
+  appearance: Handsome
+  civilian_identity: Varia boss
+  quality_of_life: Good
+
+- name: Gen Shishio
+  franchise: Kekkaishi
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4502.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: A member of the Night Troops with ayakashi blood who can transform to gain speed
+    and strength.
+  appearance: Attractive
+  civilian_identity: Middle school student
+  quality_of_life: Poor
+
+- name: Masamori Sumimura
+  franchise: Kekkaishi
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4503.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: Yoshimori's older brother and head of the Night Troops. He is one of the strongest
+    barrier masters.
+  appearance: Handsome
+  civilian_identity: Leader of the Night Troops
+  quality_of_life: Good
+
+- name: Tokine Yukimura
+  franchise: Kekkaishi
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b4436-f067rVj7uIPF.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The heir of the Yukimura family of barrier masters, fast and precise with her barriers.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Yoshimori Sumimura
+  franchise: Kekkaishi
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/3755.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: The heir of the Sumimura family of barrier masters. He creates huge, strong barriers
+    to trap and destroy ayakashi. He wants to seal Karasumori.
+  appearance: Attractive
+  civilian_identity: Middle school student
+  quality_of_life: Okay
+
+- name: Kanoh Agito
+  franchise: Kengan Ashura
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b169178-vqrzdtSCfU4d.png
+  alias: Fang of Metsudo
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: The Fang of Metsudo, the long-time champion of the Kengan matches. He adapts his
+    fighting style to his foe.
+  appearance: Handsome
+  civilian_identity: Kengan fighter
+  quality_of_life: Good
+
+- name: Kaolan Wongsawat
+  franchise: Kengan Ashura
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b143861-2X70Iq8Uo7js.jpg
+  alias: The God of War
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: The Thai king's bodyguard and a Muay Thai master, calm and strong.
+  appearance: Handsome
+  civilian_identity: Royal bodyguard
+  quality_of_life: Good
+
+- name: Kure Raian
+  franchise: Kengan Ashura
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b143862-QxhyYjAR5niI.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A prodigy of the Kure assassin clan who uses Removal to unlock his full power.
+  appearance: Handsome
+  civilian_identity: Assassin
+  quality_of_life: Good
+
+- name: Kuroki Gensai
+  franchise: Kengan Ashura
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b188642-kvnMhyaa5WiR.png
+  alias: Devil Lance
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Middle-aged
+  power: The Devil Lance, one of the strongest martial artists in the world. He has unmatched
+    skill and power.
+  appearance: Average
+  civilian_identity: Karate master
+  quality_of_life: Good
+
+- name: Tokita Ohma
+  franchise: Kengan Ashura
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137446-umIgsem3URij.png
+  alias: The Ashura
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A fighter of the Niko Style, with the Advance technique that boosts his body. He
+    is one of the strongest fighters of the Kengan matches.
+  appearance: Handsome
+  civilian_identity: Kengan fighter
+  quality_of_life: Poor (heart damaged)
+
+- name: Wakatsuki Takeshi
+  franchise: Kengan Ashura
+  cost: 13
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b143859-rMvR9SoGLKXf.jpg
+  alias: Wild Tiger
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: The Wild Tiger, with immense muscle and the Fragmentation punch.
+  appearance: Handsome
+  civilian_identity: Kengan fighter
+  quality_of_life: Good
+
+- name: Yamashita Kazuo
+  franchise: Kengan Ashura
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b143838-1bMajQ35FKh9.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '56'
+  power: An ordinary salaryman pulled into the Kengan matches as Ohma's manager. No combat
+    skill.
+  appearance: Average
+  civilian_identity: Salaryman
+  quality_of_life: It Has its Ups and Downs
+
+- name: Nikaido Ren
+  franchise: Kengan Ashura/Omega
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b143848-UQwjqpO2UtUK.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A mysterious fighter who looks like Tokita Ohma. His past and style are tied to Ohma's
+    own.
+  appearance: Handsome
+  civilian_identity: Kengan fighter
+  quality_of_life: Okay
+
+- name: Dark Pit
+  franchise: Kid Icarus Uprising
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b219376-mmMMdH5gcPws.jpg
+  alias: Pittoo
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Appears about 14
+  power: A copy of Pit created by the Mirror of Truth, with all of Pit's weapon skill and
+    combat ability. After absorbing the Power of Flight, he can fly unaided, giving him an
+    edge Pit lacks. Proud and independent, he fights for no one but himself.
+  appearance: Cute (black-clad, black wings)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Medusa
+  franchise: Kid Icarus Uprising
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/59235.jpg
+  alias: Goddess of Darkness
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: Ageless
+  power: The Goddess of Darkness, revived by Hades to lead the Underworld Army. She turns
+    people to stone, summons monsters, and fights in a colossal form. Vengeful and filled
+    with hatred for Palutena and humanity.
+  appearance: Beautiful (snakes for hair, dark gown)
+  civilian_identity: None
+  quality_of_life: Poor (a puppet of Hades)
+
+- name: Palutena
+  franchise: Kid Icarus Uprising
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/59233-wVY1OVSoMPaK.png
+  alias: Goddess of Light
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Ageless
+  power: The Goddess of Light and patron of Skyworld. She grants flight, telepathically guides
+    her angels, teleports, fires beams of light, summons black holes and reflective barriers,
+    and commands an army of Centurions. One of the most powerful gods in her world.
+  appearance: Beautiful (long green hair, divine regalia)
+  civilian_identity: Goddess of Skyworld
+  quality_of_life: Good
+
+- name: Pit
+  franchise: Kid Icarus Uprising
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b59179-hHMLTh9CTYoT.jpg
+  alias: Captain of Lady Palutena's Guard
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Appears about 14
+  power: An angel and captain of Palutena's army, master of every kind of divine weapon from
+    bows and blades to cannons and claws. He cannot fly on his own but soars with the Power
+    of Flight granted by Palutena, and has personally defeated Medusa, Hades' generals and
+    more. Cheerful, brave and very durable.
+  appearance: Cute (white tunic, small wings, laurel crown)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Eclair
+  franchise: Kiddy Grade
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2661-Qjd9aWsL1ZaL.png
+  alias: Éclair
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 200 years (appears 17)
+  power: An ES Member of GOTT with superhuman strength, speed and durability, who fights with
+    a transforming ribbon that can cut, bind and shield. Cheerful and reckless, with a far
+    longer and darker past than she remembers. One of the strongest combat agents in the galaxy.
+  appearance: Beautiful (long red hair, ribbon)
+  civilian_identity: GOTT agent
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lumiere
+  franchise: Kiddy Grade
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2662.jpg
+  alias: Lumière
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Over 200 years (appears about 11)
+  power: Eclair's partner, an ES Member able to interface with and control any electronic
+    system, from starship computers to whole networks, through touch or at range. Calm, precise
+    and extremely intelligent, she is the brains of their pair.
+  appearance: Cute (small girl with blonde hair)
+  civilian_identity: GOTT agent
+  quality_of_life: It Has its Ups and Downs
+
+- name: Aikuro Mikisugi
+  franchise: Kill La Kill
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b87610-8k8UKS9Mkhlo.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: An undercover agent of Nudist Beach posing as a teacher. A skilled fighter with Nudist
+    Beach's anti-Life Fiber weapons and a deep knowledge of the conspiracy, though not a match
+    for the strongest uniform wearers.
+  appearance: Handsome (and keen to show it)
+  civilian_identity: High school teacher
+  quality_of_life: Okay
+
+- name: Houka Inumuta
+  franchise: Kill La Kill
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/87605.jpg
+  alias: Information and Strategy Committee Chair
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Chair of the Information and Strategy Committee, a brilliant hacker and analyst.
+    His Three-Star Goku Uniform, Probe Regalia, grants optical camouflage and data analysis
+    of opponents' moves.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Ira Gamagori
+  franchise: Kill La Kill
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/87604.jpg
+  alias: Disciplinary Committee Chair
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Chair of the Disciplinary Committee and one of the Elite Four. His Three-Star Goku
+    Uniform, the Shackle Regalia, grows stronger by absorbing punishment and lashes back with
+    spiked restraints. Huge, nearly unbreakable and fiercely loyal to Satsuki.
+  appearance: Handsome (giant, imposing build)
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Mako Mankanshoku
+  franchise: Kill La Kill
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b87511-T8lwlQKd6SoK.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: Ryuko's best friend, an ordinary girl with absurd luck and resilience. Briefly wearing
+    a Two-Star Goku Uniform made her a formidable fighter, but her true talent is surviving
+    anything and cheering others on with her bizarre Hallelujah speeches.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Good (a loving, poor family)
+
+- name: Nonon Jakuzure
+  franchise: Kill La Kill
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/87606-3A51LUnRuyHf.png
+  alias: Non-Athletic Committee Chair
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: '18'
+  power: Chair of the Non-Athletic Committee and Satsuki's oldest friend. Her Three-Star Goku
+    Uniform, Symphony Regalia, turns into a flying battleship-like platform that fires music-based
+    missiles and sound attacks.
+  appearance: Cute (pink hair, large hat)
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Senketsu
+  franchise: Kill La Kill
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b87510-ZH2qoBYc6XNH.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: None
+  age: Unknown
+  power: A sentient Kamui sailor uniform made almost entirely of Life Fibers. When worn and
+    fed blood, it transforms its wearer into a superhuman fighter with immense strength, speed
+    and flight. It can absorb Life Fibers to grow stronger.
+  appearance: Inhuman (a talking sailor uniform with a single eye)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Uzu Sanageyama
+  franchise: Kill La Kill
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b87612-jnXPJSksYrV1.png
+  alias: Athletic Committee Chair
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Chair of the Athletic Committee and a master swordsman of the Elite Four. His Three-Star
+    Goku Uniform, Blade Regalia, boosts his speed and senses, and after sewing his eyes shut
+    he reads opponents through the Shingantsu, a sense of everything around him.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Hitomi Uzaki
+  franchise: Killing Bites
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124561-F3OSZAAeXOET.png
+  alias: Honey Badger Brute
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '19'
+  power: A Brute fused with the genes of a honey badger, one of the most fearless creatures
+    alive. She has extremely tough skin, brutal claws, great agility and a vicious fighting
+    instinct, and has beaten Brutes based on far larger animals. Cheerful but merciless in
+    a fight.
+  appearance: Beautiful
+  civilian_identity: Student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yuuya Nomoto
+  franchise: Killing Bites
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/125296-V1xwOE9ssOw4.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: An ordinary college student dragged into the Killing Bites as Hitomi's sponsor-handler.
+    He has no powers, only a growing knowledge of the Brute fighting circuit.
+  appearance: Average
+  civilian_identity: College student
+  quality_of_life: Poor
+
+- name: Iori Yagami
+  franchise: King of Fighters
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/10411.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '20'
+  power: Heir to the Yagami clan, wielding a purple flame born of a pact with Orochi. A savage
+    fighter who can fall into the berserk Riot of the Blood, and Kyo's sworn rival. A brooding
+    bassist when not fighting.
+  appearance: Handsome (red hair, crescent moon on his jacket)
+  civilian_identity: Rock musician
+  quality_of_life: Poor (cursed blood)
+
+- name: K'
+  franchise: King of Fighters
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/b/b3/K%27_KOFXI.png
+  alias: K Dash
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A NESTS experiment implanted with a copy of Kyo's flame powers. He fights with fire
+    and a powerful arm glove, and has turned against the organization that created him.
+  appearance: Handsome (white hair, sunglasses)
+  civilian_identity: Fugitive
+  quality_of_life: Poor
+
+- name: Kyo Kusanagi
+  franchise: King of Fighters
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/6295.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '20'
+  power: Heir to the Kusanagi clan, one of the three clans that sealed Orochi. He wields a
+    sacred crimson flame in a martial style of his own refining. A prodigy who has won multiple
+    King of Fighters tournaments and fought Orochi itself.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Leona Heidern
+  franchise: King of Fighters
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b52411-BUqLCEMeJvEq.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A soldier of the Ikari Warriors with superhuman strength and speed, who uses blade-like
+    ki attacks. She carries Orochi blood that can drive her into a berserk rage.
+  appearance: Beautiful (blue hair, military gear)
+  civilian_identity: Mercenary soldier
+  quality_of_life: It Has its Ups and Downs
+
+- name: Mai Shiranui
+  franchise: King of Fighters
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8873-1Leh3Joqa8nd.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A kunoichi of the Shiranui ninja school, fighting with fans, acrobatics and fire
+    techniques. Fast, agile and skilled in ninjutsu.
+  appearance: Beautiful
+  civilian_identity: Ninja
+  quality_of_life: Good
+
+- name: Terry Bogard
+  franchise: King of Fighters
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b6819-IiqZ44xi4WSY.jpg
+  alias: The Legendary Hungry Wolf
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A wandering street fighter who mastered his father's martial arts and ki techniques
+    such as Power Wave and Buster Wolf. He has defeated crime lord Geese Howard and is one
+    of the strongest fighters in the tournament circuit.
+  appearance: Handsome (cap, red jacket)
+  civilian_identity: Drifter
+  quality_of_life: Okay
+
+- name: Izana Shinatose
+  franchise: Knights of Sidonia
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n30573-ifuQ751oEqJ0.jpg
+  alignment: Neutral Good
+  gender: None
+  sex: Intersex
+  age: Late teens
+  power: A third-gender Garde pilot and Nagate's close friend. A capable pilot, though no
+    match for Nagate.
+  appearance: Cute
+  civilian_identity: Garde pilot
+  quality_of_life: Poor
+
+- name: Nagate Tanikaze
+  franchise: Knights of Sidonia
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b22249-VojlIxxywk8N.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: A clone of a legendary pilot who grew up in Sidonia's underground. He is the best
+    Garde pilot aboard the ship, with exceptional reflexes and a body that survives injuries
+    that would kill others. Single-handedly turned the tide against the Gauna.
+  appearance: Average
+  civilian_identity: Garde pilot
+  quality_of_life: Poor
+
+- name: Tsumugi Shiraui
+  franchise: Knights of Sidonia
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n88913-iIbGt5ZxZj5W.png
+  alignment: Neutral Good
+  gender: Female
+  sex: None
+  age: Young
+  power: A hybrid of human and Gauna created by Sidonia, in a giant tentacled body with a
+    small human-like face. She is a powerful combatant against the Gauna, with immense strength,
+    regeneration and shape-shifting.
+  appearance: Inhuman (a giant tentacled being with a small girl's face)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yuna
+  franchise: Kuma Kuma Kuma Bear
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b156323-JZbBp6YPZhmN.png
+  alias: Bloody Bear
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: A gamer transported into a game-like world in an overpowered bear onesie. She uses
+    bear-themed magic and summons bears, and is far stronger than any adventurer in the kingdom.
+    A reclusive but kind girl.
+  appearance: Cute
+  civilian_identity: Adventurer
+  quality_of_life: Good
+
+- name: Conrart Weller
+  franchise: Kyou Kara Maou!
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1964-R8wMC3Sb4MBL.jpg
+  alias: Conrad
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A half-demon soldier without magic, who is a master swordsman and war hero. Yuri's
+    loyal bodyguard.
+  appearance: Handsome
+  civilian_identity: Soldier
+  quality_of_life: Good
+
+- name: Gunter von Christ
+  franchise: Kyou Kara Maou!
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1968.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A demon noble and skilled swordsman. Yuri's devoted tutor.
+  appearance: Handsome
+  civilian_identity: Noble
+  quality_of_life: Good
+
+- name: Wolfram von Bielefeld
+  franchise: Kyou Kara Maou!
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1966-uAOpTBdxhXBv.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '82'
+  power: A demon noble who uses fire magic and wields a sword. Proud and hot-tempered.
+  appearance: Handsome
+  civilian_identity: Noble
+  quality_of_life: Good
+
+- name: Yuri Shibuya
+  franchise: Kyou Kara Maou!
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1965.jpg
+  alias: Maou
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: A Japanese teenager who becomes the Maou of Shin Makoku. When angered, he transforms
+    into a powerful Maou form with water magic strong enough to devastate armies. Wants peace
+    between humans and demons.
+  appearance: Handsome
+  civilian_identity: Demon king
+  quality_of_life: Good
+
+- name: Carter Kane
+  franchise: The Kane Chronicles
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Carter_Kane.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: A magician of the House of Life who follows the path of Horus. He can summon a combat
+    avatar of glowing energy and is a skilled swordsman. Later he becomes Pharaoh of the House
+    of Life.
+  appearance: Attractive
+  civilian_identity: Student, magician
+  quality_of_life: It Has its Ups and Downs
+
+- name: Merlin
+  franchise: The Kid Who Would Be King
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/commons/7/79/Arthur-Pyle_The_Enchanter_Merlin.JPG
+  alias: Mertin
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The legendary wizard of Camelot, who appears as either an old man or a teenage boy.
+    He casts spells with elaborate hand gestures, transforms into an owl, teleports and conjures
+    with ease, but his magic is tiring and he eats constantly to recover. Eccentric and secretive.
+  appearance: Average (lanky teen or elderly wizard, depending on form)
+  civilian_identity: New student at Alex's school
+  quality_of_life: Okay
+
+- name: Adonis
+  franchise: The Kingdoms of Ruin
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b299366-rOtf4IRUbJDR.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A boy raised by the witch Chloe, whose murder by the Empire turned him to revenge.
+    He has inherited her magic and knowledge and fights with brutal spellwork against imperial
+    soldiers and their technology.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Poor (hunted and consumed by revenge)

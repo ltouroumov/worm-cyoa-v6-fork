@@ -1,0 +1,316 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Jake Sully
+  franchise: James Cameron's Avatar
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/a/a9/Jake_Sully.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s (later late 30s)
+  power: A former Marine who connected with the Na'vi through an avatar body and now lives
+    permanently in it. He is a skilled warrior, rider of a great leonopteryx and a toruk makto
+    who united the clans. His Na'vi body gives him great strength, agility and size.
+  appearance: Inhuman (a tall blue Na'vi)
+  civilian_identity: Olo'eyktan of the Omaticaya
+  quality_of_life: It Has its Ups and Downs (hunted by the RDA)
+
+- name: Miles Quaritch
+  franchise: James Cameron's Avatar
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/c/cd/Miles_Quaritch.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Around 50 (later reborn as a recombinant)
+  power: A brutal Marine colonel and veteran of many wars who led the RDA's security forces.
+    Later his memories are put into a Na'vi recombinant body, giving him Na'vi strength and
+    size with all his military skill.
+  appearance: Handsome (scarred)
+  civilian_identity: RDA security chief
+  quality_of_life: Good
+
+- name: Neytiri
+  franchise: James Cameron's Avatar
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/commons/e/e2/Portrait_of_Neytiri.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens (later 30s)
+  power: A Na'vi warrior and huntress of the Omaticaya, deadly with bow and knife and an expert
+    ikran rider. She is fiercely protective of her family and her world.
+  appearance: Inhuman (a tall blue Na'vi)
+  civilian_identity: Na'vi huntress and tsahik
+  quality_of_life: It Has its Ups and Downs
+
+- name: Aza Chobe
+  franchise: Jigokuraku
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137269-8sLwiijk0bti.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A giant bandit leader with monstrous strength and toughness who uses Tao to overwhelm
+    enemies. He cares only for his brother and his own survival.
+  appearance: Ugly (huge and brutal)
+  civilian_identity: Bandit chief, convict
+  quality_of_life: Poor (condemned to death)
+
+- name: Gabimaru
+  franchise: Jigokuraku
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137260-xmSis8FmwhEE.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A legendary shinobi of Iwagakure, known as Gabimaru the Hollow, with superhuman endurance,
+    speed and ninjutsu, including fire techniques that burn his own body oil. He also learns
+    to use Tao. Cold on the surface, but fighting to return to his wife.
+  appearance: Handsome
+  civilian_identity: Former shinobi, convict
+  quality_of_life: Poor (condemned to death)
+
+- name: Gantetsusai
+  franchise: Jigokuraku
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137264-qmjsYXb6YkX7.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A swordsman who chose a life of crime to prove he is the greatest, wielding a massive
+    sword with brute force. He learns Tao in the middle of fights.
+  appearance: Average
+  civilian_identity: Swordsman, convict
+  quality_of_life: Poor (condemned to death)
+
+- name: Sagiri
+  franchise: Jigokuraku
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png
+  alias: Yamada Asaemon Sagiri
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: A Yamada Asaemon executioner and skilled swordswoman who learns to use Tao. She is
+    disciplined and kind, and struggles with the weight of her duty.
+  appearance: Beautiful
+  civilian_identity: Executioner
+  quality_of_life: It Has its Ups and Downs
+
+- name: Tenza
+  franchise: Jigokuraku
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137265-seGQMLb69BKV.png
+  alias: Yamada Asaemon Tenza
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The strongest of the Yamada Asaemon executioners, a cold and practical swordsman
+    who masters Tao quickly. He fights with perfect technique.
+  appearance: Handsome
+  civilian_identity: Executioner
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yuzuriha
+  franchise: Jigokuraku
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b137270-PTFen9fxyo4H.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A kunoichi and thief, a master of escape, seduction and dirty tricks, who can trigger
+    Tao-based techniques with her hair and wire. Selfish and cunning, but loyal in the end.
+  appearance: Beautiful
+  civilian_identity: Kunoichi, convict
+  quality_of_life: Poor (condemned to death)
+
+- name: Bull Demon King
+  franchise: Journey to the West
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/commons/b/ba/Long_Corridor-%E7%89%9B%E9%AD%94%E7%8E%8B.JPG
+  alias: Niu Mowang
+  alignment: Neutral Evil
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: One of the mightiest demon kings and the sworn brother of Sun Wukong. He is a master
+    of transformations, fights with an iron staff and can take the form of a giant white bull.
+    It took Sun Wukong, Nezha and heavenly armies together to subdue him.
+  appearance: Inhuman (bull demon)
+  civilian_identity: Demon king
+  quality_of_life: Good (rich, with two wives and a mountain cave)
+
+- name: Princess Iron Fan
+  franchise: Journey to the West
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/commons/8/80/Princess_Iron_Fan_at_Long_Corridor.JPG
+  alias: Rakshasi, Tieshan Gongzhu
+  alignment: Neutral Evil
+  gender: Female
+  sex: Female
+  age: Over 1000 years
+  power: A powerful demoness and wife of the Bull Demon King. Her Banana Leaf Fan raises winds
+    that can blow a person tens of thousands of miles away and can extinguish the Flaming
+    Mountains. She is also a capable swordswoman.
+  appearance: Beautiful
+  civilian_identity: Demoness, mistress of Palm Leaf Cave
+  quality_of_life: It Has its Ups and Downs (her husband is often away)
+
+- name: Red Boy
+  franchise: Journey to the West
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Haw_Par_Villa_Singapore_%2838439912324%29.jpg
+  alias: Honghaier, Shancai Tongzi
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Over 300 years
+  power: The son of the Bull Demon King and Princess Iron Fan, who looks like a child. He
+    breathes Samadhi True Fire, a flame that water cannot put out, and fights with a fire-tipped
+    spear. He was eventually subdued by Guanyin and became her attendant.
+  appearance: Cute (a small boy)
+  civilian_identity: Demon king of Fire Cloud Cave
+  quality_of_life: Good
+
+- name: Sha Wujing
+  franchise: Journey to the West
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b204863-ECPvKwagyRM2.png
+  alias: Sandy, Sha Heshang, Curtain-Lifting General
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: A former heavenly general, the Curtain-Lifting General, banished for breaking a crystal
+    goblet and forced to live in the Flowing Sands River. He fights with a jeweled staff,
+    flies on clouds and is a formidable fighter underwater. Quiet, loyal and dependable.
+  appearance: Inhuman (fearsome, with a necklace of skulls)
+  civilian_identity: Buddhist disciple, pilgrim
+  quality_of_life: Okay
+
+- name: Tang Sanzang
+  franchise: Journey to the West
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b204866-nb2GMDrXfjTJ.png
+  alias: Tripitaka, Xuanzang, Tang Monk, Golden Cicada
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: No combat ability at all. He is a devout and learned Buddhist monk, the reincarnation
+    of the Golden Cicada, a disciple of the Buddha. Demons believe that eating his flesh grants
+    immortality, so nearly every monster he meets tries to capture him.
+  appearance: Handsome
+  civilian_identity: Buddhist monk, pilgrim
+  quality_of_life: Poor (every demon on the road wants to eat him)
+
+- name: Zhu Bajie
+  franchise: Journey to the West
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b204864-6OMeJDXqzRVU.png
+  alias: Pigsy, Zhu Wuneng, Marshal Tianpeng
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The former Marshal Tianpeng, commander of the Heavenly River navy, banished to earth
+    and reborn with a pig's face. He knows thirty-six transformations, can fly on clouds and
+    fights with a nine-toothed iron rake. Lazy, greedy and easily tempted, but a powerful
+    fighter, especially in water.
+  appearance: Inhuman (pig-faced man)
+  civilian_identity: Buddhist disciple, pilgrim
+  quality_of_life: Good (as long as there is food)
+
+- name: Alan Grant
+  franchise: Jurassic Park
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/1/18/Alan_Grant_%28Sam_Neill%29.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No supernatural power. A renowned paleontologist with unmatched knowledge of dinosaur
+    behavior, especially velociraptors. He has survived several dinosaur disasters through
+    field skill and a cool head.
+  appearance: Attractive
+  civilian_identity: Paleontologist
+  quality_of_life: Okay
+
+- name: Claire Dearing
+  franchise: Jurassic Park
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Claire_Dearing_%28Bryce_Dallas_Howard%29.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 30s
+  power: No supernatural power. The former operations manager of Jurassic World who later
+    became a dinosaur rights activist. She is organized, determined and has survived multiple
+    dinosaur outbreaks.
+  appearance: Beautiful
+  civilian_identity: Park manager, activist
+  quality_of_life: Okay
+
+- name: Ellie Sattler
+  franchise: Jurassic Park
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/c/c4/Ellie_Sattler_%28Laura_Dern%29.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 30s
+  power: No supernatural power. A paleobotanist with good sense, courage and practical skills
+    who kept her head during the Jurassic Park disaster.
+  appearance: Beautiful
+  civilian_identity: Paleobotanist
+  quality_of_life: Good
+
+- name: Ian Malcolm
+  franchise: Jurassic Park
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/6/60/Ian_Malcolm_%28Jeff_Goldblum%29.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No supernatural power. A brilliant mathematician specializing in chaos theory, witty
+    and outspoken. He has survived both Isla Nublar and Isla Sorna and warns anyone who will
+    listen about playing with nature.
+  appearance: Handsome
+  civilian_identity: Mathematician
+  quality_of_life: Okay
+
+- name: Owen Grady
+  franchise: Jurassic Park
+  cost: 6
+  image: https://upload.wikimedia.org/wikipedia/en/4/40/Owen_Grady_%28Chris_Pratt%29.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: No supernatural power. A Navy veteran and animal behaviorist who trained a pack of
+    velociraptors at Jurassic World. He is a capable fighter, tracker and survivalist who
+    can read and calm dangerous dinosaurs.
+  appearance: Handsome
+  civilian_identity: Animal behaviorist
+  quality_of_life: Okay

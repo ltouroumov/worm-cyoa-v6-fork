@@ -1,0 +1,1798 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Kristell
+  franchise: Mabinogi
+  cost: 15
+  image: https://wiki.mabinogiworld.com/images/1/15/Kristell.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: A priestess of the Church of Lymilark who is secretly tied to the Fomors. She is
+    skilled in holy magic and healing and knows much about the hidden side of the church and
+    the gods.
+  appearance: Beautiful
+  civilian_identity: Priestess
+  quality_of_life: It Has its Ups and Downs (torn between two worlds)
+
+- name: Mari
+  franchise: Mabinogi
+  cost: 18
+  image: https://wiki.mabinogiworld.com/images/4/4f/Mari.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: One of the warriors who went into the Other World to fight the Fomors alongside Tarlach
+    and Ruairi. She is a capable fighter and magic user and carries the weight of many losses.
+  appearance: Beautiful
+  civilian_identity: Adventurer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Morrighan
+  franchise: Mabinogi
+  cost: 55
+  image: https://wiki.mabinogiworld.com/images/6/64/Morrighan.png
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Ancient
+  power: The goddess of war who summons the Milletians to Erinn. She appears as a winged woman
+    and commands divine power over fate and battle, guiding heroes through dreams and visions.
+  appearance: Beautiful (black wings)
+  civilian_identity: Goddess
+  quality_of_life: It Has its Ups and Downs
+
+- name: Nao
+  franchise: Mabinogi
+  cost: 35
+  image: https://wiki.mabinogiworld.com/images/0/07/Nao.png
+  alias: Nao Mariota Pryderi
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown, appears to be a young woman
+  power: A soul guide who leads the Milletians from the Soul Stream into Erinn and can revive
+    them after they fall. She has deep knowledge of the world's history and the gods, and
+    her bond to the Soul Stream gives her great but rarely shown spiritual power.
+  appearance: Beautiful
+  civilian_identity: Guide of the Soul Stream
+  quality_of_life: Good (gentle and devoted to her Milletians)
+
+- name: Ruairi
+  franchise: Mabinogi
+  cost: 18
+  image: https://wiki.mabinogiworld.com/images/e/eb/Generation_01_-_Missing_Warriors.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A hot-headed warrior who fought the Fomors in the Other World alongside Tarlach and
+    Mari. He is a strong melee fighter and swordsman.
+  appearance: Handsome
+  civilian_identity: Warrior
+  quality_of_life: It Has its Ups and Downs
+
+- name: Tarlach
+  franchise: Mabinogi
+  cost: 22
+  image: https://wiki.mabinogiworld.com/images/e/eb/Generation_01_-_Missing_Warriors.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A young druid and one of the heroes who fought the Fomors, later cursed to live as
+    a bear by day. He is a skilled spellcaster with druidic and elemental magic and strong
+    knowledge of the old lore of Erinn.
+  appearance: Handsome
+  civilian_identity: Druid
+  quality_of_life: Poor (cursed and weighed down by his past)
+
+- name: Jin Nidou
+  franchise: Magi Craft Meister
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/123163-OlyiCwD9cuML.jpg
+  alias: Magi Craft Meister
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A young engineer from Earth who inherited the knowledge and workshop of the last
+    great magic crafter. He can build golems, automatons, magical tools and vehicles far beyond
+    what the current age can make, and his creations grow ever more capable. In a direct fight
+    he relies on his golems rather than his own body.
+  appearance: Average
+  civilian_identity: Magic crafter
+  quality_of_life: Good (a comfortable life with his workshop and golems)
+
+- name: Reiko
+  franchise: Magi Craft Meister
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/123162-6bb32lVifD3e.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: None
+  age: Newly made
+  power: An automaton built by Jin as his personal servant and bodyguard. She is far stronger
+    and faster than any human, tireless and fiercely loyal, and Jin keeps upgrading her.
+  appearance: Beautiful (artificial)
+  civilian_identity: Maid and bodyguard
+  quality_of_life: Good
+
+- name: Aladdin
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b41949-LaoaHJ2tJxBw.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 10 to 15 over the story
+  power: A Magi, a magician chosen by the Rukh to guide kings and raise Dungeons. He commands
+    vast magoi and can cast powerful elemental and gravity magic, and he carries the Wisdom
+    of Solomon, which lets him see into the memories of the Rukh. He can also summon the djinn
+    Ugo when he has his flute.
+  appearance: Cute
+  civilian_identity: Wandering traveler
+  quality_of_life: Good (cheerful and surrounded by friends)
+
+- name: Alibaba Saluja
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b42501-BKURFIipvE1C.png
+  alias: Alibaba
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 17 to 19 over the story
+  power: A former prince of Balbadd and a Dungeon Capturer who holds the djinn Amon, the djinn
+    of flame, later joined by Zagan. He is a skilled swordsman who can use Djinn Equip to
+    greatly boost his power.
+  appearance: Handsome
+  civilian_identity: Adventurer, merchant
+  quality_of_life: It Has its Ups and Downs
+
+- name: Hakuryuu Ren
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 32
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b46823-beP1dqsuJMHs.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: 16 to 18 over the story
+  power: The Fourth Prince of the Kou Empire and a skilled spearman who holds the djinn Zagan
+    and later Belial. He can control life in plants and animals and warp the perception of
+    others, and he burns with hatred for those who destroyed his family.
+  appearance: Handsome (burn scar)
+  civilian_identity: Prince of the Kou Empire
+  quality_of_life: Poor (driven by revenge)
+
+- name: Ja'far
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b42529-7FMW51RoDetA.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '26'
+  power: One of Sinbad's Eight Generals and his right hand. A former assassin, he is a deadly
+    fighter with twin blades on wires and holds a Household Vessel that lets him channel lightning
+    through them.
+  appearance: Handsome
+  civilian_identity: Politician of Sindria
+  quality_of_life: Good (overworked but loyal)
+
+- name: Judar
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 42
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b42502-suDfjEugIuVT.jpg
+  alias: Judal
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '18'
+  power: A dark Magi raised by Al-Thamen, with nearly limitless magoi drawn from the Rukh.
+    He is a master of ice and lightning magic and gravity magic, fights with huge spells and
+    is very hard to kill.
+  appearance: Handsome
+  civilian_identity: Oracle of the Kou Empire
+  quality_of_life: Okay (spoiled but bitter)
+
+- name: Kouen Ren
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 42
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b54577-C8JNBj8XHrMp.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '27'
+  power: 'The First Prince of the Kou Empire and a commanding general with three djinn: Agares,
+    Astaroth and Phenex. He wields flame, earth and healing powers in battle and is a brilliant
+    strategist and scholar.'
+  appearance: Handsome
+  civilian_identity: Crown prince and general
+  quality_of_life: Good (high status and purpose)
+
+- name: Kougyoku Ren
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 24
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b46819-FwSnX1ldNhnM.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: The Eighth Princess of the Kou Empire and the holder of the djinn Vinea, giving her
+    control over water. She is a capable fighter and Djinn Equip user but emotionally naive.
+  appearance: Beautiful
+  civilian_identity: Princess of the Kou Empire
+  quality_of_life: It Has its Ups and Downs
+
+- name: Morgiana
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43121-o2KuUeEfh6AS.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: 15 to 17 over the story
+  power: A former slave of the Fanalis race, whose members have immense physical strength,
+    speed and a sharp sense of smell. She fights with powerful kicks and later wields the
+    Household Vessel of Amon, chains that burn with fire.
+  appearance: Beautiful
+  civilian_identity: Traveler
+  quality_of_life: Okay (freed and searching for her roots)
+
+- name: Sinbad
+  franchise: 'Magi: The Labyrinth of Magic'
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b42528-WS92Fmtwx7x0.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '29'
+  power: The King of Sindria and the first man to conquer a Dungeon, later holding seven djinn.
+    He can use Djinn Equip with several of them and fights with lightning, water and many
+    other powers. He is also a brilliant, charismatic and scheming ruler.
+  appearance: Handsome
+  civilian_identity: King of Sindria
+  quality_of_life: Good (wealthy and beloved king)
+
+- name: Akako Koizumi
+  franchise: Magic Kaito
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b13974-1S6Yuv1DDKiC.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '17'
+  power: A genuine witch who practices red magic. She can cast spells, charm nearly any man,
+    see the future in visions and work curses, though her magic can fail in comic ways.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Aoko Nakamori
+  franchise: Magic Kaito
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b13972-IsOmi5I4SN6A.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: Kaito's childhood friend and the daughter of the inspector who hunts Kaito Kid. She
+    has no special powers or combat training.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Ginzo Nakamori
+  franchise: Magic Kaito
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b13973-0RmL2qQY0xxI.png
+  alias: Inspector Nakamori
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 40s
+  power: A police inspector who has chased Kaito Kid for years. He has no powers but commands
+    police task forces and is stubborn and determined.
+  appearance: Average
+  civilian_identity: Police inspector
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kaito Kuroba
+  franchise: Magic Kaito
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1747-LYyYIvIZIdnE.jpg
+  alias: Kaito Kid, Kaitou Kid, Phantom Thief 1412
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A high school student and stage magician who inherited the mantle of the phantom
+    thief Kaito Kid from his father. He has no supernatural powers, but he is a master of
+    sleight of hand, disguise, voice imitation and gadgets like his hang glider and card gun,
+    and has outwitted the police many times.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Good (popular and mischievous)
+
+- name: Saguru Hakuba
+  franchise: Magic Kaito
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b12129-qMd0K2FhKt1c.png
+  alias: Hakuba
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A high school detective trained in London who is determined to unmask Kaito Kid.
+    He has no powers but is a sharp investigator with access to police resources.
+  appearance: Handsome
+  civilian_identity: High school student and detective
+  quality_of_life: Good (wealthy family)
+
+- name: Aran
+  franchise: MapleStory
+  cost: 38
+  image: https://media.maplestorywiki.net/yetidb/ClassButton_Aran.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown, appears young
+  power: One of the Heroes of Maple who sealed the Black Mage, frozen in ice for centuries
+    before awakening with lost memories. She wields the polearm Maha and fights with overwhelming
+    combos and combat skill that return as she regains her memories.
+  appearance: Beautiful
+  civilian_identity: Hero of Maple
+  quality_of_life: It Has its Ups and Downs (amnesia)
+
+- name: Black Mage
+  franchise: MapleStory
+  cost: 60
+  image: https://media.maplestorywiki.net/yetidb/Corrupt_White_Mage.png
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: The Transcendent of Light who turned to darkness and seeks to destroy and remake
+    the world. He is the greatest threat in Maple World, with power over light, darkness and
+    the fate of worlds.
+  appearance: Inhuman (shadowy figure)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Cygnus
+  franchise: MapleStory
+  cost: 35
+  image: https://media.maplestorywiki.net/yetidb/NPC_Portrait_Cygnus%2C_2022_%281%29.png
+  alias: Empress Cygnus
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Young
+  power: The Empress of Ereve, the incarnation of the Transcendent of Light and the leader
+    of the Cygnus Knights. She has strong light magic and is protected by the divine bird
+    Shinsoo.
+  appearance: Beautiful
+  civilian_identity: Empress of Ereve
+  quality_of_life: Good
+
+- name: Evan
+  franchise: MapleStory
+  cost: 35
+  image: https://media.maplestorywiki.net/yetidb/ClassButton_Evan.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenage
+  power: A farm boy who bonded with the Onyx Dragon Mir and became a Dragon Master. He combines
+    his own magic with Mir's dragon breath and strength.
+  appearance: Cute
+  civilian_identity: Farmer, Dragon Master
+  quality_of_life: Good
+
+- name: Luminous
+  franchise: MapleStory
+  cost: 40
+  image: https://media.maplestorywiki.net/yetidb/ClassButton_Luminous.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A mage of light and one of the Heroes of Maple, who sealed the Black Mage but was
+    tainted by his darkness. He wields both light and dark magic in great power.
+  appearance: Handsome
+  civilian_identity: Hero of Maple
+  quality_of_life: Poor (struggles with the darkness inside him)
+
+- name: Mercedes
+  franchise: MapleStory
+  cost: 36
+  image: https://media.maplestorywiki.net/yetidb/ClassButton_Mercedes.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Centuries old
+  power: The queen of the elves of Elluel and one of the Heroes of Maple. She is a master
+    archer with dual bowguns, fast and agile, and commands elven magic.
+  appearance: Beautiful (elf)
+  civilian_identity: Queen of the elves
+  quality_of_life: It Has its Ups and Downs
+
+- name: Phantom
+  franchise: MapleStory
+  cost: 35
+  image: https://media.maplestorywiki.net/yetidb/ClassButton_Phantom.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A legendary phantom thief and one of the Heroes of Maple. He can steal and use the
+    skills of other adventurers, fights with a cane and cards, and flies in his airship, the
+    Lumiere.
+  appearance: Handsome
+  civilian_identity: Master thief
+  quality_of_life: It Has its Ups and Downs
+
+- name: Bruce Banner
+  franchise: 'Marvel: MCU'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/c/cd/Edward_Norton_and_Mark_Ruffalo_as_Bruce_Banner_Hulk.jpg
+  alias: Hulk
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late 30s to 50s
+  power: A brilliant scientist who turns into the Hulk, a huge green brute whose strength
+    grows with his rage. Later he merges his mind and the Hulk's body.
+  appearance: Average (Inhuman as Hulk)
+  civilian_identity: Scientist
+  quality_of_life: Poor (struggles with the Hulk)
+
+- name: Loki
+  franchise: 'Marvel: MCU'
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/e/ee/Various_incarnations_of_Loki_%282014%29.webp
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The Asgardian god of mischief, a master of illusions, shapeshifting, duplicates and
+    sorcery. He is also stronger and tougher than any human and a brilliant liar and schemer.
+  appearance: Handsome
+  civilian_identity: Prince of Asgard
+  quality_of_life: It Has its Ups and Downs
+
+- name: Natasha Romanoff
+  franchise: 'Marvel: MCU'
+  cost: 10
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/107-black-widow.jpg
+  alias: Black Widow
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Early 30s
+  power: A former Red Room spy and assassin, one of the best hand to hand fighters and infiltrators
+    in the world. She is an expert with firearms, gadgets and interrogation.
+  appearance: Beautiful
+  civilian_identity: S.H.I.E.L.D. agent, Avenger
+  quality_of_life: It Has its Ups and Downs (a dark past)
+
+- name: Peter Parker
+  franchise: 'Marvel: MCU'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/0/0f/Tom_Holland_as_Spider-Man.jpg
+  alias: Spider-Man
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 15 to 17
+  power: A teenager bitten by a genetically modified spider, with superhuman strength, agility,
+    a spider-sense and the ability to cling to walls. He uses web shooters and high-tech suits
+    and is a gifted young scientist.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Stephen Strange
+  franchise: 'Marvel: MCU'
+  cost: 48
+  image: https://upload.wikimedia.org/wikipedia/en/1/18/Benedict_Cumberbatch_as_Doctor_Strange.jpeg
+  alias: Doctor Strange
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 40s
+  power: A former neurosurgeon who became the Sorcerer Supreme. He masters the mystic arts,
+    creating portals, shields and spells, travels through dimensions and has used the Time
+    Stone to view millions of futures.
+  appearance: Handsome
+  civilian_identity: Sorcerer Supreme
+  quality_of_life: Okay
+
+- name: Steve Rogers
+  franchise: 'Marvel: MCU'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/6/6b/Chris_Evans_as_Steve_Rogers_Captain_America.jpg
+  alias: Captain America
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 100, biologically in his 30s
+  power: A World War II soldier given the Super Soldier Serum, with peak human strength, speed
+    and endurance. He is a master tactician and hand to hand fighter who wields a nearly indestructible
+    vibranium shield.
+  appearance: Handsome
+  civilian_identity: Avenger
+  quality_of_life: It Has its Ups and Downs (a man out of time)
+
+- name: T'Challa
+  franchise: 'Marvel: MCU'
+  cost: 22
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/106-black-panther.jpg
+  alias: Black Panther
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: The King of Wakanda who gains enhanced strength, speed and senses from the heart-shaped
+    herb. He wears a vibranium Black Panther suit that absorbs and redirects energy and commands
+    the most advanced nation on Earth.
+  appearance: Handsome
+  civilian_identity: King of Wakanda
+  quality_of_life: Good
+
+- name: Thanos
+  franchise: 'Marvel: MCU'
+  cost: 60
+  image: https://upload.wikimedia.org/wikipedia/en/7/7b/Josh_Brolin_as_Thanos.jpeg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: A titan warlord who seeks to wipe out half of all life to save the universe. He is
+    immensely strong and durable, a skilled tactician, and with the Infinity Stones his power
+    becomes universal.
+  appearance: Inhuman (purple titan)
+  civilian_identity: Warlord
+  quality_of_life: Okay
+
+- name: Thor
+  franchise: 'Marvel: MCU'
+  cost: 55
+  image: https://upload.wikimedia.org/wikipedia/en/1/1a/Thor_%28Marvel_Comics%29.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 1500 years
+  power: The Asgardian god of thunder, immensely strong and nearly invulnerable. He commands
+    lightning and storms and wields Mjolnir or Stormbreaker, with which he can fly and travel
+    between realms.
+  appearance: Handsome
+  civilian_identity: Prince and King of Asgard
+  quality_of_life: It Has its Ups and Downs
+
+- name: Tony Stark
+  franchise: 'Marvel: MCU'
+  cost: 38
+  image: https://upload.wikimedia.org/wikipedia/en/f/f2/Robert_Downey_Jr._as_Tony_Stark_in_Avengers_Infinity_War.jpg
+  alias: Iron Man
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 30s to early 50s
+  power: A billionaire genius inventor who builds the Iron Man armors. His suits fly, fire
+    repulsors and missiles and grow ever more advanced, up to nanotech armor, and he can design
+    almost any technology with his AI assistants.
+  appearance: Handsome
+  civilian_identity: CEO of Stark Industries
+  quality_of_life: Good (rich, but haunted by guilt)
+
+- name: Wanda Maximoff
+  franchise: 'Marvel: MCU'
+  cost: 55
+  image: https://upload.wikimedia.org/wikipedia/en/d/d9/Elizabeth_Olsen_as_Wanda_Maximoff.jpg
+  alias: Scarlet Witch
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: A powerful witch whose chaos magic lets her move objects, project energy, manipulate
+    minds and even rewrite reality on a large scale. She is one of the most powerful beings
+    on Earth.
+  appearance: Beautiful
+  civilian_identity: Avenger
+  quality_of_life: Terrible (great grief and loss)
+
+- name: Gwen Stacy
+  franchise: 'Marvel: Spiderverse'
+  cost: 22
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/619-spider-gwen.jpg
+  alias: Spider-Woman, Spider-Gwen, Ghost-Spider
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 15 to 16
+  power: The Spider-Woman of her world, with the full set of spider powers and great agility.
+    She is a skilled fighter and acrobat and a drummer in a band.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs (her world's losses)
+
+- name: Hobie Brown
+  franchise: 'Marvel: Spiderverse'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/b/bb/Spider-Punk_%28Hobart_Brown%29.jpg
+  alias: Spider-Punk
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Teenage
+  power: The punk Spider-Man of his world, with standard spider powers and a guitar he swings
+    as a weapon. He is rebellious, quick and good at improvising.
+  appearance: Handsome
+  civilian_identity: Punk musician
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kingpin
+  franchise: 'Marvel: Spiderverse'
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/5/54/Kingpin_%28Wilson_Grant_Fisk%29.png
+  alias: Wilson Fisk
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Wilson Fisk, the massive crime lord of New York. He has no powers but immense strength
+    and the resources to build a particle collider that opens the multiverse.
+  appearance: Average (huge)
+  civilian_identity: Crime boss
+  quality_of_life: Poor (driven by grief)
+
+- name: Miguel O'Hara
+  franchise: 'Marvel: Spiderverse'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/b/bb/Spider-Man_%28Miguel_O%27Hara%29.png
+  alias: Spider-Man 2099
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The Spider-Man of 2099 and leader of the Spider Society. He has superhuman strength,
+    talons, fangs and great agility, a nanotech suit, and advanced technology for traveling
+    between universes.
+  appearance: Handsome
+  civilian_identity: Leader of the Spider Society
+  quality_of_life: Poor (weighed down by loss)
+
+- name: Miles Morales
+  franchise: 'Marvel: Spiderverse'
+  cost: 24
+  image: https://upload.wikimedia.org/wikipedia/en/8/8e/Spider-Man_%28Miles_Morales%29_character_art.png
+  alias: Spider-Man
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: A teenager from Brooklyn bitten by a radioactive spider. He has the strength, agility
+    and spider-sense of a Spider-Person, and also venom blasts of bioelectricity and the power
+    to turn invisible.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Pavitr Prabhakar
+  franchise: 'Marvel: Spiderverse'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/a/a3/Spider-Man_%28Pavitr_Prabhakar%29.png
+  alias: Spider-Man India
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenage
+  power: The Spider-Man of Mumbattan, with spider strength, agility and webbing. He is cheerful
+    and athletic.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Peter B. Parker
+  franchise: 'Marvel: Spiderverse'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png
+  alias: Spider-Man
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '38'
+  power: A veteran Spider-Man from another universe, older and out of shape but highly experienced.
+    He has spider strength, agility, wall-crawling and spider-sense and long years of hero
+    work.
+  appearance: Average
+  civilian_identity: Hero, father
+  quality_of_life: It Has its Ups and Downs
+
+- name: The Spot
+  franchise: 'Marvel: Spiderverse'
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/6/67/SVTU-3.jpg
+  alias: Jonathan Ohnn
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A former scientist whose body is covered in portals. He can open holes through space
+    and, as his power grows, through the multiverse itself, making him a threat to entire
+    realities.
+  appearance: Inhuman (white with black spots)
+  civilian_identity: None
+  quality_of_life: Terrible
+
+- name: Chise
+  franchise: Maryoku Cheat na Majo ni Narimashita
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b314666-OfmIFJf0Nq5k.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Young
+  power: A witch with enormous magical power and creation magic, able to make potions, tools
+    and magical wonders for a slow and comfortable life. She can deal with most monsters easily.
+  appearance: Cute
+  civilian_identity: Witch
+  quality_of_life: Good (a peaceful slow life)
+
+- name: Dot Barrett
+  franchise: Mashle
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b174369-VjKvYJbXLO5I.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 15 to 16
+  power: A loud student who uses explosion magic. He is fierce, tough and never backs down.
+  appearance: Handsome (scar)
+  civilian_identity: Student at Easton Magic Academy
+  quality_of_life: Good
+
+- name: Finn Ames
+  franchise: Mashle
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b174368-tYxOTsrCDEk9.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 15 to 16
+  power: Mash's roommate and closest friend. He uses swap magic to switch the places of people
+    and objects, which becomes very useful in battle.
+  appearance: Cute
+  civilian_identity: Student at Easton Magic Academy
+  quality_of_life: Good
+
+- name: Innocent Zero
+  franchise: Mashle
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b262136-vmc8MJHetX8h.png
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: An ancient and overwhelmingly powerful mage who controls time and seeks eternal life.
+    He leads a criminal organization and treats his sons as tools.
+  appearance: Inhuman
+  civilian_identity: Crime boss
+  quality_of_life: Good
+
+- name: Lance Crown
+  franchise: Mashle
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b172075-aOsZuM7D0bcW.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 15 to 16
+  power: A gifted student who controls gravity with magic. He is one of the strongest young
+    mages of his year and deeply devoted to his sister.
+  appearance: Handsome
+  civilian_identity: Student at Easton Magic Academy
+  quality_of_life: Good
+
+- name: Lemon Irvine
+  franchise: Mashle
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b167819-2pddKcJiApjD.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 15 to 16
+  power: A girl who fell for Mash after he saved her. She uses magnetic magic but has little
+    combat strength.
+  appearance: Cute
+  civilian_identity: Student at Easton Magic Academy
+  quality_of_life: Good
+
+- name: Mash Burnedead
+  franchise: Mashle
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b158734-k8FAVIyXKdW1.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 15 to 16
+  power: A boy born without magic who trained his body to absurd levels. His strength, speed
+    and durability let him smash spells, outrun magical attacks and defeat even the strongest
+    mages.
+  appearance: Handsome
+  civilian_identity: Student at Easton Magic Academy
+  quality_of_life: Good (loves cream puffs)
+
+- name: Rayne Ames
+  franchise: Mashle
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b202422-DNcyHSn8ICHp.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 17 to 18
+  power: Finn's older brother and a Divine Visionary, one of the elite mages of the magic
+    world. He summons swords of light and can destroy enemies with overwhelming force.
+  appearance: Handsome
+  civilian_identity: Divine Visionary
+  quality_of_life: Good
+
+- name: Wahlberg Baigan
+  franchise: Mashle
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b202423-qQKbIoKxqWTI.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Elderly
+  power: The headmaster of Easton Magic Academy and one of the strongest mages in the world.
+    He protects his students and has power to match the greatest threats.
+  appearance: Average (old)
+  civilian_identity: Headmaster
+  quality_of_life: Good
+
+- name: Tetsuya Tsurugi
+  franchise: Mazinger
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/24943.jpg
+  alias: Great Mazinger pilot
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: An orphan raised and trained from childhood to pilot Great Mazinger, a stronger successor
+    to Mazinger Z. He is an elite fighter and pilot, and Great Mazinger wields the Thunder
+    Break and Mazinger Blades against the Mycenae Empire's warbeasts. He comes with Great
+    Mazinger.
+  appearance: Handsome
+  civilian_identity: Super robot pilot
+  quality_of_life: It Has its Ups and Downs (grim upbringing)
+
+- name: Baron Ashura
+  franchise: Mazinger Z
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/21217.jpg
+  alignment: Chaotic Evil
+  gender: None (half male, half female)
+  sex: Both
+  age: Unknown
+  power: Dr. Hell's loyal half-man, half-woman commander, created from two ancient Mycenaean
+    bodies. Leads Mechanical Beast attacks and is a cunning field commander and capable fighter.
+  appearance: Inhuman (split down the middle, half male and half female)
+  civilian_identity: Dr. Hell's commander
+  quality_of_life: Poor (serves a harsh master)
+
+- name: Boss
+  franchise: Mazinger Z
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/14500.jpg
+  alias: Boss Borot pilot
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A bully turned ally who pilots Boss Borot, a junk robot built by his friends. He
+    is tough and stubborn, and Boss Borot is weak but surprisingly resilient and useful as
+    a distraction.
+  appearance: Ugly
+  civilian_identity: High school student
+  quality_of_life: Okay
+
+- name: Dr. Hell
+  franchise: Mazinger Z
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/17651.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Elderly
+  power: A genius mad scientist who discovered the ancient Mycenae robots and rebuilt them
+    as Mechanical Beasts to conquer the world. He commands a huge army of giant robots and
+    minions from his fortress. Personally, he is an old man with no combat skill.
+  appearance: Ugly
+  civilian_identity: None (would-be world conqueror)
+  quality_of_life: Good (lives in a fortress with an army)
+
+- name: Koji Kabuto
+  franchise: Mazinger Z
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/7372.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A hotheaded but brave youth who pilots Mazinger Z, built from the super alloy Japanium
+    by his grandfather. Mazinger Z wields Rocket Punch, Breast Fire and Photon Beams and is
+    nearly indestructible against common weapons. He comes with Mazinger Z.
+  appearance: Handsome
+  civilian_identity: High school student, super robot pilot
+  quality_of_life: It Has its Ups and Downs (constant battles)
+
+- name: Sayaka Yumi
+  franchise: Mazinger Z
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b20201-5K7xg28hCkTu.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: Daughter of Professor Yumi and Koji's partner. She pilots Aphrodite A, later Diana
+    A, support robots that fire missiles and back up Mazinger Z. Brave and skilled, though
+    her robots are weaker than Mazinger.
+  appearance: Beautiful
+  civilian_identity: High school student, pilot
+  quality_of_life: Good
+
+- name: Ikki Tenryou
+  franchise: Medabots
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/10335.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '10'
+  power: A cheerful boy and Medafighter with no powers, but with growing tactical skill and
+    a stubborn will. He shares an unusually strong bond with his Medabot Metabee.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Metabee
+  franchise: Medabots
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/12504.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Unknown (robot)
+  power: A hotheaded KBT-type Medabot with a rare medal. He fights with missiles, rifles and
+    cannons, and can unleash the Medaforce, a devastating energy blast. Strong by Robattle
+    standards, but not a threat to cities.
+  appearance: Inhuman (small beetle-like robot)
+  civilian_identity: Medabot
+  quality_of_life: Good
+
+- name: Rokusho
+  franchise: Medabots
+  cost: 9
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19502-zaDpVfA6mWNM.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Unknown (robot)
+  power: A wandering KWG-type Medabot who fights with a blade and great speed. One of the
+    strongest Medabots in the series and a calm, honorable warrior who can also use the Medaforce.
+  appearance: Inhuman (white stag beetle robot)
+  civilian_identity: Wandering Medabot
+  quality_of_life: Okay
+
+- name: Medaka Kurokami
+  franchise: Medaka Box
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b21794-S9E4W9TEgncA.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: An Abnormal genius who masters anything she sees at a glance. Her physical power
+    lets her shatter walls and overwhelm other superhuman students, and her War God Mode makes
+    her even stronger. With The End she can copy and perfect other people's abilities.
+  appearance: Beautiful
+  civilian_identity: Student Council President of Hakoniwa Academy
+  quality_of_life: Good
+
+- name: Misogi Kumagawa
+  franchise: Medaka Box
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b36753-qzgaZEaxSP4t.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '17'
+  power: The strongest Minus, whose Skill All Fiction lets him turn reality into fiction,
+    undoing wounds, deaths, or even a person's existence. He fights with large screws and
+    has a talent for being defeated without ever being beaten.
+  appearance: Handsome (with an unsettling smile)
+  civilian_identity: Student
+  quality_of_life: Poor (unlucky and unpopular)
+
+- name: Najimi Ajimu
+  franchise: Medaka Box
+  cost: 60
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43575-VVE1bVuKjZmo.png
+  alias: Anshin'in-san
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Unknown (ancient, appears a teenager)
+  power: A nearly omnipotent being who holds 12,858,051,967,633,865 skills, nearly everything
+    one could imagine. She can rewrite reality, see the world as a story, and survived death
+    as a lingering spirit. Her only limits are self-imposed.
+  appearance: Beautiful
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Zenkichi Hitoyoshi
+  franchise: Medaka Box
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b21795-RptIYn4hthIz.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Medaka's childhood friend and a Normal with no special abilities, but a savate master
+    who trained himself to keep up with Abnormals. He is tough, stubborn and exceptional at
+    reading people.
+  appearance: Handsome
+  civilian_identity: Student Council Vice President
+  quality_of_life: Good
+
+- name: Sigma
+  franchise: Mega Man X
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b28717-jjuTLDZ1PvzY.png
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Unknown (Reploid)
+  power: The former commander of the Maverick Hunters, now the Maverick leader behind most
+    wars in this era. He is a master swordsman and a terrible combatant, and his virus lets
+    him survive destruction and return in new bodies. Some of his plots drop space colonies
+    on Earth.
+  appearance: Handsome (imposing bald Reploid)
+  civilian_identity: Leader of the Mavericks
+  quality_of_life: Good (has all the resources he wants)
+
+- name: Vile
+  franchise: Mega Man X
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b28741-U5gWsQusSCV1.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Unknown (Reploid)
+  power: A former Maverick Hunter who joined Sigma. He pilots the Ride Armor and fights with
+    a shoulder cannon and heavy weapons, built to challenge X. Vicious and relentless.
+  appearance: Inhuman (armored Reploid with a visor)
+  civilian_identity: Maverick
+  quality_of_life: Okay
+
+- name: Agent J
+  franchise: Men in Black
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/e/ee/Agent_J_MIB11.jpg
+  alias: James Edwards
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A former NYPD cop recruited to the MIB. He is fast, brave and an excellent shot with
+    alien weapons like the Noisy Cricket. His talent for improvising keeps him alive against
+    alien threats.
+  appearance: Handsome
+  civilian_identity: MIB agent
+  quality_of_life: Good
+
+- name: Agent K
+  franchise: Men in Black
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/9/95/Tommy-lee-jones-as-agent-k-in-men-in-black.jpg
+  alias: Kevin Brown
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 50s
+  power: A veteran MIB agent with decades of experience handling aliens. He knows almost everything
+    about the alien community on Earth, has impressive tactical skill and a deadpan calm.
+  appearance: Average
+  civilian_identity: MIB agent
+  quality_of_life: Okay
+
+- name: Andy
+  franchise: Metal Slug & Advance Wars
+  cost: 5
+  image: https://cdn.wikimg.net/en/warswiki/images/0/09/AW_Andy_Artwork.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: A young Orange Star commanding officer and mechanic. His CO Power Hyper Repair heals
+    his units instantly, giving him a strong edge in long battles.
+  appearance: Cute
+  civilian_identity: Commanding officer
+  quality_of_life: Good
+
+- name: Sami
+  franchise: Metal Slug & Advance Wars
+  cost: 5
+  image: https://cdn.wikimg.net/en/warswiki/images/a/af/AW_Sami_Artwork.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: An Orange Star CO and infantry specialist. Her foot soldiers are stronger and capture
+    faster, and her Super CO Power Victory March lets them capture any property in one turn.
+  appearance: Attractive
+  civilian_identity: Commanding officer
+  quality_of_life: Good
+
+- name: Sturm
+  franchise: Metal Slug & Advance Wars
+  cost: 25
+  image: https://cdn.wikimg.net/en/warswiki/images/2/23/AW_Sturm_Artwork.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: The mysterious leader of the Black Hole Army, who seeks to drain the world's resources.
+    His Meteor Strike drops a meteor on his enemies, and his units are unaffected by terrain.
+  appearance: Inhuman (masked, otherworldly)
+  civilian_identity: Black Hole commander
+  quality_of_life: Good
+
+- name: Hana Yurikawa
+  franchise: Mieruko-chan
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b139632-b95rh3VplAYY.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: Miko's cheerful best friend, who has a very strong life aura. It attracts spirits,
+    but also weakens or drives away many of them. She has no idea about it.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Miko Yotsuya
+  franchise: Mieruko-chan
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b139631-JC76pYY2Q51Z.png
+  alias: Mieruko
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A high school girl who can see horrifying spirits that no one else can. She has no
+    way to fight them, so she survives by pretending she cannot see them, which takes incredible
+    composure.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Poor (surrounded by horrors)
+
+- name: Yulia Niguredo
+  franchise: Mieruko-chan
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b156860-P5bAY1m97tX7.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A girl training to be a medium who can sense spirits and uses prayer beads to fend
+    off weak ones. Earnest but inexperienced.
+  appearance: Cute
+  civilian_identity: High school student, apprentice medium
+  quality_of_life: Okay
+
+- name: Gru
+  franchise: Minions
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/0/09/Gru_from_DM4.png
+  alias: Felonious Gru
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Early 40s
+  power: A former supervillain turned Anti-Villain League agent. He is a gadget genius with
+    freeze rays, shrink rays and vehicles, and commands an army of loyal Minions.
+  appearance: Average (bald, long nose)
+  civilian_identity: Anti-Villain League agent, father
+  quality_of_life: Good
+
+- name: Curtis Donovan
+  franchise: Misfits
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d3/Curtis_donovan.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '20'
+  power: A former athlete whose power lets him rewind time to undo his regrets. Later he gains
+    other powers.
+  appearance: Handsome
+  civilian_identity: Offender on community service
+  quality_of_life: Poor (career ruined)
+
+- name: Kelly Bailey
+  franchise: Misfits
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/2/20/Kelly_Bailey.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '19'
+  power: A tough young woman who can hear people's thoughts and is a good fighter.
+  appearance: Attractive
+  civilian_identity: Offender on community service
+  quality_of_life: Poor
+
+- name: Nathan Young
+  franchise: Misfits
+  cost: 9
+  image: https://upload.wikimedia.org/wikipedia/en/a/a0/Nathan_Young_%28Misfits_screenshot%29.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A loudmouthed, rude young offender who turns out to be immortal. He recovers from
+    any injury, even death, though he still feels the pain.
+  appearance: Handsome
+  civilian_identity: Offender on community service
+  quality_of_life: Poor (criminal record, no home)
+
+- name: Rudy Wade
+  franchise: Misfits
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5d/Rudy_Wade.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '20'
+  power: A wild young man who can split into separate bodies, each with a piece of his personality.
+  appearance: Average
+  civilian_identity: Offender on community service
+  quality_of_life: Poor
+
+- name: Seth
+  franchise: Misfits
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/6/67/Seth_%28Misfits%29.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A power dealer who can take powers from people and give them to others. Calm and
+    calculating.
+  appearance: Handsome
+  civilian_identity: Power dealer
+  quality_of_life: Okay
+
+- name: Simon Bellamy
+  franchise: Misfits
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/1/14/Simon_Bellamy.jpg
+  alias: Superhoodie
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A shy outsider whose power lets him turn invisible. Later he learns to travel back
+    in time and becomes the mysterious Superhoodie.
+  appearance: Average
+  civilian_identity: Offender on community service
+  quality_of_life: Poor (lonely)
+
+- name: Ethan Hunt
+  franchise: Mission Impossible/James Bond/Kingsman
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/f/f2/Ethan_Hunt_MI.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late 30s to 50s
+  power: The IMF's best field agent, a master of disguise, infiltration and improvisation.
+    He is an expert driver, pilot, climber and close combat fighter, and survives stunts that
+    should kill any normal person. His loyalty to his team comes before any mission.
+  appearance: Handsome
+  civilian_identity: IMF agent
+  quality_of_life: It Has its Ups and Downs (constantly disavowed and on the run)
+
+- name: Luther Stickell
+  franchise: Mission Impossible/James Bond/Kingsman
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/9/95/Ving_Rhames_as_Luther_Stickell.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 40s to 50s
+  power: One of the world's best computer hackers and Ethan Hunt's oldest ally. He can break
+    into nearly any network and is calm and reliable under pressure.
+  appearance: Handsome
+  civilian_identity: IMF computer specialist
+  quality_of_life: Good
+
+- name: Leon Fou Bartfort
+  franchise: MobuSeka
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b152674-S1Y9XCN8O2jb.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: 15 to 18
+  power: A reincarnated man who knows the otome game this world is based on. With Luxion he
+    has access to a lost-technology ship of enormous power, the Arroganz armor and a fleet
+    of drones, which make him able to defeat whole navies. He is lazy, sarcastic and petty,
+    but keeps saving people anyway.
+  appearance: Average
+  civilian_identity: Student, baron, adventurer
+  quality_of_life: It Has its Ups and Downs (keeps getting promoted against his will)
+
+- name: Luxion
+  franchise: MobuSeka
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b161418-tfjkmMwdEB2W.jpg
+  alignment: Lawful Neutral
+  gender: None
+  sex: None
+  age: Thousands of years
+  power: The AI of an ancient human spaceship, usually seen as a floating blue eye. It commands
+    a massive ship with a fleet of drones, factories and weapons able to sink fleets and islands,
+    and it can hack, scan and fabricate almost anything. It despises the descendants of the
+    ancient humanity's enemies.
+  appearance: Inhuman (floating metal sphere with a single eye)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Noelle Beltre
+  franchise: MobuSeka
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b269808-tpzgT8fa90lX.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: The priestess chosen by the Sacred Tree of the Alzer Republic. She can draw on the
+    Sacred Tree's power and bond with guardians, and is a capable mage in her own right.
+  appearance: Beautiful
+  civilian_identity: Priestess, student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Belvera
+  franchise: Mothra Franchise
+  cost: 10
+  image: https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/3/3b/Elias_in_Rebirth_of_Mothra_III_%28SCW%29.png
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: The evil Elias sister, who uses magic, commands the winged dragon Garu-Garu and summoned
+    the monster Desghidorah. She is arrogant and cruel.
+  appearance: Attractive (tiny woman in black)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Moll and Lora
+  franchise: Mothra Franchise
+  cost: 8
+  image: https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/3/3b/Elias_in_Rebirth_of_Mothra_III_%28SCW%29.png
+  alias: The Elias
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: The two good Elias sisters, tiny priestesses of Mothra Leo. They use magic through
+    their Elias sword and pendants, can call Mothra with song and ride the tiny moth Fairy
+    Mothra.
+  appearance: Cute (tiny women)
+  civilian_identity: Elias priestesses
+  quality_of_life: Good
+
+- name: Mothra
+  franchise: Mothra Franchise
+  cost: 55
+  image: https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/5/54/GxK_Mothra_infobox.jpg
+  alias: Queen of the Monsters
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Varies
+  power: A giant divine moth who protects Earth and its people. She can fly at great speed,
+    create hurricane winds with her wings, spread scales that reflect or disrupt energy, and
+    lays eggs from which a new Mothra is born. She has fought Godzilla and King Ghidorah and
+    won through sacrifice and cleverness.
+  appearance: Inhuman (a colorful giant moth)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Mothra Leo
+  franchise: Mothra Franchise
+  cost: 55
+  image: https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/f/f5/ImagoMothraLeo.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Young
+  power: Mothra's son from the Rebirth of Mothra films. Over his battles he gains new forms,
+    including Rainbow Mothra and Armor Mothra, with energy beams, the ability to split into
+    a swarm of small moths and even time travel. He becomes stronger than his mother.
+  appearance: Inhuman (giant moth)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: The Shobijin
+  franchise: Mothra Franchise
+  cost: 3
+  image: https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/3/35/Fullscreen_capture_9212017_105334_PM.bmp.jpg
+  alias: The Twin Fairies, Cosmos
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: The two tiny priestesses of Mothra from Infant Island, only about a foot tall. They
+    can summon Mothra with their song, speak to her telepathically and communicate with others
+    through it.
+  appearance: Cute (tiny twin women)
+  civilian_identity: Priestesses of Mothra
+  quality_of_life: Good
+
+- name: Light
+  franchise: Mugen Gacha Level 9999
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b361919-Z032pnH7uwCD.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Teens
+  power: A human boy betrayed and left to die in the Abyss by his party. His Gacha Gift lets
+    him summon servants and items of extreme power, including beings at Level 9999, and he
+    leads them in his revenge. He grows stronger himself through the items he draws.
+  appearance: Handsome
+  civilian_identity: Adventurer
+  quality_of_life: It Has its Ups and Downs (driven by revenge)
+
+- name: Mei
+  franchise: Mugen Gacha Level 9999
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b361918-OeyOZSeaO2Se.jpg
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A Level 9999 maid summoned by Light's gacha and one of his most loyal servants. Her
+    level puts her far beyond nearly any being in the world, and she is utterly devoted to
+    Light.
+  appearance: Beautiful (maid uniform)
+  civilian_identity: Maid
+  quality_of_life: Good
+
+- name: Catbus
+  franchise: My Neighbor Totoro
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/5/59/Catbus_%28My_Neighbor_Totoro%29.jpg
+  alignment: Chaotic Good
+  gender: None
+  sex: None
+  age: Unknown
+  power: A giant cat who is also a bus. He can run through the air and across power lines
+    at great speed, invisible to most people, and his furry seats carry passengers wherever
+    they need to go.
+  appearance: Inhuman (grinning cat with twelve legs)
+  civilian_identity: Bus
+  quality_of_life: Good
+
+- name: Mei Kusakabe
+  franchise: My Neighbor Totoro
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/268.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '4'
+  power: Satsuki's curious little sister, who was the first to find Totoro. She can see the
+    forest spirits and has boundless energy.
+  appearance: Cute
+  civilian_identity: Child
+  quality_of_life: Good
+
+- name: Satsuki Kusakabe
+  franchise: My Neighbor Totoro
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/267.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '10'
+  power: A responsible and cheerful girl who looks after her younger sister while their mother
+    is in the hospital. She can see the forest spirits.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Totoro
+  franchise: My Neighbor Totoro
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b269-sbPL4w1ygjSe.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: None
+  age: Over 1000 years
+  power: A huge and friendly spirit of the forest. He can make trees sprout and grow overnight,
+    fly on a spinning top, summon rain and wind and appear only to those he chooses.
+  appearance: Inhuman (big fluffy grey creature)
+  civilian_identity: Keeper of the forest
+  quality_of_life: Good
+
+- name: Alan Stuart
+  franchise: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b129136-TD43peyVWvON.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The fourth prince, a talented musician with Water Magic.
+  appearance: Handsome
+  civilian_identity: Prince, student
+  quality_of_life: Good
+
+- name: Keith Claes
+  franchise: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b129135-uqhFY8QlsNBe.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: Katarina's adopted brother, with strong Earth Magic that can create walls and golems
+    of earth. He is protective and capable.
+  appearance: Handsome
+  civilian_identity: Noble, student
+  quality_of_life: Good
+
+- name: Maria Campbell
+  franchise: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  cost: 7
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b129141-UrYoTJeC9aNi.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: A commoner with rare Light Magic, which can heal and counter dark magic. She is kind,
+    humble and an excellent baker.
+  appearance: Beautiful
+  civilian_identity: Student of the Magic Academy
+  quality_of_life: Good
+
+- name: Mary Hunt
+  franchise: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b129139-o7zD077wZmC7.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: A noble girl with Water Magic and a gift for gardening. She is graceful and quietly
+    determined.
+  appearance: Beautiful
+  civilian_identity: Noble, student
+  quality_of_life: Good
+
+- name: Nicol Ascart
+  franchise: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b129138-RPrD5nPakxZl.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: The son of the prime minister, with Wind Magic and a beauty that leaves people speechless.
+  appearance: Beautiful
+  civilian_identity: Noble, student
+  quality_of_life: Good
+
+- name: Sophia Ascart
+  franchise: 'My Next Life as a Villainess: All Routes Lead to Doom!'
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b129140-CRjj8EuYvLHu.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: Nicol's sister, an avid reader of romance novels with white hair and red eyes. She
+    has no notable combat skills.
+  appearance: Beautiful
+  civilian_identity: Noble, student
+  quality_of_life: Good
+
+- name: Agent Smith
+  franchise: The Matrix
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/1/1f/Agent_Smith_%28The_Matrix_series_character%29.jpg
+  alias: Smith
+  alignment: Neutral Evil
+  gender: Male
+  sex: Male
+  age: Unknown (program)
+  power: A sentient program built to police the Matrix. He moves fast enough to dodge bullets,
+    hits hard enough to shatter concrete and can take over any human still plugged in. After
+    being freed from his purpose he can copy himself onto others without limit, threatening
+    both humans and Machines.
+  appearance: Average (stern man in a dark suit)
+  civilian_identity: Agent of the Matrix
+  quality_of_life: Bad (despises the Matrix and everything in it)
+
+- name: Morpheus
+  franchise: The Matrix
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/a/ab/Morpheus.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 40s
+  power: Captain of the Nebuchadnezzar and one of the best fighters among the freed humans.
+    Inside the Matrix he has superhuman strength, speed and martial arts skill, enough to
+    hold his own against an Agent for a time. A charismatic leader with unshakable faith.
+  appearance: Handsome
+  civilian_identity: Hovercraft captain
+  quality_of_life: Poor (hunted by Machines and Agents)
+
+- name: Neo
+  franchise: The Matrix
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/c/c6/NeoTheMatrix.jpg
+  alias: Thomas A. Anderson, The One
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 30s
+  power: 'The One. Inside the Matrix he can bend its rules at will: flight, stopping bullets
+    midair, superhuman speed and strength, and rewriting code around him. He is a master of
+    every martial art loaded into his mind. Outside, he can sense and disable Machines at
+    range, though this power is far more limited.'
+  appearance: Handsome
+  civilian_identity: Former software programmer and hacker
+  quality_of_life: It Has its Ups and Downs (the fate of humanity rests on him)
+
+- name: Niobe
+  franchise: The Matrix
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/4/44/MatrixNiobe.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Mid 30s
+  power: Captain of the Logos and the best pilot in Zion, able to fly a hovercraft through
+    tunnels no one else dares. Inside the Matrix she is a capable fighter and driver with
+    rule-bending skills.
+  appearance: Beautiful
+  civilian_identity: Hovercraft captain
+  quality_of_life: Poor (war against the Machines)
+
+- name: The Oracle
+  franchise: The Matrix
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/f/f0/The_Oracle_%28i%29.gif
+  alias: Oracle
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown (program, appears elderly)
+  power: A program designed to study the human psyche, with the power to see possible futures
+    and guide people toward them. She has no combat ability of her own, but her insight and
+    advice shape the entire war.
+  appearance: Average (kindly older woman)
+  civilian_identity: Fortune teller, baker of cookies
+  quality_of_life: Okay
+
+- name: Trinity
+  franchise: The Matrix
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/7/7a/MatrixTrinity.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Early 30s
+  power: A top-tier hacker, pilot and operative of the resistance. Inside the Matrix she performs
+    superhuman acrobatics and gunplay by bending its rules, and she is a skilled martial artist.
+    Outside she is an ace hovercraft pilot.
+  appearance: Beautiful
+  civilian_identity: Resistance operative
+  quality_of_life: Poor (life aboard a hovercraft in a losing war)
+
+- name: Anos Voldigoad
+  franchise: The Misfit of Demon King Academy
+  cost: 60
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138595-Z6j0gP9s7avX.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Over 2000 years (reincarnated, appears 16)
+  power: The Demon King of Tyranny, reincarnated 2,000 years after giving his life for peace.
+    His magic can erase gods, rewrite concepts and destroy worlds, and he treats almost nothing
+    as a real threat.
+  appearance: Handsome
+  civilian_identity: Student of Demon King Academy
+  quality_of_life: Good
+
+- name: Misa Ilioroagu
+  franchise: The Misfit of Demon King Academy
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b187851-w2aRRpzk57Jb.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Mid teens
+  power: A half-spirit born from the legend of Avos Dilhevia, the false Demon King. In her
+    true form she wields that legend's great power and strong spirit magic.
+  appearance: Beautiful
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Misha Necron
+  franchise: The Misfit of Demon King Academy
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138596-vH3vzyBOd1gO.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: A quiet girl with eyes that see the nature of things, and magic of creation that
+    can rebuild anything. One of Anos's closest allies and far stronger than she seems.
+  appearance: Cute
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Sasha Necron
+  franchise: The Misfit of Demon King Academy
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b139562-DAiieWEILhKa.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: Misha's sister, whose Eyes of Destruction can destroy anything she looks at. Proud
+    and hot-tempered, but loyal to Anos.
+  appearance: Beautiful
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Imhotep
+  franchise: The Mummy
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/commons/6/64/Boris_Karloff_The_Mummy.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Over 3000 years
+  power: An ancient high priest cursed to live forever as a mummy. He can call down the plagues
+    of Egypt, become a sandstorm, command the undead and regenerate by draining the living.
+    He cannot be killed by ordinary means.
+  appearance: Handsome (once fully regenerated)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs

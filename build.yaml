@@ -26,6 +26,39 @@ steps:
         - cyoa.patch.schema:ApplySchema
         - cyoa.patch:TrimSpaces
 
+  # --- Alternate Earths: data files and categories (before the image download) ---
+  - name: "Alternate Earths"
+    uses: earths.build
+    with:
+      data: alt_earths
+      categories: alt_earth_categories.yaml
+      legacy_title: "Alternate Earths (Page"
+      template: qe04
+      tabs_template: v62t
+      title: "Alternate Earths by Type"
+      image_dir: "${image_dir}"
+      image_url: "${image_url}"
+      locations_legacy_title: "Alternate Earth Locations (Page"
+      location_template: e0ejvo   # Shang Tu (Freedom Planet)
+      open_all: SetOpen
+
+  # --- Crossover Companions: data files, sorted by type and by name of franchise ---
+  - name: "Crossover Companions"
+    uses: companions.build
+    with:
+      data: companions
+      categories: alt_earth_categories.yaml
+      tabs_row: v62t
+      all_button: AllCompanionSelection
+      template: glmbjt   # Nero (Devil May Cry)
+      image_dir: "${image_dir}"
+      image_url: "${image_url}"
+      # Tabs by the first letter of the franchise, next to the tabs by type;
+      # the ranges keep the ids of the letter tabs the companions had before
+      letters: [A-B, C-D, E-G, H, I-L, M, N-P, Q-R, S, T, U-Z]
+      # Companions a row should have: smaller letter ranges of a type share a row
+      min_objects: 12
+
   - name: "Fix image links"
     uses: patch
     with:
@@ -47,6 +80,17 @@ steps:
       size_gte: 1500
       max_dim: [1500, 1500]
       optimize_urls: true
+
+  # Pictures of the generated Alternate Earths and Crossover Companions: the same
+  # 5:3 as the others
+  - name: "Fit generated pictures"
+    uses: media.fit
+    with:
+      export_dir: "${image_dir}"
+      export_url: "${image_url}"
+      aspect: [5, 3]
+      max_dim: [1500, 900]
+      prefixes: ["Earth--", "Comp--"]
 
   - name: "Clean orphan images"
     uses: media.clean
@@ -75,12 +119,6 @@ steps:
   - name: "Sort paged sections"
     uses: rows.sort
     with: { config: balance.yaml }
-
-  - name: "Flag misplaced companions"
-    uses: patch
-    with:
-      patches:
-        - cyoa.patch:FlagMisplacedCompanions
 
   - name: "Balance Rows"
     uses: rows.balance

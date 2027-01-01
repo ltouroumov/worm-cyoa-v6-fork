@@ -1,0 +1,3178 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Allen Walker
+  franchise: D.Gray-man
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b139-QnuZQbLodMF3.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: An Exorcist with a parasitic-type Innocence in his left arm, which becomes the Crown
+    Clown cloak and sword. His cursed left eye sees Akuma souls, and he also hosts the memories
+    of the 14th Noah, giving him access to Noah powers.
+  appearance: Cute (white hair, scar over left eye)
+  civilian_identity: Exorcist
+  quality_of_life: Poor (cursed, hunted by the Order and the Noah)
+
+- name: Arystar Krory III
+  franchise: D.Gray-man
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2320-0dacmAwRnXCZ.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '28'
+  power: An Exorcist with parasitic Innocence teeth that let him drink Akuma blood for superhuman
+    strength and speed. He is a kind and timid vampire of a man.
+  appearance: Attractive (pale, vampiric)
+  civilian_identity: Exorcist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Cross Marian
+  franchise: D.Gray-man
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2283-OAmnSWkiGJcG.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Mid 30s
+  power: A Marshal of the Black Order and Allen's master, wielding the gun Judgment and the
+    summoned Maria. He is one of the strongest Exorcists, a powerful magician who can reprogram
+    Akuma.
+  appearance: Handsome (long red hair, mask)
+  civilian_identity: Marshal of the Black Order
+  quality_of_life: Good (wine, women and debt)
+
+- name: Komui Lee
+  franchise: D.Gray-man
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b142-S49HHpPBlxky.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '29'
+  power: The supervisor of the Black Order's science division, a genius inventor with no combat
+    power. He builds the Komurin robots and cares deeply for his sister.
+  appearance: Handsome
+  civilian_identity: Chief of the science division
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lavi
+  franchise: D.Gray-man
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b779-kSxmhfuEP2UR.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: The Bookman apprentice and an Exorcist with the hammer-type Innocence Ōzuchi Kozuchi,
+    which can grow to giant size and unleash fire seals. He has a photographic memory and
+    is a skilled observer.
+  appearance: Handsome (red hair, eye patch)
+  civilian_identity: Bookman apprentice and Exorcist
+  quality_of_life: Okay
+
+- name: Lenalee Lee
+  franchise: D.Gray-man
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b141-XOVoHUg6M2kN.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: An Exorcist whose Dark Boots let her move at extreme speed, fly, and deliver powerful
+    kicks. Later her crystal-type Innocence grants even greater speed and strength.
+  appearance: Beautiful (long black hair, later short)
+  civilian_identity: Exorcist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Millennium Earl
+  franchise: D.Gray-man
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b858-09Xx2JSn4pqY.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Over 7000 years
+  power: The leader of the Noah family, who creates Akuma from the souls of the dead and seeks
+    to destroy the world. He possesses tremendous power and the Sword of Exorcism.
+  appearance: Inhuman (a huge grin and top hat)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Road Kamelot
+  franchise: D.Gray-man
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b780-QGegNJEufooQ.jpg
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: Over 35 (looks 12)
+  power: The Noah of Dreams, able to trap people in dreamscapes, manipulate minds and summon
+    candles as weapons. She is the oldest of the Noah.
+  appearance: Cute
+  civilian_identity: Noah
+  quality_of_life: Good
+
+- name: Tyki Mikk
+  franchise: D.Gray-man
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b778-6iR5U4r75jHc.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '26'
+  power: The Noah of Pleasure, who can choose what he can touch and pass through anything,
+    including killing by reaching into hearts. He controls Tease, carnivorous butterflies.
+  appearance: Handsome
+  civilian_identity: Noah, also a miner
+  quality_of_life: Good
+
+- name: Yu Kanda
+  franchise: D.Gray-man
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b140-vbv18x2l0tDw.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: An Exorcist and master swordsman who wields Mugen, a katana-type Innocence. He is
+    an artificial Exorcist with an accelerated healing factor, at the cost of his lifespan.
+  appearance: Handsome (long black ponytail)
+  civilian_identity: Exorcist
+  quality_of_life: Poor
+
+- name: Byakuya Togami
+  franchise: Danganronpa
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b65541-Nha4B0vJIkFA.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '16'
+  power: The Ultimate Affluent Progeny, heir to the wealthy Togami Corporation. He is a brilliant
+    strategist and businessman with a vast fortune, but no combat power and a cold arrogance.
+  appearance: Handsome (blond, glasses, sharp suit)
+  civilian_identity: Heir to a powerful family
+  quality_of_life: Good (rich and privileged)
+
+- name: Chiaki Nanami
+  franchise: Danganronpa
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b73205-XVUjSJd97PbC.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: The Ultimate Gamer, an expert at video games and strategy. She is calm, caring and
+    good at guiding others through a crisis, but has no combat power.
+  appearance: Cute (sleepy eyes, hair clip)
+  civilian_identity: Student
+  quality_of_life: Okay
+
+- name: Hajime Hinata
+  franchise: Danganronpa
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90007-ybDO4Rv8ndr5.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: A Reserve Course student who became Izuru Kamukura through an experiment that gave
+    him the talents of every Ultimate. He can call on that vast pool of skills, from analysis
+    to combat, at will.
+  appearance: Handsome (spiky brown hair)
+  civilian_identity: Student
+  quality_of_life: It Has its Ups and Downs (an identity crisis)
+
+- name: Junko Enoshima
+  franchise: Danganronpa
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b65523-OztiX9PhydrG.png
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: '17'
+  power: The Ultimate Despair and Ultimate Fashionista. Her analytical talent lets her predict
+    and manipulate people with frightening accuracy, and she is a skilled fighter and hacker.
+    She orchestrated the Tragedy and the killing games purely for the sake of despair.
+  appearance: Beautiful (strawberry-blond pigtails)
+  civilian_identity: Fashion model
+  quality_of_life: Good (by her own twisted standards)
+
+- name: Kokichi Oma
+  franchise: Danganronpa
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b126006-tTJPenFkKxN6.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: The Ultimate Supreme Leader of the secret group DICE, a master liar and manipulator.
+    He hides his true motives behind childish pranks and is far cleverer than he lets on.
+  appearance: Cute (small, checkered scarf)
+  civilian_identity: Leader of DICE
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kyoko Kirigiri
+  franchise: Danganronpa
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b63845-43rWjycWhYFF.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The Ultimate Detective, heir to a long line of detectives. She has exceptional deductive
+    reasoning, crime scene analysis and a calm, guarded manner. She has no combat power.
+  appearance: Beautiful (long lavender hair, black gloves)
+  civilian_identity: Detective
+  quality_of_life: It Has its Ups and Downs
+
+- name: Makoto Naegi
+  franchise: Danganronpa
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b63851-PnzyOWEPVPHD.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: The Ultimate Lucky Student, an ordinary boy with no combat power. His real strength
+    is his unshakable optimism, which keeps others from giving in to despair, and a knack
+    for finding the truth in class trials.
+  appearance: Cute (short, with a cowlick)
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs (survivor of a killing game)
+
+- name: Nagito Komaeda
+  franchise: Danganronpa
+  cost: 4
+  image: https://static.wikia.nocookie.net/danganronpa/images/7/7d/Nagito_Komaeda_Illustration.png/revision/latest?cb=20180925005643
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: The Ultimate Lucky Student, whose luck swings between extreme fortune and extreme
+    misfortune. He is clever and unpredictable, and obsessed with hope to a dangerous degree.
+  appearance: Attractive (fluffy white hair, green jacket)
+  civilian_identity: Student
+  quality_of_life: Poor (terminally ill and unstable)
+
+- name: Sakura Ogami
+  franchise: Danganronpa
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b75434-KFXsL2xG9Ckm.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: The Ultimate Martial Artist, widely called the strongest human alive. Her strength,
+    toughness and technique let her fight bears and armed men with bare hands.
+  appearance: Average (towering, muscular and scarred)
+  civilian_identity: Martial artist
+  quality_of_life: Okay
+
+- name: B.B. Hood
+  franchise: Darkstalkers
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/b/ba/BB_Hood.png
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: A Darkhunter disguised as a sweet young girl in a red hood. Her picnic basket hides
+    an arsenal of guns and explosives, and she is a ruthless bounty hunter.
+  appearance: Cute (red hood, picnic basket)
+  civilian_identity: Darkhunter
+  quality_of_life: Good (rich from bounties)
+
+- name: Demitri Maximoff
+  franchise: Darkstalkers
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/9968.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Several centuries
+  power: A vampire noble of Makai with superhuman strength, flight and fiery chaos blasts.
+    He can seduce or drain his victims and seeks to rule Makai.
+  appearance: Handsome (aristocratic, pale)
+  civilian_identity: Vampire lord
+  quality_of_life: Good
+
+- name: Donovan Baine
+  franchise: Darkstalkers
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/9969.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A half-vampire Darkhunter monk who fights with the sentient sword Dhylec and Buddhist
+    magic. He hunts Darkstalkers while struggling with his own dark heritage.
+  appearance: Handsome (shaved head, monk robes)
+  civilian_identity: Darkhunter
+  quality_of_life: Poor (torn by his dual nature)
+
+- name: Felicia
+  franchise: Darkstalkers
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9961-svTt4SYsXUpH.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: A catwoman with great speed, agility and claws, raised by a nun. She is kind, playful
+    and dreams of performing on stage.
+  appearance: Cute (cat ears, white fur)
+  civilian_identity: Performer
+  quality_of_life: Good
+
+- name: Hsien-Ko
+  franchise: Darkstalkers
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9965-vTMnIXNgeQcj.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Young
+  power: A jiangshi who fights with claws and countless hidden weapons pulled from her sleeves.
+    She shares her existence with the soul of her twin sister, Mei-Ling, who serves as her
+    talisman.
+  appearance: Cute (pale skin, talisman on her hat)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Jon Talbain
+  franchise: Darkstalkers
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/9962.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A werewolf martial artist who fights with nunchaku and wolf-like speed and strength.
+    He struggles to control the beast within.
+  appearance: Handsome (in wolf form, blue-gray fur)
+  civilian_identity: Martial artist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lilith
+  franchise: Darkstalkers
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/d/dd/Darkstalkers-Lilith.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Young
+  power: A fragment of Morrigan's soul given form by Jedah. She has succubus powers including
+    flight, soul magic and great agility, though less refined than Morrigan's.
+  appearance: Cute (purple hair, bat wings)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs (searching for her identity)
+
+- name: Morrigan Aensland
+  franchise: Darkstalkers
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9963-7ASB7IiUqiuh.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Over 300 years
+  power: A succubus and heir of the Aensland house, with immense magical power sealed in her
+    body. She can fly, launch soul blasts and shape her bat-like wings into weapons, and is
+    one of the strongest beings in Makai.
+  appearance: Beautiful (green hair, bat wings)
+  civilian_identity: Heir to the Aensland house
+  quality_of_life: Good (luxury and freedom)
+
+- name: Pyron
+  franchise: Darkstalkers
+  cost: 60
+  image: https://s4.anilist.co/file/anilistcdn/character/large/9967.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: An alien being of pure flame who devours planets and collects worlds. His fire powers
+    are cosmic in scale, and he can reform his body and shape-shift at will.
+  appearance: Inhuman (a humanoid made of flame)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Dr. Franxx
+  franchise: Darling in the Franxx
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/124851-UtBTl6EnzIFO.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Old
+  power: The creator of the FRANXX and of Zero Two, a brilliant but amoral scientist. He has
+    no combat power but a deep understanding of Klaxosaur and FRANXX technology.
+  appearance: Average (old, with prosthetics)
+  civilian_identity: Scientist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Goro
+  franchise: Darling in the Franxx
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n124383-I6ZsEBQoETj3.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Ichigo's partner and the stamen of the Delphinium. He is dependable, brave and good
+    under pressure.
+  appearance: Handsome (orange hair)
+  civilian_identity: Parasite pilot
+  quality_of_life: Okay
+
+- name: Hiro
+  franchise: Darling in the Franxx
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124380-ct1wJHIl9BY1.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A once-prodigy pilot who becomes Zero Two's partner in the Strelizia. He is a talented
+    pilot who can survive riding with Zero Two, and slowly gains Klaxosaur traits from their
+    bond.
+  appearance: Handsome (dark hair, blue eyes)
+  civilian_identity: Parasite pilot
+  quality_of_life: It Has its Ups and Downs
+
+- name: Ichigo
+  franchise: Darling in the Franxx
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124382-bSBkjtYjJQtr.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The leader of Squad 13 and pilot of the Delphinium. She is a capable tactician and
+    determined leader who cares deeply for her squad.
+  appearance: Cute (short blue hair, hair clip)
+  civilian_identity: Parasite pilot
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kokoro
+  franchise: Darling in the Franxx
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124386-vc248g43ap3m.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A gentle pilot of the Chlorophytum. She is kind, caring and curious about the world
+    beyond the Plantations.
+  appearance: Cute (pink hair)
+  civilian_identity: Parasite pilot
+  quality_of_life: Okay
+
+- name: Kaname Sudo
+  franchise: Darwin's Game
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b87219-MTH9EllXD115.png
+  alias: Kaname
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: His Sigil, Thousand Tools, lets him create copies of any object he has seen and understood,
+    as long as it has no moving mechanical parts of great complexity. He uses it to make weapons,
+    restraints and tools on the spot. Quick thinking and tactical instincts make up for his
+    lack of raw strength.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Bad (trapped in a death game he cannot quit)
+
+- name: Shuka Karino
+  franchise: Darwin's Game
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138795-TlgJ4urjkUTN.png
+  alias: Queen of Shibuya
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '17'
+  power: One of the strongest players in the game, known as the Queen of Shibuya. Her Sigil,
+    Blood Chain, turns her own blood into a razor-sharp chain she controls with great speed
+    and precision. She is a ruthless and experienced killer.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Damian Wayne
+  franchise: DC Comics
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/e/ee/Robin_%28Damian_Wayne%29.png
+  alias: Robin
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: 10-13
+  power: The son of Batman and Talia al Ghul, trained by the League of Assassins from birth.
+    He is a lethal martial artist, swordsman and detective far beyond his age, though also
+    arrogant and short-tempered.
+  appearance: Cute
+  civilian_identity: Student, heir of Wayne Enterprises
+  quality_of_life: Good
+
+- name: Jason Todd
+  franchise: DC Comics
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/9/94/Red_Hood_%28Jason_Todd%29.png
+  alias: Red Hood, Robin
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: The second Robin, killed by the Joker and brought back by a Lazarus Pit. He is an
+    expert martial artist, marksman and tactician with Batman's training, but far more willing
+    to kill criminals.
+  appearance: Handsome (white streak in his hair)
+  civilian_identity: None
+  quality_of_life: Poor (a violent, lonely vigilante life)
+
+- name: John Stewart
+  franchise: DC Comics
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/7/75/Green_Lantern_%28John_Stewart%29.png
+  alias: Green Lantern
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A Green Lantern whose power ring creates hard-light constructs limited only by his
+    willpower, and lets him fly, survive in space and translate languages. A former Marine
+    and architect, he builds large, precise constructs and is one of the most disciplined
+    members of the Corps.
+  appearance: Handsome
+  civilian_identity: Architect, former Marine
+  quality_of_life: Good
+
+- name: Lex Luthor
+  franchise: DC Comics
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/9/9b/Lex_Luthor_%28comic_book_supervillain%29_infobox_image.png
+  alias: Lex, Alexander Luthor
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No superpowers, but one of the most brilliant minds on Earth, a master of science,
+    engineering and business. He regularly builds power armor that lets him fight Superman
+    for a while, and controls enormous corporate and political resources.
+  appearance: Handsome (bald)
+  civilian_identity: CEO of LexCorp
+  quality_of_life: Good (wealthy and powerful)
+
+- name: Oliver Queen
+  franchise: DC Comics
+  cost: 10
+  image: https://static.wikia.nocookie.net/marvel_dc/images/c/c2/Green_Arrow_Vol_7_17_Textless.jpg/revision/latest?cb=20241023154840
+  alias: Green Arrow
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: No superpowers, but one of the best archers in the world, with a quiver full of trick
+    arrows and solid hand-to-hand skills. Years stranded on an island hardened him into a
+    capable survivor.
+  appearance: Handsome (blond goatee)
+  civilian_identity: Billionaire, activist
+  quality_of_life: Good
+
+- name: Pamela Isley
+  franchise: DC Comics
+  cost: 25
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/522-poison-ivy.jpg
+  alias: Poison Ivy
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: She controls plant life through her link to the Green, growing and animating plants
+    on a massive scale. Her body produces toxins and pheromones that poison or control people,
+    and she is immune to nearly all poisons and diseases.
+  appearance: Beautiful (green-tinged skin, red hair)
+  civilian_identity: Botanist, eco-terrorist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Slade Wilson
+  franchise: DC Comics
+  cost: 20
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/216-deathstroke.jpg
+  alias: Deathstroke
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: 50s
+  power: A super-soldier with enhanced strength, speed and reflexes, and a brain working at
+    near full capacity that lets him plan several moves ahead. He is a master of nearly every
+    weapon and one of the most dangerous assassins alive.
+  appearance: Handsome (eyepatch, white hair)
+  civilian_identity: Mercenary
+  quality_of_life: Okay
+
+- name: The Joker
+  franchise: DC Comics
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b139-QnuZQbLodMF3.png
+  alias: Clown Prince of Crime
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: No superpowers. A brilliant, completely unpredictable criminal mastermind with a
+    talent for chemistry, explosives and lethal gags like Joker venom. His immunity to most
+    poisons and his willingness to do anything make him one of the most dangerous humans alive.
+  appearance: Ugly (chalk-white skin, green hair, permanent grin)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs (frequently locked up in Arkham Asylum)
+
+- name: Wally West
+  franchise: DC Comics
+  cost: 50
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/384-kid-flash.jpg
+  alias: The Flash, Kid Flash
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: One of the fastest beings in existence, drawing on the Speed Force. He can run far
+    beyond light speed, vibrate through matter, lend or steal speed, and even travel through
+    time. His control over his speed is widely considered greater than any other speedster's.
+  appearance: Handsome (red hair)
+  civilian_identity: Former sidekick, hero
+  quality_of_life: Good
+
+- name: Absolute Batman
+  franchise: 'DC Comics: Absolute Superman'
+  cost: 15
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/70-batman.jpg
+  alias: Bruce Wayne, Batman
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A Bruce Wayne who grew up without wealth and became Batman through sheer will. He
+    is a huge, immensely strong and heavily armored fighter with improvised weapons and a
+    fiercely protective streak for his community.
+  appearance: Handsome (enormous build)
+  civilian_identity: Working-class engineer
+  quality_of_life: Poor
+
+- name: Absolute Wonder Woman
+  franchise: 'DC Comics: Absolute Superman'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/2/29/Absolute_Wonder_Woman%2C_October_2024.png
+  alias: Diana, Wonder Woman
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: An Amazon raised in the Underworld by the witch Circe rather than on Themyscira.
+    She is a superhumanly strong warrior and a powerful witch with the magic of her upbringing.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Batman
+  franchise: 'DC Comics: Animated Universe'
+  cost: 12
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/69-batman.jpg
+  alias: Bruce Wayne, The Dark Knight
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: No superpowers. A peak-human martial artist, detective and strategist with an arsenal
+    of gadgets and vehicles. He plans for almost any threat and holds his own among the Justice
+    League through preparation alone.
+  appearance: Handsome
+  civilian_identity: Billionaire, Wayne Enterprises CEO
+  quality_of_life: Okay
+
+- name: Green Lantern
+  franchise: 'DC Comics: Animated Universe'
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/en/8/80/Green_Lantern_Rebirth_6.jpg
+  alias: John Stewart
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A former Marine whose power ring creates hard-light constructs, fires energy blasts
+    and lets him fly and survive in space. Disciplined and tactical, he is one of the Justice
+    League's heavy hitters.
+  appearance: Handsome
+  civilian_identity: Architect, former Marine
+  quality_of_life: Good
+
+- name: Hawkgirl
+  franchise: 'DC Comics: Animated Universe'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/b/bc/The_Hawkgirls_DC_Comics.png
+  alias: Shayera Hol
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: A Thanagarian warrior with wings for flight, superhuman strength and durability,
+    and an Nth metal mace that disrupts magic and energy. She is a ferocious, skilled fighter.
+  appearance: Beautiful (wings)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Martian Manhunter
+  franchise: 'DC Comics: Animated Universe'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/3/34/Martian_Manhunter_Alex_Ross.png
+  alias: J'onn J'onzz
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Several hundred years
+  power: The last Martian, with superhuman strength, flight, shapeshifting, invisibility,
+    intangibility and powerful telepathy. He is the Justice League's telepathic link and one
+    of its strongest members.
+  appearance: Inhuman (green-skinned Martian)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs (lonely last survivor)
+
+- name: The Flash
+  franchise: 'DC Comics: Animated Universe'
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/e/ed/The_Flash_Family.jpg
+  alias: Wally West
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A speedster who can run at tremendous speeds, vibrate through objects and create
+    whirlwinds. Pushed to his limit, he can tap the Speed Force for feats that nearly erase
+    him from existence.
+  appearance: Handsome
+  civilian_identity: Forensic scientist
+  quality_of_life: Good
+
+- name: Wonder Woman
+  franchise: 'DC Comics: Animated Universe'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/6/6b/Wonder_Woman_750.jpg
+  alias: Diana
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: An Amazon princess with superhuman strength, flight and combat mastery, armed with
+    indestructible bracelets and the Lasso of Truth. She is a match for Superman in a fight.
+  appearance: Beautiful
+  civilian_identity: Princess of Themyscira
+  quality_of_life: Good
+
+- name: Felicity Smoak
+  franchise: 'DC Comics: Arrowverse'
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/f/f8/Felicity_Smoak_%28Emily_Bett_Rickards%29.jpg
+  alias: Overwatch
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: No superpowers. A genius hacker and engineer who provides intelligence, surveillance
+    and tech support for Team Arrow.
+  appearance: Attractive
+  civilian_identity: IT specialist, tech executive
+  quality_of_life: Good
+
+- name: John Diggle
+  franchise: 'DC Comics: Arrowverse'
+  cost: 7
+  image: https://upload.wikimedia.org/wikipedia/en/c/ce/John_Diggle_Arrow.jpg
+  alias: Spartan
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A former Army Special Forces soldier and bodyguard, highly skilled with firearms
+    and hand-to-hand combat. He is Oliver's most loyal partner and moral compass.
+  appearance: Handsome
+  civilian_identity: Bodyguard, former soldier
+  quality_of_life: Okay
+
+- name: Kara Danvers
+  franchise: 'DC Comics: Arrowverse'
+  cost: 45
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/643-supergirl.jpg
+  alias: Supergirl, Kara Zor-El
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Mid 20s
+  power: A Kryptonian with super strength, speed, flight, invulnerability, heat vision and
+    freeze breath. She protects National City with the DEO.
+  appearance: Beautiful
+  civilian_identity: Reporter at CatCo
+  quality_of_life: Good
+
+- name: Malcolm Merlyn
+  franchise: 'DC Comics: Arrowverse'
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/9/92/Dark_Archer_%28Arthur_King_-_Malcolm_Merlyn%29.png
+  alias: Dark Archer, Ra's al Ghul
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No superpowers, but a master archer and assassin trained by the League of Assassins,
+    with vast wealth and cunning. He is a dangerous schemer who will do anything for his goals
+    and his family.
+  appearance: Handsome
+  civilian_identity: Businessman
+  quality_of_life: Good
+
+- name: Oliver Queen
+  franchise: 'DC Comics: Arrowverse'
+  cost: 10
+  image: https://static.wikia.nocookie.net/arrow/images/c/c4/Oliver_Queen.png/revision/latest?cb=20230520032041
+  alias: Green Arrow, The Hood, Arrow
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: No superpowers, but a peak-human archer and martial artist hardened by five years
+    stranded away from home. He leads Team Arrow as the Green Arrow with trick arrows and
+    brutal efficiency.
+  appearance: Handsome
+  civilian_identity: Billionaire, later mayor of Star City
+  quality_of_life: It Has its Ups and Downs
+
+- name: Ray Palmer
+  franchise: 'DC Comics: Arrowverse'
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/6/67/Atom_%28Brandon_Routh%29.jpg
+  alias: The Atom
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A genius inventor who built the ATOM exosuit, which gives him flight, energy blasts
+    and later the ability to shrink to microscopic size.
+  appearance: Handsome
+  civilian_identity: Billionaire, scientist
+  quality_of_life: Good
+
+- name: Sara Lance
+  franchise: 'DC Comics: Arrowverse'
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/9/96/White_Canary_%28Caity_Lotz%29.jpg
+  alias: White Canary, The Canary
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: A trained assassin of the League of Assassins, resurrected by the Lazarus Pit. She
+    is a master martial artist and later captains the time-traveling Legends.
+  appearance: Beautiful
+  civilian_identity: Captain of the Waverider
+  quality_of_life: It Has its Ups and Downs
+
+- name: Slade Wilson
+  franchise: 'DC Comics: Arrowverse'
+  cost: 20
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/216-deathstroke.jpg
+  alias: Deathstroke
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: 40s
+  power: A former ASIS agent whose strength, speed and healing were boosted by the Mirakuru
+    serum. He is a master swordsman and strategist capable of taking on small armies alone.
+  appearance: Handsome (eyepatch)
+  civilian_identity: Mercenary
+  quality_of_life: Poor
+
+- name: Blight
+  franchise: 'DC Comics: Batman Beyond'
+  cost: 25
+  image: https://static.wikia.nocookie.net/dcanimated/images/3/34/Derek_Powers.png/revision/latest?cb=20190927134127
+  alias: Derek Powers
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: 50s
+  power: Once the ruthless executive Derek Powers, he was mutated into a radioactive being
+    who fires powerful nuclear blasts and can melt through metal. He is a deadly threat to
+    anyone near him.
+  appearance: Inhuman (glowing skeleton under transparent skin)
+  civilian_identity: CEO of Wayne-Powers
+  quality_of_life: Bad (his body is a walking meltdown)
+
+- name: Old Bruce Wayne
+  franchise: 'DC Comics: Batman Beyond'
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/c/c7/Batman_Infobox.jpg
+  alias: Bruce Wayne, Batman
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Around 80
+  power: Too old to fight on the front lines, but still the world's greatest detective and
+    a master strategist. He mentors Terry from the Batcave and controls the vast resources
+    of Wayne Enterprises.
+  appearance: Average (elderly)
+  civilian_identity: Retired billionaire
+  quality_of_life: Okay (lonely, but no longer alone)
+
+- name: Terry McGinnis
+  franchise: 'DC Comics: Batman Beyond'
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/4c/Batman_%28Terry_McGinnis%29.png
+  alias: Batman
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A teenager wearing the new Batsuit, which grants enhanced strength, flight, invisibility
+    and a host of built-in tools. He has street-fighting instincts and Bruce Wayne guiding
+    him from the Batcave.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Barry Allen
+  franchise: 'DC Comics: CW Flash'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/b/b7/Flash_%28Barry_Allen%29.png
+  alias: The Flash
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A speedster connected to the Speed Force who can run faster than light, phase through
+    matter, throw lightning and travel through time. He grows from clumsy beginner to one
+    of the fastest beings in the multiverse.
+  appearance: Handsome
+  civilian_identity: Forensic scientist at Central City Police
+  quality_of_life: It Has its Ups and Downs
+
+- name: Caitlin Snow
+  franchise: 'DC Comics: CW Flash'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/e/e1/Killer_Frost_%28Caitlin_Snow%29.jpg
+  alias: Killer Frost
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Mid 20s
+  power: A brilliant bioengineer and doctor, and a metahuman with cryokinesis that lets her
+    freeze people, create ice and fly on ice trails. Her powers come with a second personality,
+    Killer Frost.
+  appearance: Beautiful
+  civilian_identity: Bioengineer, doctor
+  quality_of_life: It Has its Ups and Downs
+
+- name: Cisco Ramon
+  franchise: 'DC Comics: CW Flash'
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/a/aa/Vibe_%28Paco_Ramone%29.png
+  alias: Vibe
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A genius engineer who builds Team Flash's gadgets and suits, and a metahuman who
+    can sense other realities, open breaches between Earths and fire vibrational blasts.
+  appearance: Attractive
+  civilian_identity: Engineer at S.T.A.R. Labs
+  quality_of_life: Good
+
+- name: Eobard Thawne
+  franchise: 'DC Comics: CW Flash'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/8/8e/Reverse-Flash_%28Eobard_Thawne%29.png
+  alias: Reverse-Flash, Harrison Wells
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Unknown (from the future)
+  power: A speedster from the future who hates the Flash, faster and more experienced than
+    Barry for much of the series. He is also a brilliant scientist and a patient, calculating
+    manipulator who can travel through time.
+  appearance: Handsome
+  civilian_identity: Poses as Harrison Wells of S.T.A.R. Labs
+  quality_of_life: It Has its Ups and Downs
+
+- name: Hunter Zolomon
+  franchise: 'DC Comics: CW Flash'
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/f/f3/HunterZolomonZoom.jpg
+  alias: Zoom
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A speedster from Earth-2 who boosted his speed with Velocity-9, making him far faster
+    than the early Flash. He is a sadistic killer who wants to steal other speedsters' power.
+  appearance: Inhuman (in his Zoom suit)
+  civilian_identity: None
+  quality_of_life: Bad
+
+- name: Arthur Curry
+  franchise: 'DC Comics: DCEU'
+  cost: 35
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/38-aquaman.jpg
+  alias: Aquaman
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Half-Atlantean with superhuman strength, durability, speed in water and the ability
+    to communicate with sea life. As King of Atlantis he wields the Trident of Atlan and commands
+    the sea.
+  appearance: Handsome
+  civilian_identity: King of Atlantis
+  quality_of_life: Good
+
+- name: Barry Allen
+  franchise: 'DC Comics: DCEU'
+  cost: 35
+  image: https://static.wikia.nocookie.net/dccu/images/7/7c/Flash_DCEU_-_The_Flash.jpg/revision/latest?cb=20230830142924
+  alias: The Flash
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A speedster who taps into the Speed Force for enormous speed, reflexes and lightning,
+    and who can even run back through time.
+  appearance: Handsome
+  civilian_identity: Forensic scientist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Bruce Wayne
+  franchise: 'DC Comics: DCEU'
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/a/a4/Unmasked_Batman_DCEU.jpg
+  alias: Batman
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No superpowers. A veteran vigilante with peak-human fighting skill, detective genius
+    and an arsenal of armor, gadgets and vehicles built with his fortune.
+  appearance: Handsome
+  civilian_identity: Billionaire, CEO of Wayne Enterprises
+  quality_of_life: It Has its Ups and Downs
+
+- name: Clark Kent
+  franchise: 'DC Comics: DCEU'
+  cost: 55
+  image: https://upload.wikimedia.org/wikipedia/en/d/d6/Superman_Man_of_Steel.jpg
+  alias: Superman, Kal-El
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A Kryptonian with immense strength, speed, flight, invulnerability, heat vision and
+    super senses. He is one of the most powerful beings on Earth, though the world fears him
+    as much as it admires him.
+  appearance: Handsome
+  civilian_identity: Reporter at the Daily Planet
+  quality_of_life: It Has its Ups and Downs
+
+- name: Diana Prince
+  franchise: 'DC Comics: DCEU'
+  cost: 50
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/720-wonder-woman.jpg
+  alias: Wonder Woman
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 5000 years
+  power: An Amazon demigoddess with superhuman strength, speed and durability, armed with
+    the Lasso of Hestia, her bracelets, a sword and shield. She has fought through millennia
+    and once killed the god Ares.
+  appearance: Beautiful
+  civilian_identity: Curator at the Louvre
+  quality_of_life: Good
+
+- name: General Zod
+  franchise: 'DC Comics: DCEU'
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/0/06/General_Zod.png
+  alias: Dru-Zod
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A Kryptonian military commander bred for war. Under Earth's sun he gains the same
+    powers as Superman, and his combat training makes him a terrifying opponent.
+  appearance: Handsome
+  civilian_identity: Kryptonian general
+  quality_of_life: Poor (the last of a lost people)
+
+- name: Victor Stone
+  franchise: 'DC Comics: DCEU'
+  cost: 25
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/194-cyborg.jpg
+  alias: Cyborg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A young man rebuilt with alien Mother Box technology. His cybernetic body gives him
+    great strength, flight, built-in weapons and the ability to interface with and control
+    any computer system.
+  appearance: Inhuman (partly machine)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Clark Kent
+  franchise: 'DC Comics: DCU'
+  cost: 55
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/642-superboy-prime.jpg
+  alias: Superman, Kal-El
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: A Kryptonian with super strength, speed, flight, invulnerability, heat vision and
+    super senses, powered by Earth's sun. He is an idealist who tries to save everyone, even
+    people the world considers unimportant.
+  appearance: Handsome
+  civilian_identity: Reporter at the Daily Planet
+  quality_of_life: Good
+
+- name: Guy Gardner
+  franchise: 'DC Comics: DCU'
+  cost: 30
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/305-guy-gardner.jpg
+  alias: Green Lantern
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A Green Lantern whose power ring creates hard-light constructs and lets him fly.
+    He is loud, arrogant and brawling, but powerful.
+  appearance: Average (bowl cut)
+  civilian_identity: Member of the Justice Gang
+  quality_of_life: Good
+
+- name: Kara Zor-El
+  franchise: 'DC Comics: DCU'
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/2/20/Supergirl_%28Kara_Zor-El_circa_2016%29.png
+  alias: Supergirl
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A Kryptonian survivor with the same powers as Superman. She grew up amid the ruins
+    of Krypton and is far rougher and harder-drinking than her cousin.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Krypto
+  franchise: 'DC Comics: DCU'
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/en/2/23/Kryptoross.PNG
+  alias: Krypto the Superdog
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown (a dog)
+  power: A Kryptonian dog with strength, speed, flight and invulnerability comparable to a
+    Kryptonian. He is enthusiastic, badly behaved and fiercely loyal.
+  appearance: Cute (a white dog in a red cape)
+  civilian_identity: Pet
+  quality_of_life: Good
+
+- name: Lex Luthor
+  franchise: 'DC Comics: DCU'
+  cost: 15
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/405-lex-luthor.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No superpowers, but a billionaire genius whose technology, private army and pocket
+    universe make him a dangerous enemy even to Superman.
+  appearance: Handsome (bald)
+  civilian_identity: CEO of LuthorCorp
+  quality_of_life: Good
+
+- name: Mister Terrific
+  franchise: 'DC Comics: DCU'
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/8/82/Mister_Terrifics.jpg
+  alias: Michael Holt
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: 40s
+  power: No superpowers, but one of the smartest people on Earth. His T-Spheres act as drones,
+    weapons, scanners and portals, and he is a capable fighter.
+  appearance: Handsome
+  civilian_identity: Tech entrepreneur
+  quality_of_life: Good
+
+- name: John Constantine
+  franchise: 'DC Comics: Hellblazer'
+  cost: 15
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/367-john-constantine.jpg
+  alias: Hellblazer
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A working-class occult detective and magician who relies on cunning, con artistry
+    and dangerous knowledge far more than flashy spells. He has tricked demons, angels and
+    gods, but the people around him tend to pay the price.
+  appearance: Attractive (trench coat, cigarette)
+  civilian_identity: Occult detective, con man
+  quality_of_life: Bad (haunted by the people he got killed)
+
+- name: Elaine Belloc
+  franchise: 'DC Comics: Lucifer'
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/e/e8/Lucifer_47.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '13'
+  power: A seemingly ordinary girl who is actually the daughter of the archangel Michael and
+    a human woman. She possesses immense latent power over creation and grows into one of
+    the most important beings in the cosmos.
+  appearance: Cute
+  civilian_identity: Schoolgirl
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lucifer Morningstar
+  franchise: 'DC Comics: Lucifer'
+  cost: 60
+  image: https://static.wikia.nocookie.net/marvel_dc/images/9/91/Lucifer_Vol_3_21_Cancelled_Textless.png/revision/latest?cb=20250828220430
+  alias: Lucifer, Samael, the Lightbringer
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: As old as creation
+  power: The first of the angels, with power second only to the Creator. He can create and
+    unmake worlds and has made his own cosmos. Proud and bound by his own word, he serves
+    no one.
+  appearance: Beautiful
+  civilian_identity: Owner of the Lux nightclub
+  quality_of_life: Good
+
+- name: Mazikeen
+  franchise: 'DC Comics: Lucifer'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/4/4d/Mazikeen.jpg
+  alias: Maz
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Several thousand years
+  power: A Lilim demon and Lucifer's loyal consort and bodyguard. She is a deadly warrior
+    who leads the Lilim, powerful enough to fight angels.
+  appearance: Beautiful (half of her face is a ruined skull)
+  civilian_identity: Bartender, general of the Lilim
+  quality_of_life: Okay
+
+- name: Michael Demiurgos
+  franchise: 'DC Comics: Lucifer'
+  cost: 60
+  image: https://upload.wikimedia.org/wikipedia/en/4/4b/Michael_Demiurgos.jpg
+  alias: Michael
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: As old as creation
+  power: The archangel who helped his Father create the universe, carrying the demiurgic power
+    of creation itself. He is Lucifer's brother and his only equal.
+  appearance: Beautiful
+  civilian_identity: Archangel
+  quality_of_life: It Has its Ups and Downs
+
+- name: Jimmy Olsen
+  franchise: 'DC Comics: My Adventures With Superman'
+  cost: 1
+  image: https://upload.wikimedia.org/wikipedia/en/b/b0/JimmyOlsen01.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: No superpowers. A photographer and conspiracy enthusiast who keeps his friends' secrets
+    and their spirits up.
+  appearance: Average
+  civilian_identity: Intern at the Daily Planet
+  quality_of_life: Good
+
+- name: Kara Zor-El
+  franchise: 'DC Comics: My Adventures With Superman'
+  cost: 45
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/643-supergirl.jpg
+  alias: Supergirl
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Clark's cousin, a Kryptonian with the same powers who received years of combat training.
+    She is angry at first but fiercely protective once she finds her place.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Chloe Sullivan
+  franchise: 'DC Comics: Smallville'
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/6/6d/Fallisonmackf.jpg
+  alias: Watchtower
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teens to late 20s
+  power: No superpowers for most of the series, but a brilliant investigative journalist and
+    hacker who becomes Watchtower, the information hub of Clark's allies.
+  appearance: Attractive
+  civilian_identity: Student reporter, later Watchtower
+  quality_of_life: It Has its Ups and Downs
+
+- name: Clark Kent
+  franchise: 'DC Comics: Smallville'
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/f/f6/SmallvilleCK.jpg
+  alias: The Blur, Kal-El
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teens to late 20s
+  power: 'A Kryptonian whose powers grow over the years: super strength, speed, invulnerability,
+    x-ray vision, heat vision and finally flight. He spends years hiding his secret while
+    saving people.'
+  appearance: Handsome
+  civilian_identity: Farm boy, later reporter
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lana Lang
+  franchise: 'DC Comics: Smallville'
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/7/7a/Lana_Lang_Smallville.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teens to late 20s
+  power: Mostly an ordinary young woman with some martial arts training, tangled up in Smallville's
+    mysteries.
+  appearance: Beautiful
+  civilian_identity: Student, coffee shop manager
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lex Luthor
+  franchise: 'DC Comics: Smallville'
+  cost: 7
+  image: https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/405-lex-luthor.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: 20s to 30s
+  power: No superpowers, but a brilliant, rich and manipulative heir who slowly turns from
+    Clark's friend into his greatest enemy.
+  appearance: Handsome (bald)
+  civilian_identity: Heir to LuthorCorp
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lois Lane
+  franchise: 'DC Comics: Smallville'
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/9/9d/Loissmall.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: 20s
+  power: No superpowers. A brash, brave reporter with some military upbringing who refuses
+    to back down from a story.
+  appearance: Beautiful
+  civilian_identity: Reporter at the Daily Planet
+  quality_of_life: Good
+
+- name: Oliver Queen
+  franchise: 'DC Comics: Smallville'
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/6/61/Green_Arrow_-_Infobox_image.png
+  alias: Green Arrow
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 20s
+  power: No superpowers, but a skilled archer and fighter who becomes Green Arrow and helps
+    found the Justice League.
+  appearance: Handsome
+  civilian_identity: Billionaire, CEO of Queen Industries
+  quality_of_life: Good
+
+- name: Beast Boy
+  franchise: 'DC Comics: Teen Titans'
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/0/09/Beast_Boy_%28DC_Rebirth_version%29.jpg
+  alias: Garfield Logan
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Teen
+  power: He can transform into any animal, from insects to dinosaurs, gaining its abilities.
+    He is the Titans' joker.
+  appearance: Average (green skin)
+  civilian_identity: Teen Titan
+  quality_of_life: Good
+
+- name: Cyborg
+  franchise: 'DC Comics: Teen Titans'
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/5/58/Cyborg_%28Victor_Stone%29.jpg
+  alias: Victor Stone
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teen
+  power: Half man and half machine, with superhuman strength, a sonic cannon and many built-in
+    gadgets. He is the team's mechanic.
+  appearance: Inhuman (part machine)
+  civilian_identity: Teen Titan
+  quality_of_life: Good
+
+- name: Raven
+  franchise: 'DC Comics: Teen Titans'
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/6/6c/Raven_%28DC_Comics%29_Modern_001.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: A half-demon sorceress who uses telekinesis, dark energy, teleportation and empathy.
+    She suppresses her emotions to keep her father Trigon's power from taking over.
+  appearance: Attractive
+  civilian_identity: Teen Titan
+  quality_of_life: It Has its Ups and Downs
+
+- name: Robin
+  franchise: 'DC Comics: Teen Titans'
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/2/20/Robins_%28DC_Comics_characters%29.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Teen
+  power: No superpowers. The Titans' leader, a master acrobat, martial artist and detective
+    with an arsenal of gadgets, and an obsessive drive to catch Slade.
+  appearance: Handsome (masked)
+  civilian_identity: Leader of the Teen Titans
+  quality_of_life: Good
+
+- name: Starfire
+  franchise: 'DC Comics: Teen Titans'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/7/7e/Modern_Starfire_Teen_Titans.jpg
+  alias: Koriand'r
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: A Tamaranean princess with super strength, flight and powerful green energy bolts
+    fueled by her emotions. She is cheerful and curious about Earth.
+  appearance: Beautiful (orange skin)
+  civilian_identity: Teen Titan
+  quality_of_life: Good
+
+- name: Terra
+  franchise: 'DC Comics: Teen Titans'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/e/e9/Terra_%28DC_Comics_character%29.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Teen
+  power: A geokinetic who can move rocks and earth on a huge scale, from boulders to entire
+    hillsides. She struggles to control her power.
+  appearance: Cute
+  civilian_identity: Wanderer
+  quality_of_life: Poor
+
+- name: Conner Kent
+  franchise: 'DC Comics: Young Justice'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/8/83/Conner_Kent.png
+  alias: Superboy
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 16 (physically)
+  power: A clone of Superman grown by Cadmus, with superhuman strength, durability and leaping.
+    He lacks some Kryptonian powers at first and struggles with anger.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Dick Grayson
+  franchise: 'DC Comics: Young Justice'
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/4/43/Dick_Grayson_-_Nicola_Scott_Cover.webp
+  alias: Robin, Nightwing
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 13 at the start
+  power: Batman's protege, a brilliant acrobat, hacker and martial artist who grows into Nightwing
+    and leads the Team.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Kaldur'ahm
+  franchise: 'DC Comics: Young Justice'
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/4/43/Kaldur%27ahm_and_Jackson_Hyde_DC_Comics.png
+  alias: Aqualad, Aquaman
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 16 at the start
+  power: An Atlantean sorcerer and warrior who controls water with his water-bearers and can
+    channel electricity through his body. He is the Team's first leader.
+  appearance: Handsome
+  civilian_identity: Atlantean soldier
+  quality_of_life: Good
+
+- name: M'gann M'orzz
+  franchise: 'DC Comics: Young Justice'
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/en/2/2d/Miss_Martian.jpg
+  alias: Miss Martian
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 48 (equivalent to a teen)
+  power: A White Martian with shapeshifting, telekinesis, flight, invisibility and powerful
+    telepathy strong enough to break minds.
+  appearance: Cute (as Miss Martian)
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Vandal Savage
+  franchise: 'DC Comics: Young Justice'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/b/b6/Vandal_Savage.png
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 50000 years
+  power: An immortal caveman empowered by a meteorite, with superhuman strength, durability
+    and centuries of combat and strategic experience. He is the leader of the Light.
+  appearance: Handsome (in a brutish way)
+  civilian_identity: Leader of the Light
+  quality_of_life: Good
+
+- name: Ganta Igarashi
+  franchise: Deadman's Wonderland
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8630-Yv2hK4ye8lqW.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: A Deadman whose Branch of Sin lets him fire his blood as explosive bullets, the Ganta
+    Gun. He is wrongly imprisoned for killing his classmates.
+  appearance: Cute
+  civilian_identity: Prisoner
+  quality_of_life: Terrible
+
+- name: Minatsuki Takami
+  franchise: Deadman's Wonderland
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b15843-bFwfZZHUdGfw.png
+  alias: Hummingbird
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A Deadman who turns her blood into long bladed whips. She is vicious, manipulative
+    and full of hatred.
+  appearance: Beautiful
+  civilian_identity: Prisoner
+  quality_of_life: Terrible
+
+- name: Senji Kumagai
+  franchise: Deadman's Wonderland
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b12944-W5b3uu7HEGez.png
+  alias: Crow
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A former police officer and Deadman whose Branch of Sin shapes his blood into blades
+    extending from his arms. He is one of the strongest Deadmen.
+  appearance: Handsome
+  civilian_identity: Prisoner, former police officer
+  quality_of_life: Terrible
+
+- name: Shiro
+  franchise: Deadman's Wonderland
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8631-c6VT3zQUGAU5.jpg
+  alias: Wretched Egg, Red Man
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '14'
+  power: A cheerful girl with superhuman strength and agility who is secretly the Wretched
+    Egg, the Red Man responsible for the Red Hole, with blood powers far beyond any Deadman.
+  appearance: Cute
+  civilian_identity: Prisoner
+  quality_of_life: Terrible
+
+- name: Mello
+  franchise: Death Note
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b463-QBLeLf6XxVg6.png
+  alias: Mihael Keehl
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '19'
+  power: No supernatural powers. A brilliant and reckless rival to Near who works with the
+    Mafia to catch Kira.
+  appearance: Attractive (scar)
+  civilian_identity: Mafia member
+  quality_of_life: Poor
+
+- name: Misa Amane
+  franchise: Death Note
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png
+  alias: Second Kira
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '19'
+  power: She owns a Death Note and traded for the Shinigami Eyes, letting her see anyone's
+    name and lifespan and kill them by writing their name. Otherwise she is an ordinary person.
+  appearance: Beautiful
+  civilian_identity: Model and actress
+  quality_of_life: It Has its Ups and Downs
+
+- name: Near
+  franchise: Death Note
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n464-6KeJpU6g7Hwj.jpg
+  alias: Nate River
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: No supernatural powers. A genius detective and L's successor, cold, logical and brilliant
+    at solving puzzles.
+  appearance: Cute (white hair)
+  civilian_identity: Head of the SPK
+  quality_of_life: Okay
+
+- name: Rem
+  franchise: Death Note
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n1905-9GfCvLFKNRLR.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A Shinigami who can fly, pass through walls, see names and lifespans, and kill with
+    her Death Note. She is devoted to protecting Misa.
+  appearance: Inhuman (a bony white Shinigami)
+  civilian_identity: Shinigami
+  quality_of_life: Okay
+
+- name: Ryuk
+  franchise: Death Note
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b75-IkEpzO21LgFy.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A bored Shinigami who dropped his Death Note into the human world. He can fly, pass
+    through walls, is invisible to those who have not touched his notebook, and cannot be
+    harmed by human means.
+  appearance: Inhuman (a grinning Shinigami)
+  civilian_identity: Shinigami
+  quality_of_life: Good (finally entertained)
+
+- name: Barda
+  franchise: Deltora Quest
+  cost: 7
+  image: https://s4.anilist.co/file/anilistcdn/character/large/6360.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: A former palace guard and experienced warrior who protects Lief on the quest.
+  appearance: Average
+  civilian_identity: Former palace guard
+  quality_of_life: Poor
+
+- name: Jasmine
+  franchise: Deltora Quest
+  cost: 7
+  image: https://s4.anilist.co/file/anilistcdn/character/large/6362.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A wild girl raised in the Forests of Silence who can speak with animals and trees,
+    and is deadly with her dagger.
+  appearance: Attractive
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Lief
+  franchise: Deltora Quest
+  cost: 7
+  image: https://s4.anilist.co/file/anilistcdn/character/large/6359.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A young blacksmith's son who carries the Belt of Deltora. He is a brave swordsman
+    and quick thinker on a quest to restore the belt's gems.
+  appearance: Handsome
+  civilian_identity: Blacksmith's apprentice
+  quality_of_life: Poor
+
+- name: Biorr
+  franchise: Demon's Souls
+  cost: 14
+  image: https://static.wikia.nocookie.net/demonssouls/images/0/0a/Biorr_of_the_Twin_Fangs.png/revision/latest?cb=20130614153013
+  alias: Biorr of the Twin Fangs
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A legendary knight of Boletaria known as Biorr of the Twin Fangs, famous for slaying
+    a dragon. He is a heavily armored, highly skilled swordsman and one of the finest warriors
+    left in the kingdom. His loyalty to the rightful king is absolute.
+  appearance: Average (always in heavy plate)
+  civilian_identity: Knight
+  quality_of_life: Poor (his kingdom is lost to the Deep Fog)
+
+- name: Mephistopheles
+  franchise: Demon's Souls
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/commons/6/66/Paul_Mathey_%281844-1929%29_-_Portrait_of_an_Unidentified_Man_as_Mephistopheles_-_PPHC000206_-_Royal_College_of_Music.jpg
+  alignment: Neutral Evil
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A masked assassin from the Nexus who asks the slayer of demons to kill others for
+    her. She is a skilled and agile killer. Her goals are her own.
+  appearance: Average (hooded)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Al Azif
+  franchise: Demonbane
+  cost: 38
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5951-fye9jmoGYzxJ.png
+  alias: Necronomicon
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Over 1000 years
+  power: The living spirit of the Necronomicon in its original Arabic form, one of the most
+    powerful grimoires in existence. She takes the form of a small girl and grants her master
+    a magical battle suit, spells drawn from the Cthulhu Mythos and the power to summon Demonbane.
+    Alone she is weakened, but with a worthy master she can face gods.
+  appearance: Cute (small girl with white hair)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kurou Daijuuji
+  franchise: Demonbane
+  cost: 32
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b7292-HIjEMLb9nJfL.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A poor private detective and former Miskatonic University student who became the
+    master of the grimoire Al Azif. Bound to her, he can wield magic weapons like the guns
+    Cthugha and Ithaqua and pilot the Deus Machina Demonbane, a giant robot able to fight
+    the Black Lodge's war machines. His greatest strength is his refusal to give up against
+    cosmic horror.
+  appearance: Handsome
+  civilian_identity: Private detective
+  quality_of_life: Poor (constantly broke and hunted by sorcerers)
+
+- name: Master Therion
+  franchise: Demonbane
+  cost: 57
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b148312-7l0tJAJMmzHb.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Appears to be a teen
+  power: The Grand Master of the Black Lodge and master of the grimoire Liber Legis, one of
+    the most powerful sorcerers in existence. He pilots the Deus Machina Liber Legis, commands
+    cosmic forces and is bound up in Nyarlathotep's endless loop of time. His power is on
+    a scale that can threaten entire worlds.
+  appearance: Beautiful (androgynous and pale)
+  civilian_identity: None
+  quality_of_life: Terrible (trapped in an endless cycle)
+
+- name: Ruri Hadou
+  franchise: Demonbane
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19493-US1P6FUDH16e.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: The young head of the Hadou Financial Group, which secretly built Demonbane to fight
+    the Black Lodge. She has no combat power, but commands vast wealth, a private staff and
+    the resources of one of Arkham's largest companies.
+  appearance: Beautiful
+  civilian_identity: Head of the Hadou Financial Group
+  quality_of_life: Good (wealthy, though burdened by duty)
+
+- name: Akira Fudo
+  franchise: Devilman Series
+  cost: 42
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg
+  alias: Devilman
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A kind-hearted teenager who fused with the demon Amon but kept his human heart, becoming
+    Devilman. He has the strength, flight and regeneration of one of the strongest demon warriors,
+    and can destroy other demons with ease. He fights to protect humanity even as humanity
+    turns on him.
+  appearance: Handsome (monstrous in demon form)
+  civilian_identity: High school student
+  quality_of_life: Terrible
+
+- name: Miki Makimura
+  franchise: Devilman Series
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b7968-te8U6niaAoKk.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A kind, brave girl who took Akira into her family home. She has no powers, but is
+    a skilled athlete and never hesitates to defend what is right.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Okay
+
+- name: Ryo Asuka
+  franchise: Devilman Series
+  cost: 58
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b4092-63yxC7cCrWke.png
+  alias: Satan
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Appears 16
+  power: Akira's best friend, a brilliant young man who is in truth Satan, the fallen angel
+    who leads the demons. His true form possesses godlike power able to wipe out humanity
+    and reshape the world. His love for Akira is genuine, though it drove him to destroy everything.
+  appearance: Beautiful (angelic true form)
+  civilian_identity: Student
+  quality_of_life: Bad (isolated and tormented)
+
+- name: Sirene
+  franchise: Devilman Series
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b18590-uSU2YjJWxWgJ.jpg
+  alignment: Lawful Evil
+  gender: Female
+  sex: Female
+  age: Ancient
+  power: A winged demon warrior known for her beauty and fierce combat skills. She can fly
+    at high speed and fight with claws and great strength, nearly killing Devilman in their
+    battle. She is loyal to her comrade Kaim and to Satan.
+  appearance: Inhuman (winged demon)
+  civilian_identity: None
+  quality_of_life: Bad
+
+- name: Deckard Cain
+  franchise: Diablo
+  cost: 6
+  image: https://upload.wikimedia.org/wikipedia/en/5/59/CainD2.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Elderly
+  power: The last of the Horadrim, a scholar who knows more about demons and the Prime Evils
+    than anyone in Sanctuary. He can identify magical items and knows a little magic. He guided
+    every generation of heroes.
+  appearance: Average (elderly scholar)
+  civilian_identity: Scholar
+  quality_of_life: Poor
+
+- name: Lilith
+  franchise: Diablo
+  cost: 56
+  image: https://upload.wikimedia.org/wikipedia/en/7/7e/Lilith.png
+  alias: Daughter of Hatred, Mother of Sanctuary
+  alignment: Lawful Evil
+  gender: Female
+  sex: Female
+  age: Ancient
+  power: The Daughter of Hatred, co-creator of Sanctuary alongside the angel Inarius. She
+    is one of the strongest beings in Sanctuary, able to corrupt souls, command demons and
+    challenge Heaven and Hell. She sees herself as a mother to humanity.
+  appearance: Beautiful (demonic)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Angua
+  franchise: Discworld
+  cost: 12
+  image: http://wiki.lspace.org/images/e/e7/Anguamine.jpg
+  alias: Delphine Angua von Uberwald
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A werewolf officer of the City Watch. She can change into a wolf and has a keen sense
+    of smell. She is strong and fast.
+  appearance: Beautiful
+  civilian_identity: City Watch officer
+  quality_of_life: Okay
+
+- name: Carrot Ironfoundersson
+  franchise: Discworld
+  cost: 9
+  image: http://wiki.lspace.org/images/4/43/Carrot_HP.webp
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A human raised by dwarfs, now a captain of the City Watch. He is enormously strong
+    and charismatic. He may be the rightful heir to the throne of Ankh-Morpork.
+  appearance: Handsome
+  civilian_identity: Captain of the City Watch
+  quality_of_life: Good
+
+- name: Death
+  franchise: Discworld
+  cost: 60
+  image: https://upload.wikimedia.org/wikipedia/en/b/b9/Death_Discworld.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Eternal
+  power: The anthropomorphic personification of death on the Disc. He can stop time, travel
+    anywhere and reap any soul. He is fond of cats and humanity.
+  appearance: Inhuman (skeleton in a black robe)
+  civilian_identity: Reaper
+  quality_of_life: Good
+
+- name: Granny Weatherwax
+  franchise: Discworld
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/en/2/27/Granny_Weatherwax.jpg
+  alias: Esmerelda Weatherwax
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Elderly
+  power: The most powerful witch on the Disc. She can borrow the minds of animals, defeat
+    elves and gods with headology. She is unbending and proud.
+  appearance: Average
+  civilian_identity: Witch
+  quality_of_life: Okay
+
+- name: Lord Vetinari
+  franchise: Discworld
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/6/6d/Lord_Vetinari.jpg
+  alias: Havelock Vetinari
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Middle-aged
+  power: The Patrician of Ankh-Morpork, a former Assassins' Guild member. He is a brilliant
+    manipulator and politician. He keeps the city running.
+  appearance: Handsome
+  civilian_identity: Patrician
+  quality_of_life: Good
+
+- name: Nanny Ogg
+  franchise: Discworld
+  cost: 18
+  image: https://upload.wikimedia.org/wikipedia/en/8/80/Nanny_Ogg.jpg
+  alias: Gytha Ogg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Elderly
+  power: A cheerful and bawdy witch of Lancre. She is a capable witch with strong headology
+    and knowledge of herbs. She leads a huge family.
+  appearance: Average
+  civilian_identity: Witch
+  quality_of_life: Good
+
+- name: Rincewind
+  franchise: Discworld
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/c/c5/Rincewind.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A failed wizard of Unseen University who can barely cast a spell. His only true talent
+    is running away, at which he is perhaps the best on the Disc. Fate somehow always pulls
+    him through.
+  appearance: Average
+  civilian_identity: Wizard (self-titled)
+  quality_of_life: Bad
+
+- name: Sam Vimes
+  franchise: Discworld
+  cost: 7
+  image: http://wiki.lspace.org/images/2/2d/Vimes_Duck_Blanket.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Middle-aged
+  power: Commander of the Ankh-Morpork City Watch and Duke of Ankh. He has no magic, but is
+    a tough street fighter and brilliant copper. He is protected by the Summoning Dark.
+  appearance: Average
+  civilian_identity: Commander of the City Watch
+  quality_of_life: Okay
+
+- name: Tiffany Aching
+  franchise: Discworld
+  cost: 18
+  image: https://upload.wikimedia.org/wikipedia/en/6/65/Tiffany_Aching_in_The_Wee_Free_Men.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 9 to 16
+  power: A young witch of the Chalk. She has First Sight and Second Thoughts, and can command
+    the Nac Mac Feegle. She grows into a powerful witch.
+  appearance: Attractive
+  civilian_identity: Witch
+  quality_of_life: Good
+
+- name: Adell
+  franchise: Disgaea
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9227-L2iR53Tfgb3V.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A human from the cursed world of Veldime, who fights with his fists and martial arts.
+    He is extremely strong and never breaks a promise. He is determined to save his family.
+  appearance: Handsome
+  civilian_identity: Demon hunter
+  quality_of_life: Okay
+
+- name: Etna
+  franchise: Disgaea
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n3419-lN9eMTuxONsE.jpg
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: Over 1400 years
+  power: Laharl's vassal, a demon with spear and dark magic. She is extremely strong and manipulative.
+    She bullies the Prinnies.
+  appearance: Cute
+  civilian_identity: Vassal
+  quality_of_life: Good
+
+- name: Fenrich
+  franchise: Disgaea
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b404721-7QKN3hG0SujF.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A werewolf and Valvatorez's loyal servant. He is a cunning strategist and strong
+    fighter. He is utterly devoted to his master.
+  appearance: Handsome
+  civilian_identity: Servant
+  quality_of_life: Okay
+
+- name: Flonne
+  franchise: Disgaea
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1771-GUWvqRquYzsN.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Around 1500 years
+  power: An angel trainee who becomes a Fallen Angel and later an archangel. She can use healing
+    and light magic. She loves love.
+  appearance: Cute
+  civilian_identity: Angel trainee
+  quality_of_life: Good
+
+- name: Laharl
+  franchise: Disgaea
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3426-RKDDfu0SCLDq.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 1300 years
+  power: The Overlord of the Netherworld, son of King Krichevskoy. He is enormously powerful,
+    with the ability to reach absurd levels of strength. He is arrogant but cares for his
+    vassals.
+  appearance: Cute (short with antenna hair)
+  civilian_identity: Overlord
+  quality_of_life: Good
+
+- name: Mid-Boss
+  franchise: Disgaea
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b14447-DU5bXdLSh1Xe.png
+  alias: Vyers, Dark Adonis
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A self-proclaimed rival to Laharl known as the Dark Adonis. He is far stronger than
+    he seems. He is comical and vain.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Rozalin
+  franchise: Disgaea
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9229-kgpF6TwZD4Yp.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: The daughter of Overlord Zenon, and in truth the reincarnation of Zenon himself.
+    She is a powerful mage and archer. She is haughty but kind.
+  appearance: Beautiful
+  civilian_identity: Princess
+  quality_of_life: Good
+
+- name: Valvatorez
+  franchise: Disgaea
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b404720-leBU2oRXJnVT.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Thousands of years
+  power: A vampire and former Tyrant who trains Prinnies. He lost most of his power after
+    a promise, but is still very strong. He loves sardines.
+  appearance: Handsome
+  civilian_identity: Prinny instructor
+  quality_of_life: Okay
+
+- name: Corvo Attano
+  franchise: Dishonored
+  cost: 27
+  image: https://upload.wikimedia.org/wikipedia/en/6/66/Corvo_Attano_%28Dishonored%29.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: 30s to 40s
+  power: The Royal Protector of the Empress, a master swordsman and assassin. He bears the
+    Mark of the Outsider, granting powers like Blink, Possession, Bend Time, Devouring Swarm
+    and Dark Vision. He is fiercely loyal to his daughter.
+  appearance: Handsome
+  civilian_identity: Royal Protector
+  quality_of_life: It Has its Ups and Downs
+
+- name: The Outsider
+  franchise: Dishonored
+  cost: 57
+  image: https://upload.wikimedia.org/wikipedia/en/9/90/The_Outsider_in_Dishonored_2.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Over 4000 years
+  power: A godlike entity who dwells in the Void. He can grant powers and see all of time.
+    He is curious and detached.
+  appearance: Handsome (pale youth with black eyes)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Elsa
+  franchise: 'Disney: Frozen'
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/5/5e/Elsa_from_Disney%27s_Frozen.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: 21 to 24
+  power: The Queen of Arendelle and later the Fifth Spirit. She has powerful ice magic, able
+    to create ice palaces and living snow creatures, and once froze an entire kingdom in eternal
+    winter. She is kind but reserved.
+  appearance: Beautiful
+  civilian_identity: Queen
+  quality_of_life: Good
+
+- name: Kristoff
+  franchise: 'Disney: Frozen'
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/2/2e/Kristoff_Bjorgman.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '21'
+  power: An ice harvester raised by trolls. He is strong and knows the mountains well. He
+    is kind and loyal.
+  appearance: Handsome
+  civilian_identity: Ice harvester
+  quality_of_life: Good
+
+- name: Olaf
+  franchise: 'Disney: Frozen'
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/6/6d/Olaf_from_Disney%27s_Frozen.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Young
+  power: A living snowman created by Elsa. He can reassemble himself and has his own personal
+    flurry. He loves warm hugs.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Megara
+  franchise: 'Disney: Hercules'
+  cost: 1
+  image: https://upload.wikimedia.org/wikipedia/en/b/b1/Megara_promo_Disney_pose.png
+  alias: Meg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A woman who sold her soul to Hades. She has no powers, but is sharp-witted and capable.
+    She is cynical but kind.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Maui
+  franchise: 'Disney: Moana'
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/5/57/Maui_Disney.webp
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: A demigod of the wind and sea, with a magic fishhook that lets him shapeshift into
+    animals. He pulled islands from the sea and stole fire for humans. He is arrogant but
+    good at heart.
+  appearance: Handsome (covered in tattoos)
+  civilian_identity: Demigod
+  quality_of_life: Good
+
+- name: Moana
+  franchise: 'Disney: Moana'
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/Moana_%28character%29.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The chief's daughter of Motunui, chosen by the ocean. She is a skilled wayfinder
+    and sailor, and the ocean helps her. She is brave and determined.
+  appearance: Beautiful
+  civilian_identity: Chief's daughter
+  quality_of_life: Good
+
+- name: Flynn Rider
+  franchise: 'Disney: Tangled'
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/4/48/Flynn_Rider_Eugene_Fitzherbert_Tangled.png
+  alias: Eugene Fitzherbert
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '26'
+  power: A thief with a roguish charm. He is skilled at stealth and combat. He is kind at
+    heart.
+  appearance: Handsome
+  civilian_identity: Thief
+  quality_of_life: Okay
+
+- name: Mother Gothel
+  franchise: 'Disney: Tangled'
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/f/fc/Gothel.png
+  alignment: Neutral Evil
+  gender: Female
+  sex: Female
+  age: Hundreds of years
+  power: A witch who kept Rapunzel captive to keep her youth. She has no magic beyond the
+    flower's effect. She is manipulative.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Rapunzel
+  franchise: 'Disney: Tangled'
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/6/6a/Rapunzel_tangled.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: The lost princess of Corona, with magical hair that can heal wounds and restore youth.
+    She is skilled with a frying pan and her hair. She is kind and curious.
+  appearance: Beautiful
+  civilian_identity: Princess
+  quality_of_life: Good
+
+- name: Adamaï
+  franchise: Dofus
+  cost: 45
+  image: https://wakfu.wiki.gg/images/Ad.png?1f4d99
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Ancient (young for a dragon)
+  power: Yugo's dragon brother. He can transform into a dragon and use Wakfu. He is loyal.
+  appearance: Cute (or dragon)
+  civilian_identity: Dragon
+  quality_of_life: Good
+
+- name: Amalia
+  franchise: Dofus
+  cost: 25
+  image: https://wakfu.wiki.gg/images/AmaliaTransparent.png?2f8fb0
+  alias: Amalia Sheran Sharm
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: The Sadida princess. She can control plants. She is headstrong.
+  appearance: Beautiful
+  civilian_identity: Princess
+  quality_of_life: Good
+
+- name: Evangelyne
+  franchise: Dofus
+  cost: 15
+  image: https://wakfu.wiki.gg/images/Wakfu-evangelyne.jpg?ab1c17
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: A Cra archer. She is a skilled archer. She is level-headed.
+  appearance: Beautiful
+  civilian_identity: Bodyguard
+  quality_of_life: Good
+
+- name: Ogrest
+  franchise: Dofus
+  cost: 58
+  image: https://static.wikia.nocookie.net/wakfu/images/a/aa/Kid_ogrest.jpg/revision/latest?cb=20180324191401
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: A giant ogre who caused Ogrest's Chaos. He is enormously powerful. He is tragic.
+  appearance: Inhuman (giant ogre)
+  civilian_identity: None
+  quality_of_life: Terrible
+
+- name: Qilby
+  franchise: Dofus
+  cost: 50
+  image: https://wakfu.wiki.gg/images/Qilby_normal.jpg?ef5715
+  alignment: Neutral Evil
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: An Eliatrope who remembers all his past lives. He can create portals. He is manipulative.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Ruel Stroud
+  franchise: Dofus
+  cost: 12
+  image: https://wakfu.wiki.gg/images/Wakfu-ruel.jpg?ae8e74
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Old
+  power: An Enutrof treasure hunter. He is skilled with his shovel. He is greedy.
+  appearance: Average
+  civilian_identity: Treasure hunter
+  quality_of_life: Good
+
+- name: Tristepin de Percedal
+  franchise: Dofus
+  cost: 35
+  image: https://wakfu.wiki.gg/images/Wakfu-tristepin.jpg?66909e
+  alias: Sir Percedal, Pinpin
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: An Iop knight. He is a skilled swordsman and fighter, with a demon sword Rubilax.
+    He is reckless.
+  appearance: Handsome
+  civilian_identity: Knight
+  quality_of_life: Good
+
+- name: Charlie
+  franchise: Don’t Starve/Don’t Starve Together
+  cost: 55
+  image: https://dontstarve.wiki.gg/images/Navbox_Charlie.png?d2121b
+  alias: The Night, The Shadow Queen
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Adult
+  power: Maxwell's former stage assistant, who became the ruler of the Constant when she took
+    the Nightmare Throne. She is the darkness itself that attacks anyone left without light,
+    and commands vast shadow magic over the whole world. She is bound in part by the Shadow
+    forces she serves.
+  appearance: Beautiful (shadowy)
+  civilian_identity: None
+  quality_of_life: Bad (a captive of her own throne)
+
+- name: Maxwell
+  franchise: Don’t Starve/Don’t Starve Together
+  cost: 14
+  image: https://dontstarve.wiki.gg/images/Maxwell_Original_Portrait.png?6a1e9a
+  alias: William Carter, The Puppet Master
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A former stage magician who once ruled the Constant on its throne. He wields the
+    Codex Umbra to summon shadow duplicates that fight and gather for him, and knows more
+    about the world's dark magic than any other survivor.
+  appearance: Average (gaunt and sharply dressed)
+  civilian_identity: Stage magician
+  quality_of_life: Bad (haunted by guilt and the shadows)
+
+- name: Wigfrid
+  franchise: Don’t Starve/Don’t Starve Together
+  cost: 9
+  image: https://dontstarve.wiki.gg/images/Wigfrid_Original_Portrait.png?135786
+  alias: Wigfrid Sigridsdottir, The Performance Artist
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: 'An actress who has fully become her Valkyrie role: she starts with a spear and battle
+    helm, eats only meat and heals herself by striking foes. She is a fierce front-line warrior
+    who sings battle songs to inspire her allies.'
+  appearance: Attractive
+  civilian_identity: Stage actress
+  quality_of_life: It Has its Ups and Downs (loves the fight)
+
+- name: Wilson
+  franchise: Don’t Starve/Don’t Starve Together
+  cost: 3
+  image: https://dontstarve.wiki.gg/images/Wilson_Original_Portrait.png?13bbf0
+  alias: Wilson Percival Higgsbury, The Gentleman Scientist
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: No supernatural power of his own, but a gifted and obsessive amateur scientist who
+    can build tools, traps, weapons and strange machines from whatever the wilderness offers.
+    He is a seasoned survivor of the Constant and grows a magnificent beard for the winter.
+  appearance: Average (wild upswept hair)
+  civilian_identity: Gentleman scientist
+  quality_of_life: Poor (stranded in a hostile world)
+
+- name: Wolfgang
+  franchise: Don’t Starve/Don’t Starve Together
+  cost: 8
+  image: https://dontstarve.wiki.gg/images/Wolfgang_Original_Portrait.png?3dba4a
+  alias: The Strongman
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A circus strongman whose strength and size grow with how well fed and exercised he
+    is, letting him fight giant beasts with his bare hands. He is also easily frightened,
+    and the dark and monsters drain his nerve quickly.
+  appearance: Average (huge and mustachioed)
+  civilian_identity: Circus strongman
+  quality_of_life: Poor (stranded in a hostile world)
+
+- name: Doraemon
+  franchise: Doraemon
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b4304-4eXX8C1O4Pda.png
+  alignment: Neutral Good
+  gender: Male
+  sex: None
+  age: Built in the 22nd century
+  power: 'A robot cat from the 22nd century with a 4D Pocket full of future gadgets: the Anywhere
+    Door, the Time Machine, the Take-copter, the Small Light and countless others, some of
+    which can rewrite whole worlds. He himself is clumsy, afraid of mice and no fighter; his
+    power lies entirely in what he pulls out of his pocket.'
+  appearance: Cute (round blue robot cat with no ears)
+  civilian_identity: Nobita's caretaker robot
+  quality_of_life: Good
+
+- name: Gian
+  franchise: Doraemon
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8262-N2Lsf46EjZBf.png
+  alias: Takeshi Goda
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '10'
+  power: No powers. The neighborhood bully, big and strong for his age, with a terrible singing
+    voice he is proud of. He is loyal to his friends when it counts.
+  appearance: Average (big and stocky)
+  civilian_identity: Elementary school student, helps at his family's shop
+  quality_of_life: Good
+
+- name: Nobita Nobi
+  franchise: Doraemon
+  cost: 2
+  image: https://static.wikia.nocookie.net/doraemon/images/6/62/NobitaNobi2005R.png/revision/latest?cb=20260806024520&path-prefix=en
+  alias: Nobita
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '10'
+  power: No powers. Lazy and bad at school and sports, but a superb marksman, an expert at
+    cat's cradle and a very fast sleeper. He is kind and surprisingly brave when his friends
+    are in danger.
+  appearance: Average (round glasses)
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Shizuka Minamoto
+  franchise: Doraemon
+  cost: 1
+  image: https://static.wikia.nocookie.net/doraemon/images/7/7c/ShizukaMinamoto2005R.png/revision/latest?cb=20260806024519&path-prefix=en
+  alias: Shizuka
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '10'
+  power: No powers. A kind, smart and well-liked girl who loves baths and sweet potatoes and
+    keeps the group together.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Suneo Honekawa
+  franchise: Doraemon
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8261-qGxKWau5iZrf.png
+  alias: Suneo
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: '10'
+  power: No powers. A rich boy who brags about his toys, follows Gian's lead and is good at
+    building models.
+  appearance: Average (pointed hair)
+  civilian_identity: Elementary school student
+  quality_of_life: Good (wealthy family)
+
+- name: Chrome
+  franchise: Dr Stone
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124145-EEvQmsj8jku4.png
+  alias: The Sorcerer
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teens
+  power: A self-taught villager scientist who discovered chemistry by experiment before meeting
+    Senku. He is clever, inventive and resourceful, and a strong scout and prospector.
+  appearance: Average
+  civilian_identity: Ishigami Village sorcerer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Gen Asagiri
+  franchise: Dr Stone
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b127445-oUCyS7Tl8l5D.png
+  alias: Gen
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '20'
+  power: A mentalist and magician who reads and manipulates people with ease, a master of
+    persuasion, psychology and lies.
+  appearance: Handsome
+  civilian_identity: Mentalist
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kohaku
+  franchise: Dr Stone
+  cost: 7
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124143-DABUFs3cPNrP.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: A village warrior with exceptional speed, agility and eyesight, one of the best fighters
+    of the stone world.
+  appearance: Beautiful
+  civilian_identity: Ishigami Village guard
+  quality_of_life: It Has its Ups and Downs
+
+- name: Ryusui Nanami
+  franchise: Dr Stone
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b145097-TYg5SshsyvUU.png
+  alias: Ryusui
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: No powers. A greedy heir of a wealthy family and a brilliant sailor and captain who
+    can read the wind and sea perfectly.
+  appearance: Handsome
+  civilian_identity: Ship captain
+  quality_of_life: Good
+
+- name: Senku Ishigami
+  franchise: Dr Stone
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124142-XUO1g7wRqkaT.png
+  alias: Senku
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 16 (plus 3700 years petrified)
+  power: No superhuman power, but a genius scientist with an encyclopedic knowledge of chemistry,
+    physics and engineering who can rebuild technology from raw materials. He counted every
+    second of his petrification and is a cunning planner.
+  appearance: Handsome (spiky green-tipped hair)
+  civilian_identity: Chief of the Kingdom of Science
+  quality_of_life: It Has its Ups and Downs (rebuilding civilization)
+
+- name: Taiju Oki
+  franchise: Dr Stone
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124146-TeXd4r0upuIX.jpg
+  alias: Taiju
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: No powers, but near-limitless stamina and endurance, able to work day and night and
+    shrug off blows. He refuses to hit anyone and protects his friends with his body.
+  appearance: Average (big and strong)
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Tsukasa Shishio
+  franchise: Dr Stone
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124144-KOjcmhunbvYn.png
+  alias: The Strongest Primate High Schooler
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: The strongest human fighter of the new stone world, able to kill a lion barehanded
+    and split trees with his blows. He is a peak human martial artist and a charismatic leader.
+  appearance: Handsome
+  civilian_identity: Leader of the Tsukasa Empire
+  quality_of_life: It Has its Ups and Downs
+
+- name: Selene
+  franchise: Dragon's Dogma
+  cost: 8
+  image: https://static.wikia.nocookie.net/dragonsdogma/images/4/4e/SELENE.png/revision/latest?cb=20121012152653
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: A young witch of the Witchwood with talent for magic and knowledge of herbs. She
+    is innocent of the outside world.
+  appearance: Beautiful
+  civilian_identity: Witch
+  quality_of_life: Poor (lives in isolation)
+
+- name: Donkey
+  franchise: Dreamworks
+  cost: 1
+  image: https://upload.wikimedia.org/wikipedia/en/6/6c/Donkey_%28Shrek%29.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A talking donkey with no real combat ability, but loyal, fast-talking and brave when
+    it counts.
+  appearance: Inhuman (a donkey)
+  civilian_identity: Shrek's best friend
+  quality_of_life: Good
+
+- name: Fiona
+  franchise: Dreamworks
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/b/b9/Princess_Fiona.png
+  alias: Princess Fiona
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: A princess under a curse that made her an ogre, and a skilled martial artist who
+    can defeat a band of outlaws alone. She is strong and tough in ogre form.
+  appearance: Beautiful (can be an ogre or human)
+  civilian_identity: Princess of Far Far Away
+  quality_of_life: Good
+
+- name: Po
+  franchise: Dreamworks
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/3/3d/Po_from_DreamWorks_Animation%27s_Kung_Fu_Panda.png
+  alias: The Dragon Warrior
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A panda and the Dragon Warrior, a kung fu master who mastered inner peace and chi.
+    He can fight many warriors at once and defeat spirit-world warlords.
+  appearance: Cute (giant panda)
+  civilian_identity: Noodle cook, Dragon Warrior
+  quality_of_life: Good
+
+- name: Shrek
+  franchise: Dreamworks
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/4/4d/Shrek_%28character%29.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: An ogre of great strength and toughness who can fight a crowd of knights alone. He
+    is grumpy and wants to be left alone, but has a big heart.
+  appearance: Ugly (a green ogre)
+  civilian_identity: Swamp owner
+  quality_of_life: Good
+
+- name: Akemi Soryuin
+  franchise: Dumbbell Nan-Kilo
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b132857-1fTfrnbXlVrg.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: No powers. A wealthy and popular student council president with a passion for muscles
+    and very deep knowledge of training.
+  appearance: Beautiful
+  civilian_identity: High school student council president
+  quality_of_life: Good
+
+- name: Hibiki Sakura
+  franchise: Dumbbell Nan-Kilo
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b132856-nLEuC5fQnVRK.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: No powers. A cheerful high school girl with a big appetite who joins the gym to lose
+    weight and grows fit and strong through training.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Machio Naruzo
+  franchise: Dumbbell Nan-Kilo
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n132859-I36qJrV7Teqc.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: No powers. A gym trainer with a massively muscled body who teaches fitness with great
+    patience.
+  appearance: Handsome (very muscular)
+  civilian_identity: Gym trainer
+  quality_of_life: Good
+
+- name: Chani
+  franchise: Dune
+  cost: 7
+  image: https://upload.wikimedia.org/wikipedia/en/1/16/Zendaya_as_Chani_%28Dune_2021%29.jpg
+  alias: Sihaya
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teens
+  power: A Fremen warrior who can survive in the deep desert, fight and ride sandworms.
+  appearance: Beautiful (blue eyes from spice)
+  civilian_identity: Fremen warrior
+  quality_of_life: It Has its Ups and Downs
+
+- name: Duncan Idaho
+  franchise: Dune
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/c/c2/Jason_Momoa_Duncan_Idaho.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A Swordmaster of the Ginaz and one of the finest fighters in the empire, fiercely
+    loyal to House Atreides.
+  appearance: Handsome
+  civilian_identity: Swordmaster of House Atreides
+  quality_of_life: Good
+
+- name: Feyd-Rautha
+  franchise: Dune
+  cost: 9
+  image: https://upload.wikimedia.org/wikipedia/en/c/c0/Sting-FeydRautha.jpg
+  alias: Feyd-Rautha Harkonnen
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A cunning and cruel heir of House Harkonnen, a trained gladiator who fights with
+    poison and blades.
+  appearance: Handsome
+  civilian_identity: Heir of House Harkonnen
+  quality_of_life: Good
+
+- name: Gurney Halleck
+  franchise: Dune
+  cost: 9
+  image: https://upload.wikimedia.org/wikipedia/en/e/e0/Gurney_Halleck-Patrick_Stewart_%281984%29.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A warmaster of House Atreides, an expert fighter and weapons teacher who plays the
+    baliset.
+  appearance: Ugly (scarred face)
+  civilian_identity: Warmaster of House Atreides
+  quality_of_life: Good
+
+- name: Lady Jessica
+  franchise: Dune
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/b/b6/Lady_Jessica_-_Rebecca_Ferguson_%282021%29.png
+  alias: Jessica Atreides
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Mid 30s
+  power: A Bene Gesserit adept with the Voice, perfect body control and deadly unarmed combat,
+    who can read people with uncanny skill. She later becomes a Reverend Mother of the Fremen.
+  appearance: Beautiful
+  civilian_identity: Concubine of the Duke
+  quality_of_life: It Has its Ups and Downs
+
+- name: Paul Atreides
+  franchise: Dune
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/en/f/ff/Timoth%C3%A9e_Chalamet_as_Paul_Atreides_%28Dune_2021%29.jpg
+  alias: Muad'Dib, Usul, Kwisatz Haderach
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '15'
+  power: Trained by the Bene Gesserit, a Mentat and a swordmaster, with the Voice and great
+    control of his body. The spice awakens his prescience, letting him see possible futures,
+    and he becomes the leader of the Fremen.
+  appearance: Handsome
+  civilian_identity: Heir of House Atreides
+  quality_of_life: It Has its Ups and Downs
+
+- name: Vladimir Harkonnen
+  franchise: Dune
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/2/2d/Baron_Harkonnen-John_Schoenherr-Illustrated_Dune_%281978%29.jpg
+  alias: The Baron
+  alignment: Neutral Evil
+  gender: Male
+  sex: Male
+  age: Old
+  power: No combat skills, floats with suspensors due to obesity. A brilliant and vicious
+    schemer with vast wealth, spies and armies.
+  appearance: Hideous (grotesquely obese)
+  civilian_identity: Baron of House Harkonnen
+  quality_of_life: Good
+
+- name: Anri Sonohara
+  franchise: Durarara!!
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24594-SQbcpxLBiTm5.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: The wielder of Saika, a cursed sword that lives in her body and can control anyone
+    it cuts. She is a skilled swordswoman with the blade.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Celty Sturluson
+  franchise: Durarara!!
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b28331-At0Nz4p6qZHx.jpg
+  alias: The Black Rider, Headless Rider
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 20 years in Japan
+  power: An Irish dullahan with no head, who commands her shadow to form blades, armor and
+    a scythe, and rides a living motorcycle. She is very tough and nearly impossible to kill.
+  appearance: Inhuman (headless, black biker suit)
+  civilian_identity: Courier
+  quality_of_life: Good
+
+- name: Izaya Orihara
+  franchise: Durarara!!
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24596-IKSguezbPH9D.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '23'
+  power: An information broker, a master manipulator who knows everything in Ikebukuro. He
+    is agile and skilled with a knife.
+  appearance: Handsome
+  civilian_identity: Information broker
+  quality_of_life: Good
+
+- name: Masaomi Kida
+  franchise: Durarara!!
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24593-vACD1zDsDSkT.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: No powers. The former leader of the Yellow Scarves gang, a cheerful and charismatic
+    boy who fights well in street brawls.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Mikado Ryuugamine
+  franchise: Durarara!!
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24592-TS71Pz7B0bNy.png
+  alias: Tanaka Taro
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '15'
+  power: No powers. The founder of the Dollars, a hidden gang of thousands of people, with
+    a talent for organization and a thirst for the extraordinary.
+  appearance: Average
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Shinra Kishitani
+  franchise: Durarara!!
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24597-bwi62765fT0I.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '23'
+  power: No powers. An underground doctor who treats those who can't go to hospital. Highly
+    skilled in surgery.
+  appearance: Handsome
+  civilian_identity: Underground doctor
+  quality_of_life: Good
+
+- name: Shizuo Heiwajima
+  franchise: Durarara!!
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24595-GIy3ql42WQfY.png
+  alias: The Strongest Man in Ikebukuro
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '23'
+  power: A man with monstrous strength who throws vending machines and street signs, and shrugs
+    off knives and bullets. He has a violent temper.
+  appearance: Handsome (bartender suit and sunglasses)
+  civilian_identity: Debt collector bodyguard
+  quality_of_life: It Has its Ups and Downs
+
+- name: Simon Brezhnev
+  franchise: Durarara!!
+  cost: 9
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b27889-MiEsi3Wf7sxE.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A huge Russian trained in martial arts who can fight Shizuo to a standstill, a peacekeeper
+    of Ikebukuro.
+  appearance: Handsome (huge)
+  civilian_identity: Sushi restaurant worker
+  quality_of_life: Good
+
+- name: Vandalieu
+  franchise: The Death Mage Doesn't Want A Fourth Time
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b274306-gNHVbaA0UUsB.png
+  alias: Vandalieu Zakkart
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Child at the start
+  power: A reincarnated dhampir with unlimited mana and death magic, long believed lost. He
+    creates and commands undead, reshapes life and grows into a figure of worship among the
+    races persecuted by the Alda faction.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: Poor (hunted by the gods of Alda)
+
+- name: Kokomi Teruhashi
+  franchise: The Disastrous Life of Saiki K
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90109-hr98ksrKzMOe.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The perfect pretty girl, whose beauty makes everyone around her bend over backwards
+    for her. She is incredibly lucky. She is not as perfect inside as she seems.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Kusuke Saiki
+  franchise: The Disastrous Life of Saiki K
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b126506-4Mmjj8hB9Uu6.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Kusuo's older brother, a genius inventor who builds devices that can restrain psychic
+    power. He is a technological genius but has no powers. He is obsessed with surpassing
+    his brother.
+  appearance: Handsome
+  civilian_identity: Researcher
+  quality_of_life: Good
+
+- name: Kusuo Saiki
+  franchise: The Disastrous Life of Saiki K
+  cost: 58
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90107-ZULW5HlPX1uU.png
+  alias: Saiki K
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: '16'
+  power: 'A psychic born with almost every power imaginable: telepathy, telekinesis, teleportation,
+    clairvoyance, precognition, petrification, resurrection and more. He could destroy the
+    world with ease. He just wants a quiet life.'
+  appearance: Handsome (pink hair and antennas)
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Mikoto Aiura
+  franchise: The Disastrous Life of Saiki K
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b126507-v3VYMGGttk9n.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A psychic who can see auras. She can perform exorcisms and tell fortunes. She has
+    a crush on Saiki.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Reita Toritsuka
+  franchise: The Disastrous Life of Saiki K
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90111-35AxG01jRTxm.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A medium who can see and talk to spirits and possess others with the help of ghosts.
+    He is a pervert. He means well sometimes.
+  appearance: Attractive
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Riki Nendo
+  franchise: The Disastrous Life of Saiki K
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90108-BJYQbUaMLS7G.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A dimwitted but kind classmate whose mind is so empty Saiki cannot read it. He is
+    very strong for a normal human and has a good heart.
+  appearance: Average (mohawk)
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Shun Kaido
+  franchise: The Disastrous Life of Saiki K
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90112-KVRcvbKBKLxY.png
+  alias: Jet Black Wings
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A classmate with chuunibyou, who believes he is the Jet Black Wings fighting the
+    Dark Reunion. He has no powers. He is brave in his own way.
+  appearance: Attractive
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Aaravos
+  franchise: The Dragon Prince
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/3/3b/Aaravos_from_The_Dragon_Prince.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Thousands of years
+  power: An ancient Startouch elf and the greatest mage of his world, master of star magic
+    and dark magic, who manipulates events from his prison for centuries. He is one of the
+    most powerful beings in Xadia.
+  appearance: Beautiful (dark skin covered in stars)
+  civilian_identity: None
+  quality_of_life: Bad (imprisoned)

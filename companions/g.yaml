@@ -1,0 +1,1201 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Hachiro Oka
+  franchise: Gantz
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b28703-nemf5F3W5HtY.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Over 30
+  power: Oka is the strongest Gantz fighter in Osaka, who has cleared the game many times.
+    He pilots hard suits and giant robots and has defeated the toughest aliens.
+  appearance: Average
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Izumi Shion
+  franchise: Gantz
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n5518-fP3ZlcW4tiDa.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '17'
+  power: Izumi is a deadly fighter and swordsman who mastered the Gantz suit and weapons.
+    He seeks out battle and does not care who dies.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Poor
+
+- name: Joichiro Nishi
+  franchise: Gantz
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5519-hShgcXNVMUEz.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '14'
+  power: Nishi is a veteran of Gantz who knows its rules well and uses the stealth and weapons
+    of the suit coldly. He cares only for his own survival.
+  appearance: Average
+  civilian_identity: Middle school student
+  quality_of_life: Poor
+
+- name: Kei Kurono
+  franchise: Gantz
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2867-So343NC24fTM.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: Kurono uses the Gantz suit for superhuman strength and durability and fights with
+    Gantz guns and swords. He becomes a fearless and clever leader of the Tokyo team.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Poor (forced into the game)
+
+- name: Masaru Kato
+  franchise: Gantz
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n3111-ndAzAa5N4gEh.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: Kato uses the Gantz suit and weapons and is deeply compassionate, always trying to
+    save everyone. He is brave and leads people through the missions.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Poor (forced into the game)
+
+- name: Reika Shimohira
+  franchise: Gantz
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5523-ctPgXRMABCR6.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Reika is a popular model who becomes an experienced Gantz fighter, skilled with the
+    guns and suit. She stays calm and reliable in missions.
+  appearance: Beautiful
+  civilian_identity: Model, gravure idol
+  quality_of_life: Poor (forced into the game)
+
+- name: Berg Katze
+  franchise: Gatchaman Crowds
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b18896-TwR7peHFNRsi.png
+  alignment: Chaotic Evil
+  gender: None
+  sex: None
+  age: Unknown
+  power: Berg Katze is an alien who copies others, steals their faces and voices and spreads
+    chaos through people online. It feeds on malice and has destroyed other worlds this way.
+  appearance: Inhuman (alien with a shifting face)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Joe Hibiki
+  franchise: Gatchaman Crowds
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b85157-zYMjpi1YC2B7.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: Joe is a veteran Gatchaman with fast combat skills, fighting with bladed weapons
+    in his suit. He is laid back but tough.
+  appearance: Handsome
+  civilian_identity: Tax office worker, Gatchaman
+  quality_of_life: Okay
+
+- name: O.D.
+  franchise: Gatchaman Crowds
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b86165-qJG3LEnIbxrr.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: O.D. is an alien and the strongest Gatchaman, whose power is so great it could destroy
+    a city if unleashed. He is flamboyant and caring.
+  appearance: Handsome
+  civilian_identity: Gatchaman
+  quality_of_life: Good
+
+- name: Rui Ninomiya
+  franchise: Gatchaman Crowds
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b86171-F2mS301lXdk2.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: Rui is a genius programmer who created the social network GALAX. He later receives
+    a NOTE of his own and becomes a Gatchaman.
+  appearance: Beautiful
+  civilian_identity: Student, founder of GALAX
+  quality_of_life: Good
+
+- name: Sugane Tachibana
+  franchise: Gatchaman Crowds
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b85155-KNVPglodbLQA.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: Sugane uses his NOTE to transform into a Gatchaman suit, fighting with a sword and
+    able to fly. He is earnest and devoted to the rules.
+  appearance: Handsome
+  civilian_identity: Gatchaman
+  quality_of_life: Okay
+
+- name: Batou
+  franchise: Ghost In The Shell
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2653.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Batou is a heavily cyberized veteran with enhanced strength and eyes, good with big
+    guns. He is loyal and protective.
+  appearance: Handsome (cybernetic eyes)
+  civilian_identity: Section 9 agent
+  quality_of_life: Okay
+
+- name: Daisuke Aramaki
+  franchise: Ghost In The Shell
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n2677-lPWyWsFWTJhp.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Late 60s
+  power: Aramaki has no combat power but is a master of politics and strategy.
+  appearance: Average (elderly)
+  civilian_identity: Chief of Section 9
+  quality_of_life: Good
+
+- name: Motoko Kusanagi
+  franchise: Ghost In The Shell
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1795-vKakY5aXVyCl.jpg
+  alias: The Major
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Unknown (looks mid 20s)
+  power: Motoko has a full cyborg body with superhuman strength, speed and optical camouflage.
+    She is one of the best hackers in the world and a brilliant tactician.
+  appearance: Beautiful
+  civilian_identity: Major of Public Security Section 9
+  quality_of_life: Okay
+
+- name: Saito
+  franchise: Ghost In The Shell
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2656.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Saito is an expert sniper with a cybernetic eye that links to satellites for perfect
+    aim.
+  appearance: Average
+  civilian_identity: Section 9 agent
+  quality_of_life: Okay
+
+- name: Tachikoma
+  franchise: Ghost In The Shell
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/2/2e/Tatikoma_B2.jpg
+  alignment: Neutral Good
+  gender: None
+  sex: None
+  age: Unknown
+  power: The Tachikomas are spider-like thinking tanks with heavy weapons and childlike personalities.
+    They share experiences and are growing individuality.
+  appearance: Inhuman (spider tank)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Togusa
+  franchise: Ghost In The Shell
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2654.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: Togusa is a former detective with barely any cybernetics. He is a sharp investigator
+    and a decent marksman.
+  appearance: Handsome
+  civilian_identity: Section 9 agent
+  quality_of_life: Good (family man)
+
+- name: Egon Spengler
+  franchise: Ghostbusters
+  cost: 6
+  image: https://upload.wikimedia.org/wikipedia/en/3/37/Harold_Ramis_as_Egon_Spengler.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Egon is the genius who built the proton packs, traps and PKE meters. He is calm and
+    brilliant at the science of ghosts.
+  appearance: Average
+  civilian_identity: Ghostbuster
+  quality_of_life: Good
+
+- name: Janine Melnitz
+  franchise: Ghostbusters
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/5/5c/Janine_Melnitz_%28Annie_Potts%29.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 30s
+  power: Janine has no powers, but she is a sharp secretary and occasionally joins in the
+    ghostbusting.
+  appearance: Attractive
+  civilian_identity: Secretary at Ghostbusters
+  quality_of_life: Okay
+
+- name: Peter Venkman
+  franchise: Ghostbusters
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/4/4f/Peter_Venkman_%28Bill_Murray%29.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Venkman is a parapsychologist who fights ghosts with a proton pack and trap. He is
+    witty and has little real science but lots of charm.
+  appearance: Handsome
+  civilian_identity: Ghostbuster
+  quality_of_life: Good
+
+- name: Ray Stantz
+  franchise: Ghostbusters
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/6/60/Ray_Stantz_%28Dan_Aykroyd%29.jpg
+  alias: Ray
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Ray is a parapsychologist and occult expert who uses ghostbusting gear. He is enthusiastic
+    and knows much about ghosts.
+  appearance: Average
+  civilian_identity: Ghostbuster
+  quality_of_life: Good
+
+- name: Slimer
+  franchise: Ghostbusters
+  cost: 4
+  image: https://upload.wikimedia.org/wikipedia/en/7/7c/Slimer_%28Ghostbusters_1984_film_character%29.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: Slimer is a green ghost who can fly, pass through walls and slime people. He is gluttonous
+    and mischievous but friendly.
+  appearance: Inhuman (green ghost)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Winston Zeddemore
+  franchise: Ghostbusters
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/53/Winston_Zeddemore_%28Ernie_Hudson%29.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: Winston is a practical and brave Ghostbuster using proton gear. He is steady and
+    reliable.
+  appearance: Average
+  civilian_identity: Ghostbuster
+  quality_of_life: Good
+
+- name: Helian
+  franchise: Girls Frontline
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b186347-z5J5tzZWybTU.png
+  alias: Helianthus
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: Helian has no combat ability but is a capable tactical officer and the commander's
+    superior.
+  appearance: Beautiful
+  civilian_identity: Griffin officer
+  quality_of_life: Okay
+
+- name: Kalina
+  franchise: Girls Frontline
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b184836-J1KNKw4hgMNR.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Kalina has no combat power; she is the logistics officer who keeps the commander
+    supplied with resources.
+  appearance: Cute
+  civilian_identity: Griffin logistics officer
+  quality_of_life: Good
+
+- name: Persica
+  franchise: Girls Frontline
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b184831-uKU9NW4zySlM.png
+  alias: Persicaria
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Early 30s
+  power: Persica is the head researcher at 16LAB, a brilliant engineer who designed the AR
+    Team. She has no combat skill.
+  appearance: Attractive
+  civilian_identity: Head researcher of 16LAB
+  quality_of_life: Okay
+
+- name: Springfield
+  franchise: Girls Frontline
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b135785-3mi7PTZSoFSW.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: Springfield is a T-Doll, an android armed with a rifle and sniper skill. She is kind
+    and gentle.
+  appearance: Beautiful
+  civilian_identity: T-Doll
+  quality_of_life: Good
+
+- name: Julius Visconti
+  franchise: God Eater
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b219221-bj4qnM3E157i.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: Julius is the leader of Blood, a God Eater with the blood power to strengthen his
+    team. He is a skilled fighter.
+  appearance: Handsome
+  civilian_identity: God Eater captain of Blood
+  quality_of_life: Okay
+
+- name: Kota Fujiki
+  franchise: God Eater
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/88931-CmcPq4HD6ZhB.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: Kota is a God Eater using a gun God Arc, cheerful and loyal to his team.
+  appearance: Average
+  civilian_identity: God Eater
+  quality_of_life: Okay
+
+- name: Sakuya Tachibana
+  franchise: God Eater
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/88934-HPuAH9Ilg309.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '21'
+  power: Sakuya is a God Eater who uses a sniper God Arc and heals her teammates with bullets.
+    She is calm and kind.
+  appearance: Beautiful
+  civilian_identity: God Eater
+  quality_of_life: Okay
+
+- name: Shio
+  franchise: God Eater
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/44407.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown (appears a child)
+  power: Shio is a humanoid Aragami who can eat nearly anything and learn rapidly. She is
+    innocent and curious, though very dangerous.
+  appearance: Cute (pale skin)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Soma Schicksal
+  franchise: God Eater
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/44391.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Soma is a God Eater with Oracle cells from birth, making him stronger and tougher
+    than others. He wields a huge God Arc.
+  appearance: Handsome
+  civilian_identity: God Eater
+  quality_of_life: Poor (outcast)
+
+- name: Anguirus
+  franchise: Godzilla Franchise
+  cost: 32
+  image: https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/f/f8/Singular_Point_Anguirus_infobox.png
+  alignment: Neutral Good
+  gender: Male
+  sex: None
+  age: Ancient
+  power: A giant spiked ankylosaur-like kaiju and Godzilla's most loyal friend. He is incredibly
+    tough and tenacious, fights with his teeth and spiked shell, and can curl into a rolling
+    ball to attack. He never gives up, even against hopeless odds.
+  appearance: Inhuman (giant spiked quadruped)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: King Ghidorah
+  franchise: Godzilla Franchise
+  cost: 58
+  image: https://upload.wikimedia.org/wikipedia/commons/d/d1/GT3HM_-_King_Ghidorah_on_the_rampage_%28cropped%29.jpg
+  alias: Monster Zero
+  alignment: Chaotic Evil
+  gender: Male
+  sex: None
+  age: Ancient
+  power: A colossal three-headed golden dragon from space and one of Godzilla's greatest enemies.
+    It fires gravity beams from its mouths, flies, and is in some versions able to regenerate
+    lost heads and control other monsters. It has wiped out entire planets' civilizations.
+  appearance: Inhuman (three-headed golden dragon)
+  civilian_identity: None
+  quality_of_life: Good (unchallenged apex predator)
+
+- name: Kong
+  franchise: Godzilla Franchise
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/commons/3/30/King_Kong_1933_Promotional_Image.png
+  alias: King Kong
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The giant ape guardian of Skull Island. He is immensely strong, intelligent and able
+    to use tools and weapons, and he has fought Godzilla himself. He protects humans he cares
+    for.
+  appearance: Inhuman (giant ape)
+  civilian_identity: King of Skull Island
+  quality_of_life: It Has its Ups and Downs (last of his kind)
+
+- name: Mechagodzilla
+  franchise: Godzilla Franchise
+  cost: 48
+  image: https://upload.wikimedia.org/wikipedia/en/f/f6/Mechagodzilla_original_Showa_version.jpg
+  alias: Kiryu
+  alignment: Lawful Neutral
+  gender: None
+  sex: None
+  age: Varies by version
+  power: A giant robotic Godzilla built either by aliens or by humanity to fight the King
+    of the Monsters. It is armed with eye beams, missiles, energy cannons and heavy armor,
+    and in its strongest forms it can match or beat Godzilla himself.
+  appearance: Inhuman (giant robot Godzilla)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Miki Saegusa
+  franchise: Godzilla Franchise
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d3/Miki_Saegusa_1995.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens to 20s
+  power: A powerful psychic who can sense kaiju from far away and, with effort, telepathically
+    push or influence Godzilla. She has no combat power of her own but is invaluable for tracking
+    and understanding monsters.
+  appearance: Beautiful
+  civilian_identity: Psychic working with the anti-Godzilla forces
+  quality_of_life: Okay
+
+- name: Rodan
+  franchise: Godzilla Franchise
+  cost: 35
+  image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Rodan_half_size_flying_model.png
+  alias: Radon
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: None
+  age: Ancient
+  power: A giant pterosaur kaiju who flies at supersonic speed, and the shockwaves of his
+    passing flatten cities. In some versions he is born in a volcano, burns with molten heat
+    and can fire a beam. He is often an ally of Godzilla.
+  appearance: Inhuman (giant pterosaur)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Djeeta
+  franchise: Granblue Fantasy
+  cost: 32
+  image: https://s4.anilist.co/file/anilistcdn/character/large/121146-SemAMKsGwffw.jpg
+  alias: Captain, Singularity
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: The Captain of the Grandcypher and a Singularity whose life is bound to Lyria's.
+    She can take up almost any weapon and class, learns quickly from everyone she meets, and
+    fights alongside summons and primal beasts. She has faced primarchs and gods and won.
+  appearance: Cute
+  civilian_identity: Captain of the Grandcypher
+  quality_of_life: Good (surrounded by a huge, loyal crew)
+
+- name: Gran
+  franchise: Granblue Fantasy
+  cost: 32
+  image: https://s4.anilist.co/file/anilistcdn/character/large/121146-SemAMKsGwffw.jpg
+  alias: Captain, Singularity
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: The Captain of the Grandcypher and a Singularity whose life is bound to Lyria's.
+    He can take up almost any weapon and class, learns quickly from everyone he meets, and
+    fights alongside summons and primal beasts. He has faced primarchs and gods and won.
+  appearance: Handsome
+  civilian_identity: Captain of the Grandcypher
+  quality_of_life: Good (surrounded by a huge, loyal crew)
+
+- name: Io
+  franchise: Granblue Fantasy
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/121148-shtYeK2BE5rL.jpg
+  alias: Io Euclase
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Around 12
+  power: A young but talented mage who studied under a powerful wizard. She can cast strong
+    elemental spells, especially ice, and is a valuable support in combat.
+  appearance: Cute
+  civilian_identity: Mage, crew member of the Grandcypher
+  quality_of_life: Good
+
+- name: Katalina
+  franchise: Granblue Fantasy
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b121144-60TxJqJS3Lj1.png
+  alias: Katalina Aryze
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A former Erste Imperial knight and skilled swordswoman who betrayed the Empire to
+    protect Lyria. She can raise protective barriers and call on the summon Ares.
+  appearance: Beautiful
+  civilian_identity: Knight, crew member of the Grandcypher
+  quality_of_life: Good
+
+- name: Lyria
+  franchise: Granblue Fantasy
+  cost: 38
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b121143-mXbErbUjW2M8.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Around 14
+  power: A girl with the power to commune with and command primal beasts, including world-shaking
+    ones like Bahamut. This is the reason the Empire hunts her. She is not a fighter herself,
+    and using her power exhausts her.
+  appearance: Cute
+  civilian_identity: Crew member of the Grandcypher
+  quality_of_life: It Has its Ups and Downs (hunted by the Empire)
+
+- name: Rackam
+  franchise: Granblue Fantasy
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b121147-mxKqCnZbN1ps.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: The helmsman of the Grandcypher and a first-rate airship pilot and mechanic. He is
+    also a capable fighter with a gun.
+  appearance: Handsome
+  civilian_identity: Helmsman of the Grandcypher
+  quality_of_life: Good
+
+- name: Rosetta
+  franchise: Granblue Fantasy
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/121150-dMhBzEOcjKDp.jpg
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Centuries
+  power: A primal beast who takes the form of a woman and commands roses and thorns. She is
+    a skilled fighter with a dagger, far older than she looks, and strong enough to face imperial
+    forces alone.
+  appearance: Beautiful
+  civilian_identity: Crew member of the Grandcypher
+  quality_of_life: Okay
+
+- name: Vyrn
+  franchise: Granblue Fantasy
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/121145-3NwwZ1dADUSs.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A small red dragon who can fly and talk, and insists he is not a lizard. He has little
+    combat power, but has a connection to Bahamut.
+  appearance: Cute
+  civilian_identity: Crew member of the Grandcypher
+  quality_of_life: Good
+
+- name: Achilles
+  franchise: Greek Mythology
+  cost: 32
+  image: https://upload.wikimedia.org/wikipedia/commons/b/ba/Achilles_fighting_against_Memnon_Leiden_Rijksmuseum_voor_Oudheden.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: The greatest warrior of the Trojan War, son of the sea nymph Thetis. He is almost
+    invulnerable everywhere but his heel and can kill armies of men alone. His pride and rage
+    are as legendary as his skill.
+  appearance: Handsome
+  civilian_identity: Prince of the Myrmidons
+  quality_of_life: Good
+
+- name: Artemis
+  franchise: Greek Mythology
+  cost: 52
+  image: https://upload.wikimedia.org/wikipedia/commons/0/03/Diane_de_Versailles_-_Mus%C3%A9e_du_Louvre_AGER_Ma_589.jpg
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Immortal
+  power: Goddess of the hunt, wilderness and the moon. She is a peerless archer whose arrows
+    never miss, and she protects young women and wild animals, punishing harshly anyone who
+    offends her.
+  appearance: Beautiful
+  civilian_identity: Goddess of the hunt
+  quality_of_life: Good
+
+- name: Hades
+  franchise: Greek Mythology
+  cost: 55
+  image: https://upload.wikimedia.org/wikipedia/commons/3/39/Persephone_Hades_BM_Vase_E82_%28cropped%29.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Immortal
+  power: Lord of the Underworld and the dead. He commands the souls of the departed, owns
+    great wealth beneath the earth and wears a helm that makes him invisible.
+  appearance: Handsome (dark, solemn)
+  civilian_identity: Ruler of the Underworld
+  quality_of_life: Okay
+
+- name: Heracles
+  franchise: Greek Mythology
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg
+  alias: Hercules
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The son of Zeus and the greatest of the Greek heroes. His strength surpasses any
+    mortal's, enough to strangle the Nemean Lion, hold up the sky and wrestle death. He is
+    a peerless fighter and archer.
+  appearance: Handsome (massively muscled)
+  civilian_identity: Hero
+  quality_of_life: It Has its Ups and Downs (persecuted by Hera)
+
+- name: Hermes
+  franchise: Greek Mythology
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/commons/d/d0/Hermes_Ingenui_Pio-Clementino_Inv544.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Immortal
+  power: Messenger of the gods, god of travelers, thieves and trade. He moves faster than
+    anything with his winged sandals, guides souls to the Underworld and is the cleverest
+    trickster on Olympus.
+  appearance: Handsome
+  civilian_identity: Messenger of the gods
+  quality_of_life: Good
+
+- name: Medusa
+  franchise: Greek Mythology
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/commons/9/98/Gorgona_pushkin.jpg
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Adult
+  power: A Gorgon with snakes for hair. Anyone who looks at her face is turned to stone, and
+    her blood has both deadly and healing properties.
+  appearance: Inhuman (snake-haired Gorgon)
+  civilian_identity: None
+  quality_of_life: Terrible (cursed and hunted)
+
+- name: Odysseus
+  franchise: Greek Mythology
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/commons/b/b4/Head_Odysseus_MAR_Sperlonga.jpg
+  alias: Ulysses
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The cleverest of the Greek heroes and the mind behind the Trojan Horse. He is a skilled
+    warrior and archer, but his real strength is cunning, persuasion and endurance.
+  appearance: Handsome
+  civilian_identity: King of Ithaca
+  quality_of_life: It Has its Ups and Downs (cursed by Poseidon)
+
+- name: Gwen
+  franchise: Guild Wars
+  cost: 15
+  image: https://wiki.guildwars.com/images/9/94/Gwen_wallpaper.jpg
+  alias: Gwen Thackeray
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: A human mesmer from Ascalon whose illusion magic confuses, drains and punishes enemies.
+    She survived the Charr invasion and hates the Charr deeply.
+  appearance: Beautiful
+  civilian_identity: Adventurer
+  quality_of_life: It Has its Ups and Downs (survivor of the Searing)
+
+- name: Ayase Shinomiya
+  franchise: Guilty Crown
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43281-KRzz5zmmrcC5.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: Although she cannot walk, she is one of the best Endlave pilots in Funeral Parlor
+    and a skilled tactician.
+  appearance: Beautiful
+  civilian_identity: Resistance member, mecha pilot
+  quality_of_life: Poor (uses a wheelchair)
+
+- name: Gai Tsutsugami
+  franchise: Guilty Crown
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43279-LFT3GGDngMoH.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: The charismatic leader of Funeral Parlor and a brilliant tactician and fighter. He
+    later takes on great power over the Apocalypse Virus himself.
+  appearance: Handsome
+  civilian_identity: Leader of Funeral Parlor
+  quality_of_life: It Has its Ups and Downs
+
+- name: Inori Yuzuriha
+  franchise: Guilty Crown
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43280-dxRTpIioqSg7.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Around 17
+  power: A singer and Funeral Parlor member who is an agile, deadly fighter. Her Void is a
+    powerful crystalline sword, and she is deeply tied to the origin of the Apocalypse Virus.
+  appearance: Beautiful
+  civilian_identity: Singer of Egoist, resistance member
+  quality_of_life: Poor
+
+- name: Shu Ouma
+  franchise: Guilty Crown
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43278-qtyFTwAaLiLb.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: He possesses the Power of the King, which lets him pull a Void, a weapon or tool
+    formed from a person's heart, out of other people and use it. Later his power grows to
+    control the Apocalypse Virus itself, letting him crystallize others.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Tsugumi
+  franchise: Guilty Crown
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b43282-kYrfRKACKpkD.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: Funeral Parlor's hacker and information specialist. She can break into almost any
+    network the resistance needs.
+  appearance: Cute
+  civilian_identity: Resistance member
+  quality_of_life: Okay
+
+- name: Jung-Freud
+  franchise: Gunbuster
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3886-gv0HCaUhmYAN.jpg
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Teen
+  power: A Soviet ace pilot and Noriko's rival, renowned as one of the best pilots of her
+    generation.
+  appearance: Beautiful
+  civilian_identity: Space force pilot
+  quality_of_life: Okay
+
+- name: Kazumi Amano
+  franchise: Gunbuster
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3884-51XrejDbeVrj.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: 18 (at the start)
+  power: An elite pilot nicknamed Onee-sama, admired at the Okinawa Girls' Academy. She is
+    an excellent pilot and Noriko's partner in the Gunbuster.
+  appearance: Beautiful
+  civilian_identity: Space force pilot
+  quality_of_life: Good
+
+- name: Koichiro Ota
+  franchise: Gunbuster
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/3885.jpg
+  alias: Coach
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The stern coach who trains Noriko and Kazumi. He is a veteran pilot and strategist
+    but no longer fights.
+  appearance: Handsome
+  civilian_identity: Coach
+  quality_of_life: Poor (suffering from space sickness)
+
+- name: Noriko Takaya
+  franchise: Gunbuster
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/3497-nt9tYrKG0cFl.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: 16 (at the start)
+  power: A Top pilot who starts out clumsy but becomes one of humanity's greatest mecha pilots,
+    piloting the giant robot Gunbuster together with Kazumi. She has no powers of her own,
+    but her willpower and piloting skill are unmatched.
+  appearance: Cute
+  civilian_identity: Space force pilot
+  quality_of_life: It Has its Ups and Downs (time dilation separates her from everyone she
+    knows)
+
+- name: Kamina
+  franchise: Gurren Lagann
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2075-sWb5Xz76JWdX.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A fearless rebel who inspires everyone around him. He is a good fighter with a sword
+    and pilots the Gurren, but his real strength is his will and charisma.
+  appearance: Handsome
+  civilian_identity: Leader of Team Gurren
+  quality_of_life: Okay
+
+- name: Lordgenome
+  franchise: Gurren Lagann
+  cost: 48
+  image: https://s4.anilist.co/file/anilistcdn/character/large/5118.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The Spiral King who conquered the surface and kept humanity underground. He is a
+    powerful Spiral warrior and pilots the Gunmen Lazengann, capable of fighting on par with
+    the strongest heroes.
+  appearance: Handsome (imposing)
+  civilian_identity: Spiral King
+  quality_of_life: Good
+
+- name: Nia Teppelin
+  franchise: Gurren Lagann
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2761-FmSJGaW9WzYZ.png
+  alias: Nia
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: The daughter of Lordgenome, with a strong connection to the Anti-Spirals. She is
+    kind and brave but not a fighter.
+  appearance: Beautiful
+  civilian_identity: Princess
+  quality_of_life: It Has its Ups and Downs
+
+- name: Simon
+  franchise: Gurren Lagann
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2257-jnalsdnIX1vN.jpg
+  alias: Simon the Digger
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 14 to 21
+  power: A digger who becomes the pilot of Lagann and the strongest Spiral warrior in the
+    universe. His Spiral power grows with his will, letting him fuse with and power up other
+    machines and eventually fight on a galactic scale.
+  appearance: Handsome
+  civilian_identity: Digger, later leader of Team Dai-Gurren
+  quality_of_life: It Has its Ups and Downs
+
+- name: Viral
+  franchise: Gurren Lagann
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n2378-UcNU2Pm8MlB9.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A Beastman warrior designed to be immortal, fast and strong. He pilots Gunmen, later
+    joins Team Dai-Gurren, and can survive for eternity.
+  appearance: Handsome (shark-like Beastman)
+  civilian_identity: Soldier
+  quality_of_life: Okay
+
+- name: Yoko Littner
+  franchise: Gurren Lagann
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2063-7BKqQbrhtDD2.png
+  alias: Yoko
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: 14 to 21
+  power: An expert sniper with a long rifle and a skilled fighter. She helps bring Simon and
+    Kamina to the surface.
+  appearance: Beautiful
+  civilian_identity: Sniper, later teacher
+  quality_of_life: Okay
+
+- name: Agito Makishima
+  franchise: Guyver
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3045-QmZ9cLW7RpoP.png
+  alias: Guyver III
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '16'
+  power: The host of the Guyver Unit III, with the same biological armor and powers as Sho.
+    He is a cunning manipulator who infiltrates Chronos for his own goals.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Okay
+
+- name: Aptom
+  franchise: Guyver
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b20194-9apbesqavmqp.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A Zoanoid with the ability to absorb and mimic others' bodies and weapons. He regenerates
+    from almost anything and is obsessed with defeating the Guyver.
+  appearance: Inhuman (variable monster)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Mizuki Segawa
+  franchise: Guyver
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3046-rwqtDk4bLbCo.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A normal girl with no powers who supports Sho. She helps him keep his humanity.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Poor (caught in Chronos's war)
+
+- name: Sho Fukamachi
+  franchise: Guyver
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3044-iBZfYUA8x7AJ.png
+  alias: Guyver I
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: The host of the Guyver Unit I, a biological alien armor that grants him superhuman
+    strength, speed, flight, regeneration and weapons like the high-frequency blades and Mega
+    Smasher. He grows into one of the most powerful beings on Earth.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Poor (hunted by Chronos)
+
+- name: Jiang Cheng
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b130267-lxfJm8K1W2ml.png
+  alias: Jiang Wanyin, Sandu Shengshou
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: The leader of the Jiang clan of Yunmeng. He is a powerful cultivator and swordsman,
+    and his spiritual whip Zidian can lash spirits out of possessed bodies. He is proud, quick-tempered
+    and fiercely protective of his clan.
+  appearance: Handsome
+  civilian_identity: Sect leader of Yunmeng Jiang
+  quality_of_life: It Has its Ups and Downs (lost most of his family)
+
+- name: Jiang Yanli
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b130266-0Kt31mplJ0QQ.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A gentle young woman with little cultivation skill. She is a wonderful cook and the
+    emotional heart of her family.
+  appearance: Beautiful
+  civilian_identity: Eldest daughter of the Jiang clan
+  quality_of_life: Good
+
+- name: Jin Guangyao
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b142851-yyC9cfOzT2Q0.png
+  alias: Meng Yao, Lianfang-zun
+  alignment: Neutral Evil
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: The Chief Cultivator, a former brothel-born outsider who climbed to lead the Jin
+    clan. He has a near-perfect memory for the techniques of other sects and kills with a
+    garrote of fine strings. His true strength is scheming and politics.
+  appearance: Handsome
+  civilian_identity: Chief Cultivator, sect leader of Lanling Jin
+  quality_of_life: Good (powerful, but on a knife's edge)
+
+- name: Lan Wangji
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b127466-J3otX1gFDatJ.png
+  alias: Lan Zhan, Hanguang-jun
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: One of the strongest cultivators of his generation. He fights with the sword Bichen
+    and his guqin, whose music can attack, bind or question spirits. He is stoic, rule-abiding
+    and unshakeably loyal.
+  appearance: Handsome
+  civilian_identity: Second Jade of the Lan clan
+  quality_of_life: Good
+
+- name: Lan Xichen
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b142849-113awHg3lRoX.png
+  alias: Lan Huan, Zewu-jun
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: The leader of the Lan clan of Gusu and one of the finest cultivators alive. He fights
+    with the sword Shuoyue and the xiao Liebing, whose music can subdue enemies. He is kind
+    and trusting, sometimes too much so.
+  appearance: Handsome
+  civilian_identity: Sect leader of Gusu Lan
+  quality_of_life: Good
+
+- name: Wei Wuxian
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b127465-vxaYSRgh7Rjf.png
+  alias: Wei Ying, Yiling Patriarch, Mo Xuanyu
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: The founder of demonic cultivation, who commands ghosts, fierce corpses and resentful
+    energy with his flute Chenqing. At his height he wielded the Stygian Tiger Seal and could
+    raise armies of the dead. He is also an inventive talisman maker and a skilled swordsman
+    when he wants to be.
+  appearance: Handsome
+  civilian_identity: Former head disciple of the Jiang clan
+  quality_of_life: Poor (feared and hated by most of the cultivation world)
+
+- name: Wen Ning
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b142934-syNPCwfu5yIs.png
+  alias: Wen Qionglin, Ghost General
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s (undead)
+  power: A fierce corpse who kept his mind, known as the Ghost General. He has immense strength
+    and durability, feels no pain and is nearly impossible to stop in battle. He is gentle
+    and loyal to Wei Wuxian.
+  appearance: Average (pale undead)
+  civilian_identity: None
+  quality_of_life: Poor (feared as a monster)
+
+- name: Xue Yang
+  franchise: The Grandmaster of Demonic Cultivation
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b162001-8ApoMC7u3cCN.png
+  alias: Xue Chengmei
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A vicious rogue cultivator and skilled swordsman who studied demonic cultivation
+    and can restore the fragments of the Stygian Tiger Seal. He creates and controls fierce
+    corpses and is utterly ruthless.
+  appearance: Handsome
+  civilian_identity: Rogue cultivator
+  quality_of_life: Okay

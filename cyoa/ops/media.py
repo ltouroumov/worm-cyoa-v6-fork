@@ -14,6 +14,7 @@ on errors rather than printing to console.
 import base64
 import functools
 import io
+import time
 import urllib.parse
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -21,7 +22,7 @@ from typing import Iterator, Optional, Sequence, Tuple
 
 import requests
 from lenses import lens
-from PIL import Image
+from PIL import Image, ImageEnhance, ImageFilter
 
 from cyoa.ops.common import find_first_index
 
@@ -327,6 +328,52 @@ def optimize_image(
   image.save(image_data, format="webp", lossless=False, quality=100, method=4)
 
   return image_data.getvalue()
+
+
+def fit_image(
+  image: Image.Image,
+  aspect: float,
+  max_size: tuple[int, int] | None = None,
+  tolerance: float = 0.02,
+) -> Image.Image | None:
+  """Bring an image to an aspect ratio (width / height) without cutting it.
+
+  The picture is centered on a canvas of that ratio, as high (or as wide) as it
+  is; the rest of the canvas shows the same picture enlarged, blurred and
+  darkened. Pictures in a row then all have the same height.
+
+  Args:
+      image: PIL Image
+      aspect: Width / height of the result
+      max_size: Optional (max_width, max_height) the result is scaled down to
+      tolerance: Relative difference of ratio that counts as already fitting
+
+  Returns:
+      The new image, or None when the image already has that ratio
+  """
+  w, h = image.size
+  if abs(w / h - aspect) <= tolerance * aspect:
+    return None
+  if w / h < aspect:
+    cw, ch = round(h * aspect), h
+  else:
+    cw, ch = w, round(w / aspect)
+  image = image.convert("RGBA")
+
+  scale = max(cw / w, ch / h)
+  background = image.resize((max(cw, round(w * scale)), max(ch, round(h * scale))))
+  left, top = (background.width - cw) // 2, (background.height - ch) // 2
+  background = background.crop((left, top, left + cw, top + ch))
+  background = background.filter(ImageFilter.GaussianBlur(radius=max(cw, ch) / 30))
+  background = Image.alpha_composite(Image.new("RGBA", (cw, ch), "black"), background)
+  background = ImageEnhance.Brightness(background).enhance(0.45)
+  background.alpha_composite(image, ((cw - w) // 2, (ch - h) // 2))
+  result = background.convert("RGB")
+
+  if max_size is not None and (cw > max_size[0] or ch > max_size[1]):
+    factor = min(max_size[0] / cw, max_size[1] / ch)
+    result = result.resize((round(cw * factor), round(ch * factor)))
+  return result
 
 
 def export_image_name(image_info: ImageInfo, image_type: str) -> str:
@@ -709,6 +756,35 @@ def extract_embedded_image(
   )
 
 
+USER_AGENT = "cyoa-tools/1.0 (image download for the build)"
+
+# Answers worth asking again for: rate limits, Fandom's bot check (an occasional
+# 403 for a request that works a moment later) and server errors
+RETRY_STATUS = {403, 429, 500, 502, 503, 504}
+RETRY_ATTEMPTS = 5
+
+
+def get_with_retry(url: str) -> requests.Response:
+  """GET a URL, waiting and asking again while the host refuses for the moment.
+
+  Waits as long as the host's Retry-After says, otherwise 5, 10, 20 and 40 seconds.
+  Returns the last response; raises the last connection error.
+  """
+  for attempt in range(RETRY_ATTEMPTS):
+    last = attempt == RETRY_ATTEMPTS - 1
+    try:
+      response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=60)
+    except requests.ConnectionError:
+      if last:
+        raise
+      time.sleep(5 * 2**attempt)
+      continue
+    if response.status_code not in RETRY_STATUS or last:
+      return response
+    retry_after = response.headers.get("Retry-After", "")
+    time.sleep(int(retry_after) if retry_after.isdigit() else 5 * 2**attempt)
+
+
 def download_external_image(
   project: dict, image_info: ImageInfo, dest_dir: Path, base_url: str
 ) -> DownloadResult:
@@ -734,7 +810,8 @@ def download_external_image(
     )
 
   try:
-    response = requests.get(str.strip(image_info.image_data))
+    # Some hosts, like Wikimedia, refuse requests without a user agent
+    response = get_with_retry(str.strip(image_info.image_data))
     if not response.ok:
       parsed_url = urllib.parse.urlparse(str.strip(image_info.image_data))
       return DownloadResult(

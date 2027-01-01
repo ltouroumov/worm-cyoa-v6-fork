@@ -1,0 +1,638 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Atoli
+  franchise: .hack
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/5781.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: A healer player whose character is linked to Innis, the Avatar of the Phases. She
+    can heal allies and later use Innis in battle.
+  appearance: Cute
+  civilian_identity: Player in The World
+  quality_of_life: Okay
+
+- name: Aura
+  franchise: .hack
+  cost: 58
+  image: https://s4.anilist.co/file/anilistcdn/character/large/6845.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: None
+  age: Unknown
+  power: The ultimate AI, born from The World's systems. She has immense control over The
+    World's data and systems.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: BlackRose
+  franchise: .hack
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2227.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teen
+  power: A heavy blade player who accompanies Kite through The World. She is a strong fighter
+    with a big sword.
+  appearance: Beautiful
+  civilian_identity: Player in The World
+  quality_of_life: Okay
+
+- name: Haseo
+  franchise: .hack
+  cost: 38
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b33-cYEpl0VXygH0.png
+  alias: Terror of Death
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Teen
+  power: A legendary PKer-killer who uses the Avatar of the Phases Skeith. He can Data Drain
+    and fights with multiple job classes.
+  appearance: Handsome
+  civilian_identity: Player in The World
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kite
+  franchise: .hack
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2226.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teen
+  power: A player character in The World who gained the Twilight Bracelet, with which he can
+    use Data Drain and Gate Hacking. He is a fast twin-blade fighter.
+  appearance: Handsome
+  civilian_identity: Player in The World
+  quality_of_life: Okay
+
+- name: Ovan
+  franchise: .hack
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b32-QwdtmCejUcPj.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A mysterious player who bears Corbenik, the most powerful Avatar. He has a strong
+    connection to AIDA and can reboot The World.
+  appearance: Handsome
+  civilian_identity: Guild leader
+  quality_of_life: Poor
+
+- name: Adora
+  franchise: He-Man and the Masters of the Universe
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/She-Ra_comparison.png
+  alias: She-Ra, Princess of Power
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: Twin sister of Prince Adam. With her Sword of Protection she transforms into She-Ra,
+    with superhuman strength, healing and animal powers.
+  appearance: Beautiful
+  civilian_identity: Rebellion leader
+  quality_of_life: Good
+
+- name: Evil-Lyn
+  franchise: He-Man and the Masters of the Universe
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/c/c0/Evil-lyn.jpg
+  alignment: Neutral Evil
+  gender: Female
+  sex: Female
+  age: Adult
+  power: A powerful sorceress and Skeletor's main ally. She casts illusions, teleports, and
+    battles with dark magic.
+  appearance: Beautiful
+  civilian_identity: Sorceress
+  quality_of_life: Okay
+
+- name: Skeletor
+  franchise: He-Man and the Masters of the Universe
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/en/0/01/SkeletorInfobox.jpg
+  alias: Keldor
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Adult
+  power: An evil sorcerer who wants to seize Castle Grayskull. He wields the Havoc Staff,
+    casts dark magic, and commands an army of henchmen.
+  appearance: Inhuman (skull face)
+  civilian_identity: Lord of Snake Mountain
+  quality_of_life: Okay
+
+- name: Abe Sapien
+  franchise: Hellboy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/AbeSapien.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: An amphibious man who breathes underwater and has enhanced senses, including psychic
+    perception. He is a skilled agent and fighter.
+  appearance: Inhuman (fish-like humanoid)
+  civilian_identity: B.P.R.D. agent
+  quality_of_life: Okay
+
+- name: Grigori Rasputin
+  franchise: Hellboy
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/7/70/Rasputin.png
+  alias: Rasputin
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: The Russian mystic who summoned Hellboy to Earth. He is a powerful sorcerer who seeks
+    to bring about the apocalypse.
+  appearance: Average (beard)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Johann Kraus
+  franchise: Hellboy
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/c/c5/JohannKraus.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A medium whose body was lost, and whose ectoplasmic form lives in a containment suit.
+    He can communicate with the dead and possess bodies.
+  appearance: Inhuman (containment suit)
+  civilian_identity: B.P.R.D. agent
+  quality_of_life: Poor
+
+- name: Alexander Anderson
+  franchise: Hellsing
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b606-uox8devG45Zp.png
+  alias: Paladin, Judas Priest, Angel Dust
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: Anderson is a regenerator who can recover from shots to the head and fight on, armed
+    with an endless supply of blessed bayonets that he throws with enough force to pin vampires.
+    He can barricade areas with pages of the Bible and is one of the few humans able to fight
+    Alucard. He is fanatically devoted to the Catholic Church.
+  appearance: Average (tall, scarred, with glasses and a long priest's coat)
+  civilian_identity: Priest and orphanage caretaker, Iscariot's top agent
+  quality_of_life: It Has its Ups and Downs (beloved by his orphans, consumed by holy war)
+
+- name: Integra Hellsing
+  franchise: Hellsing
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b603-LGFHd5HrKWFT.png
+  alias: Sir Integra, Integral Fairbrook Wingates Hellsing
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Integra has no supernatural powers. She is a skilled marksman and swordswoman with
+    an iron will, and commands the Hellsing Organization and its vampire servant Alucard.
+    Her real strength is leadership and unshakable resolve under pressure.
+  appearance: Beautiful (tall, dark-skinned, long platinum hair, always in a suit)
+  civilian_identity: Head of the Hellsing Organization, Knight of the British Realm
+  quality_of_life: It Has its Ups and Downs (wealthy but surrounded by monsters and war)
+
+- name: Pip Bernadotte
+  franchise: Hellsing
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b612-KxUaUzMpl5KM.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: Pip has no powers. He is an experienced French mercenary captain, a crack shot and
+    a capable tactician who leads the Wild Geese. He stays calm and cheerful under fire.
+  appearance: Handsome (long braid and an eye patch)
+  civilian_identity: Mercenary captain of the Wild Geese
+  quality_of_life: Okay (well paid, often shot at)
+
+- name: Schrodinger
+  franchise: Hellsing
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b620-4nBptZiT1ueY.jpg
+  alias: Warrant Officer Schrodinger
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Appears 14
+  power: Schrodinger is a catboy officer of Millennium who is everywhere and nowhere at once.
+    He can appear anywhere he chooses and cannot be truly killed as long as he is aware of
+    himself. He is not a fighter, but he is impossible to pin down.
+  appearance: Cute (a boy with cat ears in a Hitler Youth uniform)
+  civilian_identity: Warrant Officer of Millennium
+  quality_of_life: Okay
+
+- name: The Major
+  franchise: Hellsing
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b613-13Oi69jlA9Bw.png
+  alias: Montana Max
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Over 60 (in a cyborg body)
+  power: The Major is physically weak and a poor fighter, but he is a brilliant and utterly
+    insane strategist who leads Millennium, an army of artificial vampires. His hunger for
+    war itself makes him a very dangerous planner. His body is a machine.
+  appearance: Average (short, round and smiling, with glasses)
+  civilian_identity: Commander of Millennium
+  quality_of_life: Okay (lives entirely for war)
+
+- name: Walter C. Dornez
+  franchise: Hellsing
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b609-VoV9ogwkKMB5.png
+  alias: Angel of Death
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Late 60s (young again after his conversion)
+  power: Walter is a master of monofilament wires that slice through vampires, steel and buildings
+    alike, and was once strong enough to fight beside Alucard as an equal. His speed and precision
+    are superhuman even as an old man. He later becomes an artificial vampire, gaining great
+    regeneration and strength.
+  appearance: Handsome (a lean, well-kept butler with a monocle)
+  civilian_identity: Butler of the Hellsing family
+  quality_of_life: Good (a respected servant with a comfortable life)
+
+- name: Chris Redgrave
+  franchise: HIGH CARD
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b281394-5INtkodNqBel.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: Chris is a rich and dedicated member of the High Card team. He holds one of the 52
+    cards, which grants him a supernatural ability, and is well trained in combat.
+  appearance: Handsome
+  civilian_identity: Heir of a wealthy family, Pinochle employee
+  quality_of_life: Good
+
+- name: Finn Oldman
+  franchise: HIGH CARD
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b281395-oZ1BljLkfuCU.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late teens
+  power: Finn grew up in an orphanage and lives by his wits, a quick thinker, a good gambler
+    and a natural talker. As a member of the High Card team he holds one of the 52 cards,
+    which gives him a supernatural ability at a price. He is reckless and lucky.
+  appearance: Handsome
+  civilian_identity: Car salesman at Pinochle
+  quality_of_life: It Has its Ups and Downs
+
+- name: Akisame Koetsuji
+  franchise: History Strongest Disciple Kenichi
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/3085.jpg
+  alias: The Philosophical Jujutsu Master
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: Akisame is a master of jujutsu and a doctor, chiropractor, artist and engineer. He
+    can throw the strongest opponents and heal serious injuries. He designs Kenichi's training
+    tools.
+  appearance: Handsome (a mustache and a calm smile)
+  civilian_identity: Chiropractor
+  quality_of_life: Good
+
+- name: Apachai Hopachai
+  franchise: History Strongest Disciple Kenichi
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3082-BUkjZ2l9rlSy.png
+  alias: Death God of the Underground Muay Thai
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Around 30
+  power: Apachai is a Muay Thai master whose strikes can shatter walls. He is childlike and
+    gentle but once fought in deadly underground matches, and struggles to hold back.
+  appearance: Average (very large, with a childlike smile)
+  civilian_identity: Martial artist
+  quality_of_life: Good
+
+- name: Hayato Furinji
+  franchise: History Strongest Disciple Kenichi
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/3079.jpg
+  alias: The Invincible Superman
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 100
+  power: Hayato is the Invincible Superman, the strongest martial artist alive. He can split
+    the sea and tank artillery, and no other master can match him. He prefers not to kill.
+  appearance: Handsome (a towering old man with a long beard)
+  civilian_identity: Elder of Ryozanpaku
+  quality_of_life: Good
+
+- name: Kenichi Shirahama
+  franchise: History Strongest Disciple Kenichi
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2590-YLQD1ymNpsXj.jpg
+  alias: History's Strongest Disciple
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Kenichi began as a weak bullied student but was trained by the masters of Ryozanpaku
+    in karate, jujutsu, Chinese kenpo and Muay Thai. He is extremely tough and can defeat
+    disciples who are far more talented. His pacifist ideals keep him from killing.
+  appearance: Average
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs (brutal training, loving friends)
+
+- name: Kensei Ma
+  franchise: History Strongest Disciple Kenichi
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3084-ucXrQW2ZnoCV.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Around 50
+  power: Kensei is a master of Chinese kenpo with every style at his command, along with ki
+    techniques and great speed. He is a shameless pervert but a gifted teacher.
+  appearance: Average (short, with a mustache)
+  civilian_identity: Chinese medicine doctor
+  quality_of_life: Good
+
+- name: Miu Furinji
+  franchise: History Strongest Disciple Kenichi
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2591-FqS68rWq3Myv.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: Miu is a trained martial artist of the Furinji style with great speed and agility,
+    much stronger than Kenichi early on. She is kind, a little clumsy in daily life and very
+    protective.
+  appearance: Beautiful (long blonde hair)
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Sakaki Shio
+  franchise: History Strongest Disciple Kenichi
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/3081.jpg
+  alias: Karate Master of 100 Dan
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 30s
+  power: Sakaki is the master of karate at Ryozanpaku, able to break steel and fight armed
+    soldiers barehanded. He is a heavy drinker and gambler with a huge heart.
+  appearance: Handsome (scarred and muscular)
+  civilian_identity: Martial artist
+  quality_of_life: Okay
+
+- name: Shigure Kosaka
+  franchise: History Strongest Disciple Kenichi
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3083-ATlZrrJFsG4K.jpg
+  alias: Prodigy of All Weapons
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Shigure is a master of all weapons, especially the katana, able to cut steel and
+    fight dozens of armed men alone. She is quiet and has a pet rat named Tochumaru.
+  appearance: Beautiful
+  civilian_identity: Weapons master
+  quality_of_life: Good
+
+- name: Calcifer
+  franchise: Howl's Moving Castle
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b6752-T8tNirdJJ8rw.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: Calcifer is a fire demon who powers Howl's moving castle and can burn very hot, open
+    doors to other places and cast some magic. He is bound to Howl by contract.
+  appearance: Inhuman (a small talking flame)
+  civilian_identity: Castle hearth fire
+  quality_of_life: Okay
+
+- name: Howl
+  franchise: Howl's Moving Castle
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b507-g9yz1GTLtPla.jpg
+  alias: Pendragon, Jenkins
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: Howl is a wizard who can fly, transform into a great bird-like creature, cast many
+    illusions and spells, and move his castle by magic. He is strong enough to fight in a
+    magical war. He made a contract with Calcifer, giving him his heart.
+  appearance: Handsome (slender, with changing hair color)
+  civilian_identity: Wizard
+  quality_of_life: It Has its Ups and Downs (vain and hunted by the royal court)
+
+- name: Madame Suliman
+  franchise: Howl's Moving Castle
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b212868-RpH2WLiB8EAO.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Elderly
+  power: Suliman is the royal sorceress and one of the strongest magic users in the kingdom,
+    able to strip other wizards of their power. She commands the royal court of magic and
+    its servants.
+  appearance: Average (an elegant old woman)
+  civilian_identity: Royal sorceress
+  quality_of_life: Good
+
+- name: Markl
+  franchise: Howl's Moving Castle
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b509-6VwYgQtqu63T.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: About 10
+  power: Markl is Howl's young apprentice who knows a few spells and disguises. He is not
+    a fighter.
+  appearance: Cute
+  civilian_identity: Wizard's apprentice
+  quality_of_life: Good
+
+- name: Sophie Hatter
+  franchise: Howl's Moving Castle
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b508-ONXMgE281eHe.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: Sophie is cursed into the body of an old woman, though she shifts between ages with
+    her feelings. She has a subtle knack for magic through speech, and she is determined and
+    hardworking.
+  appearance: Attractive (sometimes an old woman)
+  civilian_identity: Hatter
+  quality_of_life: It Has its Ups and Downs
+
+- name: Coriolanus Snow
+  franchise: Hunger Games
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/6/6e/Coriolanus_Snow_%28Blyth_and_Sutherland%29.png
+  alias: President Snow
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Late 70s
+  power: Snow has no powers. He is a ruthless and brilliant politician who rules Panem, and
+    is a skilled poisoner.
+  appearance: Average (an old man smelling of roses)
+  civilian_identity: President of Panem
+  quality_of_life: Good
+
+- name: Peeta Mellark
+  franchise: Hunger Games
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/8/84/Peeta_Mellark_01.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Peeta has no powers. He is strong from working in a bakery, a skilled painter and
+    camouflage artist, and a persuasive speaker.
+  appearance: Handsome
+  civilian_identity: Baker's son, Victor
+  quality_of_life: Poor (trauma and Capitol attention)
+
+- name: Kuroto Nakano
+  franchise: The Helpful Fox Senko-san
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b130431-tJu9uCSlXwNJ.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: Kuroto has no powers. He is an overworked salaryman at a black company who is slowly
+    learning to rest, with some skill at office work.
+  appearance: Average (tired eyes, office suit)
+  civilian_identity: Salaryman
+  quality_of_life: It Has its Ups and Downs (exhausted by work, pampered at home)
+
+- name: Shiro
+  franchise: The Helpful Fox Senko-san
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b130430-qWlFrN5ja6R7.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 800 years old (appears as a child)
+  power: Shiro is a fox spirit and divine messenger like Senko, with the ability to hide herself
+    from people and to use minor fox magic. She is sleepy and lazy, and spends her time watching
+    games and snacking. She is not a fighter.
+  appearance: Cute (a small white-haired fox girl)
+  civilian_identity: None
+  quality_of_life: Good (carefree and well fed)
+
+- name: Arthur Dent
+  franchise: The Hitchhiker's Guide to the Galaxy
+  cost: 1
+  image: https://upload.wikimedia.org/wikipedia/en/e/eb/Arthur_Dent_Livid.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: Arthur has no powers or useful skills in space. He is an ordinary Englishman who
+    survived the demolition of Earth, with a dressing gown, a towel and a constant wish for
+    a good cup of tea.
+  appearance: Average
+  civilian_identity: Former radio worker
+  quality_of_life: Poor (homeless in a very confusing galaxy)
+
+- name: Ford Prefect
+  franchise: The Hitchhiker's Guide to the Galaxy
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/b/ba/David_Dixon_as_Ford_Prefect.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 200 (in Betelgeusian years)
+  power: Ford has no powers, but he is a field researcher for the Guide with a good knowledge
+    of the galaxy, a thumb for hitchhiking and a talent for getting into parties. He is relaxed
+    and unreliable.
+  appearance: Average
+  civilian_identity: Writer for the Hitchhiker's Guide to the Galaxy
+  quality_of_life: Okay
+
+- name: Slartibartfast
+  franchise: The Hitchhiker's Guide to the Galaxy
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/3/31/SlartBartFast.JPG
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Very old
+  power: Slartibartfast has no combat power. He is a Magrathean planet designer who won an
+    award for designing the fjords of Norway, with access to Magrathean technology.
+  appearance: Average (an old man with a long beard)
+  civilian_identity: Planet designer
+  quality_of_life: Okay
+
+- name: Trillian
+  franchise: The Hitchhiker's Guide to the Galaxy
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/en/6/6d/Sandra_Dickinson_as_Trillian.jpg
+  alias: Tricia McMillan
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Around 30
+  power: Trillian has no powers. She is an astrophysicist and mathematician, and the most
+    competent member of the Heart of Gold's crew.
+  appearance: Beautiful
+  civilian_identity: Astrophysicist
+  quality_of_life: Good
+
+- name: Zaphod Beeblebrox
+  franchise: The Hitchhiker's Guide to the Galaxy
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/7/72/Mark_Wing-Davey_as_Zaphod_Beeblebrox.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: About 200
+  power: Zaphod has two heads and three arms, and no powers apart from enormous luck and charisma.
+    He is a former President of the Galaxy and stole the ship Heart of Gold with its Infinite
+    Improbability Drive.
+  appearance: Inhuman (handsome, two heads, three arms)
+  civilian_identity: Former President of the Galaxy
+  quality_of_life: Good

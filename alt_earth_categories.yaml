@@ -1,0 +1,506 @@
+# Categories of the Alternate Earths (build step "Alternate Earths", earths.build).
+#
+# The Alternate Earths are sorted into one row per category, in this order, with a row of
+# tabs that opens one category at a time. Worlds from alt_earths/ name their category
+# there; worlds made in the editor are listed below by object id. A world without a
+# category goes to the default one until it is listed.
+
+categories:
+  - id: scifi
+    title: "Science Fiction"
+    text: "Space, aliens, future technology, cyberpunk, mecha and time travel."
+  - id: fantasy
+    title: "Fantasy & Magic"
+    text: "Fantasy worlds of their own, magic systems, dragons, knights and magic schools."
+  - id: superhero
+    title: "Superheroes"
+    text: "Heroes and villains with powers in a modern world."
+  - id: urban
+    title: "Urban Fantasy & Supernatural"
+    text: "Magic, demons, spirits and gods hidden in the modern world, and mythology."
+  - id: horror
+    title: "Horror"
+    text: "Worlds whose main point is dread: cosmic horror, survival horror and monsters that hunt people."
+  - id: apocalypse
+    title: "Post-Apocalyptic"
+    text: "After the fall: zombies, wastelands and dying worlds."
+  - id: cultivation
+    title: "Cultivation & Martial Arts"
+    text: "Xianxia, wuxia, murim, martial arts tournaments and ki."
+  - id: isekai
+    title: "Isekai & Game Worlds"
+    text: "Reincarnated or summoned into another world, status screens, systems, towers and games made real."
+  - id: creatures
+    title: "Monsters & Creatures"
+    text: "Worlds built around monsters: taming and collecting them, kaiju and monster hunting."
+  - id: lighthearted
+    title: "Lighthearted & Cartoon"
+    text: "Comedy, cartoons, slice of life, sports and cozy worlds with little real danger."
+  - id: grounded
+    title: "Grounded & Historical"
+    text: "Little or nothing supernatural: spies, crime, war, thrillers and history."
+  - id: other
+    title: "Other Worlds"
+    text: "Generic and abstract worlds, multiverses and everything else."
+
+default: other
+
+# Worlds made in the editor, by object id
+
+# Category of each Crossover Companion franchise that has no Alternate Earth of the
+# same name (build step "Crossover Companions", companions.build). A companion goes
+# under the category of the Alternate Earth named like its franchise, or of the
+# franchise listed here; otherwise under the default.
+franchises:
+  scifi:
+    - "BioShock 2"
+    - "BioShock Infinite"
+    - "DOOM"
+    - "Gundam 00"
+    - "Jovem Nerd Cyberpunk RPG"
+    - "Mega Man"
+    - "Neon Genesis Evangelion"
+    - "Transformers Animated"
+    - "WALL‑E"
+    - "Warhammer: 40k"
+  fantasy:
+    - "A Practical Guide to Evil"
+    - "Black Souls"
+    - "ChronoArk"
+    - "D&D"
+    - "Dark Souls III"
+    - "Final Fantasy"
+    - "Fullmetal Alchemist"
+    - "League of Legends"
+    - "Legend of Zelda: Breath of the Wild"
+    - "Legend of Zelda: Hyrule Warriors"
+    - "Legend of Zelda: Majora's Mask"
+    - "Legend of Zelda: Twilight Princess"
+    - "Magic: The Gathering"
+    - "Nanoha: Gears of Destiny"
+    - "She-Ra 2018"
+    - "Shinza Bansho"
+    - "Tower of God"
+  superhero:
+    - "Ben 10"
+    - "Ben 10: Omniverse"
+    - "DC Comics: Frequency by Cryptocism"
+    - "Fallen Hero Series"
+    - "inFAMOUS: First Light"
+    - "Invincible"
+    - "Marvel"
+    - "Super String Universe: Terror Man"
+  urban:
+    - "Hades II"
+    - "High School DxD"
+    - "High School DxD: Junior"
+    - "JoJo's Bizarre Adventure"
+    - "Jujutsu Kaisen Modulo"
+    - "Percy Jackson"
+    - "Persona 3"
+    - "Persona 3 FES: The Answer"
+    - "Persona 3 Portable"
+    - "Persona 4"
+    - "Persona 4 Arena"
+    - "Persona 4 Golden"
+    - "Persona 5"
+    - "Persona 5 Royal"
+    - "Persona 5 Strikers"
+    - "Persona 5 Tactica"
+  horror:
+    - "Five Nights at Freddy's: Fazbear Frights"
+    - "Ghostface VS"
+    - "Good Burger - Horror of the Old Gods"
+    - "Resident Evil/Biohazard"
+    - "Scarlet Hollow"
+    - "Sucker for Love"
+    - "The NOexistenceN of you AND me"
+  apocalypse:
+    - "NieR"
+    - "NieR/NieR: Automata"
+  isekai:
+    - "Mushoku Tensei"
+    - "Overlord"
+  lighthearted:
+    - "Disney"
+    - "Hazbin Hotel"
+    - "Helluva Boss"
+    - "Hololive"
+    - "Super Mario"
+    - "Yu-Gi-Oh! 5D's"
+    - "Yu-Gi-Oh! GX"
+  other:
+    - "Composite"
+    - "Evade the Hero and Flee"
+    - "His Soul is Marching On"
+    - "Homestuck"
+    - "Lt Ouroumov's Worm CYOA V17"
+    - "Plaything"
+    - "Snapcube Fan Dub"
+    - "SomacGuffin"
+    - "The Black Serpent"
+    - "VOCALOID"
+
+earths:
+  scifi:
+    - "ijct"  # Aliens vs Predator
+    - "mvhx"  # Arknights
+    - "egn0ep"  # Arpeggio of Blue Steel
+    - "AzurLane"  # Azur Lane
+    - "vx18"  # BattleTech
+    - "qu0r"  # Bioshock
+    - "n363t3"  # Blue Archive
+    - "ussi"  # Borderlands
+    - "CGeass"  # Code Geass
+    - "qrncl1"  # Command and Conquer
+    - "D3st1ny"  # Destiny
+    - "33p8ps"  # Detroit: Become Human
+    - "r40w2o"  # Deus Ex: Human Revolution
+    - "jv2m"  # Doctor Who
+    - "3nxrdu"  # DOOM (2016/Eternal)
+    - "EVANGE"  # Evangelion
+    - "wj2vzt"  # Freedom Planet
+    - "qcsn0v"  # Gaia (Final Fantasy VII)
+    - "8dbktn"  # Gears of War
+    - "4a9n"  # Guilty Gear
+    - "5tfr"  # Gundam
+    - "ztf0"  # Half-Life
+    - "9ptl"  # Halo
+    - "HeroicAgeAltE"  # Heroic Age
+    - "Honaki"  # Honkai Impact 3rd
+    - "yd9lfd"  # Honkai Star Rail
+    - "tkv5u1"  # Houkai Gakuen 2
+    - "KanColle"  # Kantai Collection (KanColle)
+    - "vihbab"  # Legend of The Galactic Heroes
+    - "l5m7"  # Magical Girl Lyrical Nanoha
+    - "hvvg"  # Mass Effect
+    - "822i8s"  # Mega Man (Robot Timeline)
+    - "4jhojw"  # Metal Gear
+    - "2kn19e"  # Metroid
+    - "ju5ha9"  # Murder Drones
+    - "503j"  # Muv Luv
+    - "NexusAlt"  # Nexus
+    - "7ts8"  # Nier Automata
+    - "n68evn"  # Nine Sols
+    - "AltEarthNoManSky"  # No Man's Sky
+    - "cwoeq6"  # Overwatch
+    - "n8tj9w"  # Pantheon
+    - "38ol"  # Persean Sector (Starsector)
+    - "lfrcf2"  # Petrichor V
+    - "stfn"  # Pondsmith's Cyberpunk
+    - "wnlnkk"  # Project Moon
+    - "j9izmm"  # Rain World
+    - "l7z6cf"  # Ratchet and Clank
+    - "revelationspace"  # Revelation Space
+    - "ho2ldr"  # Rick and Morty
+    - "rimworld"  # Rimworld
+    - "mlyosk"  # Robocop
+    - "xdhg"  # Shadowrun
+    - "acbi"  # Star Trek
+    - "qfmr"  # Star Wars
+    - "5ngw"  # Starcraft
+    - "StarfieldAltE"  # Starfield
+    - "ersq"  # Stargate
+    - "hom7"  # Sufficiently Advanced
+    - "ur665v"  # Terragen Sphere (Orion's Arm)
+    - "31lefg"  # The Expanse
+    - "e8jh4g"  # The Milky Way (Dyson Sphere Program)
+    - "sk2qlp"  # The Terminator
+    - "aqbzvg"  # Tomorrow War, Zorich
+    - "ock4"  # Transformers
+    - "9jb7"  # Trinity Continuum
+    - "nej84j"  # Valerian and Laureline
+    - "9nbcjf"  # Warframe
+    - "r6re"  # Warhammer: 40k/30k
+    - "lqob"  # XCOM
+    - "xeeleeverse"  # Xeelee Sequence
+    - "90fy9s"  # Yoko Tsuno
+  fantasy:
+    - "aqu7"  # A Song of Ice and Fire
+    - "hqa5"  # Akame ga Kill!
+    - "AtelierSet"  # Atelier
+    - "dais"  # Avatar: The Last Airbender
+    - "2g6z63"  # Berserk
+    - "fliin7"  # Black Clover
+    - "1h7rx4"  # Canopy Kingdom (Skullgirls)
+    - "wpww9k"  # Castlevania
+    - "nwof"  # Creation (Exalted)
+    - "tzn4cs"  # Dark Souls
+    - "v119yd"  # Deltarune
+    - "xj9c5z"  # Dragon Age
+    - "DragonQuest"  # Dragon Quest
+    - "kmo9"  # Dungeons and Dragons (D&D)
+    - "09f34z"  # Elden Ring
+    - "Elysium5"  # Elysium (Conquest of Elysium)
+    - "aqkl9f"  # Eos (Final Fantasy XV)
+    - "etheria"  # Etheria (She-Ra 2018)
+    - "mgla"  # Fairy Tail
+    - "ihegpw"  # Fire Emblem
+    - "k42n6a"  # Frieren: Beyond Journey's End
+    - "78de"  # Fullmetal Alchemist: Brotherhood
+    - "tl0inu"  # Gaia (Final Fantasy IX)
+    - "ifxwll"  # Genshin Impact
+    - "hn3to5"  # God of War
+    - "0ld3"  # Golarion (Pathfinder)
+    - "khvi3t"  # Hades
+    - "c2jaz5"  # Hollow Knight
+    - "awrvf2"  # Homebody Witch
+    - "p2tjoi"  # Ichi the Witch
+    - "84f207"  # Inheritance Cycle
+    - "poo3gj"  # Isha (The Seven Part Pact)
+    - "f08kts"  # Kingdom Hearts
+    - "ephy"  # Legend of Zelda
+    - "0siluk"  # Lore (Adventure Quest Worlds)
+    - "MadeinAbyssAE"  # Made in Abyss
+    - "Meta4ReFantazio"  # Metaphor: ReFantazio
+    - "496l"  # Middle Earth
+    - "2crkdj"  # Mirrodin/New Phyrexia (Magic: The Gathering)
+    - "mf6a"  # One Piece
+    - "f28t"  # Practical Guide to Evil
+    - "81qd"  # Ravnica (Magic: The Gathering)
+    - "PlayDOSIInow"  # Rivellon (Divinity)
+    - "gzut"  # Runeterra (League of Legends)
+    - "s5dh"  # RWBY
+    - "SenToHero"  # Sentenced to be a Hero
+    - "4b8d75"  # Shantae
+    - "f4l3rv"  # Sky: Children of the Light
+    - "pxbs"  # The 9th Age
+    - "AltEarthNarnia"  # The Chronicles of Narnia
+    - "epmi7a"  # The Dark Tower
+    - "6itmp9"  # The Dragon Realms (Spyro Series)
+    - "cx1r"  # The Elder Scrolls
+    - "DtD40k7E"  # The Great Wheel (Dungeons: The Dragoning 40,000 7th Edition)
+    - "q3ov9n"  # The Owl House
+    - "hiarfh"  # The Seven Deadly Sins
+    - "AltEar3rdperiod"  # The Third Period: Paradise
+    - "v71o09"  # The Witcher
+    - "ThroneKSBD"  # Throne (Kill Six Billion Demons)
+    - "7nic"  # Undertale
+    - "fh3nxs"  # Warhammer: Age of Sigmar
+    - "yz34"  # Warhammer: Fantasy
+    - "iq1gdl"  # Winx Club
+    - "m56o"  # World of Warcraft
+  superhero:
+    - "s35z"  # Ben 10 (OG)
+    - "6hs3jc"  # Big Hero 6
+    - "DannyP"  # Danny Phantom
+    - "DCAbsolute"  # DC Absolute Universe
+    - "ux51"  # DC Animated Universe
+    - "2lrbw6"  # DC Batman: Arkham Asylum
+    - "5t880k"  # DC Earth-12 (My Adventures With...)
+    - "cw06eb"  # DC Injustice: Gods Among Us
+    - "clz3"  # DC Prime Earth
+    - "lmin7v"  # DC Smallville
+    - "AltEarthTeenTitans"  # DC Teen Titans
+    - "zqe9"  # DC Young Justice
+    - "AltEarthDispatch"  # Dispatch
+    - "graa"  # Eastrail 177
+    - "o2k1"  # Generator Rex
+    - "g1ueva"  # Hand Jumper
+    - "AltEarthInfamous"  # InFamous
+    - "zz2d"  # Invincible (Comics)
+    - "AltEKamenRider"  # Kamen Rider Multiverse
+    - "tz70"  # Marvel Cinematic Universe
+    - "ikk83n"  # Marvel Insomniacs Spider-Man
+    - "f8nyyu"  # Marvel Universe 1610
+    - "ek5k"  # Marvel Universe 616
+    - "sm5qhc"  # Marvel Universe 8096
+    - "wv6t"  # Marvel X-Men
+    - "j3wf"  # My Hero Academia
+    - "wzo0"  # One-Punch Man
+    - "x0lm"  # Power Rangers
+    - "sailormoon"  # Sailor Moon
+    - "jc4id8"  # Spawn
+    - "rpr6i0"  # Stray Cat Strut
+    - "ih10q1"  # Super String
+    - "l5gaxs"  # Superpowereds
+    - "19pjuz"  # The Boys (TV Show)
+    - "nhjlqb"  # The Power Fantasy
+    - "UnOrdinary"  # UnOrdinary
+  urban:
+    - "AmericanDragAltE"  # American Dragon
+    - "ArtemisFowlAltE"  # Artemis Fowl
+    - "5foop1"  # Bayonetta
+    - "j2ah"  # Bleach
+    - "a5acqe"  # Buffy The Vampire Slayer
+    - "Campione"  # Campione!
+    - "aqz83g"  # Chainsaw Man
+    - "ijee2b"  # Chronicles of Darkness
+    - "w1opxi"  # Dandadan
+    - "EarthDAL"  # Date A Live
+    - "Deadlock"  # Deadlock
+    - "12ewq1"  # Demon Slayer
+    - "nidhxw"  # Devil May Cry
+    - "0hsl6y"  # Fate/Grand Order
+    - "onx3"  # Fate/Stay Night
+    - "978h"  # Harry Potter
+    - "yeem1b"  # Hazbin Hotel/Helluva Boss
+    - "v0wh"  # Highschool DxD
+    - "deh1dn"  # I'm The Grim Reaper
+    - "AltEJackieChan"  # Jackie Chan Adventures
+    - "jjba16"  # JoJo's Bizarre Adventure (Parts 1-6)
+    - "jjba79"  # JoJo's Bizarre Adventure (Parts 7-9)
+    - "icnc"  # Jujutsu Kaisen
+    - "yq91vm"  # K-Pop Demon Hunters
+    - "w7zg89"  # Kagurabachi
+    - "b6qsta"  # Kekkai Sensen
+    - "jizi"  # Life is Strange
+    - "mq41"  # Lord of The Mysteries
+    - "jx61"  # Magia Record (Puella Magi Madoka☆Magica)
+    - "TIaMHS"  # Mahouka Koukou no Rettousei
+    - "0yk54p"  # Mob Psycho 100
+    - "97u2bt"  # Monogatari Series
+    - "2a7c3p"  # Once and Future
+    - "79cnxz"  # Otherverse
+    - "3s16"  # Percy Jackson and the Olympians
+    - "AltEPersona"  # Persona
+    - "q4m0"  # Puella Magi Madoka☆Magica
+    - "5nh1"  # Raildex
+    - "0tavjv"  # Shin Megami Tensei V
+    - "zu40"  # Supernatural
+    - "bhm2cs"  # The Dresden Files
+    - "acntw2"  # The Talen Universe
+    - "fjr4jz"  # Tokyo Ghoul
+    - "s5xv76"  # Touhou Project
+    - "Tsukihime"  # Tsukihime
+    - "vqf7"  # Vampire: The Masquerade - Bloodlines
+    - "rjy2nj"  # Vanripper Verse
+    - "65jsxx"  # World of Darkness
+  horror:
+    - "Umineko"  # 07th Expansion
+    - "xvf2"  # Bloodborne
+    - "jku8"  # Cthulhu Mythos
+    - "6scifv"  # Dark Gathering
+    - "zid6ie"  # Dead by Daylight
+    - "pwsd"  # Dead Space
+    - "SomaSetting"  # Earth (SOMA)
+    - "oockhw"  # Five Nights at Freddy's
+    - "zw9v3m"  # Mysterious Revival
+    - "sp1d3reyel4mb"  # Outlast
+    - "jstv"  # Resident Evil
+    - "sxlra6"  # Silent Hill
+    - "ndnkc5"  # SlasherVerse (Composite World)
+    - "zpw7e8"  # The Magnus Archives
+    - "7i2phu"  # The Promised Neverland
+    - "ji35j9"  # White Knuckle
+  apocalypse:
+    - "ou6c3p"  # Attack on Titan
+    - "mrqoo4"  # Cataclysm: Dark Days Ahead
+    - "581n"  # Fallout
+    - "LegitTrash"  # Gachiakuta
+    - "xgt9m6"  # Highschool of the Dead
+    - "gbal"  # Horizon Zero Dawn
+    - "qdjwev"  # I'm an Infinite Regressor, But I've Got Stories to Tell
+    - "vunh"  # Kenshi
+    - "z700p0"  # Mad Max
+    - "AEarthMetro2033"  # Metro 2033
+    - "51kdj"  # Omniscient Reader's Viewpoint
+    - "Palladium"  # Rifts (Palladium Books)
+  cultivation:
+    - "60jr"  # Against the Gods
+    - "04av37"  # Black Myth: Wukong
+    - "CierHyunDojo"  # Cier (Hyun's Dojo)
+    - "5g9j"  # Dragon Ball
+    - "7w3a"  # Hunter X Hunter
+    - "4oqpqk"  # Kenganverse
+    - "6evu1o"  # Kung Fu Panda
+    - "dqhcvk"  # MookHyang: Dark Lady
+    - "Jianghu"  # Murim
+    - "o6fk"  # Naruto
+    - "vz4uw0"  # Reverend Insanity
+    - "zikwu9"  # Saint Seiya
+    - "q39894"  # Senran Kagura
+    - "6x2b52"  # Street Fighter
+    - "32ct"  # The God of High School
+    - "XianxiaWorld"  # Xianxia
+  isekai:
+    - "BofuriAltEarth"  # Bofuri
+    - "bluehand.exe"  # Cyberspace (SomacGuffin)
+    - "0xlq"  # DanMachi
+    - "ReadDIENow"  # DIE
+    - "swq5"  # Familiar of Zero
+    - "mqcl"  # Gate: Thus the JSDF Fought There
+    - "8w0p0i"  # Hell Tutorial Difficulty
+    - "kn0rth"  # Hyperdimension Neptunia
+    - "32615x"  # I'm a Spider, So What? (Kumo Desu ga, Nani ka?)
+    - "aixs"  # Infinite Dendrogram
+    - "mtrf"  # KonoSuba
+    - "c3xd"  # Log Horizon
+    - "ch67hu"  # Minecraft
+    - "AltEarthNGNL"  # No Game No Life
+    - "uujmf5"  # Otherworld (Reincarnator)
+    - "9tgf"  # Overlord (Anime)
+    - "LittleGarden"  # Problem Children Are Coming From Another World
+    - "51ks"  # Re:Zero
+    - "lyjw1g"  # Shadow Slave
+    - "0z1r95"  # Solo Leveling
+    - "SAOBAD"  # Sword Art Online
+    - "omudo4"  # Tensura
+    - "e59uqd"  # Terraria
+    - "9hxq"  # The Gamer (Manhwa)
+    - "GreatEstateDevel"  # The Greatest Estate Developer
+    - "7vmyww"  # The Hero Has Returned
+    - "whuk97"  # The Legendary Mechanic
+    - "nn00wy"  # The Tower (Tower of God)
+    - "8iobj2"  # The Wandering Inn
+    - "y390tp"  # Valhalla Saga
+    - "j9nme5"  # World of Six Faces (Mushoku Tensei)
+    - "rcpa3k"  # Youjo Senki
+  creatures:
+    - "j592mm"  # Digimon
+    - "qzl3lo"  # How To Train Your Dragon
+    - "kw7l"  # Monster Hunter
+    - "fwz91h"  # Monsterverse
+    - "zwbpkb"  # Pacific Rim
+    - "qe04"  # Pokemon
+    - "ifiokd"  # SlugTerra
+    - "SecretSaturdays"  # The Secret Saturdays
+    - "YuGiOh"  # Yu-Gi-Oh!
+  lighthearted:
+    - "o2us49"  # Adventure Time
+    - "7yaq28"  # Animal Crossing
+    - "a4hshl"  # Beyblade
+    - "19805r"  # Gravity Falls
+    - "UMutf"  # Kirby
+    - "uxlfpw"  # Lego Ninjago
+    - "hid88r"  # Mario
+    - "maiddragon"  # Miss Kobayashi's Dragon Maid
+    - "mlpfim"  # My Little Pony: Friendship is Magic
+    - "tz0c"  # Ranma 1/2
+    - "wls2yi"  # Regular Show
+    - "AEarthSaintsRow"  # Saints Row
+    - "kqzs0d"  # Sly Cooper
+    - "kejroa"  # Sonic the Hedgehog
+    - "ckg35x"  # Spy X Family
+    - "anqy5c"  # Star vs The forces of Evil
+    - "0s3qqz"  # Steven Universe
+    - "TVWorld"  # TV World
+    - "arazwn"  # Umamusume: Pretty Derby
+    - "cwn7of"  # World of Archie
+    - "qc87i2"  # Zootopia
+  grounded:
+    - "ActionCU"  # Action Cinematic Universe
+    - "AssCreed"  # Assassin’s Creed
+    - "BlackLagoon"  # Black Lagoon
+    - "boof7j"  # Call of Duty
+    - "uwf9z1"  # For Honor
+    - "e4787x"  # Ghost of Tsushima
+    - "8qcq50"  # Grand Theft Auto
+    - "jsiep9"  # Jormungand
+    - "bbr3dr"  # PTJ Verse
+    - "2zmr38"  # Revachol (Disco Elysium)
+    - "c8ryes"  # Sakamoto Days
+    - "kr3bud"  # The Apothecary Diaries
+    - "jomwzr"  # Wind Breaker
+  other:
+    - "qtxn"  # [REDACTED]
+    - "jolr"  # Disney Villains Victorious
+    - "i9q2"  # Disney Villains Victorious: Gridlocked
+    - "mahamara"  # Mahamara (Shinza Bansho)
+    - "ga52kz"  # Omega Ewigkeit (Shinza Bansho)
+    - "vzmj"  # Other World (Even)
+    - "ywl5"  # Other World (Stronger)
+    - "8oe0"  # Other World (Weaker)
+    - "kjyi9i"  # Paradox Space (Homestuck)
+    - "0xu4hf"  # Somewhere in Nevada (Madness Combat)
+    - "AltEarthVersus"  # Versus

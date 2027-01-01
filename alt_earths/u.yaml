@@ -1,0 +1,179 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: ULTRAKILL
+  category: horror
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/4/48/Ultrakill_cover.png
+  origin_of_powers: Blood fuel, machines powered by blood, souls and Hell's divine laws
+  major_threats: Husks and demons of Hell, Minos Prime, Sisyphus Prime, the Supreme Machines,
+    V2, Gabriel, the Earthmover
+  major_powers: Heaven and its angels, the Council, Hell's Layers and their rulers, V1
+  note: 'Humanity is extinct and the war machines it left behind ran out of power, so they
+    turned to the only remaining fuel: blood, which is plentiful in Hell. Hell is the setting,
+    with nine layers ruled by brutal masters, and Heaven itself is corrupt. Mankind is dead.
+    Blood is fuel. Hell is full.'
+  locations:
+  - name: Limbo
+    cost: -20
+    text: You appear in Limbo, the first layer of Hell, a false paradise of endless halls
+      and empty gardens. The husks and demons here are the weakest Hell has to offer, which
+      is still very dangerous.
+  - name: Lust
+    cost: -25
+    text: You appear in Lust, a layer of storm-swept city streets where the damned are tossed
+      by winds forever. It is crowded with husks, and worse things wait beneath.
+  - name: Wrath
+    cost: -30
+    text: You appear in Wrath, the flooded layer of Hell where a ship sails over an endless
+      sea. The Leviathan swims in these waters.
+  - name: Violence
+    cost: -30
+    text: You appear in Violence, a layer of boiling blood and brutal war. Its defenders are
+      among the deadliest things in Hell, and the machines that fight here do not hold back.
+
+- title: Ultraman Series
+  category: creatures
+  cost: -5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx62913-dyJ1Mrr2Swtp.jpg
+  origin_of_powers: Ultra light, alien technology, the Land of Light's power, kaiju biology
+  major_threats: Kaiju, alien invaders, Belial, Zetton, Dark Ultras
+  major_powers: The Space Garrison of the Land of Light, Ultraman Zero, Ultraman Tiga, Earth
+    defense teams
+  note: Earth is regularly attacked by kaiju and alien invaders, and Ultras from the Land
+    of Light defend it together with human defense teams. You may choose which series you
+    arrive in.
+  locations:
+  - name: Land of Light
+    cost: 10
+    text: You appear in the Land of Light in Nebula M78, home of the Ultras and the Space
+      Garrison. Its people are kind and powerful, and they train those who would defend the
+      universe.
+  - name: Science Patrol Headquarters
+    cost: 5
+    text: You appear at the headquarters of the Science Patrol, the human team that fights
+      kaiju alongside Ultraman. They are always short on help and quick to accept anyone who
+      can fight.
+  - name: Monster Graveyard
+    cost: -15
+    text: You appear in the Monster Graveyard, the drifting region of space where the souls
+      of defeated kaiju rest. They do not always stay at rest.
+
+- title: Undead Unluck
+  category: superhero
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/c/cf/Undead_Unluck%2C_volume_1_cover.jpg
+  origin_of_powers: 'Negators: individuals granted reality-defining powers by God''s laws,
+    artifacts'
+  major_threats: God, Union quests and their punishments, Under, Ragnarok, Ultimate Objectives
+  major_powers: The Union, Under, Fuuko Izumo and Andy, God and its laws
+  super_abilities: Negation abilities such as Undead, Unluck, Unchange and Unrepair
+  note: A world where God sets quests to humanity through the Union and punishes failure by
+    adding new world rules. Every loop ends in Ragnarok, and the Union must defeat God before
+    the world is destroyed again. You arrive when Fuuko meets Andy.
+
+- title: Under Night In-Birth
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/b/b8/UnderNightGameCover.jpg
+  origin_of_powers: EXS, the power awakened by surviving the Hollow Night, In-Birth
+  major_threats: Voids, the Hollow Night, the Amnesia, Hilda and her followers
+  major_powers: The Licht Kreis, the Amnesia, Hilda, Hyde Kido
+  note: A modern city where the phenomenon called the Hollow Night appears and spawns Voids
+    that devour humans. Those who survive gain EXS powers and fight in a secret war. You arrive
+    as the Hollow Night strikes.
+
+- title: Underworld
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/c/cc/Underworld_%282003_film%29_poster.jpg
+  origin_of_powers: Vampire and lycan viruses, the Corvinus bloodline
+  major_threats: The vampire covens, lycan packs, the Corvinus hybrids, government purges
+  major_powers: The vampire Elders, lycan packs, the Corvinus family, the Death Dealers
+  note: Modern Europe, where vampires and lycans fight an ancient war hidden from humans.
+    Death Dealers hunt lycans, while the Corvinus bloodline is the key to both species. Later
+    films show humans discovering and purging both races.
+  locations:
+  - name: Ordoghaz
+    cost: 5
+    text: You appear at Ordoghaz, the vampire coven's mansion outside Budapest. It is heavily
+      guarded and full of Death Dealers, though its politics can be as deadly as any lycan.
+  - name: Lycan Den
+    cost: -15
+    text: You appear in the lycan stronghold hidden in the tunnels beneath the city. Lucian's
+      pack is preparing for war, and they are very interested in bloodlines.
+
+- title: UQ Holder
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/b/b2/UQ_Holder_Vol_1_Cover.jpg
+  origin_of_powers: Magic, ki, immortality of various kinds, Magia Erebea
+  major_threats: The Mage of Beginning, Fate Averruncus and his Cosmo Entelecheia, immortal
+    hunters
+  major_powers: UQ Holder, the Mage of Beginning, Evangeline, the Magic World
+  note: A future sequel to Negima, where magic is public and the Magic World is linked with
+    Earth. Immortals are feared and hunted, and UQ Holder protects them. You arrive in the
+    early 22nd century.
+  locations:
+  - name: UQ Holder Headquarters
+    cost: 10
+    text: You appear at the headquarters of UQ Holder, the secret society that shelters immortals.
+      Evangeline leads it, and its members will protect and train anyone with an unusual nature.
+  - name: Amenomihashira
+    cost: 0
+    text: You appear in Amenomihashira, the city built around the great orbital elevator.
+      It is a bustling mix of magic and technology where many factions have agents.
+  - name: Mundus Magicus
+    cost: -5
+    text: You appear in the Magic World, a realm of dragons, demi-humans and powerful mages.
+      It is wondrous and much more dangerous than Earth.
+
+- title: Usogui
+  category: grounded
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/9/9f/Usogui%2C_Volume_1.jpg
+  origin_of_powers: No supernatural powers; extreme intellect, gambling skill and fighting
+    prowess
+  major_threats: Kakerou referees, the Ideal and Kakerou Organization, yakuza, deadly gambles
+  major_powers: Kakerou, the Ideal organization, the Japanese government, Baku Madarame
+  note: Modern Japan where the secret Kakerou organization referees deadly high-stakes gambles.
+    Gambling for life, wealth and power is the key, and refusing to pay a debt is fatal. Powers
+    make you stronger, but lies are the real weapon.
+
+- title: Über
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/4/48/AvatarUberNo23Cover.jpg
+  origin_of_powers: A Nazi process that turns people into superhumans, later copied by the
+    Allies and the Soviets.
+  major_threats: Nazi battleship-class Übermenschen, the collapse of the war into superhuman
+    slaughter, all sides' willingness to commit atrocities.
+  major_powers: Nazi Germany and its Übermenschen, the British and American superhuman programs,
+    the Soviet Union.
+  note: 'Spring 1945: Germany unleashes superhumans to stave off defeat, and the war turns
+    into a superhuman arms race. Civilians die by the millions and every side will want to
+    capture, use or kill you. This is a brutal and bleak war story.'
+  locations:
+  - name: Berlin
+    cost: -20
+    text: You appear in Berlin in the spring of 1945, where Germany's first Übermenschen are
+      being unleashed. The city is a target for every army in Europe and every superhuman
+      program.

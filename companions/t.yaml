@@ -1,0 +1,1978 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Luke fon Fabre
+  franchise: Tales of
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5107-3pQZCOHwuZLn.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A noble swordsman who can produce hyperresonance, a power that can destroy a whole
+    city. Over his journey he grows from a spoiled boy into a selfless hero.
+  appearance: Handsome
+  civilian_identity: Noble
+  quality_of_life: It Has its Ups and Downs
+
+- name: Velvet Crowe
+  franchise: Tales of
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b121382-y5r3OoNZLHaZ.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '19'
+  power: The heroine of Tales of Berseria, a woman turned into a therion who devours demons
+    with her arm. She is driven by vengeance and brutal in battle.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Terrible (consumed by vengeance and loss)
+
+- name: Yuri Lowell
+  franchise: Tales of
+  cost: 24
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b15811-mVSNWBLcQnvi.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '21'
+  power: A former knight and hero of Tales of Vesperia, a skilled swordsman who fights for
+    justice outside the law. He founded the guild Brave Vesperia.
+  appearance: Handsome
+  civilian_identity: Guild member
+  quality_of_life: Okay
+
+- name: Du Ze
+  franchise: Tales of Demons and Gods
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b279490-h9vTZaDPfzDN.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '13'
+  power: Nie Li's loyal friend and a fine cultivator, known for his steady character.
+  appearance: Average
+  civilian_identity: Student
+  quality_of_life: Okay
+
+- name: Lu Piao
+  franchise: Tales of Demons and Gods
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b279491-IrwrDWkWCoLB.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '13'
+  power: Nie Li's cheerful friend and a member of a wealthy family, who gets stronger with
+    Nie Li's help.
+  appearance: Average
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Nie Li
+  franchise: Tales of Demons and Gods
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b124685-BgKG6Z1BeA9l.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '13'
+  power: The former Demon Spiritist, the strongest being of his time, who returned to his
+    youth with all his knowledge. He knows the secrets of cultivation and the future, and
+    grows rapidly.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Ye Ziyun
+  franchise: Tales of Demons and Gods
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b127077-b6tSSRz7mGUO.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '13'
+  power: A talented cultivator from an important family of Glory City, and Nie Li's love.
+    She grows into an extremely strong cultivator.
+  appearance: Beautiful
+  civilian_identity: Student
+  quality_of_life: Good
+
+- name: Colette Brunel
+  franchise: 'Tales of: Symphonia'
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2899-cgvc9rTG6bd1.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The Chosen of Regeneration, who gains angelic wings, flight, and Cruxis Crystal-powered
+    strength and magic as she releases the seals. She fights with chakrams and holy spells
+    like Judgment. She is endlessly kind and very clumsy.
+  appearance: Cute
+  civilian_identity: The Chosen of Sylvarant
+  quality_of_life: Poor (destined to be sacrificed, slowly losing her senses)
+
+- name: Kratos Aurion
+  franchise: 'Tales of: Symphonia'
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2901-5RNVjyhW2AUD.png
+  alias: Seraph of Cruxis
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Over 4000 years
+  power: An angelic seraph and one of the Four Seraphim of Cruxis, a master swordsman with
+    strong offensive and healing magic. He can fly, and is one of the wielders of the Eternal
+    Sword's pact with Origin. Stoic and burdened by regret, he is Lloyd's father.
+  appearance: Handsome
+  civilian_identity: Mercenary
+  quality_of_life: Poor (bound to Cruxis, guilt over his family)
+
+- name: Lloyd Irving
+  franchise: 'Tales of: Symphonia'
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2898-QCNHmFC4M8Il.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A dual-wielding swordsman raised by a dwarf, fighting with an Exsphere that greatly
+    boosts his strength and speed. He learns powerful sword techniques over the journey and
+    can eventually wield the Eternal Sword, a blade able to cut through space and time.
+  appearance: Handsome
+  civilian_identity: Village youth, dwarven craftsman's apprentice
+  quality_of_life: It Has its Ups and Downs (exiled from his village, haunted by his mother's
+    death)
+
+- name: Mithos Yggdrasill
+  franchise: 'Tales of: Symphonia'
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b11803-OSXJg1yCH598.jpg
+  alias: Yggdrasill, Lord Yggdrasill
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 4000 years (looks 14)
+  power: The half-elf hero of legend and leader of Cruxis, a seraph of immense magical power
+    who split the world in two with the Eternal Sword. He commands angels and devastating
+    spells, and is the true ruler behind the Church of Martel.
+  appearance: Cute
+  civilian_identity: Leader of Cruxis
+  quality_of_life: Bad (grief-driven obsession with reviving his sister)
+
+- name: Presea Combatir
+  franchise: 'Tales of: Symphonia'
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/9225.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 28 (looks 12)
+  power: A girl whose body was frozen in time by an Exsphere experiment, giving her enormous
+    strength to swing giant axes. Quiet and emotionless at first, she slowly regains her feelings.
+  appearance: Cute
+  civilian_identity: Woodcutter
+  quality_of_life: Bad (lost years of her life to experiments)
+
+- name: Regal Bryant
+  franchise: 'Tales of: Symphonia'
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/16082.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '32'
+  power: A former company president who fights only with kicks, having sworn never to use
+    his hands to kill again. He is a powerful martial artist who also knows healing arts.
+  appearance: Handsome
+  civilian_identity: President of the Lezareno Company
+  quality_of_life: Poor (guilt over killing the woman he loved)
+
+- name: Sheena Fujibayashi
+  franchise: 'Tales of: Symphonia'
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2903-PW3R6exLZaUC.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '19'
+  power: A ninja summoner of Mizuho who fights with paper charms and can form pacts with the
+    Summon Spirits, calling down elemental spirits in battle. Initially sent as an assassin,
+    she becomes a steadfast ally.
+  appearance: Beautiful
+  civilian_identity: Ninja of Mizuho
+  quality_of_life: It Has its Ups and Downs (guilt over a failed summoning)
+
+- name: Zelos Wilder
+  franchise: 'Tales of: Symphonia'
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2904-SElwgzftMIQ2.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '22'
+  power: The Chosen of Tethe'alla, a skilled swordsman who mixes sword arts with offensive
+    and healing magic, backed by a Cruxis Crystal. He plays a flirtatious fool but is sharp,
+    cynical, and playing every side.
+  appearance: Handsome
+  civilian_identity: The Chosen of Tethe'alla, nobleman
+  quality_of_life: It Has its Ups and Downs (rich and adored, but deeply unhappy)
+
+- name: Alisha Diphda
+  franchise: 'Tales of: Zestiria'
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89654-TI9krmNYVxjh.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '19'
+  power: A princess and knight of Hyland who fights with a spear. She can use Sorey's power
+    as his squire, at some cost to him.
+  appearance: Beautiful
+  civilian_identity: Princess and knight of Hyland
+  quality_of_life: It Has its Ups and Downs (powerless at court)
+
+- name: Dezel
+  franchise: 'Tales of: Zestiria'
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89658-t9gZryhosxz0.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A blind wind seraph who senses the world through the wind and fights with pendulum
+    blades. Grim and vengeful, he protects Rose from the shadows.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Poor (consumed by revenge)
+
+- name: Edna
+  franchise: 'Tales of: Zestiria'
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89655-WcqIgDqKja2n.png
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Over 1000 years (looks young)
+  power: An earth seraph who fights with her umbrella and earth artes, raising stone and quakes.
+    Cold and teasing on the surface, she cares deeply for her brother, a dragon.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: Poor (her brother became a dragon)
+
+- name: Heldalf
+  franchise: 'Tales of: Zestiria'
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b121382-y5r3OoNZLHaZ.png
+  alias: Lord of Calamity
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Unknown (centuries)
+  power: The Lord of Calamity, a human turned into the source of malevolence across the continent.
+    He is immensely powerful and his curse cannot be undone by normal means.
+  appearance: Inhuman (a lion-headed beast)
+  civilian_identity: None
+  quality_of_life: Terrible (cursed with eternal loneliness)
+
+- name: Lailah
+  franchise: 'Tales of: Zestiria'
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89656-Y6OSxGtdo8Ai.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Over 1000 years
+  power: The Lady of the Lake, a fire seraph and the Prime Lord of the Shepherd, whose flames
+    purify malevolence. She fights with paper charms and powerful fire artes, and can armatize
+    into a blazing sword form with the Shepherd.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Mikleo
+  franchise: 'Tales of: Zestiria'
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89653-RatgxsCjlgZ6.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Looks 17
+  power: A water seraph and Sorey's childhood friend, invisible to most humans. He uses water
+    and healing artes with a staff and bow, and can armatize with the Shepherd.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Good (close to his best friend)
+
+- name: Rose
+  franchise: 'Tales of: Zestiria'
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89657-tM5wlX8n8BoA.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '18'
+  power: A merchant and secretly the head of the assassin guild, the Scattered Bones. She
+    fights with twin daggers and can armatize with Dezel.
+  appearance: Beautiful
+  civilian_identity: Merchant, leader of the Sparrowfeathers
+  quality_of_life: It Has its Ups and Downs
+
+- name: Sorey
+  franchise: 'Tales of: Zestiria'
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89640-KXFl8pVmgSCI.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: The Shepherd, a human who can see and speak with seraphim and purify malevolence.
+    He fights with a sword and can use armatization, fusing with a seraph to wield their elemental
+    power in a mighty combined form.
+  appearance: Handsome
+  civilian_identity: Shepherd, aspiring ruin explorer
+  quality_of_life: It Has its Ups and Downs (carries the burden of purifying the world)
+
+- name: Zaveid
+  franchise: 'Tales of: Zestiria'
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/89659-g8yTV3py8MDj.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: A wind seraph who fights with pendulums, a free spirit who hunts hellions, including
+    ones too far gone to save. Cheerful and unpredictable.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Demoman
+  franchise: Team Fortress 2
+  cost: 10
+  image: https://wiki.teamfortress.com/w/images/8/8d/Dm_concept1.png
+  alias: Tavish DeGroot
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: A one-eyed Scottish demolitions expert with grenade and sticky bomb launchers and
+    a cursed sword. Nearly always drunk.
+  appearance: Average
+  civilian_identity: Mercenary
+  quality_of_life: It Has its Ups and Downs
+
+- name: Engineer
+  franchise: Team Fortress 2
+  cost: 12
+  image: https://wiki.teamfortress.com/w/images/3/3e/Achieved.png
+  alias: Dell Conagher
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: A Texan engineer with eleven science degrees who builds sentry guns, dispensers,
+    and teleporters in seconds. Friendly and smart.
+  appearance: Average
+  civilian_identity: Mercenary, engineer
+  quality_of_life: Good
+
+- name: Heavy
+  franchise: Team Fortress 2
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/5/58/Heavy_%28Team_Fortress_2%29.png
+  alias: Mikhail
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: A huge Russian with enormous strength and endurance who carries a minigun named Sasha.
+    He can take more punishment than any other mercenary.
+  appearance: Average
+  civilian_identity: Mercenary
+  quality_of_life: Good
+
+- name: Medic
+  franchise: Team Fortress 2
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/e/e2/Medic_%28Team_Fortress_2%29.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Around 50
+  power: A German doctor with a medigun that heals wounds instantly and can make allies briefly
+    invulnerable. He has no medical license and a love of reckless surgery.
+  appearance: Average
+  civilian_identity: Mercenary, surgeon
+  quality_of_life: Good
+
+- name: Miss Pauling
+  franchise: Team Fortress 2
+  cost: 4
+  image: https://wiki.teamfortress.com/w/images/7/7b/MissPauling_War.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: The Administrator's assistant, extremely competent at organization, cleanup, and
+    killing people when needed. She never gets a day off.
+  appearance: Cute
+  civilian_identity: Administrative assistant
+  quality_of_life: Poor (overworked)
+
+- name: Pyro
+  franchise: Team Fortress 2
+  cost: 10
+  image: https://wiki.teamfortress.com/w/images/3/3e/Achieved.png
+  alignment: Chaotic Neutral
+  gender: Unknown
+  sex: Unknown
+  age: Unknown
+  power: A masked figure in a fireproof suit armed with a flamethrower and an axe. It sees
+    the world as a candy-colored paradise.
+  appearance: Inhuman (never removes its mask)
+  civilian_identity: Mercenary
+  quality_of_life: Good (lives in its own happy world)
+
+- name: Saxton Hale
+  franchise: Team Fortress 2
+  cost: 20
+  image: https://wiki.teamfortress.com/w/images/3/3e/Achieved.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Around 45
+  power: The CEO of Mann Co., a man of absurd strength who wrestles wild animals for fun.
+    He can jump great distances and take enormous damage.
+  appearance: Handsome
+  civilian_identity: CEO of Mann Co.
+  quality_of_life: Good
+
+- name: Scout
+  franchise: Team Fortress 2
+  cost: 9
+  image: https://wiki.teamfortress.com/w/images/1/10/Sawed_off.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A fast-talking runner from Boston who can double jump and moves faster than anyone.
+    He fights with a scattergun and a baseball bat.
+  appearance: Handsome
+  civilian_identity: Mercenary
+  quality_of_life: Good
+
+- name: Sniper
+  franchise: Team Fortress 2
+  cost: 9
+  image: https://wiki.teamfortress.com/w/images/3/3e/Achieved.png
+  alias: Mundy
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: An Australian marksman with a sniper rifle, submachine gun, and kukri. A patient
+    professional who lives in a camper van.
+  appearance: Average
+  civilian_identity: Mercenary
+  quality_of_life: Okay
+
+- name: Soldier
+  franchise: Team Fortress 2
+  cost: 10
+  image: https://wiki.teamfortress.com/w/images/3/3e/Achieved.png
+  alias: Jane Doe
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Around 50
+  power: A patriotic lunatic armed with a rocket launcher and a shovel, famous for rocket
+    jumping. He is tough and fearless, if not very bright.
+  appearance: Average
+  civilian_identity: Mercenary
+  quality_of_life: Good
+
+- name: Spy
+  franchise: Team Fortress 2
+  cost: 11
+  image: https://wiki.teamfortress.com/w/images/3/3e/Achieved.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Around 50
+  power: A French assassin who can turn invisible, disguise himself as anyone, and kill with
+    one backstab. Suave and ruthless.
+  appearance: Handsome
+  civilian_identity: Mercenary
+  quality_of_life: Good
+
+- name: April O'Neil
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13795.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens to 20s (varies by continuity)
+  power: The turtles' closest human friend, a reporter or student depending on continuity.
+    Brave and resourceful, with some combat training in later versions.
+  appearance: Beautiful
+  civilian_identity: Reporter
+  quality_of_life: Okay
+
+- name: Casey Jones
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 7
+  image: https://upload.wikimedia.org/wikipedia/en/9/9d/Casey_Jones_%28character%29.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 20s
+  power: A hockey-masked vigilante who fights street crime with sports gear. Reckless and
+    strong, with no powers.
+  appearance: Handsome
+  civilian_identity: Vigilante
+  quality_of_life: It Has its Ups and Downs
+
+- name: Donatello
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13793.jpg
+  alias: Donnie
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The genius of the turtles, a ninja with a bo staff who builds and repairs gadgets,
+    vehicles, and computers. He is a self-taught engineer and scientist.
+  appearance: Inhuman (anthropomorphic turtle)
+  civilian_identity: None (lives in the sewers)
+  quality_of_life: It Has its Ups and Downs
+
+- name: Leonardo
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13796.jpg
+  alias: Leo
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The leader of the turtles, a ninja trained by Splinter who fights with twin katanas.
+    Disciplined and dutiful, the best swordsman of the brothers.
+  appearance: Inhuman (anthropomorphic turtle)
+  civilian_identity: None (lives in the sewers)
+  quality_of_life: It Has its Ups and Downs
+
+- name: Michelangelo
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13794.jpg
+  alias: Mikey
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The youngest turtle, a fun-loving ninja with nunchucks, more talented than he lets
+    on. He loves pizza, comics, and jokes.
+  appearance: Inhuman (anthropomorphic turtle)
+  civilian_identity: None (lives in the sewers)
+  quality_of_life: Good
+
+- name: Raphael
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13792.jpg
+  alias: Raph
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: The strongest and most hot-headed turtle, a ninja fighting with twin sai. Tough,
+    aggressive, and protective of his family.
+  appearance: Inhuman (anthropomorphic turtle)
+  civilian_identity: None (lives in the sewers)
+  quality_of_life: It Has its Ups and Downs
+
+- name: Shredder
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13797.jpg
+  alias: Oroku Saki
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The leader of the Foot Clan, a ninja master in bladed armor and the turtles' archenemy.
+    He is a match for several turtles at once and commands a vast criminal army.
+  appearance: Handsome (scarred, usually masked)
+  civilian_identity: Crime lord, businessman
+  quality_of_life: Good (rich and powerful)
+
+- name: Splinter
+  franchise: Teenage Mutant Ninja Turtles
+  cost: 16
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13791.jpg
+  alias: Master Splinter, Hamato Yoshi
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Old
+  power: A mutant rat and master of ninjutsu who trained the turtles. He is a far better fighter
+    than any of his sons and a wise mentor.
+  appearance: Inhuman (anthropomorphic rat)
+  civilian_identity: Sensei
+  quality_of_life: It Has its Ups and Downs
+
+- name: Heihachi Mishima
+  franchise: Tekken
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b4675-37BHCoWAD70E.png
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 70
+  power: The ruthless patriarch of the Mishima family, a master of Mishima style karate who
+    is absurdly strong and tough for his age. He has survived being thrown off cliffs and
+    volcanoes.
+  appearance: Average
+  civilian_identity: Head of the Mishima Zaibatsu
+  quality_of_life: Good (wealthy and powerful)
+
+- name: Jin Kazama
+  franchise: Tekken
+  cost: 42
+  image: https://upload.wikimedia.org/wikipedia/commons/3/3a/Jin_Kazama_Tekken_8.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '21'
+  power: A martial artist combining traditional karate and his family's style, and carrier
+    of the Devil Gene that lets him become a devil of immense power. He fights to erase the
+    gene at any cost.
+  appearance: Handsome
+  civilian_identity: Head of the Mishima Zaibatsu (later)
+  quality_of_life: Bad (hunted and tormented by his curse)
+
+- name: Jun Kazama
+  franchise: Tekken
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4670.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 20s
+  power: A gentle martial artist and wildlife protector with a spiritual power able to sense
+    and counter devils. Jin's mother.
+  appearance: Beautiful
+  civilian_identity: Wildlife protection officer
+  quality_of_life: Okay
+
+- name: Kazuya Mishima
+  franchise: Tekken
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4671.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Around 50 (in later games)
+  power: A karate master carrying the Devil Gene, which lets him transform into a winged devil
+    that fires lasers and overpowers any human fighter. Cold, ambitious, and driven by hatred
+    of his father.
+  appearance: Handsome (scarred chest)
+  civilian_identity: Head of G Corporation
+  quality_of_life: It Has its Ups and Downs (rich, but consumed by hatred)
+
+- name: King
+  franchise: Tekken
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/1/19/King_%28T8%29.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A masked luchador who wrestles to fund his orphanage. A brutal grappler with great
+    strength.
+  appearance: Average (wears a jaguar mask)
+  civilian_identity: Priest, orphanage owner, wrestler
+  quality_of_life: Okay
+
+- name: Lars Alexandersson
+  franchise: Tekken
+  cost: 14
+  image: https://upload.wikimedia.org/wikipedia/en/2/2b/Larstekkensix.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: An illegitimate son of Heihachi and a Tekken Force officer, skilled in a lightning-fast
+    fighting style. Leader of the rebellion against the Zaibatsu.
+  appearance: Handsome
+  civilian_identity: Tekken Force officer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Ling Xiaoyu
+  franchise: Tekken
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/3/3c/Tekken_8_Xiaoyu.webp
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A cheerful Chinese girl skilled in baguazhang and piguaquan. Agile and clever, she
+    dreams of building her own theme park.
+  appearance: Cute
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Nina Williams
+  franchise: Tekken
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/8428.jpg
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Early 40s (looks 20s)
+  power: An Irish assassin skilled in aikido, bone breaking, and firearms. Cold and professional,
+    with a long feud with her sister Anna.
+  appearance: Beautiful
+  civilian_identity: Assassin
+  quality_of_life: It Has its Ups and Downs
+
+- name: Ayeka
+  franchise: Tenchi Muyo!
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5724-Jw3ZdfD7VrWo.png
+  alias: Ayeka Masaki Jurai
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Over 700 years
+  power: The first princess of Jurai, with royal Juraian powers and energy logs that form
+    force fields and attacks. Proud and proper, she searched space for her brother Yosho.
+  appearance: Beautiful
+  civilian_identity: Princess of Jurai
+  quality_of_life: Good
+
+- name: Kiyone Makibi
+  franchise: Tenchi Muyo!
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/6514.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Around 20
+  power: A top-ranked Galaxy Police detective held back by her partner Mihoshi. Competent,
+    level-headed, and a good shot.
+  appearance: Beautiful
+  civilian_identity: Galaxy Police officer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Mihoshi
+  franchise: Tenchi Muyo!
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5607-e0ZkviAeqgrB.png
+  alias: Mihoshi Kuramitsu
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Around 20
+  power: A Galaxy Police detective who is hopelessly clumsy yet impossibly lucky, often solving
+    cases by accident. She carries advanced police gear.
+  appearance: Beautiful
+  civilian_identity: Galaxy Police officer
+  quality_of_life: Good
+
+- name: Ryo-Ohki
+  franchise: Tenchi Muyo!
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b6667-9RoiJwjZ4kNb.png
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A cabbit that can transform into a powerful living spaceship. Usually a cute creature
+    that loves carrots.
+  appearance: Cute (cat-rabbit creature)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Ryoko
+  franchise: Tenchi Muyo!
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b4322-l6nh1OHOaVbY.png
+  alias: Ryoko Hakubi
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Over 700 years
+  power: A legendary space pirate created by Washu. She can fly, teleport, pass through walls,
+    fire energy blasts, and form energy swords, and she commands the spaceship Ryo-Ohki.
+  appearance: Beautiful
+  civilian_identity: Former space pirate
+  quality_of_life: Good (living with Tenchi)
+
+- name: Sasami
+  franchise: Tenchi Muyo!
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5721-xAWHtqceTqhQ.png
+  alias: Sasami Masaki Jurai
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Over 700 years (looks 10)
+  power: The second princess of Jurai, a sweet child who cooks for the household. She is linked
+    to the goddess Tsunami, though she mostly does not use that power.
+  appearance: Cute
+  civilian_identity: Princess of Jurai
+  quality_of_life: Good
+
+- name: Tenchi Masaki
+  franchise: Tenchi Muyo!
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b274-pBxIO3CVECDd.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A shrine boy of Juraian royal descent who fights with the sword Tenchi-ken. When
+    pushed, he manifests the Light Hawk Wings, a nearly unbeatable power of shields and blades
+    of light. He is kind and tries to keep the peace.
+  appearance: Handsome
+  civilian_identity: High school student, shrine keeper
+  quality_of_life: It Has its Ups and Downs (his house is always in chaos)
+
+- name: Washu
+  franchise: Tenchi Muyo!
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2404-kxaI5MF3Q3Py.png
+  alias: Washu Hakubi
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Over 20,000 years (looks 12)
+  power: The self-proclaimed greatest scientific genius in the universe, able to build almost
+    anything, including living beings like Ryoko. She is secretly one of the Choushin goddesses,
+    with power far beyond what she shows.
+  appearance: Cute
+  civilian_identity: Scientist
+  quality_of_life: Good
+
+- name: Kamina
+  franchise: Tengen Toppa Gurren Lagann
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2075-sWb5Xz76JWdX.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: The loud, fearless leader of Team Gurren, a swordsman who pilots the Gunmen Gurren.
+    His fighting spirit feeds Spiral Power, letting him do the impossible through sheer will.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kittan
+  franchise: Tengen Toppa Gurren Lagann
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3434-ahdOsb4rwsCV.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: 20s
+  power: A brash fighter and pilot of the Gunmen King Kittan. He is reckless and fiercely
+    loyal to the team.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lordgenome
+  franchise: Tengen Toppa Gurren Lagann
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/5118.jpg
+  alias: Spiral King
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The Spiral King, a former hero who gave up and rules humanity to keep it underground.
+    He is physically overwhelming and a master pilot with enormous Spiral Power.
+  appearance: Handsome (huge and muscular)
+  civilian_identity: Spiral King
+  quality_of_life: Poor (broken by despair)
+
+- name: Nia Teppelin
+  franchise: Tengen Toppa Gurren Lagann
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2761-FmSJGaW9WzYZ.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early teens to 20s
+  power: The daughter of the Spiral King, a kind and unflinching girl. She later gains power
+    tied to the Anti-Spiral and can pilot Gunmen.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Viral
+  franchise: Tengen Toppa Gurren Lagann
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n2378-UcNU2Pm8MlB9.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A shark-like Beastman warrior who pilots the Gunmen Enki, and later becomes an ally.
+    He is immortal by design, unable to age.
+  appearance: Inhuman (shark Beastman)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yoko Littner
+  franchise: Tengen Toppa Gurren Lagann
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2063-7BKqQbrhtDD2.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '14'
+  power: A sharpshooter with a huge rifle and a talent for taking down Gunmen. Confident and
+    dependable.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lion-O
+  franchise: Thundercats
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/commons/4/44/Cosplay_of_Lion-O_at_Comic_Fiesta_2019.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: The Lord of the ThunderCats, wielder of the Sword of Omens, which grants him Sight
+    Beyond Sight, fires energy, and summons his allies. A strong and brave warrior who still
+    has much to learn.
+  appearance: Handsome (lion-like)
+  civilian_identity: Lord of the ThunderCats
+  quality_of_life: It Has its Ups and Downs
+
+- name: BT-7274
+  franchise: Titanfall
+  cost: 28
+  image: https://titanfall.wiki.gg/images/TF2_BT-7274.jpg?8664ae
+  alias: BT
+  alignment: Lawful Good
+  gender: Male
+  sex: None
+  age: Unknown
+  power: A Vanguard-class Titan with an AI, a giant combat mech armed with rifles, rockets,
+    swords, and more loadouts. Literal-minded and loyal to his Pilot, he will protect them
+    at any cost.
+  appearance: Inhuman (giant mech)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Jack Cooper
+  franchise: Titanfall
+  cost: 14
+  image: https://titanfall.wiki.gg/images/JackCooper.jpg?4e77ec
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A Militia rifleman turned Pilot, using a jump kit to wall-run and double jump, with
+    a cloak and elite marksmanship. Bonded with his Titan BT-7274.
+  appearance: Handsome
+  civilian_identity: Militia soldier
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kuben Blisk
+  franchise: Titanfall
+  cost: 14
+  image: https://titanfall.wiki.gg/images/KubenBlisk.png?b151cd
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The leader of the Apex Predators mercenaries, a veteran Pilot who only cares about
+    the contract. Deadly and professional.
+  appearance: Average (scarred)
+  civilian_identity: Mercenary leader
+  quality_of_life: Good
+
+- name: Sarah Briggs
+  franchise: Titanfall
+  cost: 14
+  image: https://titanfall.wiki.gg/images/SarahBriggs.png?1e43ac
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: A Militia commander and a skilled Pilot with her own Titan. Tough and practical.
+  appearance: Beautiful
+  civilian_identity: Militia commander
+  quality_of_life: It Has its Ups and Downs
+
+- name: Viper
+  franchise: Titanfall
+  cost: 20
+  image: https://titanfall.wiki.gg/images/ViperTF2EndCredits.jpg?d6548f
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: An Apex Predators Pilot fighting in the Titan Northstar, a master of aerial combat
+    with a railgun.
+  appearance: Average (always helmeted)
+  civilian_identity: Mercenary
+  quality_of_life: Okay
+
+- name: Nice
+  franchise: To Be Hero X
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b349522-zAX15AVq6E90.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The top-ranked hero of the world, with superhuman powers fueled by the public's trust.
+    As long as people believe in him, he is nearly unmatched, but losing that trust would
+    strip his power.
+  appearance: Handsome
+  civilian_identity: Top-ranked hero
+  quality_of_life: It Has its Ups and Downs (lives under constant public scrutiny)
+
+- name: Bonchien Nicoly La Tasty Peach
+  franchise: To Your Eternity
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138876-8TsowRGCmx4V.jpg
+  alias: Bon
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Teen to adult
+  power: A prince of Uralis who can see ghosts, letting him see Fushi's spirit companions.
+    Cheerful and eccentric.
+  appearance: Handsome
+  civilian_identity: Prince of Uralis
+  quality_of_life: Good
+
+- name: Fushi
+  franchise: To Your Eternity
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b136548-FjWExC5ScBqW.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Centuries
+  power: An immortal being created by the Beholder, able to regenerate from any wound and
+    transform into anyone or anything it has deeply known. He can create objects and spread
+    his body over vast areas, and fights the Nokkers who try to steal his memories.
+  appearance: Handsome (varies by form)
+  civilian_identity: None
+  quality_of_life: Poor (outlives everyone he loves)
+
+- name: Kahaku
+  franchise: To Your Eternity
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138875-H8EkrxQsUnx4.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A descendant of Hayase whose arm holds a Nokker. He can use it as a weapon, but it
+    is also dangerous to him.
+  appearance: Handsome
+  civilian_identity: Guardian of the Bennett Church
+  quality_of_life: Poor (afflicted by the Nokker)
+
+- name: March
+  franchise: To Your Eternity
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b136541-gXKd6OtbuffL.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '5'
+  power: A cheerful little girl from a village that tried to sacrifice her, who dreams of
+    growing up. She teaches Fushi about love.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Pioran
+  franchise: To Your Eternity
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b136556-UUQtEPFxqpQM.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Elderly
+  power: A mischievous old woman and thief who becomes Fushi's caretaker and teacher. Clever
+    and wise.
+  appearance: Average
+  civilian_identity: Prisoner, thief
+  quality_of_life: It Has its Ups and Downs
+
+- name: The Beholder
+  franchise: To Your Eternity
+  cost: 60
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b136553-9LprfeXY6qYP.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: The creator of Fushi and the world, a god-like being who watches and can create and
+    remake things. Detached and hard to read.
+  appearance: Inhuman (cloaked figure)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Tonari
+  franchise: To Your Eternity
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b136550-fJiwFtdKLyCf.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Young teen
+  power: A clever girl from Jananda Island who survives by wits and lies. A good liar and
+    quick thinker.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: Bad (grew up on a prison island)
+
+- name: Jerry
+  franchise: Tom and Jerry
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/2/2f/Jerry_Mouse.png
+  alias: Jerry Mouse
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A mouse with cartoon durability and endless cunning, who outwits bigger enemies with
+    traps and tricks. Cheeky and lucky.
+  appearance: Cute (brown mouse)
+  civilian_identity: House mouse
+  quality_of_life: Good
+
+- name: Spike
+  franchise: Tom and Jerry
+  cost: 4
+  image: https://upload.wikimedia.org/wikipedia/en/e/e4/Spike_and_Tyke_%28characters%29.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A bulldog with great strength and cartoon durability who protects his son Tyke. He
+    gives Tom beatings for disturbing him.
+  appearance: Average (bulldog)
+  civilian_identity: Family dog
+  quality_of_life: Good
+
+- name: Tom
+  franchise: Tom and Jerry
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/f/f6/Tom_Tom_and_Jerry.png
+  alias: Tom Cat
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A house cat with cartoon durability who recovers from anything, from being flattened
+    to blown up. He is surprisingly clever, musical, and inventive, if always foiled in the
+    end.
+  appearance: Average (gray cat)
+  civilian_identity: House cat
+  quality_of_life: It Has its Ups and Downs
+
+- name: Conrad Roth
+  franchise: Tomb Raider
+  cost: 6
+  image: https://www.wikiraider.com/images/9/93/Conrad_roth_angus_grimaldi_comic.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A former Royal Marine and Lara's mentor, an expert in survival, climbing, and combat.
+  appearance: Average
+  civilian_identity: Adventurer
+  quality_of_life: Okay
+
+- name: Jacqueline Natla
+  franchise: Tomb Raider
+  cost: 35
+  image: https://www.wikiraider.com/images/6/6c/Natlatr1.jpg
+  alias: Natla
+  alignment: Neutral Evil
+  gender: Female
+  sex: Female
+  age: Ancient
+  power: An ancient Atlantean queen and the villain of the classic series, nearly immortal,
+    with wings and energy attacks. She seeks the Scion to remake the world.
+  appearance: Beautiful
+  civilian_identity: CEO of Natla Technologies
+  quality_of_life: Good
+
+- name: Jonah Maiava
+  franchise: Tomb Raider
+  cost: 2
+  image: https://www.wikiraider.com/images/2/27/Jonah.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A big, gentle fisherman and Lara's loyal friend who joined her on Yamatai and later
+    adventures. Strong and spiritual, but no fighter by trade.
+  appearance: Average
+  civilian_identity: Fisherman
+  quality_of_life: Okay
+
+- name: Samantha Nishimura
+  franchise: Tomb Raider
+  cost: 1
+  image: https://www.wikiraider.com/images/3/36/Tr9_samantha_nishimura_1.png
+  alias: Sam
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Lara's best friend, a documentary filmmaker descended from the Sun Queen Himiko.
+    No combat power.
+  appearance: Beautiful
+  civilian_identity: Documentary filmmaker
+  quality_of_life: Poor (trauma from Yamatai)
+
+- name: Acacia
+  franchise: Toriko
+  cost: 60
+  image: https://s4.anilist.co/file/anilistcdn/character/large/44649.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Centuries
+  power: The legendary Gourmet God whose Full Course is the stuff of myth, secretly host to
+    the insatiable appetite demon NEO. His strength is on a planetary scale and his goal is
+    to devour everything.
+  appearance: Average
+  civilian_identity: Gourmet Legend
+  quality_of_life: Poor
+
+- name: Coco
+  franchise: Toriko
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19941-bT4QxOUgZJzJ.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: One of the Four Kings, whose body holds deadly poison he can shape into weapons.
+    He can see electromagnetic waves to predict the future.
+  appearance: Handsome
+  civilian_identity: Fortune teller, Gourmet Hunter
+  quality_of_life: Okay
+
+- name: Ichiryu
+  franchise: Toriko
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b39285-dDkLezkallEo.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: The IGO President and Acacia's disciple, a cheerful old man of monstrous power who
+    can separate the bonds between things. He raised the Four Kings.
+  appearance: Average
+  civilian_identity: IGO President
+  quality_of_life: Good
+
+- name: Komatsu
+  franchise: Toriko
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19942-K1Dyn78L7UDa.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '20'
+  power: A chef with a gift for understanding food. No combat power, but he can prepare legendary
+    ingredients.
+  appearance: Average
+  civilian_identity: Chef
+  quality_of_life: Good
+
+- name: Midora
+  franchise: Toriko
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/73813.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: The boss of the Gourmet Corp and Acacia's disciple, of immense strength, one of the
+    strongest beings on the planet. He despises the IGO and his old master.
+  appearance: Handsome
+  civilian_identity: Boss of the Gourmet Corp
+  quality_of_life: Poor
+
+- name: Starjun
+  franchise: Toriko
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/41136.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: The vice chief of the Gourmet Corp, with power over fire and the strength to fight
+    the Four Kings.
+  appearance: Handsome
+  civilian_identity: Gourmet Corp vice chief
+  quality_of_life: Okay
+
+- name: Sunny
+  franchise: Toriko
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19940-qkpINN5CWjis.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: One of the Four Kings, with hair tentacles that sense and manipulate things. He is
+    obsessed with beauty.
+  appearance: Beautiful
+  civilian_identity: Gourmet Hunter
+  quality_of_life: Good
+
+- name: Toriko
+  franchise: Toriko
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19939-BcCasRAV9SEJ.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A Gourmet Hunter of the Four Kings with enormous strength, smell, and fighting techniques
+    like the Knife and Fork. As he eats he grows to be among the strongest beings in the world,
+    with a demon inside him.
+  appearance: Handsome
+  civilian_identity: Gourmet Hunter
+  quality_of_life: Good
+
+- name: Zebra
+  franchise: Toriko
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b35615-ftqlzVnsr2UB.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: One of the Four Kings, with sonic powers that can shatter mountains and control sound.
+    Violent and short-tempered.
+  appearance: Handsome (scarred)
+  civilian_identity: Gourmet Hunter
+  quality_of_life: It Has its Ups and Downs
+
+- name: Arianrhod
+  franchise: Trails Series
+  cost: 45
+  image: https://static.wikitide.net/falcomwiki/2/25/Arianrhod_-_Full_%28Sen_III%29.png
+  alias: Steel Maiden
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Over 250 years
+  power: The Steel Maiden, First Anguis of Ouroboros, an ageless knight from the Lionheart
+    Knight's era. She wields a lance with crushing force and is among the very strongest fighters
+    in Zemuria.
+  appearance: Beautiful
+  civilian_identity: Commander of the Iron Maidens
+  quality_of_life: Okay
+
+- name: Cassius Bright
+  franchise: Trails Series
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b337673-tnfZtOEmKOac.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 40s
+  power: The Sword Saint of Liberl, a former soldier and one of the strongest Bracers on the
+    continent, with S-rank status. His staff and sword techniques are legendary, and he is
+    also a gifted military strategist.
+  appearance: Handsome
+  civilian_identity: Bracer, later head of the Royal Army
+  quality_of_life: Good
+
+- name: Estelle Bright
+  franchise: Trails Series
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b30247-UPFbpaHYYqMj.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A Bracer trained by her father, the legendary Cassius Bright, who fights with a bo
+    staff and orbal arts. Energetic and stubborn, she becomes one of Liberl's best Bracers
+    and can stand against Ouroboros agents with her friends.
+  appearance: Cute
+  civilian_identity: Bracer
+  quality_of_life: Good
+
+- name: Giliath Osborne
+  franchise: Trails Series
+  cost: 40
+  image: https://static.wikitide.net/falcomwiki/3/3c/Giliath_Osborne_%283rd%29_full_sprite.png
+  alias: Iron-Blooded Chancellor
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: 50s
+  power: The Chancellor of the Erebonian Empire, a master strategist who plans years ahead
+    and commands the nation's army. He is also an extraordinary swordsman and the Awakener
+    of a Divine Knight.
+  appearance: Handsome
+  civilian_identity: Chancellor of Erebonia
+  quality_of_life: Good
+
+- name: Joshua Bright
+  franchise: Trails Series
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b50121-ZICSm4Cevqha.png
+  alias: Black Fang
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A former Ouroboros assassin known as the Black Fang, adopted by the Brights. He fights
+    with twin blades and fast, lethal techniques, and is a skilled infiltrator and strategist.
+  appearance: Handsome
+  civilian_identity: Bracer
+  quality_of_life: It Has its Ups and Downs (haunted by his past as an assassin)
+
+- name: Kevin Graham
+  franchise: Trails Series
+  cost: 35
+  image: https://static.wikitide.net/falcomwiki/d/d3/Kevin_Graham_%28Sora_the_2nd%29.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A Dominion of the Septian Church with a Stigma, which lets him conjure a spear of
+    light that can erase targets. He is a skilled crossbow user and orbal arts caster, and
+    hunts heretics and dangerous artifacts.
+  appearance: Handsome
+  civilian_identity: Priest, Dominion of the Septian Church
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lloyd Bannings
+  franchise: Trails Series
+  cost: 20
+  image: https://static.wikitide.net/falcomwiki/5/51/Lloyd_Bannings_%28Hajimari%29.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: A detective in the Crossbell Police's Special Support Section who fights with twin
+    tonfas. Tough, determined and good at rallying allies, he grows strong enough to face
+    powerful enemies with his team.
+  appearance: Handsome
+  civilian_identity: Police investigator
+  quality_of_life: Good
+
+- name: McBurn
+  franchise: Trails Series
+  cost: 45
+  image: https://static.wikitide.net/falcomwiki/d/d9/McBurn_%28Sen_II%29.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: Enforcer No. I of Ouroboros, a being of immense fire power who can unleash flames
+    that consume whole areas. He is considered the strongest Enforcer and fights purely for
+    his own amusement.
+  appearance: Handsome
+  civilian_identity: Enforcer of Ouroboros
+  quality_of_life: Okay
+
+- name: Rean Schwarzer
+  franchise: Trails Series
+  cost: 45
+  image: https://static.wikitide.net/falcomwiki/6/6b/Rean_Schwarzer_%28Kai%29.webp
+  alias: Ashen Chevalier
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A swordsman of the Eight Leaves One Blade school who holds a dark power within him
+    that grants surges of strength. He is the Awakener of the Divine Knight Valimar, a giant
+    knight that can battle armies. Later in the story he becomes a famous hero known as the
+    Ashen Chevalier.
+  appearance: Handsome
+  civilian_identity: Student at Thors Military Academy, later instructor
+  quality_of_life: It Has its Ups and Downs (carried a heavy curse and heavy expectations)
+
+- name: Renne
+  franchise: Trails Series
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b53961-OickikuiaX30.png
+  alias: Renne Bright, Little Angel of Annihilation
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '12'
+  power: A child prodigy and former Enforcer of Ouroboros who wields a huge scythe and commands
+    the giant combat automaton Pateru-Matel. She is a genius in many fields and a deadly fighter
+    despite her age.
+  appearance: Cute
+  civilian_identity: Enforcer, later a Bright
+  quality_of_life: Poor (a traumatic past)
+
+- name: Van Arkride
+  franchise: Trails Series
+  cost: 30
+  image: https://static.wikitide.net/falcomwiki/5/57/Van_Arkride_%28Kai%29.webp
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '28'
+  power: A spriggan in Calvard who handles jobs the police and Bracers will not. He fights
+    with a shotcaster and stun baton and can transform into Grendel, a fearsome armored form
+    of great strength.
+  appearance: Handsome
+  civilian_identity: Spriggan
+  quality_of_life: It Has its Ups and Downs
+
+- name: Jim Hawkins
+  franchise: Treasure Planet
+  cost: 2
+  image: https://upload.wikimedia.org/wikipedia/commons/c/c8/One_More_Step%2C_Mr._Hands.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: None. A restless teen who is a talented solar surfer, a quick learner aboard a solar
+    galleon and brave under pressure. He has natural leadership and engineering instincts.
+  appearance: Handsome
+  civilian_identity: Cabin boy
+  quality_of_life: It Has its Ups and Downs (absent father, troubled past)
+
+- name: Legato Bluesummers
+  franchise: Trigun
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/715.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Knives's most devoted servant and leader of the Gung-Ho Guns. He can take over the
+    nervous systems of many people at once and control their bodies.
+  appearance: Attractive
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Meryl Stryfe
+  franchise: Trigun
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b713-ARN91UwGfe3A.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: An insurance agent who carries dozens of hidden derringers. Sharp and stubborn, she
+    is good at investigation.
+  appearance: Attractive
+  civilian_identity: Insurance agent
+  quality_of_life: Okay
+
+- name: Millions Knives
+  franchise: Trigun
+  cost: 60
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1599-yYKeldpUZCEc.jpg
+  alias: Knives
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Over 130 years
+  power: Vash's twin, an independent Plant who wants to wipe out humanity to free the Plants.
+    He can absorb other Plants to grow his power, command them and unleash devastating energy.
+    He is also a brilliant strategist.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Milly Thompson
+  franchise: Trigun
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b714-bwscmKr1GkxW.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Meryl's partner, who is very strong and wields a huge stun gun. Cheerful and kind.
+  appearance: Cute
+  civilian_identity: Insurance agent
+  quality_of_life: Good
+
+- name: Nicholas D. Wolfwood
+  franchise: Trigun
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b722-Ernx5wHAXugB.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A priest who carries the Punisher, a huge cross that holds a machine gun and rocket
+    launcher. He is an enhanced fighter with rapid regeneration and is a deadly gunman.
+  appearance: Handsome
+  civilian_identity: Traveling priest
+  quality_of_life: Poor (trained as a killer as a child)
+
+- name: Vash the Stampede
+  franchise: Trigun
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b162-kfdfqsX7Xjf0.png
+  alias: The Humanoid Typhoon
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Over 130 years
+  power: A legendary gunman, a nearly impossible marksman who refuses to kill. He is an independent
+    Plant, and his Angel Arm can unleash energy strong enough to erase a city or blow a hole
+    in a moon.
+  appearance: Handsome
+  civilian_identity: Wanderer
+  quality_of_life: Poor (a huge bounty on his head and a murderous twin)
+
+- name: Arata Kasuga
+  franchise: Trinity Seven
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b42391-UdBonh0v1e6c.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A Demon Lord Candidate with the Demon Lord's Grimoire Astil Manuscript, able to copy
+    and analyze magic he sees. His power can grow toward that of a Demon Lord, strong enough
+    to destroy the world itself.
+  appearance: Handsome
+  civilian_identity: Student at Royal Biblia Academy
+  quality_of_life: It Has its Ups and Downs (his cousin was taken by a Breakdown)
+
+- name: Arin Kannazuki
+  franchise: Trinity Seven
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b56701-8kwNt7u6EC0A.png
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A Trinity Seven mage with powerful combat magic. She calls herself Arata's wife.
+  appearance: Cute
+  civilian_identity: Student at Royal Biblia Academy
+  quality_of_life: Good
+
+- name: Levi Kazama
+  franchise: Trinity Seven
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b52885-cqZ8vUbPQkIY.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A ninja mage and Trinity Seven member who excels at illusions, stealth and spying.
+  appearance: Cute
+  civilian_identity: Student at Royal Biblia Academy
+  quality_of_life: Good
+
+- name: Lilith Asami
+  franchise: Trinity Seven
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b52883-c8iS3mq7deeb.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A Trinity Seven mage who fights with guns and magically conjured weapons. She is
+    also a teacher at the academy.
+  appearance: Beautiful
+  civilian_identity: Student and teacher at Royal Biblia Academy
+  quality_of_life: Good
+
+- name: Mira Yamana
+  franchise: Trinity Seven
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b52891-eZKcD1U2411W.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A Trinity Seven member and Magic Inquisitor who uses powerful magic to seal and restrain
+    her enemies. She is strict and serious.
+  appearance: Beautiful
+  civilian_identity: Student council president, Magic Inquisitor
+  quality_of_life: Good
+
+- name: Kazuya Kagami
+  franchise: Tsugumomo
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b126356-B43iy8UOEPUG.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: A boy who becomes a Tsukigami warrior by partnering with Kiriha. He can fight rogue
+    spirits with her help and grows into a strong exorcist.
+  appearance: Average
+  civilian_identity: Middle school student
+  quality_of_life: Good
+
+- name: Kiriha
+  franchise: Tsugumomo
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n126355-tEaQJrDinYFP.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 100 years
+  power: A tsukumogami born from an obi sash. She fights with her flexible sash form and strong
+    spiritual power, and is the guardian of Kazuya.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Kukuri
+  franchise: Tsugumomo
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b128857-JXCZHNSiTtGQ.jpg
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Over 1000 years
+  power: A goddess of Japan, childlike in appearance, who is very powerful and can create
+    divine barriers and grant powers. She leads the exorcists in her area.
+  appearance: Cute
+  civilian_identity: Goddess
+  quality_of_life: Good
+
+- name: Bella Swan
+  franchise: Twilight
+  cost: 3
+  image: https://upload.wikimedia.org/wikipedia/en/7/77/Bella_Swan.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: None as a human, though her mind is naturally shielded from mental powers. As a vampire
+    she becomes a powerful shield who can protect others from mental abilities.
+  appearance: Attractive
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Edward Cullen
+  franchise: Twilight
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/6/69/Edward_Cullen.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Over 100 years (looks 17)
+  power: A vampire with superhuman speed, strength and durability, who can read the minds
+    of anyone nearby. He is one of the fastest of the Cullens.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Jacob Black
+  franchise: Twilight
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/c/cf/Jacob_Black2.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A Quileute shapeshifter who turns into a huge wolf. His wolf form is fast and strong
+    enough to kill vampires, and he heals quickly.
+  appearance: Handsome
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Loki
+  franchise: Twilight of the Gods
+  cost: 45
+  image: https://upload.wikimedia.org/wikipedia/commons/4/40/Processed_SAM_loki.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The trickster god who is a master of magic and deception. He plays the gods and mortals
+    against each other.
+  appearance: Handsome
+  civilian_identity: God
+  quality_of_life: It Has its Ups and Downs
+
+- name: Aoko Aozaki
+  franchise: Type-Moon
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b11298-QVINnNyLJCN9.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: The Fifth Magician, one of the few people on Earth who can perform True Magic. Her
+    destructive Magecraft is enormous and her Magic can do things that no other magecraft
+    can.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Astolfo
+  franchise: Type-Moon
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b502-Nc5U3ghTR7Gy.png
+  alias: Rider
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: A paladin of Charlemagne as a Servant, who rides a hippogriff and carries magical
+    items such as a golden lance, a book that breaks spells and a horn that causes panic.
+  appearance: Cute
+  civilian_identity: Heroic Spirit
+  quality_of_life: Good
+
+- name: Cú Chulainn
+  franchise: Type-Moon
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b499-gS5RAdupSKWQ.png
+  alias: Lancer
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 2000 years
+  power: The Hound of Ulster, a Servant with the cursed spear Gáe Bolg, which always strikes
+    the heart. He is very fast, tough and hard to kill, and also knows rune magic.
+  appearance: Handsome
+  civilian_identity: Heroic Spirit
+  quality_of_life: Good
+
+- name: Gilgamesh
+  franchise: Type-Moon
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2514-hnE6LEdqm7Su.png
+  alias: King of Heroes, Archer
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 4000 years
+  power: The King of Heroes, a Servant with the Gate of Babylon, which holds the treasures
+    of the world. He fires countless Noble Phantasms as projectiles and carries Ea, a sword
+    that can tear apart reality itself.
+  appearance: Handsome
+  civilian_identity: King of Uruk
+  quality_of_life: Good
+
+- name: Heracles
+  franchise: Type-Moon
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b221550-ZsZ2aU3bV8Wt.png
+  alias: Berserker
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 3000 years
+  power: The strongest hero of Greek myth, a Servant of enormous strength who can revive from
+    death eleven times with God Hand. He also gains resistance to each attack that killed
+    him.
+  appearance: Inhuman (a giant berserker)
+  civilian_identity: Heroic Spirit
+  quality_of_life: Okay
+
+- name: Iskandar
+  franchise: Type-Moon
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b502-Nc5U3ghTR7Gy.png
+  alias: Rider, Alexander the Great
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 2000 years
+  power: The King of Conquerors, a Servant who can summon his army of heroic soldiers with
+    Ionioi Hetairoi and rides the Gordius Wheel. He is a strong commander and fighter.
+  appearance: Handsome
+  civilian_identity: Heroic Spirit
+  quality_of_life: Good
+
+- name: Karna
+  franchise: Type-Moon
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b499-gS5RAdupSKWQ.png
+  alias: Lancer
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 3000 years
+  power: The son of the sun god, a Servant with golden armor that makes him nearly invincible
+    and Vasavi Shakti, a spear that can destroy gods.
+  appearance: Handsome
+  civilian_identity: Heroic Spirit
+  quality_of_life: Good
+
+- name: Lord El-Melloi II
+  franchise: Type-Moon
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b16023-gfwOgU1743ff.png
+  alias: Waver Velvet
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: None. A weak magus but a brilliant teacher and analyst of magecraft who can deduce
+    any mystery. He has former Servant knowledge from the Fourth Holy Grail War.
+  appearance: Handsome
+  civilian_identity: Lecturer at the Clock Tower
+  quality_of_life: It Has its Ups and Downs
+
+- name: Nero Claudius
+  franchise: Type-Moon
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png
+  alias: Saber
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Over 1000 years
+  power: The Roman Emperor as a Servant, a talented swordswoman who can call her theater Aestus
+    Domus Aurea, a field that strengthens her and weakens her enemies.
+  appearance: Beautiful
+  civilian_identity: Heroic Spirit
+  quality_of_life: Good
+
+- name: Touko Aozaki
+  franchise: Type-Moon
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b5266-058UnUQ6pufZ.png
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: A top-class magus, famed for creating puppets indistinguishable from humans, and
+    a skilled rune user. She can move her mind into a new body if she is killed.
+  appearance: Beautiful
+  civilian_identity: Owner of Garan no Dou
+  quality_of_life: Good
