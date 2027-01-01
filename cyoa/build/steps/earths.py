@@ -16,7 +16,7 @@ REQUIRED = [
   "image_url",
   "locations_legacy_title",
   "location_template",
-  "locations_title",
+  "open_all",
 ]
 
 
@@ -72,11 +72,7 @@ class AltEarthsStep(StepHandler):
         legacy_title=params["locations_legacy_title"],
         template_id=params["location_template"],
         entries=entries,
-        categories=config["categories"],
-        assigned=assigned,
-        default_category=config["default"],
-        tabs_template_id=params["tabs_template"],
-        tabs_title=params["locations_title"],
+        open_all_id=params["open_all"],
       )
     except (KeyError, ValueError) as error:
       raise BuildError(str(error)) from error
@@ -93,23 +89,16 @@ class AltEarthsStep(StepHandler):
         f"{len(result.uncategorized)} world(s) without a category, put under "
         f"{config['default']!r}: " + ", ".join(result.uncategorized)
       )
-    for row_id, title, count in locations.rows:
-      context.console.print(f"  {row_id}: {title} — {count} locations")
+    context.console.print(f"  {len(locations.rows)} rows of locations, one per world")
     if locations.duplicates:
       context.console.print(
         f"{len(locations.duplicates)} location(s) already made in the editor, data "
         "skipped: " + ", ".join(locations.duplicates)
       )
-    if locations.uncategorized:
-      context.console.print(
-        f"{len(locations.uncategorized)} location(s) of a world without a category, "
-        f"put under {config['default']!r}: " + ", ".join(locations.uncategorized)
-      )
     return StepResult(
       success=True,
       message=(
         f"Added {result.created} Alternate Earths ({result.with_image} with an "
-        f"image) and {locations.created} locations, {len(result.rows)} + "
-        f"{len(locations.rows)} category rows"
+        f"image) and {locations.created} locations, {len(result.rows)} category rows"
       ),
     )

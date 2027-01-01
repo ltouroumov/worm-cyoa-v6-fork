@@ -40,7 +40,7 @@ steps:
       image_url: "${image_url}"
       locations_legacy_title: "Alternate Earth Locations (Page"
       location_template: e0ejvo   # Shang Tu (Freedom Planet)
-      locations_title: "Alternate Earth Locations by Type"
+      open_all: SetOpen
 
   - name: "Fix image links"
     uses: patch

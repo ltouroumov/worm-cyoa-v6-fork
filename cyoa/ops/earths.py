@@ -12,8 +12,8 @@ fit a row gets more pages. The category of a world made in the editor comes from
 the categories config, by object id; a world without one goes to the default
 category until it is given one.
 
-The Alternate Earth Locations are sorted the same way, each under the category of
-the world it requires, grouped by franchise.
+The Alternate Earth Locations get a row per world, open only when that world is
+picked, so only the locations that can be picked are shown.
 """
 
 import copy
@@ -23,7 +23,6 @@ from dataclasses import dataclass, field
 
 from cyoa.ops.common import find_first_index
 from cyoa.ops.layout import distribute_objects
-from cyoa.sort import franchise_of
 
 PREFIX = "Earth--"
 ROW_PREFIX = "AltEarthCat--"
@@ -34,9 +33,11 @@ ALL_ID = TABS_ROW_ID + "--All"
 TAB_MARK = "AltEarthTabs"
 
 LOC_PREFIX = "EarthLoc--"
-LOC_ROW_PREFIX = "AltEarthLocCat--"
-LOC_TABS_ROW_ID = "AltEarthLocTabs"
-LOC_TAB_MARK = "AltEarthLocTabs"
+LOC_ROW_PREFIX = "AltEarthLoc--"
+# Marks the requirement that opens a location row with its world
+LOC_MARK = "AltEarthLocWorld"
+# The franchise at the end of a title, like "Gotham (DC Comics)"
+FRANCHISE_RE = re.compile(r"\(([^()]*)\)\s*$")
 
 COSTS = {-60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30}
 LOCATION_COSTS = {-40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15}
@@ -72,9 +73,8 @@ class LocationsResult:
   created: int
   # Titles of data locations skipped because the editor already has that location
   duplicates: list[str]
+  # (row id, row title, number of locations)
   rows: list[tuple[str, str, int]] = field(default_factory=list)
-  # Titles of locations made in the editor whose world has no category
-  uncategorized: list[str] = field(default_factory=list)
 
 
 def name_key(title: str) -> str:
@@ -285,19 +285,21 @@ def _category_rows(
   return [tabs_row, *new_rows], result_rows
 
 
-def _take_rows(rows: list, row_prefix: str, legacy_title: str, tabs_row_id: str):
-  """Remove the tabs row and return the category rows, their position and template.
+def _take_rows(rows: list, row_prefix: str, legacy_title: str, mark: str):
+  """Remove the generated rows and return them, their position and a template.
 
-  The template is the first category row without its tab requirement.
+  Removes the rows with the prefix or the legacy title and the row of tabs, whose id
+  is the mark. The template is the first of them without the requirement the build
+  added, the one whose id is the mark.
   """
-  rows[:] = [r for r in rows if r["id"] != tabs_row_id]
+  rows[:] = [r for r in rows if r["id"] != mark]
   found = [r for r in rows if _is_category_row(r, row_prefix, legacy_title)]
   if not found:
     raise ValueError(f"No rows titled {legacy_title!r} or with id {row_prefix!r}")
   insert_at = find_first_index(rows, lambda r: r["id"] == found[0]["id"])
   template = copy.deepcopy(found[0])
   template["requireds"] = [
-    r for r in template.get("requireds", []) if r.get("id") != tabs_row_id
+    r for r in template.get("requireds", []) if r.get("id") != mark
   ]
   ids = {r["id"] for r in found}
   rows[:] = [r for r in rows if r["id"] not in ids]
@@ -431,6 +433,15 @@ def build_alt_earths(
   )
 
 
+def _location_row_title(ids: tuple, locations: list, titles: dict[str, str]) -> str:
+  if len(ids) == 1 and ids[0] in titles:
+    return f"Alternate Earth Locations: {titles[ids[0]]}"
+  # A location for several worlds keeps its franchise, like "Gotham (DC Comics)"
+  match = FRANCHISE_RE.search(locations[0].get("title", ""))
+  name = match.group(1).strip() if match else ", ".join(titles.get(i, i) for i in ids)
+  return f"Alternate Earth Locations: {name}"
+
+
 def build_alt_earth_locations(
   project: dict,
   *,
@@ -438,33 +449,24 @@ def build_alt_earth_locations(
   legacy_title: str,
   template_id: str,
   entries: list[dict],
-  categories: list[dict],
-  assigned: dict[str, str],
-  default_category: str,
-  tabs_template_id: str,
-  tabs_title: str,
-  max_objects: int = 100,
+  open_all_id: str,
 ) -> LocationsResult:
-  """Add the locations of the data files and sort all Alternate Earth Locations.
+  """Add the locations of the data files and show each only with its world.
 
-  Every location goes under the category of the world it requires, grouped by
-  franchise. Run after build_alt_earths, whose result gives the worlds.
+  The viewer greys out a location whose world is not picked but still shows it, so
+  every world gets a row of its own locations that opens when the world is picked
+  (or with Open All). A location for one of several worlds goes in a row for those
+  worlds. Run after build_alt_earths, whose result gives the worlds.
 
   Args:
     project: The project dict, modified in place
     earths: The result of build_alt_earths
-    legacy_title: Title prefix of location rows not yet sorted by category,
+    legacy_title: Title prefix of location rows not yet split by world,
       e.g. "Alternate Earth Locations (Page"
     template_id: A location made in the editor, requiring its world, to copy
     entries: Data entries of worlds, with title and a list of locations, each
       with name, cost and text
-    categories: Categories in tab order, each with id, title and text
-    assigned: Category id per object id, for locations of worlds that are no
-      Alternate Earth (the Original Settings)
-    default_category: Category of a location whose world has none
-    tabs_template_id: A row of tab buttons to copy the look of
-    tabs_title: Title of the tabs row
-    max_objects: Locations per row before a category gets another page
+    open_all_id: The choice that opens every row of the setting
 
   Returns:
     LocationsResult
@@ -474,7 +476,7 @@ def build_alt_earth_locations(
   """
   rows = project["rows"]
   location_rows, insert_at, row_template = _take_rows(
-    rows, LOC_ROW_PREFIX, legacy_title, LOC_TABS_ROW_ID
+    rows, LOC_ROW_PREFIX, legacy_title, LOC_MARK
   )
   objects = [
     o for r in location_rows for o in r["objects"] if not o["id"].startswith(LOC_PREFIX)
@@ -488,24 +490,10 @@ def build_alt_earth_locations(
     raise ValueError(
       f"Location {template_id!r} not found, without a price or a world requirement"
     )
-  tabs_index = find_first_index(rows, lambda r: r["id"] == tabs_template_id)
-  if tabs_index < 0 or len(rows[tabs_index]["objects"]) < 2:
-    raise ValueError(f"Row {tabs_template_id!r} not found or without tab buttons")
 
-  by_category = {c["id"]: [] for c in categories}
-  world_category = {**assigned, **earths.world_category}
-  uncategorized = []
+  by_worlds: dict[tuple, list] = {}
   for obj in objects:
-    category = next(
-      (world_category[i] for i in _required_ids(obj) if i in world_category), None
-    )
-    if category not in by_category and category is not None:
-      raise ValueError(f"{obj['title']}: unknown category {category!r}")
-    if category is None:
-      category = default_category
-      if obj.get("title"):
-        uncategorized.append(obj["title"])
-    by_category[category].append(obj)
+    by_worlds.setdefault(tuple(_required_ids(obj)), []).append(obj)
 
   existing = {name_key(o["title"]) for o in objects if o.get("title")}
   seen = set()
@@ -524,27 +512,33 @@ def build_alt_earth_locations(
       if obj["id"] in seen:
         raise ValueError(f"{obj['title']}: id {obj['id']} used twice")
       seen.add(obj["id"])
-      by_category[earths.world_category[world_id]].append(obj)
+      by_worlds.setdefault((world_id,), []).append(obj)
       created += 1
 
-  # By franchise; a stable sort keeps the order within one franchise
-  for locations in by_category.values():
-    locations.sort(key=lambda o: franchise_of(o.get("title", "")))
-  tabs = _Tabs(
-    row_template=row_template,
-    tabs_template=rows[tabs_index],
-    row_prefix=LOC_ROW_PREFIX,
-    tabs_row_id=LOC_TABS_ROW_ID,
-    tab_mark=LOC_TAB_MARK,
-    title="Alternate Earth Locations",
-    tabs_title=tabs_title,
-    tabs_text="Pick the kind of world you are going to.",
-  )
-  new_rows, result_rows = _category_rows(by_category, categories, tabs, max_objects)
+  titles = {o["id"]: o.get("title", "") for r in rows for o in r["objects"]}
+  new_rows = []
+  result_rows = []
+  for ids, locations in by_worlds.items():
+    row = copy.deepcopy(row_template)
+    title = _location_row_title(ids, locations, titles)
+    suffix = ids[0] if len(ids) == 1 else f"any-{ids[0]}-{len(ids)}"
+    row.update(
+      id=f"{LOC_ROW_PREFIX}{suffix}" if ids else f"{LOC_ROW_PREFIX}none",
+      title=title if ids else "Alternate Earth Locations: Any World",
+      titleText="",
+      text="",
+      objects=locations,
+    )
+    if ids:
+      row["requireds"].append(
+        _requirement(
+          id=LOC_MARK,
+          type="or",
+          orRequired=[{"req": i} for i in [*ids, open_all_id]],
+        )
+      )
+    new_rows.append(row)
+  new_rows.sort(key=lambda r: name_key(r["title"]))
+  result_rows = [(r["id"], r["title"], len(r["objects"])) for r in new_rows]
   rows[insert_at:insert_at] = new_rows
-  return LocationsResult(
-    created=created,
-    duplicates=duplicates,
-    rows=result_rows,
-    uncategorized=uncategorized,
-  )
+  return LocationsResult(created=created, duplicates=duplicates, rows=result_rows)

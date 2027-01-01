@@ -3,9 +3,7 @@
 # The Alternate Earths are sorted into one row per category, in this order, with a row of
 # tabs that opens one category at a time. Worlds from alt_earths/ name their category
 # there; worlds made in the editor are listed below by object id. A world without a
-# category goes to the default one until it is listed. The Alternate Earth Locations
-# go under the category of the world they require; the Original Settings, which are
-# not Alternate Earths, are listed here for their locations.
+# category goes to the default one until it is listed.
 
 categories:
   - id: scifi
@@ -44,9 +42,6 @@ categories:
   - id: other
     title: "Other Worlds"
     text: "Generic and abstract worlds, multiverses and everything else."
-  - id: original
-    title: "Original Settings"
-    text: "Worlds made for this CYOA. Only the locations are sorted here, the worlds have their own section."
 
 default: other
 
@@ -414,7 +409,3 @@ earths:
     - "kjyi9i"  # Paradox Space (Homestuck)
     - "0xu4hf"  # Somewhere in Nevada (Madness Combat)
     - "AltEarthVersus"  # Versus
-  original:
-    - "ryyf6t"  # Akademos Cluster
-    - "z6rbwo"  # Astryn
-    - "rtfhuk"  # Vaniterra
