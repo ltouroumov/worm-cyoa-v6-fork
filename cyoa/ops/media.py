@@ -22,7 +22,7 @@ from typing import Iterator, Optional, Sequence, Tuple
 
 import requests
 from lenses import lens
-from PIL import Image
+from PIL import Image, ImageEnhance, ImageFilter
 
 from cyoa.ops.common import find_first_index
 
@@ -328,6 +328,52 @@ def optimize_image(
   image.save(image_data, format="webp", lossless=False, quality=100, method=4)
 
   return image_data.getvalue()
+
+
+def fit_image(
+  image: Image.Image,
+  aspect: float,
+  max_size: tuple[int, int] | None = None,
+  tolerance: float = 0.02,
+) -> Image.Image | None:
+  """Bring an image to an aspect ratio (width / height) without cutting it.
+
+  The picture is centered on a canvas of that ratio, as high (or as wide) as it
+  is; the rest of the canvas shows the same picture enlarged, blurred and
+  darkened. Pictures in a row then all have the same height.
+
+  Args:
+      image: PIL Image
+      aspect: Width / height of the result
+      max_size: Optional (max_width, max_height) the result is scaled down to
+      tolerance: Relative difference of ratio that counts as already fitting
+
+  Returns:
+      The new image, or None when the image already has that ratio
+  """
+  w, h = image.size
+  if abs(w / h - aspect) <= tolerance * aspect:
+    return None
+  if w / h < aspect:
+    cw, ch = round(h * aspect), h
+  else:
+    cw, ch = w, round(w / aspect)
+  image = image.convert("RGBA")
+
+  scale = max(cw / w, ch / h)
+  background = image.resize((max(cw, round(w * scale)), max(ch, round(h * scale))))
+  left, top = (background.width - cw) // 2, (background.height - ch) // 2
+  background = background.crop((left, top, left + cw, top + ch))
+  background = background.filter(ImageFilter.GaussianBlur(radius=max(cw, ch) / 30))
+  background = Image.alpha_composite(Image.new("RGBA", (cw, ch), "black"), background)
+  background = ImageEnhance.Brightness(background).enhance(0.45)
+  background.alpha_composite(image, ((cw - w) // 2, (ch - h) // 2))
+  result = background.convert("RGB")
+
+  if max_size is not None and (cw > max_size[0] or ch > max_size[1]):
+    factor = min(max_size[0] / cw, max_size[1] / ch)
+    result = result.resize((round(cw * factor), round(ch * factor)))
+  return result
 
 
 def export_image_name(image_info: ImageInfo, image_type: str) -> str:

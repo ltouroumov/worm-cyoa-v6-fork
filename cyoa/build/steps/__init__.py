@@ -5,7 +5,12 @@ from cyoa.build.steps.check import CheckStep
 from cyoa.build.steps.earths import AltEarthsStep
 from cyoa.build.steps.export import ExportStep
 from cyoa.build.steps.format import FormatStep
-from cyoa.build.steps.media import MediaCleanStep, MediaExtractStep, MediaOptimizeStep
+from cyoa.build.steps.media import (
+  MediaCleanStep,
+  MediaExtractStep,
+  MediaFitStep,
+  MediaOptimizeStep,
+)
 from cyoa.build.steps.patch import PatchStep
 from cyoa.build.steps.powers import PowersStep
 from cyoa.build.steps.rows import RowsBalanceStep, RowsSortStep
@@ -21,6 +26,7 @@ registry.register(PatchStep)
 registry.register(MediaExtractStep)
 registry.register(MediaOptimizeStep)
 registry.register(MediaCleanStep)
+registry.register(MediaFitStep)
 registry.register(PowersStep)
 registry.register(RowsBalanceStep)
 registry.register(RowsSortStep)

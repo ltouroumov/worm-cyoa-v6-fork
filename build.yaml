@@ -64,6 +64,16 @@ steps:
       max_dim: [1500, 1500]
       optimize_urls: true
 
+  # Pictures of the generated Alternate Earths: the same 5:3 as the others
+  - name: "Fit generated pictures"
+    uses: media.fit
+    with:
+      export_dir: "${image_dir}"
+      export_url: "${image_url}"
+      aspect: [5, 3]
+      max_dim: [1500, 900]
+      prefixes: ["Earth--"]
+
   - name: "Clean orphan images"
     uses: media.clean
     with:
