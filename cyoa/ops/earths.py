@@ -258,9 +258,10 @@ def _category_rows(
         title=title,
         # A row shows its titleText under the title
         titleText=category.get("text", "") if number == 1 else "",
-        text="",
         objects=page,
       )
+      # rows have no text (the schema removes it): their text is titleText
+      row.pop("text", None)
       row["requireds"].append(
         _requirement(
           id=tabs.tab_mark,
@@ -278,10 +279,10 @@ def _category_rows(
     id=tabs.tabs_row_id,
     title=tabs.tabs_title,
     titleText=tabs.tabs_text,
-    text="",
     objects=[all_button, *buttons],
     requireds=copy.deepcopy(tabs.row_template["requireds"]),
   )
+  tabs_row.pop("text", None)
   return [tabs_row, *new_rows], result_rows
 
 
@@ -526,9 +527,9 @@ def build_alt_earth_locations(
       id=f"{LOC_ROW_PREFIX}{suffix}" if ids else f"{LOC_ROW_PREFIX}none",
       title=title if ids else "Alternate Earth Locations: Any World",
       titleText="",
-      text="",
       objects=locations,
     )
+    row.pop("text", None)
     if ids:
       row["requireds"].append(
         _requirement(
