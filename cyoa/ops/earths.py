@@ -268,7 +268,9 @@ def build_alt_earths(
       row.update(
         id=f"{ROW_PREFIX}{category['id']}{suffix}",
         title=title,
-        text=category.get("text", "") if number == 1 else "",
+        # A row shows its titleText under the title
+        titleText=category.get("text", "") if number == 1 else "",
+        text="",
         objects=page,
       )
       row["requireds"].append(
@@ -287,7 +289,8 @@ def build_alt_earths(
   tabs.update(
     id=TABS_ROW_ID,
     title=tabs_title,
-    text="Pick the kind of world you are looking for.",
+    titleText="Pick the kind of world you are looking for.",
+    text="",
     objects=[all_button, *buttons],
     requireds=copy.deepcopy(row_template["requireds"]),
   )
