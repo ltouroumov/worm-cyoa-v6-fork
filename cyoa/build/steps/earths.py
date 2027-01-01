@@ -1,4 +1,4 @@
-"""Alternate Earths step: add the worlds of the data files and sort all by category."""
+"""Alternate Earths step: add the worlds and locations of the data files, sort by type."""
 
 import yaml
 
@@ -14,16 +14,19 @@ REQUIRED = [
   "title",
   "image_dir",
   "image_url",
+  "locations_legacy_title",
+  "location_template",
+  "locations_title",
 ]
 
 
 class AltEarthsStep(StepHandler):
-  """Add the Alternate Earths of the data files and sort all of them by category."""
+  """Add the Alternate Earths and locations of the data files, sort all by category."""
 
   step_type = "earths.build"
 
   def execute(self, context, params):
-    from cyoa.ops.earths import build_alt_earths
+    from cyoa.ops.earths import build_alt_earth_locations, build_alt_earths
 
     missing = [name for name in REQUIRED if name not in params]
     if missing:
@@ -63,6 +66,18 @@ class AltEarthsStep(StepHandler):
         stored_images=stored,
         image_url=params["image_url"],
       )
+      locations = build_alt_earth_locations(
+        context.project,
+        earths=result,
+        legacy_title=params["locations_legacy_title"],
+        template_id=params["location_template"],
+        entries=entries,
+        categories=config["categories"],
+        assigned=assigned,
+        default_category=config["default"],
+        tabs_template_id=params["tabs_template"],
+        tabs_title=params["locations_title"],
+      )
     except (KeyError, ValueError) as error:
       raise BuildError(str(error)) from error
 
@@ -78,10 +93,23 @@ class AltEarthsStep(StepHandler):
         f"{len(result.uncategorized)} world(s) without a category, put under "
         f"{config['default']!r}: " + ", ".join(result.uncategorized)
       )
+    for row_id, title, count in locations.rows:
+      context.console.print(f"  {row_id}: {title} — {count} locations")
+    if locations.duplicates:
+      context.console.print(
+        f"{len(locations.duplicates)} location(s) already made in the editor, data "
+        "skipped: " + ", ".join(locations.duplicates)
+      )
+    if locations.uncategorized:
+      context.console.print(
+        f"{len(locations.uncategorized)} location(s) of a world without a category, "
+        f"put under {config['default']!r}: " + ", ".join(locations.uncategorized)
+      )
     return StepResult(
       success=True,
       message=(
         f"Added {result.created} Alternate Earths ({result.with_image} with an "
-        f"image), {len(result.rows)} category rows"
+        f"image) and {locations.created} locations, {len(result.rows)} + "
+        f"{len(locations.rows)} category rows"
       ),
     )
