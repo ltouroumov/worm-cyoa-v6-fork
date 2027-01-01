@@ -1,0 +1,449 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: Lancer
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Lancer_RPG_cover.png
+  origin_of_powers: Mech technology, NHPs (nonhuman persons), blinkspace travel, licensed
+    frame designs, and paracausal tech.
+  major_threats: Harrison Armory, Horus, rogue NHPs, the Aun, Karrakin Trade Baronies, pirates
+    and warlords, Ra
+  major_powers: The Union, Harrison Armory, IPS-Northstar, Smith-Shimano Corpro, SSC, Horus,
+    Karrakin Trade Baronies
+  super_abilities: Mech piloting, NHP-enhanced computing, paracausal technology
+  note: A galactic future where humanity has spread to the stars and a reformed Union tries
+    to bring peace. Corporations and baronies fight over worlds, and mech pilots called Lancers
+    are elite. Rogue NHPs and Horus tech can break reality itself.
+
+- title: Last Action Hero
+  category: other
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/0/0e/Last_action_hero_ver2.jpg
+  origin_of_powers: Movie logic, the magic golden ticket that crosses between films and reality.
+  major_threats: Benedict, The Ripper, Tony Vivaldi, movie villains crossing into reality
+  major_powers: Jack Slater, Benedict, the LAPD of the movie world, the Golden Ticket
+  super_abilities: Movie hero luck, invincibility in movie logic
+  note: 'You arrive in the movie world of Jack Slater, where action-hero logic rules: heroes
+    rarely miss and cars explode on cue. Villains seek the golden ticket to escape into the
+    real world. Movie physics protects heroes but not bystanders.'
+
+- title: Le Petit Prince
+  category: fantasy
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/0/05/Littleprince.JPG
+  origin_of_powers: Whimsy and the fable logic of tiny asteroids.
+  major_threats: Baobabs that can split small planets, a vain rose's demands, loneliness,
+    the snake
+  major_powers: The Little Prince, the King, the Geographer, the Businessman, the Fox
+  super_abilities: None
+  note: A gentle storybook universe of tiny asteroids, each home to a single strange adult.
+    There is little danger, but much loneliness. You may arrive on any asteroid or in the
+    Sahara where the pilot crashed.
+  locations:
+  - name: Asteroid B-612
+    cost: 5
+    text: You appear on Asteroid B-612, the Little Prince's tiny home with three volcanoes,
+      a rose and baobab seeds that must be pulled out every day.
+  - name: The Sahara
+    cost: -10
+    text: You appear in the Sahara Desert, near where a stranded pilot is trying to fix his
+      plane. Water is scarce.
+
+- title: Legacies
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/3/3a/Legacies_%28TV_series%29_Title_Card.png
+  origin_of_powers: Witchcraft, vampirism, werewolf curses, siphoning, tribrid bloodlines,
+    and the monster-making power of Malivore.
+  major_threats: Malivore, the Necromancer, Triad Industries, monsters from Malivore's pit,
+    rogue supernatural beings
+  major_powers: The Salvatore School for the Young and Gifted, the Mikaelson family, Hope
+    Mikaelson, Alaric Saltzman
+  super_abilities: Magic, siphoning, vampire speed and strength, werewolf transformation,
+    compulsion
+  note: The modern world of The Vampire Diaries and The Originals, where a boarding school
+    trains supernatural youths. Monsters from Malivore regularly attack. You may enroll at
+    the Salvatore School.
+  locations:
+  - name: Salvatore School
+    cost: 10
+    text: You appear at the Salvatore School for the Young and Gifted, where witches, vampires
+      and werewolves learn to control their powers. Alaric Saltzman runs it.
+  - name: Mystic Falls
+    cost: 0
+    text: You appear in Mystic Falls, the small Virginia town where supernatural trouble has
+      always gathered.
+  - name: Malivore
+    cost: -20
+    text: You appear at the pit of Malivore, the entity that devours supernatural creatures.
+      Monsters crawl out of it.
+
+- title: Legend of the Dragon
+  category: cultivation
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b1742-MIxwJMGHKGQq.jpg
+  origin_of_powers: The Zodiac Power Bands, ancient artifacts that grant the powers of the
+    twelve Chinese zodiac animals.
+  major_threats: The Zodiac Master, Ling and the Shadow Dragon, rival zodiac guardians, dark
+    sorcery
+  major_powers: The Temple of the Golden Dragon, Master Chin, the Golden Dragon, the Shadow
+    Dragon
+  super_abilities: Zodiac transformations, elemental powers, martial arts
+  note: A martial-arts world where Zodiac Power Bands choose guardians to protect against
+    dark powers. The Golden Dragon guardian Ang is opposed by his sister Ling, the Shadow
+    Dragon. Power Bands might choose you.
+
+- title: LEGO Monster Fighters
+  category: lighthearted
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/3/35/Lego_Monster_Fighters.jpg
+  origin_of_powers: The Moonstones, dark magic, monster biology, and Victorian gadgets.
+  major_threats: Lord Vampyre, the Monster Butler, werewolves, mummies, ghosts, zombies, the
+    Swamp Creature
+  major_powers: The Monster Fighters led by Dr. Rodney Rathbone, Lord Vampyre, Major Quinton
+    Steele
+  super_abilities: Monster powers, Moonstone magic
+  note: A Victorian-flavored world where monsters lurk in castles and swamps. Lord Vampyre
+    seeks the Moonstones to blot out the sun forever. Monster hunters will welcome a powerful
+    ally.
+  locations:
+  - name: Vampyre Castle
+    cost: -15
+    text: You appear in the castle of Lord Vampyre, full of bats, ghosts and his undead servants.
+      He does not like visitors who want his Moonstones.
+
+- title: LEGO Pharaoh’s Quest
+  category: lighthearted
+  cost: 5
+  origin_of_powers: Ancient Egyptian magic, the Six Golden Treasures, and Amset-Ra's sorcery.
+  major_threats: Amset-Ra, mummies, scorpions, skeleton warriors, cursed tombs
+  major_powers: Professor Archibald Hale and the explorers, Amset-Ra
+  super_abilities: Pharaoh magic
+  note: A pulp adventure world in the Egyptian desert where explorers race to stop the evil
+    pharaoh Amset-Ra from gathering the Six Golden Treasures. Danger comes mainly from traps
+    and mummies.
+  locations:
+  - name: Scorpion Pyramid
+    cost: -10
+    text: You appear inside the Scorpion Pyramid, one of the desert's trap-filled tombs, guarded
+      by mummies and giant scorpions. One of the Golden Treasures is hidden inside.
+
+- title: Let Me Game In Peace
+  category: isekai
+  cost: -10
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b148511-EK3QBFUOWyKi.jpg
+  origin_of_powers: Dimensional zones, companion beasts, Life Souls, and power gained by playing
+    a mysterious phone game.
+  major_threats: Dimensional creatures, calamity-grade beings, rival family clans, invasions
+    from the dimensional zones
+  major_powers: The Federation, powerful family clans, the Holy Land, dimensional creatures,
+    Zhou Wen
+  super_abilities: Companion beasts, Life Souls, dimensional techniques
+  note: Earth where dimensional zones have opened, flooding the world with monsters and dimensional
+    powers. Humanity survives by refining powers and companion beasts, and the strongest families
+    rule. Calamity-grade beings can level cities.
+
+- title: Level 99 Villainess
+  category: isekai
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/8/83/Villainess_Level_99_light_novel_volume_1_cover.jpg
+  origin_of_powers: Magic, game-like levels and leveling, and the otome game's mechanics.
+  major_threats: The Demon Lord, dungeons and monsters, noble politics and suspicion
+  major_powers: The kingdom's royal family, the Dolkness House, the Hero, Yumiella Dolkness
+  super_abilities: Magic, leveling, dark magic
+  note: 'An otome game world where Yumiella Dolkness, meant to be the hidden boss, grinds
+    to Level 99 and tries to live quietly. Levels and dungeons make power easy to gain. Be
+    careful: high-level beings attract suspicion of being the Demon Lord.'
+  locations:
+  - name: Royal Academy
+    cost: 5
+    text: You appear at the Royal Academy in the capital, where the nobility's children train
+      and where the story of the game is meant to play out. Yumiella Dolkness studies here.
+
+- title: Library of Heaven's Path
+  category: cultivation
+  cost: 0
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153476-bQsMiqviOaxl.png
+  origin_of_powers: Cultivation, zhenqi, Master Teacher techniques, and the Library of Heaven's
+    Path that reveals any flaw.
+  major_threats: Otherworldly demons, rival sects, arrogant young masters, ancient beasts
+  major_powers: Master Teacher Pavilion, the great sects and empires, Zhang Xuan
+  super_abilities: Cultivation, martial techniques, pill refining, formation arts
+  note: A cultivation world where Master Teachers are the most respected people. Arrogant
+    young masters and rival sects will challenge newcomers, and the deeper realms hold demonic
+    invaders.
+
+- title: Lightbringer
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/7/76/TheBlackPrism_cover.jpg
+  origin_of_powers: 'Chromaturgy: drafting physical luxin from colors of light, with the Prism
+    able to draft all colors.'
+  major_threats: The Color Prince and his wights, the Order of the Broken Eye, the White King,
+    color-wighting from overuse
+  major_powers: The Chromeria, the Seven Satrapies, the Prism Gavin Guile, Andross Guile,
+    the Color Prince
+  super_abilities: Drafting of colored luxin, superviolet and sub-red, Prism balancing
+  note: A world where light is magic and drafters burn out their lives. The Seven Satrapies
+    teeter on war, and the Prism's grip is slipping. Overdrafting can turn you into a wight.
+  locations:
+  - name: The Chromeria
+    cost: 10
+    text: You appear in the Chromeria, the school on Little Jasper where drafters learn to
+      use their colors. The Prism rules from here.
+  - name: Garriston
+    cost: -15
+    text: You appear in Garriston, a city about to be sacked by the army of King Rask Garadul.
+      Its people will fight, but the walls will not hold.
+
+- title: Lilo & Stitch
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/c/c6/LiloandStitchmovieposter.jpg
+  origin_of_powers: Alien genetic engineering by Jumba Jookiba, the 626 experiments, and Galactic
+    Federation technology.
+  major_threats: Gantu, Dr. Hamsterviel, rogue experiments, Galactic Federation bureaucracy
+  major_powers: The Galactic Federation, Jumba Jookiba, Stitch, the experiments
+  super_abilities: Experiment abilities, alien technology
+  note: A sunny Hawaiian island with alien visitors and misfit experiments. Most dangers are
+    comedic. You may arrive on Kauai around the time Stitch crash-lands.
+  locations:
+  - name: Pelekai House
+    cost: 10
+    text: You appear at the Pelekai house on Kauai, where Lilo lives with her sister Nani
+      and soon with Stitch. Aliens are never far.
+
+- title: Limitless
+  category: grounded
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Limitless_Poster.jpg
+  origin_of_powers: The smart drug NZT-48 and its booster shot.
+  major_threats: Withdrawal from NZT, ruthless dealers and investors, the FBI, Senator Morra,
+    NZT users without the booster
+  major_powers: Eddie Morra, Carl Van Loon, the FBI, NZT suppliers
+  super_abilities: Superhuman intelligence and memory from NZT
+  note: Modern Earth, where a secret pill unlocks total brain capacity. Using it is tempting
+    but withdrawal is deadly without the booster, and others will kill for a supply.
+
+- title: 'Linkara: Atop the 4th Wall'
+  category: other
+  cost: -5
+  origin_of_powers: Magic, alien technology, comic-book logic, and the Magic Gun.
+  major_threats: Mechakara, Lord Vyce, the Entity, Missingno, Dr. Insano, bad comics
+  major_powers: Linkara and his allies, Lord Vyce, the Entity, Pollo, 90s Kid
+  super_abilities: Magic, comic book powers, robotics
+  note: A comedic web-series world where a comic reviewer fights robots, alien conquerors
+    and reality threats in between reviews. Dangers are real but defeated with humor.
+
+- title: Little Nightmares
+  category: horror
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/d8/Little_Nightmares_Box_Art.png
+  origin_of_powers: Unexplained supernatural phenomena, the signal from the Signal Tower,
+    and grotesque transformations.
+  major_threats: The Thin Man, the Lady, the Janitor, the Twin Chefs, the Teacher, the Doctor,
+    the Hunter, the Viewers
+  major_powers: The Lady and the Maw, the Thin Man, the Signal Tower
+  super_abilities: Supernatural powers from absorbing life force
+  note: A nightmarish world where children are prey and grown-ups are monstrous. The Maw and
+    the Pale City twist anyone who stays too long. You may choose which game you arrive in.
+  locations:
+  - name: The Maw
+    cost: -20
+    text: You appear in the depths of the Maw, the floating underwater resort where the Janitor
+      and the Twin Chefs hunt stray children for the guests' feasts. Every room is a hiding
+      game, and the Lady watches from the top.
+  - name: The Pale City
+    cost: -25
+    text: You appear in the rain-soaked Pale City, where the Viewers stand mesmerized before
+      their televisions and turn on anyone who interrupts them. The Signal Tower looms over
+      the streets, and the Thin Man walks them.
+  - name: The Signal Tower
+    cost: -30
+    text: You appear inside the Signal Tower, the warped heart of the Thin Man's broadcast.
+      Its corridors twist with flesh and static, and whatever broadcasts from here wants to
+      keep you forever.
+
+- title: Little Witch Academia
+  category: fantasy
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/7/73/Littlewitchacademiacover.jpeg
+  origin_of_powers: Magic powered by the Sorcerer's Stone, Shiny Rod, and Words of Arcturus.
+  major_threats: Croix Meridies and her schemes, anti-magic prejudice, magical creatures,
+    declining magic
+  major_powers: Luna Nova Academy, the Nine Olde Witches, Croix Meridies, Shiny Chariot
+  super_abilities: Witchcraft, broom flight, transformation magic
+  note: A whimsical world where magic is fading but witches still study at Luna Nova Academy.
+    Most dangers are mishaps. You may enroll at Luna Nova.
+  locations:
+  - name: Luna Nova Academy
+    cost: 10
+    text: You appear on the grounds of Luna Nova Academy, the ancient school for witches.
+      The teachers can train you, though the pranks, runaway spells and strict headmistress
+      are part of the package.
+  - name: Blytonbury
+    cost: 3
+    text: You appear in Blytonbury, the quiet English town just below Luna Nova. Its residents
+      are wary of witches, but it is a calm place to settle close to the academy.
+  - name: Arcturus Forest
+    cost: -5
+    text: You appear in the Arcturus Forest near Luna Nova, home to magical creatures, odd
+      plants and the occasional cockatrice. It is more trouble than danger, but you will want
+      to find your way out.
+
+- title: Look Outside
+  category: horror
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/0/04/Look_Outside_Game_Title_Banner.jpg
+  origin_of_powers: Exposure to the Visitor, a cosmic entity whose gaze warps anyone who looks
+    outside into something else.
+  major_threats: The Visitor, transformed neighbors and monsters roaming the apartment building,
+    starvation, madness, violent survivors.
+  major_powers: The Visitor, the stranger transformed beings in the building, scattered groups
+    of surviving tenants.
+  note: 'An apocalyptic horror world: something has arrived in the sky, and anyone who looks
+    at it is changed into a monster. You start in the same apartment building as Sam, where
+    the windows are covered and every trip into the halls is a gamble. Do not look outside.'
+
+- title: Looney Tunes
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Looney_Tunes_2024.svg/500px-Looney_Tunes_2024.svg.png
+  origin_of_powers: Toon physics, ACME products, and cartoon magic.
+  major_threats: Marvin the Martian, Yosemite Sam, Elmer Fudd, the Tasmanian Devil, misfiring
+    ACME gadgets, falling anvils.
+  major_powers: Bugs Bunny, Daffy Duck, the Road Runner, Marvin the Martian, the ACME Corporation.
+  super_abilities: Cartoon durability, hammerspace, defying gravity until you look down, impossible
+    disguises.
+  note: A slapstick cartoon world where injuries last only until the next scene and nobody
+    really dies. Threats are mostly comedic, though Marvin the Martian does occasionally try
+    to blow up the Earth. You may choose to be as toony as the locals.
+
+- title: Lord of the Rings
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e9/First_Single_Volume_Edition_of_The_Lord_of_the_Rings.gif
+  origin_of_powers: The Music of the Ainur, Maiar and Valar spirits, Elven craft, the Rings
+    of Power, and the inherited blood of Númenor.
+  major_threats: Sauron, the Nazgûl, Saruman, orc and Uruk-hai armies, trolls, dragons, Balrogs,
+    the Corsairs of Umbar, Haradrim and Easterlings.
+  major_powers: The Valar, the Istari, Elven realms of Rivendell and Lothlórien, Gondor, Rohan,
+    the Dwarves of Erebor, Mordor and Isengard.
+  note: Middle-earth near the end of the Third Age, as Sauron rises again and the War of the
+    Ring begins. Elven havens and the Shire are peaceful, but the wilds and the borders of
+    Mordor are deadly. You may choose to arrive earlier, in the Second or Third Age.
+  locations:
+  - name: The Shire
+    cost: 5
+    text: You appear in the green hills of the Shire, among well-fed hobbits who rarely think
+      of the world beyond their borders. It is the safest and coziest start in Middle-earth,
+      at least until the Black Riders come looking for a certain ring.
+  - name: Rivendell
+    cost: 10
+    text: You appear in Rivendell, the hidden valley of Elrond, where Elves keep their lore
+      and the wise gather for council. Few places in Middle-earth are better protected or
+      better for learning.
+  - name: Lothlórien
+    cost: 5
+    text: You appear under the golden mallorn trees of Lothlórien, the realm of Galadriel.
+      Its Elves are suspicious of strangers, but the forest is guarded against Sauron's servants.
+  - name: Minas Tirith
+    cost: 0
+    text: You appear in Minas Tirith, the white city of Gondor that faces Mordor across the
+      river. It is strong and proud, but it stands first in the path of the coming war.
+  - name: Edoras
+    cost: 0
+    text: You appear in Edoras, the hall-town of the horse-lords of Rohan. Its king is weakened
+      by the whispers of Saruman's servant, and orcs raid the plains.
+  - name: Moria
+    cost: -20
+    text: You appear in the dark halls of Moria, the fallen dwarf kingdom under the Misty
+      Mountains. Orcs and goblins fill its tunnels, and something far older waits in its deepest
+      places.
+  - name: Isengard
+    cost: -20
+    text: You appear near Isengard, where the wizard Saruman has torn down the forests to
+      forge an army of Uruk-hai. Anyone of interest will be brought before him.
+  - name: Mordor
+    cost: -30
+    text: You appear in Mordor, the black land of Sauron, under the ever-watching Eye. Orc
+      legions, Nazgûl and poisoned earth make survival here a daily battle.
+
+- title: Lorien Legacies
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/6f/I_Am_Number_Four_Cover.jpg
+  origin_of_powers: Loric energy that grants the Garde their Legacies, Loric artifacts and
+    Inheritances, and Mogadorian genetic engineering.
+  major_threats: Setrákus Ra, the Mogadorian army, piken and krauls, Mogadorian collaborators
+    in human governments.
+  major_powers: The Garde and their Cêpan, the Mogadorian Empire, human governments, the Human
+    Garde Academy (later books).
+  super_abilities: Telekinesis, Lumen, invisibility, teleportation, elemental control, shapeshifting,
+    and many other Legacies.
+  note: Earth is the secret battleground of a war between the surviving Loric and the Mogadorians
+    who destroyed their planet, and an open invasion is coming. Anyone with powers will draw
+    Mogadorian hunters. You may choose to arrive after the invasion, when humans also start
+    developing Legacies.
+  locations:
+  - name: Paradise Ohio
+    cost: -5
+    text: You appear in the small town of Paradise, Ohio, where Number Four is hiding as John
+      Smith. Mogadorian scouts are closing in, and the town is about to become a battlefield.
+  - name: Human Garde Academy
+    cost: 10
+    text: You appear at the Human Garde Academy in California, where young humans with Legacies
+      are trained under watch of the Garde and governments. It is protected, though plenty
+      of factions want its students.
+  - name: Ashwood Estates
+    cost: -25
+    text: You appear in Ashwood Estates, the hidden Mogadorian community in Virginia where
+      trueborn Mogs raise their families. Anyone who does not belong there will be noticed
+      very quickly.
+
+- title: Lost Ember
+  category: fantasy
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/7/73/Lost_Ember_cover_art.jpg
+  origin_of_powers: The spirit magic of the vanished Yanrana people, which lets souls pass
+    into animals.
+  major_threats: Wild predators, the ruins of the fallen Yanrana civilization, the unresolved
+    past of lost souls.
+  major_powers: The wolf and its spirit companion, the ruined Yanrana cities, the wild animals
+    of the valley.
+  note: A quiet, beautiful wilderness where a human civilization has long fallen and only
+    animals and ruins remain. There is almost no danger beyond nature itself. You can spend
+    years exploring lakes, forests and ancient cities in peace.
+
+- title: Lost Planet
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/Lost-Planet-New.jpg
+  origin_of_powers: Thermal Energy harvested from the Akrid, vital suits, and NEVEC military
+    technology.
+  major_threats: The Akrid, especially giant Category-G Akrid, NEVEC, snow pirates, the deadly
+    cold of E.D.N. III.
+  major_powers: NEVEC, snow pirate bands, independent colonists, the Akrid hives.
+  note: The colony world E.D.N. III is a frozen wasteland overrun by giant insectoid Akrid,
+    and humans survive only by burning Thermal Energy to keep warm. Warmth is life here, and
+    the corporation that runs the colony does not care who it kills. You may choose which
+    game you arrive in.

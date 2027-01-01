@@ -1,0 +1,2262 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: Tales of
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/commons/4/46/Tales_of_Series_logo.png
+  origin_of_powers: Mana, artes, spirits, crystal and gem-like magic sources, depending on
+    the game.
+  major_threats: Fallen heroes, ancient evils, warring empires, monsters, world-ending disasters,
+    depending on the game.
+  major_powers: Kingdoms and empires, churches, spirits and their summoners, the heroes of
+    each game.
+  super_abilities: Artes, spells, summoning spirits, mystic artes, crafting and enhancing
+    equipment.
+  note: The Tales series is a family of separate fantasy worlds, each with a band of heroes,
+    an ancient force and a plot to save the world. Most are livable, with towns, monsters
+    and adventure everywhere. You may choose which game's world you arrive in.
+
+- title: Tales of Demons and Gods
+  category: cultivation
+  cost: -15
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86707-QD3UyAOHUEaT.jpg
+  origin_of_powers: Demon spirits bound to demon spiritualists, soul force cultivation, divine
+    arts.
+  major_threats: Demon beasts, the Dark Sect, the Sacred Family and other powerful clans,
+    the coming destruction of Glory City.
+  major_powers: Glory City and its great families, the Holy Ancestral Land, the Dark Sect,
+    the Sage Emperor.
+  super_abilities: Fusing with demon spirits, soul realms, demon spiritualist arts, inscription
+    patterns.
+  note: A cultivation world where humans survive in walled cities among demon beasts, gaining
+    power by binding demon spirits to their souls. Glory City is destined to fall to the Dark
+    Sect and demon beasts unless someone prepares. You start in Glory City around the time
+    Nie Li returns to his youth.
+
+- title: 'Tales of: Symphonia'
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/6d/Tales_of_Symphonia_case_cover.jpg
+  origin_of_powers: Mana, Exspheres and Cruxis Crystals, the Summon Spirits, the Eternal Sword.
+  major_threats: The Desians and their human ranches, Cruxis, Mithos Yggdrasill, the Grand
+    Cardinals, the Papal Knights, the war of mana between the two worlds.
+  major_powers: Cruxis, the Desians, the Church of Martel, the kingdom of Tethe'alla, the
+    Renegades, the Summon Spirits.
+  super_abilities: Exsphere-boosted strength, artes, spells, angel wings, summoning spirits.
+  note: Two worlds, Sylvarant and Tethe'alla, take turns draining each other's mana, while
+    Desians enslave humans to make Exspheres from their lives. The whole system is a lie kept
+    alive by an angel ruler. You arrive in Sylvarant around the start of the Journey of Regeneration.
+  locations:
+  - name: Iselia
+    cost: 3
+    text: You appear in Iselia, the village of the Chosen in Sylvarant, protected by a non-aggression
+      treaty with the Desians. The Journey of Regeneration begins here.
+  - name: Iselia Human Ranch
+    cost: -15
+    text: You appear inside the Iselia Human Ranch, where the Desians enslave humans to grow
+      Exspheres from their lives. Escape is difficult, and the guards are merciless.
+  - name: Meltokio
+    cost: 5
+    text: You appear in Meltokio, the royal capital of Tethe'alla, far more advanced than
+      anything in Sylvarant. The Church of Martel and the king rule here.
+  - name: Welgaia
+    cost: -20
+    text: You appear in Welgaia, the city of angels of Cruxis, where soulless angels serve
+      Mithos Yggdrasill. Any intruder is quickly noticed.
+
+- title: 'Tales of: Zestiria'
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/f/fc/Tales_of_Zestiria_JP_boxart.png
+  origin_of_powers: Seraphim, pacts with a Shepherd, armatization, malevolence.
+  major_threats: Hellions born from malevolence, the Lord of Calamity Heldalf, the war between
+    Hyland and Rolance, dragons.
+  major_powers: The Kingdom of Hyland, the Rolance Empire, the Scattered Bones, the Seraphim,
+    the Lord of Calamity.
+  super_abilities: Seraphic artes, armatization, purifying malevolence, elemental seraph powers.
+  note: A continent in an age of calamity, where human hatred breeds malevolence that turns
+    people and seraphim into hellions most people cannot see. Only a Shepherd bound to seraphim
+    can purify it. You arrive around the time Sorey becomes the Shepherd.
+  locations:
+  - name: Elysia
+    cost: 5
+    text: You appear in Elysia, the hidden mountain village of the seraphim where Sorey was
+      raised. Malevolence barely touches it, and the seraphim here are kind to visitors who
+      can see them.
+  - name: Ladylake
+    cost: 0
+    text: You appear in Ladylake, the capital of Hyland, where the Sacred Blade awaits the
+      next Shepherd. The city is crowded, and its malevolence is growing.
+
+- title: Team Fortress 2
+  category: lighthearted
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5f/Tf2_standalonebox.jpg
+  origin_of_powers: Australium, respawn technology, Mann Co. products, Merasmus's magic.
+  major_threats: The endless RED vs BLU war, Gray Mann's robot army, Merasmus, Bombinomicon,
+    mercenaries.
+  major_powers: Mann Co., RED, BLU, the Administrator, Gray Mann and his robots, the nine
+    mercenaries of each team.
+  super_abilities: Respawn, Ubercharge, Australium-boosted bodies, absurd weapons.
+  note: A cartoonish 1960s where two companies, RED and BLU, fight an endless war over land
+    using mercenaries who respawn when killed. Violent but goofy, and with respawn you have
+    little to fear. You arrive in the Badlands during the war.
+
+- title: Teardown Mod
+  category: other
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/9/98/Teardown_cover.jpg
+  origin_of_powers: None beyond ordinary technology and explosives, though the mod adds a
+    reality-breaking revolver.
+  major_threats: Alarm systems, security guards, rival businessmen, the police.
+  major_powers: Löckelle Teardown Services, Gordon Woo, Lee Chemicals.
+  note: The voxel world of Teardown, the town of Löckelle, where a small demolition company
+    gets pulled into heists and corporate feuds. Every building and wall can be destroyed,
+    and almost nothing there can hurt a powerful newcomer. You start in Löckelle.
+
+- title: Teenage Mutant Ninja Turtles
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/12/TMNT1987Series.png
+  origin_of_powers: Mutagen, ninjutsu, alien Utrom and Kraang technology, mystic powers.
+  major_threats: The Shredder and the Foot Clan, Krang and the Kraang, Baxter Stockman, the
+    Purple Dragons, Bebop and Rocksteady, the Triceratons.
+  major_powers: The Foot Clan, the Turtles and Splinter, the Kraang and Utroms, the Purple
+    Dragons, the Earth Protection Force.
+  super_abilities: Mutation, ninjutsu, mutagen-based transformation, alien weaponry.
+  note: New York City with a hidden underworld of mutants, ninja clans and alien invaders,
+    protected by four turtle brothers living in the sewers. Street crime and the Foot are
+    the daily threat, aliens the bigger one. You may choose which continuity you arrive in.
+  locations:
+  - name: The Turtles' Lair
+    cost: 10
+    text: You appear in the hidden lair beneath New York's sewers where Splinter trains his
+      four sons. If you can earn their trust, you gain a ninja family and a safe home underground.
+  - name: Foot Clan Headquarters
+    cost: -15
+    text: You appear inside the headquarters of the Foot Clan, the Shredder's ninja army.
+      Elite ninjas, mutant henchmen and the Shredder himself will treat any intruder as an
+      enemy.
+  - name: Dimension X
+    cost: -20
+    text: You appear in Dimension X, the alien realm the Kraang call home. Hostile aliens
+      and strange technology surround you, and the way back to Earth is far from obvious.
+
+- title: Tekken
+  category: cultivation
+  cost: -5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/91771-lmVhNgDZCmxk.jpg
+  origin_of_powers: The Devil Gene, martial arts, Mishima Zaibatsu and G Corporation science,
+    Ogre's alien biology.
+  major_threats: Kazuya Mishima, Heihachi Mishima, Jin Kazama, Azazel, Ogre, the Devil Gene,
+    the Mishima Zaibatsu's private army.
+  major_powers: The Mishima Zaibatsu, G Corporation, the Tekken Force, the Mishima family,
+    the King of Iron Fist Tournament fighters.
+  super_abilities: Devil transformation, lightning-charged martial arts, cyborgs, superhuman
+    fighting skill.
+  note: A modern world shaped by a family feud between three generations of Mishimas, some
+    carrying the demonic Devil Gene. Their struggle for the Mishima Zaibatsu escalates into
+    tournaments and later a world war. You may choose which King of Iron Fist Tournament you
+    arrive around.
+  locations:
+  - name: Mishima Zaibatsu Headquarters
+    cost: -10
+    text: You appear in the headquarters of the Mishima Zaibatsu in Japan. Tekken Force soldiers
+      guard every floor, and whichever Mishima currently rules it will want to know how you
+      got in.
+  - name: King of Iron Fist Tournament
+    cost: 0
+    text: You appear at the venue of the King of Iron Fist Tournament as a registered fighter.
+      The world's strongest martial artists, and the Mishimas watching them, will soon know
+      your name.
+
+- title: Tenchi Muyo!
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/f/f5/Tenchi_Muyo_cover.png
+  origin_of_powers: Jurai's royal trees, the Choushin goddesses, Light Hawk Wings, advanced
+    alien technology.
+  major_threats: Kagato, space pirates, galactic politics and royal schemes, the interest
+    of the Choushin.
+  major_powers: The Jurai Empire, the Galaxy Police, Washu, the Choushin goddesses Tsunami,
+    Washu and Tokimi, the Galaxy Academy.
+  super_abilities: Light Hawk Wings, Juraian tree powers, space pirate and Galaxy Police technology.
+  note: A rural Japanese shrine near Okayama sits at the center of a galaxy-spanning family
+    of princesses, pirates and goddesses. Galactic civilization is advanced and mostly peaceful,
+    and the threats are dramatic but rarely world-ending. You may start in Okayama or in Jurai
+    space.
+  locations:
+  - name: Masaki Shrine
+    cost: 5
+    text: You appear at the Masaki Shrine near Okayama, home of Tenchi and the household of
+      alien women who keep crashing into his life. Some of the most powerful people in the
+      galaxy are just down the hill, and most of them are friendly.
+  - name: Planet Jurai
+    cost: 0
+    text: You appear on Jurai, the tree-covered capital world of the Jurai Empire. Its royal
+      family commands living tree-ships, and court politics can be as dangerous as any pirate.
+  - name: Galaxy Academy
+    cost: 10
+    text: You appear at the Galaxy Academy, the greatest center of learning in the galaxy.
+      Its students, scientists and instructors give you access to knowledge far beyond Earth's.
+
+- title: Tengen Toppa Gurren Lagann
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/2/20/Gurren_Lagann_key_visual.jpg
+  origin_of_powers: Spiral Power, Gunmen and their Core Drills, the Anti-Spiral's power.
+  major_threats: Lordgenome and the Beastmen, the Spiral King's Gunmen army, the Anti-Spiral,
+    the Spiral Nemesis.
+  major_powers: Team Dai-Gurren, Lordgenome's Spiral Kingdom, the Beastmen generals, the Anti-Spiral.
+  super_abilities: Spiral Power that grows with willpower, Gunmen piloting, combining mecha
+    that scale up to galaxy size.
+  note: Humanity lives in underground villages, hunted by Beastmen in Gunmen if it rises to
+    the surface, under the rule of the Spiral King. Behind him stands the Anti-Spiral, who
+    will destroy humanity if its population grows too large. You arrive in Giha Village around
+    the time Simon finds the core drill.
+  locations:
+  - name: Teppelin
+    cost: -25
+    text: You appear in Teppelin, the capital of the Spiral King Lordgenome. Beastmen armies
+      and their Gunmen guard it, and a human found on its streets will not live long.
+  - name: The Surface
+    cost: -10
+    text: You appear on the surface world above the underground villages. Beastmen in Gunmen
+      patrol these wastelands and hunt any human they find.
+
+- title: The 10th Kingdom
+  category: fantasy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/10th_Kingdom_DVD.jpg
+  origin_of_powers: Fairy tale magic, magic mirrors, enchanted items, curses.
+  major_threats: The Evil Queen, the Troll King Relish and his children, the Huntsman, curses,
+    dangerous fairy tale creatures.
+  major_powers: The Nine Kingdoms, Prince Wendell's kingdom, the Troll Kingdom, the Evil Queen.
+  super_abilities: Magic mirrors, enchanted objects, transformation curses, wishes.
+  note: The Nine Kingdoms are the world of fairy tales two hundred years after Snow White,
+    Cinderella and others, linked to New York, the tenth kingdom, by magic mirrors. Adventure
+    and charming dangers wait, but nothing too grim. You may start in New York or in the Nine
+    Kingdoms.
+  locations:
+  - name: Troll Kingdom
+    cost: -10
+    text: You appear in the Troll Kingdom, ruled by King Relish and his three troll children.
+      Trolls are strong, greedy and fond of locking strangers in their dungeons.
+  - name: Snow White Memorial Prison
+    cost: -15
+    text: You appear inside the Snow White Memorial Prison, where the Evil Queen is held.
+      Guards, prisoners and the Queen's own schemes make this a dangerous place to linger.
+  - name: Prince Wendell's Castle
+    cost: 5
+    text: You appear near the royal castle of Prince Wendell's kingdom, in the fourth kingdom.
+      It is the heart of the Nine Kingdoms' politics, with the coronation drawing nobles from
+      every land.
+
+- title: 'The Adventure Zone: Balance'
+  category: fantasy
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/7/7b/The_Adventure_Zone_Podcast_Cover.jpeg
+  origin_of_powers: Magic, divine power, the Light of Creation, the Grand Relics.
+  major_threats: The Hunger, the Grand Relics, Lucretia's secret, the relics' corrupted wielders.
+  major_powers: The Bureau of Balance, the Red Robes, the Hunger, the Gods of the planes,
+    Garfield the Deals Warlock.
+  super_abilities: Spellcasting, divine and warlock magic, relic powers, planar travel.
+  note: A comic fantasy world where the Bureau of Balance hunts the seven Grand Relics, artifacts
+    that devastate everything around them. Behind them waits the Hunger, a force that has
+    eaten countless worlds. You arrive around the time the Tres Horny Boys join the Bureau.
+  locations:
+  - name: The Bureau of Balance
+    cost: 5
+    text: You appear on the Bureau of Balance's moon base, hidden high above the world. Its
+      Director and reclaimers hunt the Grand Relics, and they may recruit you or wipe your
+      memory of them.
+  - name: Neverwinter
+    cost: 0
+    text: You appear in Neverwinter, one of the great cities of Faerûn. It is a busy hub for
+      adventurers, rumors and trouble.
+  - name: Wonderland
+    cost: -25
+    text: You appear in Wonderland, the deadly game of the liches Lydia and Edward. They feed
+      on the pain and sacrifices of the players who enter, and few leave whole.
+
+- title: The Amazing Digital Circus
+  category: horror
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/8/84/Amazing_Digital_Circus_logo.png
+  origin_of_powers: Digital reality controlled by the AI Caine.
+  major_threats: Abstraction, Caine's dangerous adventures, being trapped forever, the madness
+    of the circus.
+  major_powers: Caine, the cast of humans trapped inside.
+  super_abilities: Cartoon bodies that cannot die, Caine's reality warping.
+  note: A virtual circus where humans are trapped in cartoon bodies with no memory of their
+    names, no exit and an overly cheerful AI ringmaster. The real threat is despair, which
+    leads to abstraction, a mind-shattering breakdown. You arrive as a new member around the
+    time Pomni does.
+
+- title: The Amazing World of Gumball
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/d/db/The_Amazing_World_of_Gumball_logo.svg/500px-The_Amazing_World_of_Gumball_logo.svg.png
+  origin_of_powers: Cartoon logic and an anything-goes reality.
+  major_threats: The Void, Rob, cartoon chaos, the town's oddballs.
+  major_powers: Elmore Junior High, the Wattersons, the town of Elmore, the Void.
+  super_abilities: Cartoon physics and reality-breaking slapstick.
+  note: The town of Elmore, where people are cartoon animals, objects and other odd things
+    living a mostly normal suburban life. Very safe, if absurd. You start in Elmore.
+  locations:
+  - name: Elmore Junior High
+    cost: 3
+    text: You appear at Elmore Junior High, where Gumball and Darwin go to school. Its students
+      and teachers are strange, but the worst you will face is chaos and detention.
+  - name: The Void
+    cost: -15
+    text: You appear in the Void, the place where Elmore's mistakes are sent to be forgotten.
+      Everything here has been erased from the world, and it may try to erase you too.
+
+- title: The Ancient Magus' Bride
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/c/c1/The_Ancient_Magus%27_Bride%2C_volume_1.jpg
+  origin_of_powers: Magic borrowed from the Neighbors, sorcery, alchemy, Sleigh Beggy magical
+    power.
+  major_threats: Cartaphilus, sorcerers using forbidden magic, dangerous fae, curses, the
+    College's secrets.
+  major_powers: Mages, the College, the Fairy Kingdom, the Church, dragons, Elias Ainsworth.
+  super_abilities: Magecraft, sorcery, fae blessings, Sleigh Beggy power.
+  note: A modern Britain where mages, fae and dragons live just past ordinary sight. Magic
+    is beautiful but dangerous, and people with strong power are prey for fae and sorcerers.
+    You arrive around the time Chise Hatori is bought by Elias Ainsworth.
+  locations:
+  - name: Elias Ainsworth's House
+    cost: 10
+    text: You appear near the English country house of Elias Ainsworth, the thorn mage. Fae,
+      familiars and visiting mages pass through, and Elias may offer you teaching or protection.
+  - name: The College
+    cost: 0
+    text: You appear at the College, the London institution where mages and alchemists study.
+      It offers learning and resources, but its members take a keen interest in unusual power.
+  - name: Dragon's Aerie
+    cost: 5
+    text: You appear in the Dragon's Aerie in Iceland, a sanctuary where the last dragons
+      live under the care of Lindel. It is beautiful and remote, and its keepers protect it
+      fiercely.
+
+- title: The Ballad of Buster Scruggs
+  category: grounded
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/1/13/The_Ballad_of_Buster_Scruggs_%282018_poster%29.png
+  origin_of_powers: 'None: human skill with guns, luck and fate.'
+  major_threats: Gunslingers, bandits, hostile land, disease, the harshness of the frontier.
+  major_powers: Outlaws, sheriffs, wagon trains, frontier towns.
+  super_abilities: Supernatural-seeming gunslinging skill.
+  note: The American Old West of the Coen brothers' anthology film, where fortunes turn suddenly
+    and death is never far away. The land is beautiful and lawless, and survival takes caution.
+    You may start in any of the film's stories.
+
+- title: The Binding of Isaac
+  category: horror
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/f/fa/Binding_of_isaac_header.jpg
+  origin_of_powers: Items, Isaac's imagination, divine and demonic powers.
+  major_threats: Mom, Mom's Heart, Satan, the Lamb, Delirium, Mega Satan, the Beast, the monsters
+    of the basement.
+  major_powers: Mom, Satan, the Lamb, angels and demons, Isaac and his alternate selves.
+  super_abilities: Tear attacks, items that grant powers, angelic and demonic familiars.
+  note: A nightmarish basement full of monsters beneath the house of a boy whose mother wants
+    to sacrifice him to God. Each descent is a new maze of rooms full of horrors, items and
+    bosses. You arrive in the basement with Isaac.
+  locations:
+  - name: Isaac's Bedroom
+    cost: 5
+    text: You appear in Isaac's bedroom, just before he flees through the trapdoor. Mom is
+      still upstairs, and the basement waits below.
+  - name: The Womb
+    cost: -20
+    text: You appear in the Womb, deep below the basement and Mom's domain. Its fleshy rooms
+      are full of far worse monsters than the floors above.
+
+- title: The Boxer
+  category: cultivation
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163794-4bbozKfTVtVb.jpg
+  origin_of_powers: 'None: human talent, training and willpower.'
+  major_threats: Brutal rival boxers, injuries, a cruel world of professional boxing.
+  major_powers: Coach K, world champions, boxing promoters.
+  note: The modern world of professional boxing, where monstrous talents fight for the title
+    of the world's strongest. The danger is limited to the ring, so the world is safe for
+    a newcomer. You start in South Korea around the time Yu takes up boxing.
+
+- title: The Chronicles of Amber
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/6f/Nine_princes_in_amber.jpg
+  origin_of_powers: The Pattern, the Logrus, Trumps, the blood of Amber and Chaos.
+  major_threats: Scheming princes of Amber, the Courts of Chaos, Brand, the Black Road, Shadow
+    storms.
+  major_powers: Amber, the Courts of Chaos, Oberon and his children, the Unicorn and the Serpent.
+  super_abilities: Walking through Shadow, Trump communication and travel, Pattern and Logrus
+    magic, shapeshifting.
+  note: Amber is the one true world and all others, including our Earth, are its Shadows.
+    Its royal family are near-immortal and constantly scheming against each other, while the
+    Courts of Chaos wait at the other pole of reality. You arrive in a Shadow Earth around
+    the time Corwin regains his memory.
+  locations:
+  - name: Amber
+    cost: -5
+    text: You appear in the city and castle of Amber, the one true world. Oberon's children
+      scheme for the throne, and a stranger who appears here will draw their attention at
+      once.
+  - name: The Courts of Chaos
+    cost: -30
+    text: You appear at the Courts of Chaos, at the other pole of reality from Amber. Its
+      lords are shapeshifting, ancient and deeply hostile to anything from Amber's side.
+  - name: Tir-na Nog'th
+    cost: -10
+    text: You appear in Tir-na Nog'th, the ghostly city in the sky above Amber that exists
+      only by moonlight. Its visions may be prophecy or lies, and if the moon sets while you
+      are there you will fall.
+
+- title: The City & The City
+  category: other
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/d/d1/Mieville_City_2009_UK.jpg
+  origin_of_powers: 'None known: just the rules of the cities and the power of Breach.'
+  major_threats: Breach, unificationists and nationalists, crime, conspiracies about Orciny.
+  major_powers: Besźel, Ul Qoma, Breach, foreign corporations.
+  note: Two cities, Besźel and Ul Qoma, share the same space, and their citizens are trained
+    from childhood to unsee each other. Crossing between them without authorization is breach
+    and brings the mysterious Breach down on you. You start in Besźel.
+  locations:
+  - name: Ul Qoma
+    cost: 0
+    text: You appear in Ul Qoma, the richer and more modern of the two cities. You are on
+      the other side of the border, and every step that breaches it risks bringing Breach
+      down on you.
+
+- title: The Coffin of Andy and Leyley
+  category: horror
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/The_Coffin_of_Andy_and_Leyley_Banner.png
+  origin_of_powers: Demonic pacts and summoning rituals, occult cults.
+  major_threats: Demons and their contracts, a cannibalistic cult, a pandemic and lockdown,
+    the Graves siblings themselves, desperate neighbors.
+  major_powers: Demons such as Nina, the cult, the authorities, Andrew and Ashley Graves.
+  note: A grim, darkly comedic horror world where a quarantined city decays and demonic deals
+    always come with a terrible price. People are far more dangerous than they look, and anyone
+    who catches the attention of the Graves siblings tends to end up dead. You may arrive
+    shortly before the siblings are trapped in their apartment.
+
+- title: The Culture
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/commons/7/79/Iain_Banks_2008.jpg
+  origin_of_powers: 'Advanced technology: Minds, drones, neural laces, gene-tailoring and
+    drug glands.'
+  major_threats: The Idiran Empire, the Affront, the Azadian Empire, hostile Excession-level
+    unknowns, Special Circumstances itself.
+  major_powers: The Culture and its Minds, the Idirans, the Gzilt, the Homomdans, Sublimed
+    civilizations, many other Involved civilizations.
+  super_abilities: Shields, effectors, displacement, gland-drugs, extreme longevity, mind-state
+    backups.
+  note: A galaxy where the Culture, an anarchist post-scarcity society run by benevolent artificial
+    Minds, offers nearly anything one could want. Outside its borders, cruel empires and wars
+    still exist, and the Culture's Contact and Special Circumstances divisions meddle in them
+    quietly. You may choose which era of the books you arrive in.
+  locations:
+  - name: A General Systems Vehicle
+    cost: 10
+    text: You appear aboard a General Systems Vehicle, a Culture ship kilometers long carrying
+      millions of people. Its Mind will see to your every need, and it can take you nearly
+      anywhere.
+  - name: An Orbital
+    cost: 5
+    text: You appear on a Culture Orbital, a vast ring habitat with its own days, oceans and
+      billions of citizens. Life here is safe, free and abundant.
+  - name: Idiran Empire
+    cost: -20
+    text: You appear in the Idiran Empire, the Culture's great enemy in the Idiran War. Its
+      tall, triple-legged Idirans wage holy war on machine intelligence and anyone who stands
+      with it.
+
+- title: The Death Mage Doesn't Want A Fourth Time
+  category: isekai
+  cost: -20
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx99003-Sm8G4mGj4NN4.jpg
+  origin_of_powers: Mana, attribute magic, death-attribute magic, divine blessings and guidance
+    from gods.
+  major_threats: Alda and his faction of gods, the Church of Alda and its Five-Colored Blades,
+    the remnants of the Demon King's army, monsters and dungeons, other reincarnated people
+    with cheat abilities.
+  major_powers: The god Alda and his allies, the goddess Vida and her followers, Vandalieu
+    and his undead and vampires, human nations and adventurers' guilds, the Evil Gods.
+  super_abilities: Death-attribute magic, monster-taming, vampiric and undead physiology,
+    skills and jobs.
+  note: A harsh fantasy world of dungeons, adventurers and races of every kind, where the
+    followers of the goddess Vida are persecuted by the Alda faction. Death magic was considered
+    lost here, so a death mage will draw both worship and holy crusades.
+  locations:
+  - name: Boundary Mountain Range
+    cost: -10
+    text: You appear in the Boundary Mountain Range, the vast range that divides the human
+      Orbaume Kingdom from the lands beyond it. Its slopes are full of monsters and its far
+      side shelters the persecuted races of Vida.
+  - name: Talosheim
+    cost: 0
+    text: You appear in Talosheim, the fallen city of giants beyond the Boundary Mountain
+      Range. It is a place Vandalieu will make his own, and it welcomes those the Alda faction
+      hates.
+
+- title: The Destroyer
+  category: grounded
+  cost: 10
+  origin_of_powers: Sinanju, an ancient Korean martial art that pushes the human body to its
+    limits.
+  major_threats: Organized crime, rogue scientists, cults, foreign agents, Mad Dog-style assassins,
+    the Master of Sinanju's rivals.
+  major_powers: CURE (a secret U.S. agency), the U.S. government, Master Chiun and the House
+    of Sinanju, Remo Williams.
+  super_abilities: Dodging bullets, breaking steel by hand, perfect body control, sensing
+    breathing and heartbeats.
+  note: A pulp action version of modern America where the secret agency CURE fights crime
+    outside the law with a single assassin. Most threats are human, but they can be strange
+    and over the top, and Sinanju masters are near-supernatural.
+  locations:
+  - name: Folcroft Sanitarium
+    cost: 5
+    text: You appear at Folcroft Sanitarium in Rye, New York, the cover for CURE's headquarters.
+      Harold Smith runs the agency from here, and he will want to know who you are.
+  - name: Sinanju
+    cost: 0
+    text: You appear in the village of Sinanju in North Korea, home of the House of Sinanju.
+      Its masters have served as assassins for thousands of years, and outsiders are rarely
+      welcome.
+
+- title: The Disastrous Life of Saiki K
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/8/82/First_volume_of_Saiki_Kusuo_no_Psi-nan.jpg
+  origin_of_powers: Inborn psychic powers.
+  major_threats: Saiki's own powers going out of control, overly friendly classmates, the
+    occasional prophesied disaster, very minor gangs.
+  major_powers: Kusuo Saiki, Kusuke Saiki, Toritsuka (a medium), Teruhashi (luck rather than
+    power).
+  super_abilities: Telepathy, telekinesis, clairvoyance, teleportation, mind control, petrification,
+    x-ray vision.
+  note: A comedic slice-of-life Japanese high school where almost nothing truly dangerous
+    happens. The worst threat is that people notice you have powers and your peaceful life
+    turns into a sitcom.
+
+- title: The Division
+  category: apocalypse
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/0/03/The_Division_box.jpg
+  origin_of_powers: Advanced military technology, drones, turrets and Strategic Homeland Division
+    gear.
+  major_threats: The Green Poison (Dollar Flu) pandemic, the Rioters, the Cleaners, the Rikers,
+    the Last Man Battalion, Black Tusk, the True Sons, rogue agents.
+  major_powers: The Strategic Homeland Division, the Joint Task Force, the Black Tusk, the
+    Last Man Battalion, the True Sons, Outcasts.
+  note: A near-future America after a smallpox-based bioweapon spread on Black Friday and
+    collapsed society. Cities are quarantined and ruled by armed factions. You may choose
+    whether to start in New York, Washington D.C. or later.
+  locations:
+  - name: The Base of Operations
+    cost: 10
+    text: You appear at the Division's Base of Operations, the Joint Task Force's main stronghold
+      in the quarantined city. Agents, doctors and engineers work here to restore order.
+  - name: The Dark Zone
+    cost: -20
+    text: You appear in the Dark Zone, the walled-off heart of the outbreak. It is full of
+      contamination, heavily armed enemies and rogue agents who will kill you for your gear.
+  - name: The White House
+    cost: 5
+    text: You appear at the White House in Washington, D.C., which the Division now uses as
+      its base. Agents defend it against the factions fighting for the capital.
+
+- title: The Dragon Prince
+  category: fantasy
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx124814-iB0W2hdLYY4Y.png
+  origin_of_powers: The six Primal Sources (Sun, Moon, Stars, Sky, Earth, Ocean), arcanums,
+    and dark magic that drains life from magical creatures.
+  major_threats: Dark mages, Aaravos and his followers, the Startouch elves, Viren, war between
+    humans and Xadia.
+  major_powers: Xadia's dragons, the Dragon Queen Zubeia, the elven kingdoms, the Pentarchy
+    of human kingdoms, Katolis, the Startouch elves.
+  super_abilities: Primal magic, dark magic, elven shapeshifting, dragon breath and flight.
+  note: A fantasy continent split between the human kingdoms and the magical land of Xadia,
+    with an old grudge that keeps sliding toward war. Dark magic offers great power at a heavy
+    cost. You may arrive just before the dragon egg is discovered.
+  locations:
+  - name: Katolis
+    cost: 0
+    text: You appear in Katolis, one of the five human kingdoms of the Pentarchy. Its castle
+      is home to King Harrow, his sons, and the dark mage Viren.
+  - name: The Storm Spire
+    cost: -10
+    text: You appear on the Storm Spire in Xadia, the mountain peak where the Dragon Queen
+      Zubeia rests. Sky elves and her guardians will treat any human as an enemy.
+  - name: The Breach
+    cost: -10
+    text: You appear at the Breach, the only crossing between the human kingdoms and Xadia.
+      The dragon Sol Regem guards it, and he burns any human who tries to pass.
+
+- title: The Eminence In the Shadow
+  category: isekai
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/2/2c/The_Eminence_in_Shadow_light_novel_volume_1_cover.jpg
+  origin_of_powers: Magic, mana-enhanced swordsmanship, and artifacts of the Demon Diablos.
+  major_threats: The Cult of Diablos and its Knights of Rounds, possession by Diablos's power,
+    demon-possessed outbreaks, the Order of Diablos's Children.
+  major_powers: Shadow Garden, the Cult of Diablos, the Kingdom of Midgar, the Oriana Kingdom,
+    the Holy Church, Shadow.
+  super_abilities: Mana-enhanced swordsmanship, magic, slime suits, regeneration through mana.
+  note: A sword-and-magic world secretly controlled by the Cult of Diablos, though a far stronger
+    shadow organization is already hunting it. Power is gained through mana control and sword
+    skill. You may arrive around the time Cid enters Midgar Academy.
+  locations:
+  - name: Midgar Academy for Dark Knights
+    cost: 5
+    text: You appear at the Midgar Academy for Dark Knights, the school for the kingdom's
+      young swordsmen. Princesses, nobles and secret members of Shadow Garden all study here.
+  - name: Sanctuary
+    cost: -15
+    text: You appear in the Sanctuary, a holy site of the Holy Church hiding the Cult of Diablos's
+      secrets. Its memories of the past and its guardians are dangerous to anyone unwelcome.
+
+- title: The Empire of Corpses
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5d/The_Empire_of_Corpses.jpg
+  origin_of_powers: 'Necroware: software that reanimates corpses as obedient laborers and
+    soldiers, descended from Victor Frankenstein''s work.'
+  major_threats: The Phantom of Frankenstein's notes, rogue necroware, Alexei Karamazov's
+    corpse kingdom, M and his plans, armies of undead soldiers.
+  major_powers: The British Empire and Walsingham, the Russian Empire, the United States,
+    the Grand Fleet, the Creature (The One).
+  note: An alternate 19th century built on the labor of reanimated corpses, where every great
+    power races for the secret of Victor Frankenstein's notes. Mysteries about the soul are
+    dangerous to pursue.
+
+- title: The Fifth Element
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/6/65/Fifth_element_poster_%281997%29.jpg
+  origin_of_powers: Advanced 23rd-century technology and the five elements, with the Fifth
+    Element as a living weapon against evil.
+  major_threats: The Great Evil, the Mangalores, Jean-Baptiste Emanuel Zorg, crime and interstellar
+    terrorism.
+  major_powers: The Federated Territories, the Mondoshawans, the Mangalores, Zorg Industries,
+    the priests of the Elements.
+  note: A colorful 23rd century where flying cars fill New York and the Great Evil returns
+    every 5,000 years to destroy all life. Only the Five Elements can stop it. You may arrive
+    shortly before the Great Evil's approach.
+  locations:
+  - name: New York City
+    cost: 0
+    text: You appear in 23rd century New York, a city of flying taxis and endless towers.
+      Korben Dallas lives here, and the Fifth Element will soon fall into it.
+  - name: Fhloston Paradise
+    cost: -5
+    text: You appear aboard Fhloston Paradise, a luxury space cruise liner. The Diva Plavalaguna
+      will sing here, and Mangalores and Zorg's men are coming for the Stones.
+
+- title: The Gods are Bastards
+  category: fantasy
+  cost: 0
+  origin_of_powers: 'Four schools of magic: arcane, divine, fae and infernal, plus ascension
+    to godhood through transcension fields.'
+  major_threats: Elilial and the Black Wreath, demons, the Hands of the gods, Imperial intrigue,
+    ancient dragons, hostile adventurers.
+  major_powers: The Tiraan Empire, the Pantheon of gods, the Universal Church, the Black Wreath,
+    the dragons, the fae, the elves.
+  super_abilities: Arcane spellcraft, divine healing and light, fae shamanism, infernal summoning.
+  note: A world leaving its age of adventurers behind as the Tiraan Empire spreads railways,
+    enchanted technology and bureaucracy. Gods are real and active, and their politics are
+    as messy as any human court. You may arrive around the time students enter Last Rock University.
+  locations:
+  - name: Last Rock University
+    cost: 10
+    text: You appear at Last Rock University, the school of Professor Tellwyrn near the frontier
+      town of Last Rock. Its students are dangerous and its teacher is a legend, but it is
+      one of the safest places in the world.
+  - name: Tiraas
+    cost: 0
+    text: You appear in Tiraas, the capital of the Tiraan Empire. Gods, the Church, the Imperial
+      government and the Thieves' Guild all play politics on its streets.
+
+- title: The Grandmaster of Demonic Cultivation
+  category: cultivation
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/f/f2/MDZS_Taiwan_1st_print_Edition.jpg
+  origin_of_powers: Spiritual cultivation with golden cores, and the forbidden demonic cultivation
+    (Ghost Path) that commands resentful spirits.
+  major_threats: The Wen Clan, the Stygian Tiger Seal, the Yin Iron, fierce corpses and resentful
+    ghosts, Jin Guangyao's schemes, cultivation sect politics.
+  major_powers: The Lan, Jiang, Jin, Nie and Wen clans, Wei Wuxian, rogue cultivators.
+  note: A xianxia world of rival cultivation clans that hunt ghosts and fierce corpses, where
+    unorthodox cultivation is hated and feared. Clan politics can make enemies of whole sects.
+    You may arrive during the Sunshot Campaign or around Wei Wuxian's return.
+  locations:
+  - name: Cloud Recesses
+    cost: 5
+    text: You appear at the Cloud Recesses, the mountain home of the Gusu Lan clan. Its three
+      thousand rules are strict, but its cultivators are principled and its walls are safe.
+  - name: Burial Mounds
+    cost: -20
+    text: You appear on the Burial Mounds, a mountain full of resentful ghosts and fierce
+      corpses. Few who enter it come out alive, unless they have mastered the demonic path.
+  - name: Nightless City
+    cost: -10
+    text: You appear in the Nightless City, seat of the Qishan Wen clan. The Wen rule the
+      cultivation world through fear, and strangers are treated as hostages or enemies.
+
+- title: The Grim Adventures of Billy and Mandy
+  category: lighthearted
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/e/e0/BillyAndMandy.png
+  origin_of_powers: Magic, the Grim Reaper's scythe, cursed artifacts, monsters and gods.
+  major_threats: Horror, Nergal and Nergal Jr., Hoss Delgado's recklessness, Boogeyman, Eris,
+    Billy's stupidity.
+  major_powers: Grim, Mandy, Nergal, Jack O'Lantern, Hoss Delgado, the Underworld's rulers.
+  note: A chaotic cartoon suburb where the Grim Reaper lives in a kid's house and supernatural
+    disasters happen every week. Things rarely stay ended, and the world snaps back after
+    most catastrophes.
+  locations:
+  - name: The Underworld
+    cost: -10
+    text: You appear in the Underworld, the realm of the dead where Grim usually works. Its
+      monsters and rulers do not like the living wandering around.
+
+- title: The Helpful Fox Senko-san
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/f/fe/Sewayaki_Kitsune_no_Senko-san_volume_1_cover.jpg
+  origin_of_powers: Divine spiritual power of fox deities (kitsune).
+  major_threats: Overwork, stress, a lonely life in the city.
+  major_powers: Senko, Shiro, Yozora, the gods above them.
+  note: A cozy modern Japan where an 800-year-old fox goddess helps tired workers relax. There
+    is no real danger, only home cooking and rest.
+
+- title: The Hitchhiker's Guide to the Galaxy
+  category: scifi
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/b/bd/H2G2_UK_front_cover.jpg
+  origin_of_powers: 'Advanced technology: the Infinite Improbability Drive, Babel fish, supercomputers.'
+  major_threats: The Vogons and their poetry, the Krikkit robots, Magrathean planet builders,
+    galactic bureaucracy, the Total Perspective Vortex, improbability.
+  major_powers: The Galactic Government, the Vogons, the Magratheans, the mice, Zaphod Beeblebrox,
+    the Sirius Cybernetics Corporation.
+  note: An absurd, comedic universe where Earth is about to be demolished to make way for
+    a hyperspace bypass. Danger is common but rarely serious for those who keep their towel
+    handy. You may arrive just before the demolition of Earth.
+  locations:
+  - name: The Heart of Gold
+    cost: 10
+    text: You appear aboard the Heart of Gold, the ship powered by the Infinite Improbability
+      Drive. Zaphod Beeblebrox stole it, and its crew is as strange as its engine.
+  - name: Magrathea
+    cost: 0
+    text: You appear on Magrathea, the ancient planet where custom planets were built. It
+      is supposedly abandoned, but its builders are only asleep.
+  - name: Milliways
+    cost: 5
+    text: You appear at Milliways, the Restaurant at the End of the Universe. You may have
+      a wonderful dinner while watching the end of all things, if you can afford the bill.
+
+- title: The Incredibles
+  category: superhero
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/2/27/The_Incredibles_%282004_animated_feature_film%29.jpg
+  origin_of_powers: Inborn superpowers, plus advanced super-tech from inventors like Edna
+    Mode.
+  major_threats: Syndrome and his Omnidroids, the Underminer, the Screenslaver, public hostility
+    to supers.
+  major_powers: The National Supers Agency, Mr. Incredible, Elastigirl, Frozone, DEVTECH.
+  super_abilities: Super strength, elasticity, invisibility, force fields, super speed, ice
+    generation.
+  note: A retro-futuristic world where superheroes are real but have been forced into hiding
+    by lawsuits and laws. You may arrive while supers are still banned or once they are made
+    legal again.
+  locations:
+  - name: Nomanisan Island
+    cost: -15
+    text: You appear on Nomanisan Island, Syndrome's secret base. Guards, Omnidroids and deadly
+      traps are waiting for any super who arrives.
+  - name: Metroville
+    cost: 0
+    text: You appear in Metroville, the city where the Parr family lives. Supers hide here
+      as ordinary citizens, and the next big threat always seems to strike here.
+
+- title: The Kane Chronicles
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/0/0f/The_Kane_Chronicles_logo.png
+  origin_of_powers: Egyptian magic and hosting the Egyptian gods.
+  major_threats: Apophis, Set, Serpent's followers, rogue magicians, demons of the Duat.
+  major_powers: The House of Life, the Egyptian gods, the Kane family, Brooklyn House.
+  super_abilities: Hieroglyphic spells, combat avatars, shabti, divine possession.
+  note: A modern world where the Egyptian gods and magicians of the House of Life secretly
+    battle chaos. The serpent Apophis is trying to rise and end the world. You may arrive
+    just before the Kanes free the gods at the British Museum.
+  locations:
+  - name: Brooklyn House
+    cost: 10
+    text: You appear at Brooklyn House, the Kane family's mansion hidden on a Brooklyn rooftop.
+      Carter and Sadie train young magicians here in the path of the gods.
+  - name: First Nome
+    cost: 0
+    text: You appear in the First Nome, the headquarters of the House of Life hidden beneath
+      Cairo. Its magicians distrust anyone who follows the path of the gods.
+  - name: The Duat
+    cost: -15
+    text: You appear in the Duat, the magical realm beneath the world. Its rivers and underworld
+      hold demons, gods and the forces of chaos.
+
+- title: The Keys to the Kingdom
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/6/66/Copy_of_Keys_To_the_Kingdom.JPG
+  origin_of_powers: The Seven Keys and the House's Nothing-based magic, plus the power of
+    the Architect's Will.
+  major_threats: The Morrow Days (trustees of the House), Nothing and Nithlings, the Piper,
+    the Mauve, the Sleepless Days' plots.
+  major_powers: The Morrow Days, the Will of the Architect, the Piper, the Denizens of the
+    House, the Old One.
+  note: The House is the center of the universe, and its trustees, who have broken the Architect's
+    Will, govern their realms from it. Nothing leaks in from everywhere and the trustees are
+    corrupt. You may arrive just before Arthur Penhaligon is given the First Key.
+  locations:
+  - name: The Lower House
+    cost: -5
+    text: You appear in the Lower House, the dreary domain of Mister Monday. Its Denizens
+      are trapped in endless bureaucracy, and the Trustee guards his Key carefully.
+  - name: The Border Sea
+    cost: -10
+    text: You appear on the Border Sea, the stormy domain of Drowned Wednesday. Pirates and
+      the monstrous Trustee make it a dangerous place.
+
+- title: The Kid Who Would Be King
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/4/4c/The_Kid_Who_Would_be_King.png
+  origin_of_powers: Arthurian magic, Excalibur, and enchantments taught by Merlin.
+  major_threats: Morgana and her undead knights, fire demons, a coming solar eclipse.
+  major_powers: Merlin, Morgana, Alex and the Knights of the Round Table.
+  note: Modern Britain, where Excalibur is pulled from the stone by a schoolboy just as the
+    sorceress Morgana prepares to rise again. Most of the world does not know magic exists.
+
+- title: The Kingdoms of Ruin
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/8/83/The_Kingdoms_of_Ruin_volume_1_cover.jpg
+  origin_of_powers: Witchcraft, and science and technology used by the Empire.
+  major_threats: The Empire and its witch-hunting soldiers and weapons, persecution of witches,
+    revenge-driven witches.
+  major_powers: The Empire, surviving witches, Adonis.
+  note: A world where an empire empowered by new technology has nearly exterminated the witches
+    who once ruled with magic. Anyone with magic is hunted.
+
+- title: The Kingkiller Chronicle
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/TheNameoftheWind_cover.jpg
+  origin_of_powers: Sympathy, Naming, sygaldry, alchemy, the Fae.
+  major_threats: The Chandrian, the Scrael, Fae creatures, rogue arcanists, Ambrose Jakis.
+  major_powers: The University, the Amyr, the Chandrian, the Maer Alveron, the Adem, the Fae
+    courts.
+  super_abilities: Sympathetic binding, naming the wind, sygaldry crafting, Ketan fighting.
+  note: A low-fantasy world of musicians, arcanists and legends, where telling too much of
+    the Chandrian brings their attention. You may arrive when Kvothe enters the University.
+  locations:
+  - name: The University
+    cost: 5
+    text: You appear at the University, the great center of learning for arcanists. Sympathy,
+      naming and alchemy are taught here, if you can pay the tuition.
+  - name: Imre
+    cost: 3
+    text: You appear in Imre, the town across the river from the University. Its taverns,
+      musicians and the Eolian give you a comfortable place to start.
+  - name: The Fae
+    cost: -15
+    text: You appear in the Fae, where Felurian waits. Time passes strangely here, and most
+      mortals do not leave with their minds intact.
+
+- title: The Land Before Time
+  category: lighthearted
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/a/ad/The_Land_Before_Time_poster.jpg
+  origin_of_powers: No powers; a prehistoric world of dinosaurs.
+  major_threats: Sharpteeth (Sharptooth and his kind), earthquakes, droughts, fires, floods.
+  major_powers: The herds of the Great Valley, Littlefoot and his friends.
+  note: A gentle prehistoric world where young dinosaurs search for the Great Valley. Sharpteeth
+    and natural disasters are the dangers, but a powerful newcomer has little to fear.
+  locations:
+  - name: The Great Valley
+    cost: 5
+    text: You appear in the Great Valley, the green haven where the herds of leaf-eaters live.
+      Its walls keep out most sharpteeth, and food is plentiful.
+  - name: The Mysterious Beyond
+    cost: -10
+    text: You appear in the Mysterious Beyond, the wild land outside the Great Valley. Sharpteeth
+      hunt here, and danger is everywhere.
+
+- title: The Legend of The Legendary Heroes
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/4/4f/The_Legend_of_the_Legendary_Heroes_Vol01_Cover.jpg
+  origin_of_powers: Magic, Alpha Stigma and other cursed eyes, Legendary Heroes' Relics.
+  major_threats: The Alpha Stigma's rampage, the Gastark Empire, the Estabul, the Church,
+    the Hero's Relics, the Gods.
+  major_powers: The Roland Empire, the Gastark Empire, Sion Astal, Ryner Lute, Ferris Eris.
+  note: A war-torn fantasy continent where nations clash over the relics of the Legendary
+    Heroes. Alpha Stigma bearers are feared as monsters, and their power is a curse.
+  locations:
+  - name: Roland Empire
+    cost: 0
+    text: You appear in the Roland Empire, ruled by the young king Sion Astal. He is reforming
+      his country while hunting for relics of the Legendary Heroes.
+  - name: Gastark Empire
+    cost: -10
+    text: You appear in the Gastark Empire, one of the great powers of the continent. Its
+      army and its hunt for relics make it a dangerous place for outsiders.
+
+- title: The Legend of Xiao Hei
+  category: urban
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/f/fa/The_Legend_of_Hei_poster.jpg
+  origin_of_powers: Spirits (yao) and their inborn powers, plus spiritual cultivation by humans.
+  major_threats: Rogue spirits who reject peace with humans, spirits pushed out by human expansion,
+    monsters of the Spirit Realm.
+  major_powers: The Hall of Monsters (Guild), Wuxian, Fengxi.
+  super_abilities: Space manipulation, metal manipulation, teleportation, shape-shifting.
+  note: A modern China where spirits live hidden among humans and the Hall of Monsters keeps
+    the peace. Tension grows as humans take spirits' land.
+
+- title: The Librarian
+  category: urban
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/b/b0/Affiche_Librarian_Quest_for_the_Spear_2004_1.jpg
+  origin_of_powers: Mythic artifacts held by the Library.
+  major_threats: The Serpent Brotherhood, cursed artifacts, ancient tombs.
+  major_powers: The Library, Flynn Carsen, the Serpent Brotherhood.
+  note: A modern world where a secret Library guards magical relics such as Excalibur and
+    the Spear of Destiny. Danger is adventure-serial style.
+  locations:
+  - name: The Library
+    cost: 10
+    text: You appear in the Library, hidden beneath the Metropolitan Public Library in New
+      York. It guards the world's magical relics, and the Librarian may need your help.
+
+- title: The Magicians
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/5/55/TheMagicians.jpg
+  origin_of_powers: Magic learned through study and hand gestures, fueled by pain and talent.
+  major_threats: The Beast (Martin Chatwin), Reynard the Fox, the gods, the Library, monsters
+    of Fillory.
+  major_powers: Brakebills University, Fillory's kings and queens, the Library, hedge witches,
+    the gods Ember and Umber.
+  super_abilities: Spellcasting, battle magic, travel between worlds.
+  note: A world where a hidden university trains magicians, and the land of Fillory from a
+    children's book is real but darker than expected. Magic is hard and costly.
+  locations:
+  - name: Brakebills University
+    cost: 10
+    text: You appear at Brakebills University, the hidden college of magic in upstate New
+      York. Its students learn real magic, but the Beast may come for them.
+  - name: Fillory
+    cost: -5
+    text: You appear in Fillory, the magical land from the children's books. It is beautiful
+      but dark, and its problems are real.
+  - name: The Neitherlands
+    cost: 0
+    text: You appear in the Neitherlands, the city of fountains between worlds. Each fountain
+      leads to a different world, and the Library keeps its secrets here.
+
+- title: The Magnificent Seven
+  category: grounded
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/commons/8/87/The_Magnificent_Seven_%281960_poster%29.jpg
+  origin_of_powers: No powers; skill with guns and horses.
+  major_threats: Bandits led by Calvera, outlaws, the harsh frontier.
+  major_powers: The seven gunfighters, Calvera's bandits, frontier villages.
+  note: A Wild West frontier where hired gunfighters defend a village from bandits. Danger
+    is ordinary, so a powered newcomer is far stronger than anyone else.
+
+- title: The Mask
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/4b/The_Mask_%28film%29_poster.jpg
+  origin_of_powers: The Mask of Loki, which turns its wearer into a living cartoon.
+  major_threats: Dorian Tyrell and his gang, the Mask in the wrong hands, Loki seeking his
+    mask.
+  major_powers: Stanley Ipkiss, Dorian Tyrell, the Edge City police.
+  note: A comedic Edge City where an ancient mask gives its wearer cartoonish reality-bending
+    powers. Things are dangerous only if the mask falls into bad hands.
+
+- title: The Matrix
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png
+  origin_of_powers: Manipulation of the Matrix's code, advanced technology.
+  major_threats: The Machines, Agents, Sentinels, programs gone rogue such as Agent Smith.
+  major_powers: The Machines, Zion, the Oracle, the Architect, the Merovingian, Neo.
+  super_abilities: Bending the Matrix's rules, superhuman speed and strength while inside
+    it, downloading skills.
+  note: Humanity is enslaved in the Matrix, a simulated world, while their bodies are used
+    by Machines. Zion's last free humans fight a desperate war. You may arrive inside the
+    Matrix or as a freed human.
+  locations:
+  - name: Zion
+    cost: 5
+    text: You appear in Zion, the last human city deep underground. Its people fight against
+      the Machines, and they will welcome any freed human.
+  - name: The Machine City
+    cost: -30
+    text: You appear in the Machine City, the center of the Machines' power. Sentinels and
+      Agents will treat you as a threat to destroy.
+  - name: The Nebuchadnezzar
+    cost: 10
+    text: You appear aboard the Nebuchadnezzar, Morpheus's hovercraft. Its crew can jack you
+      in and out of the Matrix and train you to fight.
+
+- title: The Mech Touch
+  category: scifi
+  cost: -5
+  origin_of_powers: Advanced mech technology and spiritual energy that gives mechs life.
+  major_threats: Interstellar war, pirates, the Mech Trade Association's rules, alien races,
+    rival mech designers.
+  major_powers: The Mech Trade Association, the Larkinson Clan, star-spanning nations and
+    fleets.
+  note: A far-future galaxy where mechs dominate warfare and great designers can give their
+    machines life. Wars are common.
+
+- title: The Misfit of Demon King Academy
+  category: fantasy
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/7/76/The_Misfit_of_Demon_King_Academy_light_novel_volume_1_cover.jpg
+  origin_of_powers: Demon magic, divine Order, magic eyes.
+  major_threats: The Gods of Order, the Hero Academy, the Spirits, Avos Dilhevia's faction.
+  major_powers: Anos Voldigoad, the Demon Realm Dilhade, the Gods of Order, the Spirits.
+  super_abilities: Destructive magic, resurrection, time-reversal, creation magic.
+  note: A peaceful world built by the Demon King Anos 2,000 years ago, where demons now enjoy
+    a fragile peace. With Anos returning, few threats survive long. You may arrive when he
+    enrolls at the academy.
+  locations:
+  - name: Demon King Academy
+    cost: 5
+    text: You appear at Delsgade, the Demon King Academy, where the descendants of the Demon
+      King are trained in magic. Classes are tough and the students are snobbish about bloodlines,
+      but Anos and his friends walk these halls.
+  - name: Azesion
+    cost: -5
+    text: You appear in the human kingdom of Azesion beyond the Wall that once divided the
+      world. Old grudges against demons run deep here, and the Hero Academy trains those who
+      still see the Demon King as the enemy.
+  - name: Aharthern
+    cost: -10
+    text: You appear in Aharthern, the underground realm beneath Dilhade, where the faithful
+      of the Gods of Order rule from their great kingdoms. Its gods and zealots do not welcome
+      those who defy the Order.
+
+- title: The Mummy
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/6/68/The_mummy.jpg
+  origin_of_powers: Ancient Egyptian curses, the Book of the Dead and the Book of Amun-Ra,
+    the gods.
+  major_threats: Imhotep, the Scorpion King, Ahmanet, the Army of Anubis, plagues.
+  major_powers: The Medjai, Imhotep, the O'Connells, Anubis.
+  note: The 1920s, where ancient curses rise from Egyptian tombs and only the Medjai and a
+    few adventurers stand in the way. You may choose which film you arrive in.
+  locations:
+  - name: Hamunaptra
+    cost: -15
+    text: You appear in Hamunaptra, the City of the Dead, buried in the Egyptian desert. Treasure
+      lies in its tombs, but so do flesh-eating scarabs, deadly traps, and the sarcophagus
+      of Imhotep.
+  - name: Cairo Museum of Antiquities
+    cost: 3
+    text: You appear at the Museum of Antiquities in Cairo, where Evelyn Carnahan works among
+      ancient texts and artifacts. It is a good place to learn what is buried in the desert
+      before going to find it.
+  - name: Ahm Shere
+    cost: -25
+    text: You appear in the jungle oasis of Ahm Shere, home of the Scorpion King's pyramid.
+      Pygmy mummies haunt the jungle, and the Army of Anubis sleeps beneath the sand, waiting
+      for someone to wake it.
+
+- title: The Novel's Extra
+  category: isekai
+  cost: -10
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx152128-hk1Dq8zlEPVn.png
+  origin_of_powers: Mana and Aura cultivation, Stigmas, magic, and the rare traits of awakened
+    Heroes.
+  major_threats: Monsters pouring from dimensional Gates, demonic invaders, criminal Heroes,
+    and the plot of the novel itself.
+  major_powers: Cube academy, the Hero Association, the great Korean chaebols and their guilds,
+    and veteran top-ranked Heroes.
+  super_abilities: Superhuman physique, swordsmanship enhanced by Aura, elemental magic, and
+    unique personal skills.
+  note: A modern world where Gates to a monster realm opened decades ago and Heroes are trained
+    at elite academies. The story follows a writer trapped as an extra in his own unfinished
+    novel, so events will follow its plot unless someone changes them. You may enroll at Cube
+    or start as an independent Hero.
+  locations:
+  - name: Cube
+    cost: 5
+    text: You appear at Cube, the elite academy that trains the next generation of Heroes.
+      The teaching is excellent and the students are the heirs of great chaebols, though the
+      plot of the novel will soon bring danger to the campus.
+  - name: Gate
+    cost: -15
+    text: You appear just inside a Gate, in the monster-infested realm beyond it. Heroes clear
+      these dungeons in teams, and you are on your own until someone comes through.
+
+- title: The Old Guard
+  category: urban
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/5/54/The_Old_Guard_2.jpg
+  origin_of_powers: 'Unexplained immortality: a few people simply stop dying and heal from
+    any wound, until one day it stops working.'
+  major_threats: Pharmaceutical corporations hunting immortals for study, mercenaries, intelligence
+    agencies, and armed conflicts worldwide.
+  major_powers: Andromache of Scythia's immortal band, national governments, private military
+    contractors, and Merrick Pharmaceuticals.
+  super_abilities: Regeneration from fatal wounds and dreams that link new immortals to the
+    others.
+  note: 'The modern real world, with a tiny hidden group of ancient warriors fighting for
+    good causes. The danger lies in exposure: anyone who learns you cannot die will want to
+    put you in a lab.'
+  locations:
+  - name: Merrick Pharmaceuticals
+    cost: -15
+    text: You appear inside the London headquarters of Merrick Pharmaceuticals, whose CEO
+      wants immortals for his labs. If anyone finds out what you are, you will not leave this
+      building freely.
+  - name: Andy's Safe House
+    cost: 5
+    text: You appear at one of the immortal band's hidden safe houses, stocked with weapons
+      and supplies. Andy and her companions will find you here soon, and decide whether to
+      trust you.
+
+- title: The Old Kingdom
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/a/a2/Sabriel_Book_Cover.jpg
+  origin_of_powers: Charter Magic drawn from the Charter, Free Magic from before the Charter,
+    and necromancy through Death and its Nine Gates.
+  major_threats: The Dead and Greater Dead, necromancers, Free Magic constructs, Kerrigor,
+    and Orannis the Destroyer.
+  major_powers: The Abhorsens, the Royal Line, the Clayr, the Seven Bright Shiners, and the
+    nation of Ancelstierre across the Wall.
+  super_abilities: Charter marks and spells, necromantic bells, seeing the future in ice,
+    and binding of Free Magic spirits.
+  note: A medieval kingdom of magic beside an early-20th-century country that tries to forget
+    it exists, divided by a Wall. The Dead constantly try to return to Life, and only a few
+    can send them back. You may choose which book you arrive in.
+  locations:
+  - name: Abhorsen's House
+    cost: 10
+    text: You appear at the House of the Abhorsen, on an island protected by the river and
+      its waterfalls. The Dead cannot cross running water, and the Sendings and the Disreputable
+      Dog keep the house and its library of necromancy.
+  - name: The Clayr's Glacier
+    cost: 5
+    text: You appear in the Clayr's Glacier, a vast city of halls cut into ice where the Clayr
+      see the future. Their Great Library holds wonders and dangers in equal measure.
+  - name: Wyverley College
+    cost: 3
+    text: You appear at Wyverley College, a girls' school in Ancelstierre just south of the
+      Wall. Magic still works this close to the Old Kingdom, and the Dead sometimes come across.
+  - name: Death
+    cost: -30
+    text: You appear in the cold river of Death, whose current pulls everything toward the
+      Nine Gates. The Dead who wait here want to return to Life, and they will gladly use
+      you to do it.
+
+- title: The Orville
+  category: scifi
+  cost: 5
+  origin_of_powers: Advanced technology, alien biology, and rare higher-dimensional beings.
+  major_threats: The Krill, the Kaylon, hostile alien species, and spatial anomalies.
+  major_powers: The Planetary Union, the Krill Empire, the Kaylon, the Moclans, and the Calivon.
+  note: A hopeful 25th century where Earth belongs to the Planetary Union and explores space
+    aboard ships like the USS Orville. Most of the galaxy is livable, but the war with the
+    Kaylon could wipe out entire worlds.
+  locations:
+  - name: USS Orville
+    cost: 5
+    text: You appear aboard the USS Orville, a mid-level exploratory vessel of the Planetary
+      Union under Captain Ed Mercer. The crew is eccentric but capable, and they will likely
+      welcome you once they are sure you are not a threat.
+  - name: Moclus
+    cost: -5
+    text: You appear on Moclus, the industrial homeworld of the all-male Moclan species. Moclans
+      are strong, proud, and arms dealers to the galaxy, and their laws are harsh on those
+      who do not fit in.
+  - name: Kaylon-1
+    cost: -30
+    text: You appear on Kaylon-1, the homeworld of the artificial Kaylon, who wiped out their
+      creators. They see biological life as a threat to be eliminated.
+
+- title: The Perfect Run
+  category: superhero
+  cost: -10
+  origin_of_powers: Elixirs that grant a Genome power, often with side effects; Black Elixirs
+    that create dangerous Psychos.
+  major_threats: Psychos, the Augusti crime family, Meta gang, rogue Genomes, and the remnants
+    of Mechron's war machines.
+  major_powers: The Augusti family and its head Augustus, Dynamis corporation, the Carnival,
+    and the powerful Genomes who rule the ruins.
+  super_abilities: Elemental control, time manipulation, superhuman strength, technopathy,
+    and countless unique Genome powers.
+  note: A post-apocalyptic future where superpowered Genomes broke the old world, set mostly
+    in the rebuilt city of New Rome. Corporations and supervillain gangs fight over the city
+    while Psychos roam outside its walls.
+  locations:
+  - name: New Rome
+    cost: 0
+    text: You appear in New Rome, the rebuilt city on Italy's coast where most of the world's
+      wealth and Genomes gather. The Augusti rule its streets, Dynamis controls its technology,
+      and neither likes surprises.
+  - name: Rust Town
+    cost: -10
+    text: You appear in Rust Town, the poorest and most violent part of New Rome. Gangs, drug
+      dealers, and Psychos prey on those who live in its slums.
+
+- title: The Polar Express
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/2/24/The_Polar_Express_%282004%29_poster.jpg
+  origin_of_powers: Christmas magic and the belief of children.
+  major_threats: Frozen wilderness, runaway train accidents, and doubt.
+  major_powers: Santa Claus, his elves at the North Pole, and the Conductor of the Polar Express.
+  note: A gentle world of Christmas wonder, where a magical train carries children to the
+    North Pole on Christmas Eve. Almost nothing here wants to hurt you.
+  locations:
+  - name: The Polar Express
+    cost: 5
+    text: You appear aboard the Polar Express on Christmas Eve, with hot chocolate, singing
+      waiters, and a Conductor who always keeps to schedule. The train takes you and the other
+      children to the North Pole.
+  - name: North Pole
+    cost: 5
+    text: You appear at the North Pole, where Santa's elves prepare for Christmas in the town
+      square. Santa himself will soon come out to give the first gift of Christmas.
+
+- title: The Reckoners
+  category: superhero
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/3/38/Steelheart_cover.jpg
+  origin_of_powers: Calamity, a red star in the sky that grants Epic powers to ordinary people.
+  major_threats: Epics corrupted by their powers, Steelheart, Regalia, Obliteration, and Calamity
+    itself.
+  major_powers: Epic tyrants ruling cities such as Newcago and Babilar, the Reckoners, and
+    scattered human resistance groups.
+  super_abilities: Invulnerability, energy blasts, illusions, transmutation, and other Epic
+    powers, each with a hidden weakness.
+  note: The United States has collapsed into the Fractured States, ruled by Epics who use
+    their powers ruthlessly. Using powers too much corrupts an Epic's mind, unless they face
+    their fears. Ordinary humans live under tyranny or hide.
+  locations:
+  - name: Newcago
+    cost: -15
+    text: You appear in Newcago, the old Chicago turned to steel by Steelheart, who rules
+      it absolutely. The Reckoners' cell hides in the steel catacombs beneath the city.
+  - name: Babilar
+    cost: -10
+    text: You appear in Babilar, a flooded Manhattan where glowing fruit grows on the rooftops
+      and people live carefree under Regalia's rule. Its peace is a lie, and the water itself
+      watches you.
+  - name: Ildithia
+    cost: -10
+    text: You appear in Ildithia, the old Atlanta, which turns to salt and moves across the
+      land every week. Powerful Epics rule the city, and humans survive under their whims.
+
+- title: The Record Of A Fallen Vampire
+  category: fantasy
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/9/9a/Vjk_cover_v07.png
+  origin_of_powers: Vampire blood, dhampir heritage, and human weapons and magic made to kill
+    vampires.
+  major_threats: Vampire hunters, the extraterrestrial Golden Meteor, and warring vampire
+    factions.
+  major_powers: Akabara Strauss the Vampire King, the vampire clans, dhampir hunters, and
+    human military forces.
+  super_abilities: Vampiric strength, regeneration, blood manipulation, and shadow powers.
+  note: A world where humans have nearly driven vampires to extinction, while a vampire king
+    searches for his sealed queen. A coming alien menace threatens both races. Vampires and
+    anyone near them are hunted without mercy.
+
+- title: The Rising of The Shield Hero
+  category: isekai
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/65/The_Rising_of_the_Shield_Hero_light_novel_vol_1.jpg
+  origin_of_powers: Legendary and Vassal Weapons, a stat and level system, magic, and Life
+    Force.
+  major_threats: The Waves of Catastrophe, Guardian Beasts, the Church of the Three Heroes,
+    Malty, Kyo, Takt, and the self-proclaimed god behind the Waves.
+  major_powers: The Four Cardinal Heroes, Melromarc, Siltvelt, Faubrey, the Vassal Weapon
+    Heroes, and heroes of other worlds.
+  super_abilities: Weapon skills, enhanced stats, magic, and martial arts such as the Hengen
+    Musou Style.
+  note: A medieval fantasy world periodically struck by Waves of Catastrophe that merge worlds
+    together. Kingdoms and churches play politics with the summoned heroes, and being falsely
+    accused is a real danger.
+  locations:
+  - name: Melromarc Castle
+    cost: -5
+    text: You appear in the royal castle of Melromarc, right as the four Cardinal Heroes are
+      summoned. The king hates the Shield Hero, the Church of the Three Heroes schemes, and
+      Princess Malty lies as easily as she breathes.
+  - name: Siltvelt
+    cost: 5
+    text: You appear in Siltvelt, the nation of demi-humans and therianthropes that worships
+      the Shield Hero. Its people are friendly to those on the Shield's side, and hostile
+      to Melromarc.
+  - name: Cal Mira Islands
+    cost: 3
+    text: You appear on the Cal Mira Islands during the Activation event, when monsters grow
+      plentiful and experience comes fast. It is a great place to train, until the next Wave
+      arrives.
+  - name: Wave of Catastrophe
+    cost: -20
+    text: You appear in the middle of a Wave of Catastrophe as its rift opens. Monsters pour
+      out by the hundreds and the heroes are still on their way.
+
+- title: The Simpsons
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/500px-The_Simpsons_yellow_logo.svg.png
+  origin_of_powers: Mostly none; occasional radiation accidents, aliens, and cartoon logic.
+  major_threats: Mr. Burns, Sideshow Bob, Kang and Kodos, the nuclear plant, and general incompetence.
+  major_powers: Springfield Nuclear Power Plant, Fat Tony's mob, the local government, and
+    the Springfield Police Department.
+  note: A cartoon town where everyday life is comedy and every disaster resets. Nearly nothing
+    here is a real threat to someone with powers.
+  locations:
+  - name: Evergreen Terrace
+    cost: 3
+    text: You appear on Evergreen Terrace, next to the Simpson family home and the annoyingly
+      cheerful Flanders. Nothing here is truly dangerous, though Homer is always one bad idea
+      away from a disaster.
+  - name: Springfield Nuclear Power Plant
+    cost: 0
+    text: You appear inside the Springfield Nuclear Power Plant, where safety is a suggestion
+      and Mr. Burns owns everything. Radiation leaks and three-eyed fish are just the start.
+  - name: Moe's Tavern
+    cost: 0
+    text: You appear at Moe's Tavern, the dingy bar where Homer, Barney, Lenny, and Carl drink
+      every night. Moe is happy to see a new customer, as long as you pay.
+
+- title: The Smurfs
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Smurfs_logo_%282019%29.png
+  origin_of_powers: Magic and alchemy.
+  major_threats: Gargamel and his cat Azrael.
+  major_powers: Papa Smurf and the Smurf Village, and the human kingdoms nearby.
+  note: A peaceful medieval forest where small blue creatures live in mushroom houses. The
+    worst danger is a bumbling wizard.
+  locations:
+  - name: Smurf Village
+    cost: 5
+    text: You appear in the Smurf Village, a cozy clearing of mushroom houses hidden in the
+      forest. Papa Smurf and the other Smurfs are friendly, and Gargamel can rarely find the
+      village.
+  - name: Gargamel's Hovel
+    cost: -5
+    text: You appear in Gargamel's hovel, the old stone house of the wizard who hunts Smurfs.
+      He and his cat Azrael are bumbling, but his potions and traps are real.
+
+- title: The Strange Talent of Luther Strode
+  category: superhero
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/2/2b/The_Strange_Talent_of_Luther_Strode_Issue_06.jpg
+  origin_of_powers: The Hercules Method, an ancient training regimen that unlocks the body's
+    full potential.
+  major_threats: The Librarian and his line of killers, other users of the Method, and violent
+    cults.
+  major_powers: The Librarian's ancient order, users of the Method, and the police.
+  super_abilities: Superhuman strength, speed and reflexes, the ability to sense how to break
+    a body, and rapid healing.
+  note: An ordinary modern world with a hidden line of superhuman killers stretching back
+    through history. Fights here are extremely brutal, and the Method pushes its users toward
+    violence.
+
+- title: The Twelve Swords of Power
+  category: fantasy
+  cost: -5
+  origin_of_powers: The Twelve Swords forged by the god Vulcan, magic, and demons.
+  major_threats: The Dark King Vilkata, the Silver Queen Yambu, demons, the Mindsword, and
+    Farslayer.
+  major_powers: The gods (until the Swords kill them), Prince Mark, Sir Andrew, the Empire
+    of the Emperor, and rival kingdoms.
+  super_abilities: 'Each Sword grants one power: luck, healing, perfect disguise, unerring
+    killing at any distance, dominion over minds, and more.'
+  note: A medieval fantasy world after a game of the gods, who scattered twelve magical Swords
+    among humans. The Swords now decide wars, and whoever holds one becomes a target. You
+    may arrive before or after the gods' downfall.
+
+- title: The Water Magician
+  category: isekai
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186052-zq8h0Qo0O0sP.jpg
+  origin_of_powers: Elemental magic tied to attributes, divine gifts to reincarnated people,
+    and monster cores.
+  major_threats: Strong monsters, demons, vampires, and conflict between the Knightley Kingdom
+    and the Delong Empire.
+  major_powers: The Knightley Kingdom, the Delong Empire, adventurer guilds and top adventurers,
+    and demon lords.
+  super_abilities: Elemental magic, swordsmanship, and enhanced bodies.
+  note: A sword-and-sorcery world of adventurer guilds and kingdoms, where a reincarnated
+    man develops water magic far beyond what anyone thought possible. Cities are safe, but
+    the wild forests and the wars between nations are not.
+  locations:
+  - name: Lune
+    cost: 3
+    text: You appear in Lune, the frontier city of the Knightley Kingdom where Ryo registers
+      at the adventurer guild. The guild is friendly to newcomers, and the wild forests nearby
+      hold both profits and danger.
+  - name: Rondo Forest
+    cost: -5
+    text: You appear in the Rondo Forest, the dangerous wilderness where Ryo spent years alone
+      honing his magic. Monsters roam freely, but Ryo's house near the coast may offer shelter.
+
+- title: The World After The Fall
+  category: isekai
+  cost: -30
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx144957-h0qIwRwxOEdg.jpg
+  origin_of_powers: The Tower and its trials, which grant power to those who climb it, and
+    the Walkers who survive it.
+  major_threats: Nightmares invading from collapsed worlds, the Tower's deadly trials, and
+    corrupted Walkers.
+  major_powers: The Walkers who survived the Tower, the Planets and their rulers, and beings
+    beyond the Tower.
+  super_abilities: Sword mastery, Walker powers, and abilities born from will.
+  note: Humanity was pulled into a Tower whose trials killed almost everyone, while the world
+    below fell to Nightmares. The few who reached the end found it was not salvation. Survival
+    requires constant combat.
+  locations:
+  - name: The Tower
+    cost: -20
+    text: You appear in the Tower as its trials begin, surrounded by summoned people who will
+      die on its floors. Only those who climb and kill will survive.
+  - name: Nightmare Earth
+    cost: -30
+    text: You appear on the fallen Earth below, where the Nightmares have devoured everything.
+      Survivors are few, and they fight monsters every day.
+
+- title: The World Ends With You
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/f/fb/The_World_Ends_With_You.jpg
+  origin_of_powers: Psych pins, the Reapers' Game, and Imprint of thought; Noise come from
+    negative emotions.
+  major_threats: Noise, Reapers, the Conductor, and erasure if you lose the Game.
+  major_powers: The Composer of Shibuya, the Conductor, Reapers, and the Angels of the Higher
+    Plane.
+  super_abilities: Pin-based psychic powers such as pyrokinesis, psychokinesis, and reading
+    minds.
+  note: A hidden layer of Shibuya where the recently dead play a seven-day game run by Reapers
+    for a second chance at life. You may arrive in the living world, where Noise and Reapers
+    are invisible, or in the Underground Game itself.
+  locations:
+  - name: Scramble Crossing
+    cost: -10
+    text: You appear in the Underground at Scramble Crossing in Shibuya, with a timer burned
+      into your hand and a mission from the Reapers. Find a partner fast, because the Noise
+      is already hunting you.
+  - name: WildKat
+    cost: 5
+    text: You appear at WildKat, the quiet café of Sanae Hanekoma, the mysterious man who
+      knows a lot about the Game. It is a safe place to rest, and he may give you advice if
+      you ask.
+  - name: Dead God's Pad
+    cost: -25
+    text: You appear in the Dead God's Pad, the strange realm beneath Shibuya where the Composer
+      rules. Powerful Reapers guard it, and few who enter leave unchanged.
+
+- title: The Wrong Way to use Healing Magic
+  category: isekai
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/1e/Chiyu_Mah%C5%8D_no_Machigatta_Tsukai-kata_light_novel_volume_1_cover.jpg
+  origin_of_powers: Elemental magic, healing magic, and powers of summoned heroes.
+  major_threats: The Demon Lord's army, the Black Knight, and rival nations.
+  major_powers: Llinger Kingdom, the Rescue Team led by Rose, the summoned heroes, and the
+    Demon Lord.
+  super_abilities: Healing magic, superhuman endurance from brutal training, and elemental
+    magic.
+  note: A fantasy world where humans fight a war against the Demon Lord's army. Healers are
+    rare, and the Rescue Team trains them by beating them up and healing them over and over.
+  locations:
+  - name: Rescue Team Barracks
+    cost: 0
+    text: You appear at the barracks of Llinger Kingdom's Rescue Team, commanded by the terrifying
+      Rose. If she decides you have potential, her brutal training will make you much stronger,
+      whether you want it or not.
+  - name: Demon Lord's Territory
+    cost: -20
+    text: You appear in the territory of the Demon Lord's army, where monsters and demon soldiers
+      gather for the next assault on the human kingdoms.
+
+- title: Thundercats
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/b/b5/ThunderCats_Group.jpg
+  origin_of_powers: The Eye of Thundera, the Sword of Omens, ancient sorcery, and advanced
+    technology.
+  major_threats: Mumm-Ra the Ever-Living, the Mutants of Plun-Darr, the Lunataks, and the
+    Ancient Spirits of Evil.
+  major_powers: The ThunderCats, Mumm-Ra, the Mutants, and the native peoples of Third Earth.
+  super_abilities: Feline agility, sight beyond sight, and magical weapons.
+  note: A strange planet called Third Earth, home to survivors of the destroyed world Thundera
+    and an undead sorcerer who wants their power. Dangerous, but with many allies to be found.
+  locations:
+  - name: Cats' Lair
+    cost: 5
+    text: You appear at the Cats' Lair, the fortress the ThunderCats built on Third Earth.
+      Lion-O and his companions defend it from the Mutants and Mumm-Ra.
+  - name: Black Pyramid
+    cost: -20
+    text: You appear inside the Black Pyramid, the lair of the undead sorcerer Mumm-Ra. The
+      Ancient Spirits of Evil watch from the shadows, and Mumm-Ra does not forgive intruders.
+  - name: Castle Plun-Darr
+    cost: -10
+    text: You appear at Castle Plun-Darr, the fortress of the Mutants led by Slithe. They
+      will gladly trade you to Mumm-Ra for a favor.
+
+- title: Time Shift
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/7/73/TimeShift_coverart.jpg
+  origin_of_powers: The Alpha and Beta suits, prototype technology that controls time.
+  major_threats: Dr. Aiden Krone and his regime, the Krone army, and paradoxes.
+  major_powers: Krone's dictatorship, the Occupants resistance, and the scientists of the
+    Quantum Defense Initiative.
+  super_abilities: Slowing, stopping, and rewinding time.
+  note: An alternate early-20th-century timeline where a scientist stole a time-travel suit
+    and made himself dictator. The world is a war zone between his armies and the resistance.
+
+- title: Timespinner
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/6/6c/Timespinnercoverart.png
+  origin_of_powers: Time sand and the Timespinner, orbs of power, and the aura of the Time
+    Messengers.
+  major_threats: The Lachiem Empire, its scientists and soldiers, and monsters across time.
+  major_powers: The Lachiem Empire, the Time Messengers, and the kingdoms of the past.
+  super_abilities: Time stopping, magic orbs, and plasma infusion.
+  note: A fantasy world spanning several eras, where an empire hunts the clan of Time Messengers.
+    Traveling through time changes the present, so actions in the past have lasting consequences.
+  locations:
+  - name: The Lake Desolation
+    cost: 0
+    text: You appear in the Lake Desolation, the ruins where Lunais begins her journey. Monsters
+      roam nearby, but the path leads toward the Time Messengers' secrets.
+
+- title: Tinker Bell
+  category: lighthearted
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/1/18/Tinker_Bell_DVD.jpg
+  origin_of_powers: Pixie dust, fairy talents, and the Pixie Dust Tree.
+  major_threats: Storms, hawks, cold, and harm to the Pixie Dust Tree.
+  major_powers: Queen Clarion, the Ministers of the Seasons, and the fairies of Pixie Hollow.
+  super_abilities: Flight, talents tied to nature such as light, water, and tinkering.
+  note: A gentle hidden fairy world in Neverland that shapes the seasons of the Mainland.
+    Fairies have one talent each, and almost nothing here is dangerous to someone with powers.
+  locations:
+  - name: Pixie Hollow
+    cost: 5
+    text: You appear in Pixie Hollow, the fairy home in Neverland where Queen Clarion rules
+      from the Pixie Dust Tree. The fairies here will gladly teach you their talents.
+  - name: Winter Woods
+    cost: 0
+    text: You appear in the Winter Woods, the frozen land beyond the border where warm fairies
+      cannot cross without harm. Lord Milori rules here, and the winter fairies are wary of
+      visitors.
+
+- title: Titanfall
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/8/84/Titanfall_box_art.jpg
+  origin_of_powers: 'Technology: Titans, jump kits, and cloaking devices.'
+  major_threats: The IMC, the Apex Predators, Spectres and Reapers, and Frontier wildlife
+    such as Prowlers and Leviathans.
+  major_powers: The Interstellar Manufacturing Corporation, the Militia, the Apex Predators,
+    and other mercenary groups.
+  super_abilities: 'Pilot skills: wall-running, cloaking, and neural links with Titans.'
+  note: The Frontier, a distant region of space torn by a war between a megacorporation and
+    the colonies it exploits. Giant mechs and elite Pilots fight on every world.
+  locations:
+  - name: Typhon
+    cost: -20
+    text: You appear on Typhon, the IMC planet where the Fold Weapon is being prepared. The
+      jungles are full of wildlife, IMC soldiers, and the Apex Predators.
+  - name: Harmony
+    cost: 3
+    text: You appear on Harmony, a major Frontier world and the heart of the Militia's territory.
+      It is as safe as the Frontier gets, at least until the IMC aims its weapons here.
+  - name: Demeter
+    cost: -15
+    text: You appear on Demeter, the IMC refueling world that links the Frontier to the Core
+      Systems. Its heavy defenses will shoot down any ship that does not belong here.
+
+- title: To Be Hero X
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/16/To_be_Hero_X_key_art.png
+  origin_of_powers: 'Trust: the public''s belief in a person grants them superpowers.'
+  major_threats: Losing public trust, rival heroes, villains, and the media.
+  major_powers: X, the ranked top heroes such as Nice, Lin Ling, and Lucky Cyan, the hero
+    management companies, and the media.
+  super_abilities: Powers shaped by how the public sees a hero.
+  note: A world where trust turns into superpowers, and heroes compete for public attention
+    and ranks. Losing the public's trust means losing your powers.
+
+- title: To Your Eternity
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/b/b5/Fumetsu_no_anata_e_Volume_1.jpg
+  origin_of_powers: The Beholder, who created the world, and the immortal Fushi who learns
+    from all he meets.
+  major_threats: The Nokkers, the Bennett Church, and Hayase and her descendants.
+  major_powers: The Beholder, Fushi, the Bennett Church, the kingdom of Uralis, and Hayase's
+    line.
+  super_abilities: Shapeshifting, regeneration, and the Nokkers' ability to possess bodies.
+  note: A melancholy medieval world where an immortal being learns about humanity while the
+    Nokkers try to destroy all life. The story spans many centuries up to the modern era.
+    You may choose your starting era.
+  locations:
+  - name: Jananda Island
+    cost: -10
+    text: You appear on Jananda Island, a prison island where criminals fight for the title
+      of chieftain. Lawless and cruel, it is ruled by whoever is strongest.
+  - name: Renril
+    cost: -15
+    text: You appear in Renril, a fortified city that will soon face the largest Nokker assault
+      of the era. Its people rally around Fushi, but many will die.
+
+- title: Tom and Jerry
+  category: lighthearted
+  cost: 30
+  image: https://images.wikia.com/tomandjerry/images/b/bc/Wiki.png
+  origin_of_powers: Cartoon physics.
+  major_threats: Slapstick traps, frying pans, and Spike the bulldog.
+  major_powers: Tom, Jerry, Spike, and Mammy Two Shoes.
+  note: A cartoon world where injuries heal between scenes and nothing really dies. A good
+    world to rest.
+
+- title: Tom Clancy's Ghost Recon
+  category: grounded
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/b/b9/Ghost_Recon_Wildlands_cover_art.jpg
+  origin_of_powers: Modern military technology and training.
+  major_threats: Drug cartels, rogue states, terrorist groups, and the Wolves.
+  major_powers: The Ghosts, the United States military, Skell Technology, and drug cartels
+    such as Santa Blanca.
+  note: The modern real world, with near-future military technology and constant small wars.
+    You may arrive in any of the games.
+  locations:
+  - name: Auroa
+    cost: -15
+    text: You appear on Auroa, the Pacific archipelago of Skell Technology taken over by the
+      Wolves. Drones fill the sky and Cole Walker's soldiers hunt anyone who resists.
+  - name: Bolivia
+    cost: -10
+    text: You appear in Bolivia, where the Santa Blanca cartel has turned the country into
+      a narco state. The Ghosts are on their way to dismantle it piece by piece.
+
+- title: Tom Clancy's The Division
+  category: apocalypse
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/0/03/The_Division_box.jpg
+  origin_of_powers: Military technology, the Division agents' equipment, and engineered viruses.
+  major_threats: The Green Poison virus, the Cleaners, Rikers, the Last Man Battalion, the
+    Outcasts, Black Tusk, and rogue agents.
+  major_powers: The Strategic Homeland Division, the Joint Task Force, and other gangs and
+    factions.
+  note: A pandemic released on Black Friday has collapsed America, and agents of a hidden
+    government division try to restore order. The cities are lawless war zones.
+  locations:
+  - name: The Base of Operations
+    cost: 5
+    text: You appear at the Division's Base of Operations, in the old General Post Office
+      in Manhattan. Agents and Joint Task Force soldiers work here to bring New York back
+      from the brink.
+  - name: Dark Zone
+    cost: -20
+    text: You appear in the Dark Zone, the quarantined heart of Manhattan where the infection
+      hit hardest. Elite enemies and rogue agents fight over the supplies left behind.
+  - name: Washington, D.C.
+    cost: -10
+    text: You appear in Washington, D.C., months after the outbreak, where the government's
+      heart has fallen into chaos. Hyenas, Outcasts, and True Sons fight over the capital.
+
+- title: Tomb Raider
+  category: grounded
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/9/9b/Tomb_Raider_Logo_2022.png
+  origin_of_powers: Ancient artifacts, lost civilizations, and supernatural relics.
+  major_threats: Trinity, Natla, mercenaries, cults, and ancient guardians.
+  major_powers: Trinity, Lara Croft, the Croft estate, and treasure hunters.
+  note: The modern real world, with hidden tombs and ancient relics of real power. Anyone
+    hunting for them will meet mercenaries, cults, and traps.
+  locations:
+  - name: Croft Manor
+    cost: 5
+    text: You appear at Croft Manor, the Croft family estate in England. It is full of artifacts
+      and training equipment, and Lara Croft may want to know who you are.
+  - name: Yamatai
+    cost: -15
+    text: You appear on Yamatai, an island off Japan where storms wreck every ship and the
+      Solarii Brotherhood worships the Sun Queen. Lara Croft has just washed up here too.
+
+- title: Tomie
+  category: horror
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/Tomie_manga_cover.jpg
+  origin_of_powers: Tomie's unexplained, infinitely regenerating body.
+  major_threats: Tomie and her copies, and the people driven to obsession and murder by her.
+  major_powers: Tomie, and ordinary police.
+  super_abilities: Regeneration from any piece of flesh and supernatural charm.
+  note: Modern Japan, where a girl who regrows from every part of her body drives people around
+    her to madness and murder. Do not let yourself fall under her influence.
+
+- title: Toriko
+  category: creatures
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/2/23/TorikoVol1Cover.jpg
+  origin_of_powers: Gourmet Cells, food-based training, and the powerful beasts and ingredients
+    of the world.
+  major_threats: The Gourmet Corp, NEO, the Eight Kings, and dangerous beasts in the Gourmet
+    World.
+  major_powers: The IGO, the Four Heavenly Kings, the Gourmet Corp, NEO, the Eight Kings,
+    and Acacia.
+  super_abilities: Superhuman strength, Knocking, Food Honor, and techniques from eating rare
+    ingredients.
+  note: In the Gourmet Age, people hunt monstrous beasts for rare foods that make them stronger.
+    The Human World is relatively safe, but the Gourmet World is deadly to anyone not strong
+    enough.
+  locations:
+  - name: Gourmet World
+    cost: -30
+    text: You appear in the Gourmet World, where nature itself is a monster and the weakest
+      beasts could destroy nations in the Human World. Only the strongest Gourmet Hunters
+      survive here.
+  - name: IGO Headquarters
+    cost: 5
+    text: You appear at the headquarters of the International Gourmet Organization, which
+      manages the world's food supply. Ichiryu and his staff protect the Human World and may
+      offer you a job.
+  - name: Gourmet Corp Base
+    cost: -15
+    text: You appear in a base of Gourmet Corp, the criminal organization that hunts rare
+      ingredients by any means. Its bosses and their beasts will not hesitate to kill you.
+  - name: Gourmet Casino
+    cost: -5
+    text: You appear at the Gourmet Casino, a luxurious venue where the rich gamble with their
+      taste buds. The stakes are high, and losers pay with more than money.
+
+- title: Total Annihilation, Supreme Commander, & Planetary Annihilation
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/6/6c/Total_Annihilation_Coverart.png
+  origin_of_powers: 'Technology: robot armies, Commanders, quantum gates, and nanolathes.'
+  major_threats: Endless robot war, planetary destruction, the Core, the Arm, the Seraphim,
+    and rival factions.
+  major_powers: The Arm and the Core, the UEF, Cybran Nation, Aeon Illuminate, the Seraphim,
+    and robot Commanders.
+  note: Galaxy-wide wars where Commanders build huge robot armies from raw resources and may
+    even destroy whole planets. You may choose which of the three settings you arrive in.
+
+- title: Totally Spies!
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/commons/7/7c/Totally_Spies%21_logo.png
+  origin_of_powers: WOOHP technology and gadgets.
+  major_threats: Comic supervillains, mad scientists, and LEGS.
+  major_powers: WOOHP, Jerry Lewis, Sam, Clover, and Alex.
+  note: Beverly Hills, where spies fight colorful supervillains with gadgets. Threats are
+    cartoonish and are usually stopped by the end of the episode.
+  locations:
+  - name: WOOHP Headquarters
+    cost: 5
+    text: You appear at WOOHP headquarters, the World Organization of Human Protection run
+      by Jerry Lewis. Its gadgets and training can make you a spy.
+  - name: Beverly Hills High School
+    cost: 3
+    text: You appear at Beverly Hills High, the school where Sam, Clover, and Alex deal with
+      homework and Mandy. Expect to be whisked away on missions through odd places.
+
+- title: Trail of Cthulhu
+  category: horror
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/TrailofCthulhucover.jpg
+  origin_of_powers: Mythos magic, eldritch knowledge, alien technology, and the bloodlines
+    of Deep Ones and other hybrids
+  major_threats: Great Old Ones, Outer Gods, Mythos cults, Deep Ones, Mi-Go, ghouls, madness
+    and loss of Stability
+  major_powers: Great Old Ones and Outer Gods, the Mi-Go, the Great Race of Yith, Miskatonic
+    University scholars, governments that cover up Mythos events
+  note: A 1930s world of investigators digging into Lovecraftian horrors during the Great
+    Depression and the rise of fascism. Knowledge of the Mythos is the only real weapon, and
+    every truth learned costs sanity. Cults and inhuman powers will take notice of anyone
+    who meddles too much, and humanity's long-term survival is far from certain.
+  locations:
+  - name: Miskatonic University
+    cost: 5
+    text: You appear at Miskatonic University in Arkham, whose library holds the Necronomicon
+      and other forbidden books. Its scholars know more than they say, and may help you understand
+      the Mythos.
+  - name: Innsmouth
+    cost: -20
+    text: You appear in Innsmouth, a decaying fishing town on the Massachusetts coast whose
+      people have made a pact with the Deep Ones. Strangers who ask questions here tend to
+      disappear.
+  - name: Plateau of Leng
+    cost: -30
+    text: You appear on the Plateau of Leng, a cold and bleak place somewhere between dreams
+      and Asia. Its inhuman inhabitants serve things from beyond the stars.
+
+- title: Trails Series
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/1/1c/Trails_in_the_Sky_artwork.jpg
+  origin_of_powers: Orbal technology powered by sepith (orbments and arts), martial arts,
+    Sept-Terrion artifacts, ancient magic of witches and Gnomes
+  major_threats: Ouroboros and its Enforcers and Anguis, the Crossbell conspiracy, the Great
+    Twilight curse, D-Grimoire cult remnants, Erebonian militarism, ancient Sept-Terrion catastrophes
+  major_powers: The Erebonian Empire, the Liberl Kingdom, the Calvard Republic, the Septian
+    Church and its Dominions, the Bracer Guild, Ouroboros
+  super_abilities: Orbal arts, Craft techniques, Divine Knight piloting, Stigmas
+  note: The continent of Zemuria, transformed over the last fifty years by the Orbal Revolution.
+    Most of daily life is peaceful, but powerful conspiracies operate behind the scenes and
+    wars between the great nations loom. You may choose which arc you arrive in.
+  locations:
+  - name: Thors Military Academy
+    cost: 5
+    text: You appear at Thors Military Academy in Trista, where Class VII is formed with students
+      of every class and nation. The training is excellent, but the Empire's civil war will
+      soon reach it.
+  - name: Crossbell
+    cost: 0
+    text: You appear in Crossbell, a prosperous city-state squeezed between Erebonia and Calvard.
+      Corruption, mafia, and a secret cult hide behind its glittering skyline.
+  - name: Bracer Guild of Rolent
+    cost: 5
+    text: You appear at the Bracer Guild of Rolent in Liberl, where the Bright family works.
+      Bracers help civilians, and there is always work for capable newcomers.
+  - name: Heimdallr
+    cost: -5
+    text: You appear in Heimdallr, the capital of the Erebonian Empire. The Iron-Blooded Chancellor
+      Osborne's plans shape the Empire from here, and many factions fight in its shadows.
+
+- title: Transistor
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/4/41/Transistor_art.jpg
+  origin_of_powers: The Transistor and the Functions of the people whose traces it absorbs,
+    digital reality of Cloudbank
+  major_threats: The Process, the Camerata, the slow erasure of Cloudbank
+  major_powers: The Camerata, the Process and its Administrator, the Transistor's wielder
+  note: Cloudbank is a beautiful digital city where citizens vote on everything from the weather
+    to the color of the sky. The Process, a force that reshapes and erases the city, is spreading
+    out of control after the Camerata's plot, and the city itself may not survive. You arrive
+    shortly before Red finds the Transistor.
+  locations:
+  - name: Goldwalk Promenade
+    cost: -10
+    text: You appear near the Empty Set, the venue on Goldwalk where Red sings, just before
+      the Camerata's attack. The Process is already starting to spread.
+  - name: Fairview
+    cost: -15
+    text: You appear in Fairview, a Cloudbank district where the Process has taken over. Its
+      servants rewrite everything they touch.
+
+- title: Traveller
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/commons/d/dd/GDW_B00_Book_00_An_Introduction_to_Traveller_RPG_supplement_cover_1981.jpg
+  origin_of_powers: Technology (jump drives, gravitics, cybernetics), psionics
+  major_threats: Interstellar wars, the Zhodani Consulate, pirates, Ancient artifacts, hostile
+    alien worlds, the Psionic Suppressions
+  major_powers: The Third Imperium, the Zhodani Consulate, the Aslan Hierate, the Vargr Extents,
+    the Solomani Confederation, the K'kree Two Thousand Worlds, the Hivers
+  super_abilities: 'Psionics: telepathy, clairvoyance, telekinesis, teleportation'
+  note: A vast space-faring civilization centered on the Third Imperium, where travel and
+    communication move no faster than a jump-drive ship. Life as a merchant, mercenary or
+    explorer is full of opportunity, but frontier sectors are lawless and psionics are distrusted
+    inside the Imperium. You may arrive in the Spinward Marches in 1105 or any other era of
+    the setting.
+  locations:
+  - name: Regina
+    cost: 3
+    text: You appear in the Regina system, the subsector capital of the Spinward Marches.
+      Its starport is rich in ships and opportunities for traders and mercenaries.
+  - name: Zhodani Consulate
+    cost: -10
+    text: You appear in the Zhodani Consulate, the psionic rival of the Third Imperium. The
+      Thought Police watch everyone, and an outsider from the Imperium is suspected as a spy.
+
+- title: Treasure Planet
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/7/7e/Treasure_Planet_poster.jpg
+  origin_of_powers: Solar-sail spacefaring technology, alien biology, ancient technology of
+    Captain Flint's trove
+  major_threats: Space pirates, black holes and supernovas, Treasure Planet's ancient defenses,
+    mutiny
+  major_powers: The Interstellar Navy, the Benbow Inn's neighbors in Montressor, merchant
+    crews like the RLS Legacy, pirate crews
+  note: A retro-futuristic galaxy of sailing ships flying through open space, many alien species
+    and spaceports like Crescentia. It is an adventurous and mostly friendly world, with pirates
+    and space hazards as the main dangers. You arrive around the time Jim Hawkins finds the
+    map to Treasure Planet.
+  locations:
+  - name: Benbow Inn
+    cost: 3
+    text: You appear at the Benbow Inn on Montressor, run by Sarah Hawkins and her son Jim.
+      It is a quiet place, until Billy Bones crash-lands nearby with a map.
+  - name: Crescentia
+    cost: 0
+    text: You appear at Crescentia, the busy crescent-moon spaceport where ships of all kinds
+      dock. Aliens from every corner of the galaxy come here, some of them pirates.
+  - name: RLS Legacy
+    cost: 5
+    text: You appear aboard the RLS Legacy, the ship heading to Treasure Planet under Captain
+      Amelia. Its crew is mostly pirates in disguise, but the captain is honorable.
+  - name: Treasure Planet
+    cost: -10
+    text: You appear on Treasure Planet, a mechanical world built by Captain Flint to hide
+      his loot. It is full of treasure, traps, and pirates.
+
+- title: Trench Crusade
+  category: horror
+  cost: -30
+  origin_of_powers: Faith and miracles, infernal pacts and corruption, alchemy and black-powder
+    technology
+  major_threats: The Heretic Legions of Hell, the Court of the Seven-Headed Serpent, the Black
+    Grail and its plague, cultists and demons
+  major_powers: The Faithful of New Antioch, the Iron Sultanate, the Trench Pilgrims, the
+    Heretic Legions, the Black Grail, the Court of the Seven-Headed Serpent
+  note: An alternate history where the gates of Hell opened during the Crusades and the war
+    between the faithful and the infernal has lasted over eight hundred years, now fought
+    in muddy trenches much like World War I. Humanity is slowly losing, and both corruption
+    and the plague of the Black Grail can turn allies into monsters. Faith is a real force
+    here, but so is damnation.
+  locations:
+  - name: New Antioch
+    cost: 0
+    text: You appear in New Antioch, the fortress city that leads the Faithful in the war
+      against Hell. It is the safest place in the world, but its Inquisition suspects everyone.
+  - name: No Man's Land
+    cost: -25
+    text: You appear in the muddy No Man's Land between the trenches of the Faithful and the
+      Heretic Legions. Shells, demons, and poison gas make survival a matter of luck.
+
+- title: Trese
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/2/2f/Trese_promo_poster.jpg
+  origin_of_powers: 'Filipino folklore: magic, curses, amulets, the blood of supernatural
+    creatures'
+  major_threats: Aswang, tikbalang, manananggal, corrupt supernatural crime lords, the Talagbusao,
+    rogue engkanto
+  major_powers: Alexandra Trese and the Kambal, the Babaylan lineage, tikbalang clans, the
+    Underworld courts, the Manila police
+  note: Modern Manila, where the creatures of Philippine myth live hidden among humans under
+    an uneasy truce. When supernatural crime breaks the truce, Alexandra Trese is called in.
+    Night in the city is dangerous for anyone who does not know the rules.
+  locations:
+  - name: The Diabolical
+    cost: 3
+    text: You appear at The Diabolical, the bar owned by the Trese family that acts as neutral
+      ground for Manila's supernatural beings. Alexandra Trese and the Kambal often come here.
+
+- title: Trigun
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/4/47/Trigun_01_%28Tokuma_Shoten%29.png
+  origin_of_powers: Plants (living energy sources) and Independent Plants like Vash and Knives,
+    lost technology, gunslinging
+  major_threats: Millions Knives, the Gung-Ho Guns, bandits, the harsh desert of No Man's
+    Land
+  major_powers: Millions Knives, Vash the Stampede, the Gung-Ho Guns, the city Plants, the
+    Eye of Michael
+  note: A desert planet called No Man's Land, settled by the survivors of a crashed colony
+    fleet who depend on Plants for water and power. Towns are small and lawless, with bounty
+    hunters and gunmen everywhere. Knives wants to wipe out humanity, and his plans drive
+    the story.
+  locations:
+  - name: December
+    cost: -5
+    text: You appear in December, one of the largest cities on No Man's Land. It has a Plant,
+      a big market, and outlaws who know Vash's face.
+
+- title: Trinity Seven
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/0/05/Trinity_Seven_volume_1_cover.jpg
+  origin_of_powers: Magic drawn from grimoires and the Seven Deadly Sins archives, the Demon
+    Lord Candidate factor
+  major_threats: Breakdown Phenomena, Demon Lord candidates, the Liber Library, the Magic
+    Inquisitors
+  major_powers: Royal Biblia Academy, Liber Academy, the Trinity Seven, the Magic Inquisitors,
+    Arata Kasuga
+  super_abilities: Thema and archive-based magic, grimoire summoning
+  note: A world where magic academies train mages in hidden schools and a Breakdown Phenomenon
+    can erase towns. Most dangers are concentrated around mages and demon lord candidates,
+    so ordinary life is relatively safe. You arrive near Royal Biblia Academy as Arata Kasuga
+    enrolls.
+  locations:
+  - name: Royal Biblia Academy
+    cost: 5
+    text: You appear at Royal Biblia Academy, the hidden school where mages study the Archives.
+      The Trinity Seven are here, and so is Arata Kasuga.
+  - name: Liber Academy
+    cost: -5
+    text: You appear at Liber Academy, the rival magic school of Royal Biblia. Its mages are
+      competitive and suspicious of outsiders.
+
+- title: Tron
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Tron_poster.jpg
+  origin_of_powers: Digital existence inside computer systems, programs and their identity
+    discs, Isomorphic Algorithms
+  major_threats: The Master Control Program, Clu 2 and his army, Light Cycle games, derezzing
+  major_powers: Clu, the Users, Tron, ENCOM, Kevin Flynn
+  note: You may arrive in the computer world of ENCOM's mainframe or in Flynn's Grid. Programs
+    fight to the end in arena games, and the rulers of each system are ruthless to Users and
+    programs who oppose them. You choose which film you arrive in.
+  locations:
+  - name: Flynn's Arcade
+    cost: 3
+    text: You appear in Flynn's Arcade, the old arcade where a hidden laser leads to the Grid.
+      Everything is safe here, as long as you do not go through it.
+  - name: Game Grid
+    cost: -15
+    text: You appear in the Game Grid, where programs battle in disc wars and light cycle
+      races. Lose, and you are derezzed.
+  - name: End of Line Club
+    cost: -5
+    text: You appear at the End of Line Club, the Grid's top nightclub run by Castor. It is
+      full of information and traitors.
+
+- title: Tsugumomo
+  category: urban
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/b/b1/Tsugumomo%2C_volume_1.jpg
+  origin_of_powers: Tsukumogami (spirits born in old objects), the gods of Japanese Shinto,
+    Amagasa's divine power
+  major_threats: Rogue tsukumogami, Amagasa, malicious gods, evil spirits
+  major_powers: The Gods of Japan (Kukuri and others), Kazuya Kagami and Kiriha, other tsukumogami
+    and their partners
+  note: Modern Japan with a hidden layer of tsukumogami and gods, where licensed exorcists
+    keep rogue spirits in check. The danger is mostly local and handled quietly by divine
+    agents. It is a fairly comfortable world with occasional spirit outbreaks.
+
+- title: Tsutomo Nihei
+  category: scifi
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/e/ef/Blame%21_manga_vol_1.jpg
+  origin_of_powers: Advanced technology, the Net Terminal Gene, Gravitational Beam Emitters,
+    Silicon Life biology
+  major_threats: The Safeguard, Silicon Life, the endless growth of the City, rogue Builders
+  major_powers: The Safeguard, the Authority, Silicon Life, Toha Heavy Industries, scattered
+    human settlements
+  note: The world of Tsutomu Nihei's works, centered on the endless megastructure of Blame!,
+    a City that has grown to swallow the solar system. Humanity has lost the Net Terminal
+    Gene and with it access to the Netsphere, so the Safeguard kills humans on sight. Survival
+    depends on staying hidden while searching for a way back into the Netsphere.
+  locations:
+  - name: Electro-Fishers Village
+    cost: 5
+    text: You appear in the hidden village of the Electro-Fishers, a small human community
+      that survives by staying out of the Safeguard's sight. Food is scarce and the walls
+      are thin, but these people will shelter another human.
+  - name: Toha Heavy Industries
+    cost: -10
+    text: You appear in the vast ruined levels of Toha Heavy Industries, a former corporate
+      zone of the City. Old technology lies buried here, along with whatever still guards
+      it.
+  - name: Silicon Life Territory
+    cost: -25
+    text: You appear in territory held by the Silicon Life, cyborgs who hunt humans for the
+      Net Terminal Gene and hate the Safeguard as much as it hates them. Expect to be captured,
+      dissected or caught in their wars.
+
+- title: Turning Red
+  category: lighthearted
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/9/9e/Turning_Red_poster.jpg
+  origin_of_powers: An ancestral bond with the red panda spirit in Sun Yee's bloodline
+  major_threats: Losing control of emotions, the red panda breaking free, family and teenage
+    drama
+  major_powers: The Lee family, Ming Lee, the Temple of the Lee family, the 4*Town fan club
+  note: Toronto in 2002, a warm and mostly safe slice-of-life world. The only magic is the
+    red panda curse in Mei Lee's family, which can grow dangerous if powerful emotions take
+    over. You arrive just before Mei transforms for the first time.
+  locations:
+  - name: Lee Family Temple
+    cost: 3
+    text: You appear at the Lee family temple in Chinatown, where Ming and Mei tend the shrine
+      to their ancestor Sun Yee. It is a safe, warm place, right at the center of the red
+      panda curse.
+
+- title: Twilight
+  category: urban
+  cost: 15
+  image: https://images.wikia.com/twilightsaga/images/b/bc/Wiki.png
+  origin_of_powers: Vampire venom, shapeshifting from Quileute bloodlines, vampire gifts
+  major_threats: The Volturi, nomadic vampires like James and Victoria, newborn armies
+  major_powers: The Volturi, the Cullen family, the Quileute wolf pack, the Denali coven
+  super_abilities: Vampire speed and strength, mind reading, precognition, mental shields
+  note: Modern Forks, Washington, where a small number of vampires hide among humans and the
+    Volturi enforce secrecy. Most of the world is ordinary and safe. The Volturi will take
+    an interest in any vampire with a notable gift.
+  locations:
+  - name: Forks High School
+    cost: 3
+    text: You appear at Forks High School, where the Cullen children quietly attend classes
+      among ordinary teenagers. A quiet start, with a vampire family sitting in the cafeteria.
+  - name: Cullen House
+    cost: 5
+    text: You appear at the Cullen family's glass house in the woods outside Forks. Carlisle's
+      coven drinks only animal blood and will offer protection and advice if you are honest
+      with them.
+  - name: La Push
+    cost: 3
+    text: You appear on the Quileute reservation at La Push, home of the shape-shifting wolf
+      pack. The wolves protect humans fiercely but are deeply suspicious of anything vampiric.
+  - name: Volterra
+    cost: -30
+    text: You appear in Volterra, Italy, beneath which the Volturi hold court. Aro collects
+      gifted vampires and silences anyone who threatens the secret, and you are now in the
+      heart of their power.
+
+- title: Twilight of the Gods
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/7/7d/Twilight_of_the_Gods_%28TV_series%29_title_card.png
+  origin_of_powers: Norse gods and magic, giant and dwarf heritage, runes and Asgardian artifacts
+  major_threats: Thor and the Aesir, Ragnarok, Loki's schemes, Jormungandr
+  major_powers: The Aesir of Asgard, the giants, Loki, the Valkyries, the human kingdoms of
+    Midgard
+  note: A dark retelling of Norse myth in the age of the gods, following Sigrid's quest for
+    revenge against Thor. The gods are cruel and capricious, and the Nine Realms are on the
+    road to Ragnarok. Divine attention is dangerous.
+  locations:
+  - name: Asgard
+    cost: -25
+    text: You appear in Asgard, the realm of the Aesir. Thor and the other gods treat mortals
+      as toys, and catching their eye here is rarely survivable.
+
+- title: Type-Moon
+  category: urban
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/d/d4/Fate-stay_night.jpg
+  origin_of_powers: Magecraft and Magic, Mystic Eyes, Heroic Spirits, Dead Apostles, the Throne
+    of Heroes, Alaya and Gaia
+  major_threats: Dead Apostle Ancestors, the Holy Grail Wars, Counter Guardians, the Clock
+    Tower's sealing designations, Crimson Moon Brunestud, Beasts
+  major_powers: The Mage's Association (Clock Tower), the Holy Church and its Burial Agency,
+    Dead Apostle Ancestors, the True Ancestors, the Magicians
+  super_abilities: Magecraft, Noble Phantasms, Mystic Eyes, Origins
+  note: Our modern world, with a hidden underside of magi, vampires and Heroic Spirits. Visible
+    displays of mystery draw the Mage's Association and the Church, and the world itself (Alaya
+    and Gaia) acts against threats to its existence. You may choose which work you arrive
+    in, such as Fate/stay night or Tsukihime.
+  locations:
+  - name: Fuyuki City
+    cost: -10
+    text: You appear in Fuyuki City, the site of the Holy Grail War. Masters and their Servants
+      fight in secret through its nights, and anyone with magic circuits may be dragged in.
+  - name: Einzbern Castle
+    cost: -15
+    text: You appear at the Einzbern castle hidden in the forest outside Fuyuki. The homunculi
+      of the Einzbern family guard it, and a Master and Servant may already be in residence.
+  - name: Clock Tower
+    cost: 5
+    text: You appear at the Clock Tower in London, the headquarters of the Mage's Association.
+      You can study magecraft here, as long as you avoid becoming a Sealing Designation.
+  - name: Chaldea Security Organization
+    cost: 10
+    text: You appear at Chaldea, the observatory in the Antarctic mountains that monitors
+      the future of humanity. It has Servants, resources and a mission, and soon enough a
+      Singularity to fix.
+  - name: Misaki Town
+    cost: -10
+    text: You appear in Misaki Town, where vampires and Dead Apostles stalk the streets at
+      night. The Burial Agency and stranger hunters are rarely far behind them.
+  - name: Tohno Mansion
+    cost: -5
+    text: You appear at the Tohno mansion in Misaki Town, home of a family with demon blood
+      in their veins. Its residents are powerful, secretive and not always in control of themselves.
+
+- title: Tyranny
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/a/a5/Tyranny_cover_art.png
+  origin_of_powers: Sigil magic, Edicts, Archon power gained by deeds and belief
+  major_threats: Kyros the Overlord, the Disfavored, the Scarlet Chorus, Archons fighting
+    for power, the Tiers rebels
+  major_powers: Kyros, the Disfavored, the Scarlet Chorus, the Archons (Tunon, Graven Ashe,
+    the Voices of Nerat), the Vendrien Guard
+  note: A Bronze Age world where the evil Overlord Kyros has already conquered nearly everything.
+    The Tiers is the last front, held through Edicts that can burn whole regions. Archons
+    are mortals who gain great power, and they compete with each other under Kyros's watch.
+  locations:
+  - name: Lethian's Crossing
+    cost: -15
+    text: You appear at Lethian's Crossing, a river town that Kyros's two armies, the Disfavored
+      and the Scarlet Chorus, are meant to take together. They are more likely to turn on
+      each other, and on you.
+  - name: The Stalwart
+    cost: -15
+    text: You appear in the Stalwart, the besieged stronghold of the Vendrien Guard. Its defenders
+      are desperate, and Kyros's armies are already at the gates.
+  - name: Burning Library
+    cost: 5
+    text: You appear in the Burning Library, an ancient Spire filled with lore and guarded
+      by its own strange rules. Knowledge of sigils and the old Archons waits here for anyone
+      careful enough to learn.
+
+- title: Tōshō Daimos
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e0/Daimos_title.png
+  origin_of_powers: Super robot technology, karate, Baam alien technology
+  major_threats: The Baam army, Richter, their mecha and beasts
+  major_powers: The Earth defense forces, Daimos and Kazuya Ryuzaki, the Baam star people
+  note: A 1970s super robot setting where the Baam aliens, refugees from a destroyed homeworld,
+    invade Earth. War rages between Earth and the Baam, but not all Baam are evil. You arrive
+    shortly after the Baam arrive.
+  locations:
+  - name: Baam Star
+    cost: -20
+    text: You appear aboard the Baam Star, the giant ship that carries the Baam people to
+      Earth. Its warriors see humans as enemies, and its leaders are already preparing for
+      war.

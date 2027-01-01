@@ -1,0 +1,165 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: Valiant
+  category: superhero
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Valiant_Comics_logo_%28April_2012%29.svg/500px-Valiant_Comics_logo_%28April_2012%29.svg.png
+  origin_of_powers: Psiot powers, nanites, alien armor, ancient magic
+  major_threats: Toyo Harada, Project Rising Spirit, the Vine, Master Darque
+  major_powers: Harbinger Foundation, Project Rising Spirit, Unity, the Eternal Warrior, X-O
+    Manowar
+  note: A modern superhero world, with psiots awakened by Toyo Harada and alien threats. The
+    Harbinger Foundation recruits psiots for Harada's goals. You may arrive in any era of
+    the Valiant universe.
+  locations:
+  - name: Harbinger Foundation
+    cost: -5
+    text: You appear at a facility of the Harbinger Foundation, where Toyo Harada trains psiots
+      for his plans. Those with potential are recruited, whether they like it or not.
+  - name: Project Rising Spirit
+    cost: -15
+    text: You appear in a Project Rising Spirit facility, a program that turns people into
+      weapons. Anything unusual about you will be studied, and then used.
+
+- title: Vampire Hunter D
+  category: apocalypse
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/4/4e/Vampire_Hunter_D_Volume_1_Cover.jpg
+  origin_of_powers: Vampire Nobility and their technology, mutation, dhampir bloodlines
+  major_threats: The Nobility, mutant monsters, vampire-made creatures, bandits
+  major_powers: The Sacred Ancestor, the Greater Nobility, Vampire Hunters, the Frontier villages
+  note: A far future after nuclear war, where vampires known as the Nobility ruled humanity
+    with superscience before their decline. The remaining Nobles and their creations still
+    prey on frontier villages. Dhampir hunters like D roam the wastelands.
+  locations:
+  - name: Castle of Count Magnus Lee
+    cost: -20
+    text: You appear in the castle of Count Magnus Lee, an ancient Noble who rules the surrounding
+      frontier by fear. His servants and creatures patrol the halls, and the Count is always
+      looking for a new bride.
+
+- title: Van Hellsing
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/5/55/Van_Helsing_poster.jpg
+  origin_of_powers: Vampirism, lycanthropy, alchemy and science, holy power
+  major_threats: Count Dracula and his brides, werewolves, Mr. Hyde, Frankenstein's monster,
+    the brides' offspring
+  major_powers: The Knights of the Holy Order, Count Dracula, the Valerious family, Gabriel
+    Van Helsing
+  note: Nineteenth-century Europe, where monster hunter Gabriel Van Helsing works for a secret
+    order in the Vatican. Dracula seeks to revive his children with Frankenstein's monster.
+    Transylvania is a dangerous land haunted by monsters.
+  locations:
+  - name: The Vatican
+    cost: 10
+    text: You appear beneath the Vatican, in the secret headquarters of the Knights of the
+      Holy Order. Friar Carl's workshop is here, full of weapons for monster hunters.
+  - name: Vaseria
+    cost: -10
+    text: You appear in Vaseria, the Transylvanian village under the protection of the Valerious
+      family. Dracula's brides hunt its people and the villagers are suspicious of strangers.
+  - name: Castle Frankenstein
+    cost: -15
+    text: You appear at Castle Frankenstein, where the doctor's experiments for Dracula are
+      under way. His monster is the key to Dracula's plans, and many want him.
+  - name: Castle Dracula
+    cost: -30
+    text: You appear in Castle Dracula, hidden where no map will show it. The Count, his brides
+      and his servants are all home.
+
+- title: Volcanic Age
+  category: cultivation
+  cost: 0
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101418-YMJ7vXuXyZ1q.png
+  origin_of_powers: Martial arts and internal energy (qi), cultivation realms
+  major_threats: The Demonic Cult, the Unorthodox Sects, rival martial artists, the coming
+    wars of the Murim
+  major_powers: The Orthodox Sects (Mount Hua, Shaolin, Wudang), the Unorthodox Alliance,
+    the Demonic Cult, the Imperial Court
+  note: A martial arts world of ancient China (Murim), where sects and clans fight for dominance.
+    Martial artists climb realms of power through internal energy and secret techniques. Political
+    schemes and sect wars make it dangerous for anyone who stands out.
+  locations:
+  - name: Mount Hua Sect
+    cost: 5
+    text: You appear at the Mount Hua Sect, one of the great Orthodox sects. It can train
+      a martial artist, if they can survive its internal politics.
+  - name: Shaolin Temple
+    cost: 5
+    text: You appear at Shaolin Temple, the oldest and most respected of the Orthodox sects.
+      The monks are stern but fair, and their martial arts are among the finest.
+  - name: Demonic Cult
+    cost: -20
+    text: You appear in the territory of the Demonic Cult, feared by the Orthodox and Unorthodox
+      alike. Strength is everything here, and the weak are consumed.
+
+- title: Voltes V
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/e/ee/Voltus_title.png
+  origin_of_powers: Super robot technology, Boazanian alien technology
+  major_threats: The Boazanian Empire, Prince Heinel, beast fighters
+  major_powers: The Voltes team and Camp Big Falcon, the Boazanian Empire, the Earth defense
+    forces
+  note: A 1970s super robot setting where the Boazanian Empire invades Earth with giant beast
+    fighters. Only Voltes V and its pilots can hold them back. You arrive near the start of
+    the invasion.
+  locations:
+  - name: Camp Big Falcon
+    cost: 10
+    text: You appear at Camp Big Falcon, the base from which the Voltes team launches. It
+      is the best defended place on Earth, and the first place Boazan's beast fighters will
+      attack.
+  - name: Boazan
+    cost: -30
+    text: You appear on Boazan, the homeworld of the Boazanian Empire. Its horned nobility
+      rules through cruelty and slavery, and hornless outsiders are treated as worthless.
+
+- title: 'Voltron: Legendary Defender'
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/2/2c/Voltron_-_Legendary_Defender_logo.svg/500px-Voltron_-_Legendary_Defender_logo.svg.png
+  origin_of_powers: Quintessence, Altean alchemy, Galra technology, the Lions of Voltron
+  major_threats: The Galra Empire, Emperor Zarkon, Haggar and the Druids, Lotor
+  major_powers: The Galra Empire, the Paladins of Voltron, the Blade of Marmora, the Voltron
+    Coalition
+  note: A galaxy where the Galra Empire has ruled for ten thousand years, conquering planet
+    after planet. The Paladins of Voltron lead the resistance. You arrive when the Blue Lion
+    awakens on Earth.
+  locations:
+  - name: Castle of Lions
+    cost: 10
+    text: You appear aboard the Castle of Lions, the Altean castle-ship that carries the Paladins
+      of Voltron. Allura and Coran welcome allies against the Galra.
+  - name: Galaxy Garrison
+    cost: 3
+    text: You appear at the Galaxy Garrison, Earth's space exploration academy. It is safe
+      for now, and the Blue Lion lies buried in the desert nearby.
+  - name: Blade of Marmora Headquarters
+    cost: -5
+    text: You appear at the hidden base of the Blade of Marmora, Galra rebels who fight the
+      Empire in secret. They test newcomers harshly before trusting them.
+  - name: Central Command
+    cost: -30
+    text: You appear at the Galra Empire's Central Command, the heart of Zarkon's empire.
+      Soldiers, druids and Haggar's experiments surround you.

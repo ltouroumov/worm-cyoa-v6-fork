@@ -1,0 +1,844 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: Captain Planet and the Planeteers
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/8/87/Captain_Planet_and_the_Planeteers_logo.png
+  origin_of_powers: Gaia's Planeteer Rings, the spirit of the Earth
+  major_threats: 'The eco-villains: Hoggish Greedly, Looten Plunder, Dr. Blight, Verminous
+    Skumm, Duke Nukem, Sly Sludge, Zarm'
+  major_powers: Gaia, the Planeteers, Captain Planet
+  note: A modern Earth threatened by polluters and eco-villains. Gaia gives five young people
+    rings of Earth, Fire, Wind, Water and Heart to protect the planet. The villains are cartoonish
+    and rarely deadly.
+  locations:
+  - name: Hope Island
+    cost: 10
+    text: You appear on Hope Island, Gaia's home and the base of the Planeteers. Gaia watches
+      over the island, and you can easily join the Planeteers' work.
+
+- title: Cardcaptor Sakura
+  category: urban
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/Cardcaptor_Sakura_vol1_cover.jpg
+  origin_of_powers: Magic, the Clow Cards and Clow Reed's legacy
+  major_threats: Clow Cards loose on the town, magical incidents, minor rivals
+  major_powers: Sakura Kinomoto, Clow Reed's reincarnations, Cerberus and Yue, the Li clan
+  super_abilities: Card magic, magic circles, guardian beasts
+  note: A gentle, warm world in the town of Tomoeda where magic is real but rarely deadly.
+    The Clow Cards have escaped their book and must be captured. Very safe for a powerful
+    newcomer.
+  locations:
+  - name: Tomoeda
+    cost: 5
+    text: You appear in Tomoeda, the peaceful town where Sakura Kinomoto lives. The Clow Cards
+      are loose here, and Sakura and her friends are already chasing them.
+
+- title: Castle in The Sky
+  category: fantasy
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/f/f5/Castle_in_the_Sky_%281986%29.png
+  origin_of_powers: Ancient Laputan technology, Volucite crystals
+  major_threats: Colonel Muska, the military, Laputa's robot guardians and weapons
+  major_powers: The military, Muska's government agents, Captain Dola's sky pirates
+  note: A world of airships and mining towns, inspired by 19th-century Europe. The legendary
+    flying city Laputa holds weapons that could destroy armies, and Muska wants to rule the
+    world with it. Otherwise a peaceful place.
+  locations:
+  - name: Laputa
+    cost: 0
+    text: You appear on Laputa, the flying castle lost for centuries. The robots are peaceful,
+      but the treasure and the power of the castle attract pirates and the army.
+  - name: Slag Ravine
+    cost: 5
+    text: You appear in Slag Ravine, the mining town where Pazu lives. The miners are kind,
+      but Muska's agents and the Dola Gang are coming for Sheeta.
+
+- title: Caves of Qud
+  category: apocalypse
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/4/43/Caves_of_Qud_low-res_header_image.jpg
+  origin_of_powers: Mutations, cybernetics and implants, the technology of the Eaters, psionics
+  major_threats: Dangerous mutated wildlife, hostile factions, ancient machines, the Putus
+    Templar
+  major_powers: The Barathrumites, the Mechanimists, the Putus Templar, the True Kin arcologies
+    of the Six Day Stilt region
+  super_abilities: Physical and mental mutations, cybernetics
+  note: A far-future post-apocalyptic Earth filled with ruins, mutants and strange machines.
+    Mutants and pure-genome humans (True Kin) live alongside sentient plants and animals.
+    The world is harsh, alien and full of secrets from the fallen civilization of the Eaters.
+  locations:
+  - name: Joppa
+    cost: 5
+    text: You appear in Joppa, a small farming village on the edge of the salt marsh. The
+      villagers are friendly, and it is a good place to start your travels.
+  - name: Six Day Stilt
+    cost: 10
+    text: You appear at the Six Day Stilt, a huge cathedral and market where the Mechanimists
+      trade and worship. It is one of the safest and richest places in Qud.
+  - name: Golgotha
+    cost: -15
+    text: You appear in Golgotha, an ancient waste processing facility full of slugs, cannibals
+      and acidic sludge. It is dark and dangerous.
+
+- title: Charmed
+  category: urban
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/a/af/Charmedtitlelogo1.jpg
+  origin_of_powers: Witchcraft, demonic and angelic heritage, the Power of Three
+  major_threats: The Source of All Evil, demons, warlocks, the Triad, the Avatars
+  major_powers: The Elders, the Whitelighters, the Halliwell sisters (the Charmed Ones), the
+    Underworld
+  super_abilities: Spells, potions, telekinesis, premonitions, time freezing, orbing
+  note: Witches, demons and Whitelighters exist hidden in modern San Francisco. The Charmed
+    Ones are the most powerful witches of all time, and demons constantly try to kill them.
+    You will attract the attention of the Underworld.
+  locations:
+  - name: Halliwell Manor
+    cost: 5
+    text: You appear at Halliwell Manor in San Francisco, the home of the Charmed Ones. It
+      is built on a nexus of magic, and demons attack it often.
+  - name: Magic School
+    cost: 10
+    text: You appear at Magic School, a hidden school where young witches learn to use their
+      powers. The Elders protect it.
+  - name: Underworld
+    cost: -20
+    text: You appear in the Underworld, home of the demons. The Source of All Evil rules here,
+      and witches are hunted for their powers.
+
+- title: Children of the Lamp
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e0/The_Akhenaten_Adventure.jpg
+  origin_of_powers: Djinn power (the Djinn are beings of fire)
+  major_threats: The evil djinn tribes, especially the Ifrit, Iblis, and dangerous rogue djinn
+  major_powers: The six tribes of djinn, the Blue Djinn of Babylon, the Gaunt family
+  super_abilities: Wish granting, transformation, controlling luck
+  note: Djinn live hidden among humans and are bound by rules on granting wishes. The good
+    tribes and evil tribes maintain a balance of luck in the world. Twins John and Philippa
+    Gaunt discover they are djinn.
+
+- title: Chivalry Of A Failed Knight
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/1/16/Rakudai_Kishi_no_Cavalry_light_novel_volume_1_cover.jpg
+  origin_of_powers: Blazers (people with magical power), Devices (soul weapons)
+  major_threats: Akatsuki Academy, the Rebellion, overpowered rival Blazers
+  major_powers: The Japan branch of the International Mage Knight Federation, the Alliance,
+    the Rebellion, Hagun Academy
+  super_abilities: Devices, Noble Arts (special magical techniques)
+  note: Blazers are trained in special academies, and the strongest compete in the Seven Stars
+    Sword Art Festival. Nations organize Blazers as their main military force. Ikki Kurogane
+    begins his climb as the Worst One.
+  locations:
+  - name: Hagun Academy
+    cost: 10
+    text: You appear at Hagun Academy, one of the seven Blazer academies in Japan, where Ikki
+      Kurogane and Stella Vermillion study. It is a good place to train for the Seven Stars
+      Sword Art Festival.
+  - name: Akatsuki Academy
+    cost: -10
+    text: You appear at Akatsuki Academy, a school of dangerous Blazers, many of them criminals,
+      created to crush the other academies. Its students attack Hagun before the festival
+      even starts.
+
+- title: Chrestomanci
+  category: fantasy
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/49/Charmed_Life.jpg
+  origin_of_powers: Magic, enchanters, witchcraft
+  major_threats: Rogue witches and warlocks, magic smugglers, misusers of magic
+  major_powers: The Chrestomanci, the Government's magical department
+  super_abilities: Spells, enchantments, nine lives for enchanters
+  note: Twelve Related Worlds with different histories, where magic is common in World Twelve
+    A. The nine-lived enchanter Chrestomanci keeps magic from being misused. A gentle, mostly
+    safe world.
+  locations:
+  - name: Chrestomanci Castle
+    cost: 10
+    text: You appear at Chrestomanci Castle, the home of the Chrestomanci. He will be very
+      curious about you, and the castle is full of enchanters who teach magic.
+
+- title: Chrome Shelled Regios
+  category: apocalypse
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/6/68/ChromeShelledRegio_vol01_Cover.jpg
+  origin_of_powers: Kei (internal energy), Dite weapons, Electronic Spirits
+  major_threats: Contaminoids, the pollution of the surface, the Wolf-faced Faction, rival
+    Regios
+  major_powers: The Regios (mobile cities), Military Artists, Layfon Alseif
+  super_abilities: Kei, Psychokinesis, Dite weapons
+  note: Humanity survives in walking cities called Regios on a polluted world filled with
+    monsters called Contaminoids. Military Artists use Kei to protect their cities. Life is
+    fragile, and the world outside the walls is deadly.
+  locations:
+  - name: Academy City Zuellni
+    cost: 5
+    text: You appear in Zuellni, an academy city where students run the entire Regios. Layfon
+      Alseif studies here, and the city needs Military Artists to survive.
+  - name: Outside the Regios
+    cost: -25
+    text: You appear outside the moving cities on the polluted land, where Contaminoids hunt.
+      Without protection you will not survive long.
+
+- title: Chronicle
+  category: superhero
+  cost: 25
+  image: https://upload.wikimedia.org/wikipedia/en/f/f9/Chronicle_Film_Poster.jpg
+  origin_of_powers: A strange crystalline object that gives telekinesis
+  major_threats: Andrew Detmer's rampage, the police, government attention
+  major_powers: Ordinary governments and police
+  super_abilities: Telekinesis, flight, force fields
+  note: A modern Earth almost identical to ours, where three teenagers gain telekinesis from
+    an underground object. If you avoid the events of the film, there are almost no threats.
+
+- title: Chrono Trigger
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/a/a7/Chrono_Trigger.jpg
+  origin_of_powers: Magic (the four elements), Dreamstone, Lavos energy
+  major_threats: Lavos, Magus and the Mystics, the Reptites, Queen Zeal, the robot army of
+    2300 AD
+  major_powers: The Kingdom of Guardia, the Kingdom of Zeal, the Mystics, the Reptites
+  super_abilities: Elemental magic, Techs (combined attacks)
+  note: 'A world where time travel is possible, and in 1999 AD the parasite Lavos rises and
+    destroys civilization. You may choose your era: Prehistory, Antiquity, the Middle Ages,
+    the Present or the Future.'
+  locations:
+  - name: Truce
+    cost: 5
+    text: You appear in Truce in 1000 AD, Crono's hometown, during the Millennial Fair. Lucca's
+      teleporter is on display, and Marle is about to disappear through a gate.
+  - name: Magus's Castle
+    cost: -20
+    text: You appear in Magus's castle in 600 AD, where the Mystics serve Magus. He is trying
+      to summon Lavos.
+  - name: Zeal
+    cost: 5
+    text: You appear in the Kingdom of Zeal in 12,000 BC, a floating kingdom of magic. Queen
+      Zeal is trying to draw the power of Lavos.
+  - name: End of Time
+    cost: 10
+    text: You appear at the End of Time, a safe place outside of time where Gaspar lives.
+      From here, gates lead to every era.
+
+- title: Chrysalis
+  category: isekai
+  cost: -20
+  origin_of_powers: Mana, monster cores and Biomass, evolution and mutation
+  major_threats: The monsters of the Dungeon, monster waves, rival colonies
+  major_powers: Anthony's Colony, human nations of the surface, powerful monsters of the Dungeon
+  super_abilities: Mana constructs, monster mutations and evolution
+  note: A world above a vast underground Dungeon where monsters evolve by consuming Biomass
+    and fighting. Humans on the surface defend against monster waves. Begins with Anthony,
+    a human reborn as an ant.
+  locations:
+  - name: Dungeon
+    cost: -15
+    text: You appear deep inside the Dungeon, where monsters hunt each other for biomass.
+      You must fight to survive.
+
+- title: Chuck
+  category: grounded
+  cost: 10
+  origin_of_powers: The Intersect (spy software implanted in the brain)
+  major_threats: Fulcrum, The Ring, Volkoff Industries, rogue agents
+  major_powers: The CIA, the NSA, Team Bartowski
+  super_abilities: Intersect flashes (instant combat skills or knowledge)
+  note: A modern Earth of spies and secret agencies. The Intersect gives spy knowledge and
+    combat skills. Threats are dangerous but human.
+  locations:
+  - name: Buy More
+    cost: 3
+    text: You appear at the Buy More electronics store in Burbank, where Chuck Bartowski works.
+      The NSA and CIA are always watching it.
+
+- title: 'Civilization: Beyond Earth & Sid Meier''s Alpha Centauri'
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/0/01/Alpha_Centauri_cover.jpg
+  origin_of_powers: Technology, the planetary mind, alien biology
+  major_threats: Mind worms, siege worms, hostile alien life, rival factions
+  major_powers: The faction colonies (Gaia's Stepdaughters, the Spartans, the University,
+    Morgan Industries, the Hive, the Believers, the Peacekeepers), the planetary mind
+  note: Humanity has colonized new worlds after Earth's collapse. The colonies fight over
+    the planets and choose their paths towards transcendence. You may choose which game's
+    colony and planet you arrive on.
+
+- title: 'Clair Obscur: Expedition 33'
+  category: fantasy
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/5/5a/Clair_Obscur%2C_Expedition_33_Cover_1.webp
+  origin_of_powers: Pictos and Lumina, Chroma (life energy), painted magic
+  major_threats: The Paintress and the Gommage, Nevrons, Renoir
+  major_powers: The Expeditioners of Lumière, the Paintress, Renoir
+  super_abilities: Pictos, Lumina, painting magic
+  note: Every year the Paintress paints a number on her Monolith, and everyone of that age
+    vanishes in the Gommage. The people of Lumière send Expeditions to destroy her, and none
+    has returned. The continent is full of Nevrons and strange painted wonders.
+  locations:
+  - name: Lumière
+    cost: 0
+    text: You appear in Lumière, the last city of humans, days before Expedition 33 departs.
+      The Gommage will take everyone of the painted age.
+  - name: Monolith
+    cost: -30
+    text: You appear near the Monolith, the Paintress's tower on the far side of the Continent.
+      The strongest Nevrons guard it.
+
+- title: Claymore
+  category: fantasy
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/4/45/ClaymoreCoverTankobon1.jpg
+  origin_of_powers: Yoma flesh and blood implanted in humans
+  major_threats: Yoma, Awakened Beings, the Abyssal Ones, the Organization
+  major_powers: The Organization, the Abyssal Ones (Isley, Riful, Luciela), the mainland war
+  super_abilities: Yoma energy, regeneration, Awakening
+  note: A medieval island infested with man-eating Yoma. The Organization creates half-Yoma
+    female warriors called Claymores who can Awaken into monstrous beings when they lose control.
+    The Organization hides dark secrets.
+  locations:
+  - name: Rabona
+    cost: 5
+    text: You appear in the Holy City of Rabona, whose walls and vigilant church keep Yoma
+      rarer here than anywhere else on the island. Its people fear and distrust Claymores,
+      but ordinary life is as safe as it gets.
+  - name: Staff
+    cost: -15
+    text: You appear in Staff, the hidden headquarters of the Organization. The men in black
+      train their warriors and guard their secrets here, and anyone who sees too much tends
+      to disappear.
+  - name: Pieta
+    cost: -30
+    text: You appear in the northern town of Pieta as the Organization's warriors make their
+      stand against the Silver King Isley's army of Awakened Beings. The snow will soon be
+      red.
+
+- title: Cloudy with a Chance of Meatballs
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/d/d1/Cloudy_with_a_chance_of_meatballs_theataposter.jpg
+  origin_of_powers: Inventions
+  major_threats: The FLDSMDFR, giant food storms, Chester V, Live Corp
+  major_powers: Flint Lockwood, Live Corp
+  note: A cartoonish town where food rains from the sky. The machine can produce deadly food
+    storms. Mostly a fun and silly world.
+  locations:
+  - name: Flint's Lab
+    cost: 5
+    text: You appear in Flint Lockwood's cluttered lab in Swallow Falls, full of half-working
+      inventions and very close to the inventor himself. If his machine goes haywire, you
+      are in the best place to help, or to get flattened first.
+  - name: Live Corp Headquarters
+    cost: -5
+    text: You appear at the gleaming Live Corp campus, where Chester V recruits bright minds
+      with smiles and snacks. Chester is not nearly as friendly as he looks, and he wants
+      the food machine for himself.
+
+- title: Code Lyoko
+  category: scifi
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/1/16/Code_Lyoko_Evolution_logo.jpg
+  origin_of_powers: 'Technology: the supercomputer and Lyoko'
+  major_threats: XANA, possessed objects and people
+  major_powers: The Lyoko Warriors, Franz Hopper, the supercomputer
+  super_abilities: Lyoko avatars with superpowers
+  note: Students at Kadic Academy fight XANA, a malevolent AI living in the virtual world
+    of Lyoko. XANA attacks the real world through towers. A return to the past can undo damage.
+  locations:
+  - name: Kadic Academy
+    cost: 5
+    text: You appear on the grounds of Kadic Academy, the boarding school where Jeremie, Ulrich,
+      Yumi, Odd and Aelita live their double lives. XANA's attacks tend to start here first.
+  - name: The Factory
+    cost: 5
+    text: You appear in the abandoned factory on its island in the river, above the hidden
+      lab where the supercomputer still hums. With the right scanner you could go straight
+      to Lyoko, if you know what you are doing.
+  - name: Sector 5
+    cost: -10
+    text: You appear in Sector 5, Carthage, the shifting core of Lyoko where XANA's guardians
+      and monsters patrol. Getting out alive without help from the lab is not easy.
+
+- title: 'Code: Breaker'
+  category: urban
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/9/9f/CodeBreakervol1.png
+  origin_of_powers: Rare (superhuman powers), Code:Elements
+  major_threats: Pandora, Heike, rival Code:Breakers
+  major_powers: The government agency behind the Code:Breakers, the Code:Breakers, Pandora
+  super_abilities: 'Rare abilities: fire, electricity, magnetism, etc.'
+  note: Code:Breakers are secret agents with superhuman powers. They execute criminals who
+    escape justice and work outside the law. The organizations fight in the shadows.
+
+- title: Codex Alera
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/commons/9/92/Jim_Butcher_by_Gage_Skidmore.jpg
+  origin_of_powers: Furycrafting (bonding with elemental furies)
+  major_threats: The Vord, the Canim, the Marat, the Icemen, rebel High Lords
+  major_powers: The Aleran Realm, the First Lord Gaius Sextus, the High Lords, Tavi
+  super_abilities: 'Furycrafting: earth, air, fire, water, wood, metal'
+  note: Alera is a realm where everyone has elemental furies, except Tavi. The empire is threatened
+    by the Vord, a hive-like species. Politics among High Lords make the situation complicated.
+  locations:
+  - name: Calderon Valley
+    cost: -5
+    text: You appear in the Calderon Valley, a frontier of steadholts beneath the Marat lands
+      where Tavi grew up. Furies are everyday tools here, but so are raids and the occasional
+      deadly storm.
+  - name: The Academy
+    cost: 5
+    text: You appear at the Academy in Alera Imperia, the capital's school for the children
+      of citizens and the First Lord's future Cursors. Teachers are strong and the politics
+      of the High Lords are right at your door.
+  - name: The Shieldwall
+    cost: -10
+    text: You appear at the Shieldwall, the great fortified wall along the northern border
+      that holds back the Icemen. The Legions there could use anyone who can fight.
+  - name: Canea
+    cost: -30
+    text: You appear in Canea, homeland of the wolf-like Canim, overrun by the Vord. Whole
+      cities have fallen to the hive, and no one here has time to ask who you are.
+
+- title: Control
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Control_game_cover_art.jpg
+  origin_of_powers: Objects of Power, Altered Items, bonds with entities from the Astral Plane,
+    Resonance.
+  major_threats: The Hiss, Altered World Events, rogue Altered Items, the Former, the Board's
+    opaque agenda.
+  major_powers: Federal Bureau of Control, the Board, Jesse Faden (Director), Hiss-infected
+    Bureau agents, Ahti the janitor.
+  super_abilities: Launch, shielding, levitation, seizing minds, Service Weapon forms.
+  note: A modern world where reality is quietly bent by Altered World Events and contained
+    by a secret government bureau headquartered in the Oldest House, a shifting Place of Power
+    in New York. The Hiss invasion turns anyone inside into resonating puppets, so stay grounded
+    and watch out for objects that behave strangely. You may arrive just as Jesse first enters
+    the Oldest House.
+  locations:
+  - name: Maintenance Sector
+    cost: 0
+    text: You appear in the Maintenance Sector of the Oldest House, near the janitor Ahti
+      and his radio. The Hiss are kept at bay here for reasons no one quite understands.
+  - name: The Ashtray Maze
+    cost: -15
+    text: You appear inside the Ashtray Maze, a shifting labyrinth that rearranges itself
+      around you. It guards some of the House's most important secrets and is crawling with
+      Hiss.
+  - name: The Panopticon
+    cost: -20
+    text: You appear inside the Panopticon, the Bureau's prison for the most dangerous Objects
+      of Power and Altered Items. The containment here is failing, and what is held inside
+      is worse than the Hiss.
+
+- title: Cookie Clicker
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/0/06/Cookie_Clicker_logo.png
+  origin_of_powers: Baking, grandma magic, alchemy, portals to the Cookieverse, time machines,
+    antimatter condensers.
+  major_threats: The Grandmapocalypse, wrathful Elder grandmas, wrinklers, the Elder Ones,
+    rampant cookie overproduction.
+  major_powers: The Bakery and its endless grandmas, cookie banks and temples, wizard towers,
+    the Elder Pledge.
+  note: 'A whimsical world where an ever-growing bakery reshapes the planet and eventually
+    the universe around making cookies. The worst dangers come from pushing too far: research
+    the wrong things and the grandmas wake to an eldritch hunger. Signing the Elder Pledge
+    keeps things cozy.'
+
+- title: Cosmere
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/commons/2/28/Brandon_Sanderson_by_Gage_Skidmore.jpg
+  origin_of_powers: Investiture from the sixteen Shards of Adonalsium, expressed as Allomancy,
+    Feruchemy, Surgebinding, Awakening, AonDor and more.
+  major_threats: Odium, the Fused and Unmade, Ruin's legacy, Trell, the Set, Autonomy's avatars,
+    Scadrial and Roshar's wars.
+  major_powers: The Shards and their Vessels, the Ghostbloods, the Set, the Knights Radiant,
+    the Seventeenth Shard, Hoid.
+  super_abilities: Metal-burning, Surgebinding, Awakening, Shardblades, Forgery, worldhopping
+    through the Cognitive Realm.
+  note: A universe of many planets, each shaped by the god-like Shards that settled there
+    after Adonalsium was shattered. You may choose which world and era you arrive in. The
+    Shards and their agents take notice of anything that upsets their plans, and Odium in
+    particular is a constant danger.
+  locations:
+  - name: The Crimson Sea
+    cost: -10
+    text: You appear on the Crimson Sea of Lumar, an ocean of aether spores that sprout violently
+      on contact with water. Pirates and spore-touched sailors rule the waves under the moons.
+  - name: Shadesmar
+    cost: -15
+    text: You appear in Shadesmar, the Cognitive Realm, where oceans are glass beads and spren
+      walk as people. Food, water and directions are hard to come by, and the Fused hunt here.
+  - name: Threnody
+    cost: -25
+    text: You appear on Threnody, a dark frontier world where the Evil haunts the forests
+      and Shades kill anyone who draws blood or lights a fire under the trees.
+  - name: Canticle
+    cost: -30
+    text: You appear on Canticle, where the sunrise incinerates everything it touches and
+      the inhabitants run constantly to stay ahead of the dawn. A tyrant rules the last moving
+      city.
+
+- title: 'Cosmere: Elantris'
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/c/c5/Elantris_cover.jpg
+  origin_of_powers: AonDor, the Dor channeled through Aons drawn in the air; Forgery and Dakhor
+    on Sel.
+  major_threats: The Shaod gone wrong, Fjorden and the Shu-Dereth crusade, Dakhor monks, political
+    schemers in Kae.
+  major_powers: Arelon's nobility, Fjorden and Wyrn, Teod, the Elantrians, Hrathen's gyorns,
+    Hoid.
+  note: Set on Sel, ten years after the shining city of Elantris and its god-like inhabitants
+    fell; anyone taken by the Shaod now becomes a never-healing undead cast into the ruined
+    city. The Dor still works for those who learn the right Aons. You may arrive before the
+    Reod or as Prince Raoden is taken.
+  locations:
+  - name: Kae
+    cost: 3
+    text: You appear in Kae, the new capital of Arelon, built in the shadow of Elantris. King
+      Iadon's court of merchant nobles and the arriving Fjordell priests make it the center
+      of every scheme.
+  - name: Elantris
+    cost: -15
+    text: You appear in the fallen city of Elantris among the Shaod's victims, who never heal
+      and can never stop feeling their pain. Gangs fight over the scraps thrown over the walls.
+  - name: Dakhor Monastery
+    cost: -20
+    text: You appear in the Dakhor Monastery of Fjorden, where Derethi monks are remade into
+      inhuman warriors by cruel rituals. Outsiders are rarely allowed to leave.
+
+- title: 'Cosmere: Mistborn'
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/4/44/Mistborn-cover.jpg
+  origin_of_powers: Allomancy, Feruchemy and Hemalurgy, the three Metallic Arts of Scadrial,
+    powered by Preservation and Ruin.
+  major_threats: The Lord Ruler, Steel Inquisitors, Ruin, koloss and kandra under Ruin's sway,
+    the Set in later eras.
+  major_powers: The Final Empire and Steel Ministry, the skaa rebellion and Kelsier's crew,
+    the noble houses, the Elendel Basin and Harmony in later eras.
+  super_abilities: Steelpushing and ironpulling, metal-stored strength and healing, spike-granted
+    powers.
+  note: 'A world of ash and mist ruled for a thousand years by the immortal Lord Ruler, with
+    the skaa as slaves. You may choose the era: the Final Empire, the Catacendre, or the industrial
+    Wax and Wayne age. Using Hemalurgy invites Ruin to whisper in your head.'
+  locations:
+  - name: Elendel
+    cost: 5
+    text: You appear in Elendel, the bustling industrial capital of the Basin centuries after
+      the Catacendre, where railways, constables and Allomancy coexist. Harmony watches over
+      it, more or less.
+  - name: Luthadel
+    cost: -5
+    text: You appear in Luthadel, the ash-covered capital of the Final Empire, home of the
+      noble houses and the Steel Ministry. Kelsier's crew operates in its slums, if you know
+      where to look.
+  - name: The Roughs
+    cost: -10
+    text: You appear in the Roughs, the lawless frontier beyond the Basin, where bandits,
+      koloss and lone lawmen settle things with guns and metals.
+  - name: Kredik Shaw
+    cost: -20
+    text: You appear in Kredik Shaw, the Lord Ruler's palace of spires, surrounded by Inquisitors
+      and obligators. Being found here uninvited means death.
+  - name: Pits of Hathsin
+    cost: -30
+    text: You appear in the Pits of Hathsin, the brutal prison camp where skaa slaves dig
+      for atium until they die. Almost no one has ever escaped.
+
+- title: 'Cosmere: The Stormlight Archive'
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/8/8b/TheWayOfKings.png
+  origin_of_powers: Stormlight and spren bonds (Surgebinding), Shardblades and Shardplate,
+    fabrials, Voidlight.
+  major_threats: Odium, the Fused, the Unmade, the Everstorm, the Desolations, the Ghostbloods
+    and Sons of Honor.
+  major_powers: Alethkar and Urithiru, the Knights Radiant, the Singer armies, Azir, Thaylenah,
+    Shadesmar's spren, Taravangian.
+  super_abilities: Lashings, Soulcasting, Lightweaving, Regrowth, Bondsmith connection, Shardbearer
+    combat.
+  note: Roshar is a storm-scoured world of highstorms and spren, on the edge of a new Desolation
+    as Odium's servants return. Anyone with a worthy bond can become a Radiant by swearing
+    Ideals. You may arrive at the war on the Shattered Plains or later.
+  locations:
+  - name: Urithiru
+    cost: 10
+    text: You appear in Urithiru, the ancient tower-city of the Knights Radiant, once it has
+      been reclaimed. Radiants train here and spren are drawn to it, making it the safest
+      place on Roshar.
+  - name: Kharbranth
+    cost: 5
+    text: You appear in Kharbranth, the City of Bells, home of the Palanaeum, the greatest
+      library in the world, and the famed hospitals of King Taravangian.
+  - name: Shattered Plains
+    cost: -10
+    text: You appear in the warcamps of the Shattered Plains, where Alethi highprinces race
+      each other for gemhearts against the Parshendi. Bridge crews die here every week.
+  - name: Shadesmar
+    cost: -15
+    text: You appear in Shadesmar, the Cognitive Realm, with an ocean of glass beads and spren
+      cities. Finding food, water or a way back takes work, and Odium's forces patrol it.
+  - name: Kholinar
+    cost: -20
+    text: You appear in Kholinar, the Alethi capital, as the Everstorm arrives and the city
+      falls to riots, the Unmade and the Voidbringers' siege.
+
+- title: 'Cosmere: Warbreaker'
+  category: fantasy
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/a/a7/Warbreaker_cover.jpg
+  origin_of_powers: BioChromatic Breath, Awakening objects with color and Commands, the Returned
+    and their Divine Breath.
+  major_threats: Court intrigue in T'Telir, Pahn Kahl conspirators, mercenaries like Denth,
+    Lifeless armies, Nightblood.
+  major_powers: Hallandren and the God King, the Court of Gods, Idris, the Lifeless legions,
+    Vasher, Denth's crew.
+  super_abilities: Awakening, perfect pitch and color sense from Breath, Lifeless command,
+    Returned healing.
+  note: Nalthis is a colorful, warm world where Breath can be bought and sold and spent to
+    bring objects to life. War between Hallandren and Idris looms, pushed by hidden schemers.
+    You may arrive as Siri is sent to marry the God King.
+  locations:
+  - name: Court of Gods
+    cost: 5
+    text: You appear in the Court of Gods in T'Telir, where the Returned live in luxury surrounded
+      by priests and servants. The God King's palace is right in its center.
+  - name: T'Telir
+    cost: 0
+    text: You appear in T'Telir, the vibrant capital of Hallandren, full of color, Lifeless
+      workers and Breath merchants. Plotters for war hide among its crowds.
+  - name: Bevalis
+    cost: 3
+    text: You appear in Bevalis, the modest capital of Idris, where King Dedelin rules a devout
+      and simple mountain people. They fear Hallandren's war, and for good reason.
+
+- title: Cradle
+  category: cultivation
+  cost: -15
+  origin_of_powers: 'The Sacred Arts: cultivating madra and soulfire, Paths, Remnants, bindings,
+    Sacred Valley techniques.'
+  major_threats: The Dreadgods and their Bloodspawn, Malice, Reaper and Sha Miara's rivals,
+    the Hungry Deep, unsupervised Sages and Heralds.
+  major_powers: The Monarchs (Northstrider, Malice, Reaper, Sha Miara, the Eight-Man Empire),
+    the Blackflame Empire, the Akura clan, the Abidan.
+  super_abilities: Madra techniques, aura control, Icons and Paths, soulfire, constructs and
+    scripts.
+  note: A brutal cultivation world where strength decides everything and the weak are routinely
+    crushed. Strong cultivators can live for centuries, but the Dreadgods periodically devastate
+    whole regions. You may start in Sacred Valley.
+  locations:
+  - name: Moongrave
+    cost: 10
+    text: You appear in Moongrave, the heart of the Akura clan's lands and home of Malice.
+      Its protections are nearly absolute, though the Akura have little patience for strangers.
+  - name: Ninecloud Court
+    cost: 5
+    text: You appear in the Ninecloud Court, the floating palace of the Monarch Sha Miara,
+      where the Uncrowned King Tournament gathers the most talented young Sacred Artists of
+      the world.
+  - name: Sacred Valley
+    cost: 3
+    text: You appear in Sacred Valley, an isolated place where the strongest Sacred Artists
+      barely reach Jade. It is quiet, backward and far from the Monarchs, at least at first.
+  - name: Blackflame City
+    cost: 0
+    text: You appear in Blackflame City, capital of the Blackflame Empire. The Emperor's court,
+      the Skysworn and the great schools give an ambitious cultivator plenty of opportunities
+      and enemies.
+  - name: Ghostwater
+    cost: -20
+    text: You appear in Ghostwater, Northstrider's hidden underwater facility, still full
+      of his experiments and guarded by constructs. Treasures abound, if you survive to claim
+      them.
+
+- title: Crash Bandicoot
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png
+  origin_of_powers: Mad science (the Evolvo-Ray, Cortex Vortex), ancient masks, Power Crystals,
+    time manipulation.
+  major_threats: Doctor Neo Cortex, Uka Uka, N. Tropy, N. Gin, Dingodile, Tiny Tiger, mutant
+    minions.
+  major_powers: Aku Aku, Crash and Coco Bandicoot, Cortex's empire, the elemental masks, the
+    Quantum Masks.
+  note: A cartoonish archipelago world of jungles, temples and mad-science fortresses. Cortex's
+    schemes are dangerous to the world, but rarely to someone careful. You may arrive in the
+    Wumpa Islands before the first game.
+  locations:
+  - name: N. Sanity Beach
+    cost: 3
+    text: You appear on the beach of N. Sanity Island, right where Crash tends to wash up.
+      The jungle beyond is full of crates, Wumpa fruit and Cortex's mutated minions.
+  - name: Cortex Castle
+    cost: -10
+    text: You appear inside Cortex Castle, Neo Cortex's fortress and laboratory at the heart
+      of the islands, where he turns animals into his minions with the Evolvo-Ray.
+  - name: Cortex Vortex
+    cost: -15
+    text: You appear aboard the Cortex Vortex, the mad scientist's space station in orbit
+      over the planet. Cortex's plans to rule the world take shape up here.
+
+- title: Creepypasta Mythos
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/commons/3/30/Slenderman_redacted_bg.jpg
+  origin_of_powers: Supernatural curses, haunted objects, demonic possession, otherworldly
+    entities.
+  major_threats: Slender Man and his proxies, Jeff the Killer, Smile Dog, BEN Drowned, The
+    Rake, haunted games and cursed tapes.
+  major_powers: Slender Man, Zalgo, assorted urban-legend entities, unaware ordinary humans.
+  note: A modern Earth where internet urban legends are real and hunt the unlucky. Most threats
+    target the curious and the isolated, so avoid strange files, woods and late-night rituals.
+    Ordinary institutions have no idea what is happening.
+
+- title: Crysis
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/e/e9/Crysis_Cover.jpg
+  origin_of_powers: Nanosuit technology, Ceph alien technology and biology.
+  major_threats: The Ceph, CELL and Crynet Systems, the KPA occupation of the Lingshan Islands,
+    the Alpha Ceph.
+  major_powers: US Army Delta Force, Prophet and the Nanosuit soldiers, Crynet Systems, the
+    Ceph.
+  super_abilities: Nanosuit armor, cloaking, maximum strength and speed, Ceph weapons.
+  note: Near-future Earth where an ancient alien race awakens under a Pacific island, then
+    invades New York. Later, CELL rules a ruined world through energy monopolies. You may
+    arrive before the Lingshan incident.
+  locations:
+  - name: Lingshan Islands
+    cost: -15
+    text: You appear on the Lingshan Islands as the North Korean army occupies them and the
+      Ceph wake in the mountain beneath. A Delta Force squad in Nanosuits is about to land.
+  - name: Liberty Dome
+    cost: -15
+    text: You appear inside the Liberty Dome, CELL's huge Nanodome over the ruins of New York,
+      now overgrown with jungle. CELL hunts anyone who does not belong there.
+  - name: Manhattan
+    cost: -20
+    text: You appear in Manhattan as the Ceph invade and a deadly plague spreads. CELL mercenaries
+      shoot civilians and soldiers alike to keep control.
+
+- title: Cthulhu Tech
+  category: horror
+  cost: -40
+  image: https://upload.wikimedia.org/wikipedia/en/2/2d/CthulhuTech.jpg
+  origin_of_powers: Arcanotech (fused magic and technology), the Tager symbiosis, the D-Engine,
+    occult rites.
+  major_threats: The Migou invasion, the Rapture Hordes, the Esoteric Order of Dagon, Chrysalis
+    Corporation, the Dhohanoids, the Nazzadi past.
+  major_powers: The New Earth Government, the Engel and mecha forces, the Eldritch Society,
+    Tagers, the Nazzadi.
+  super_abilities: Tager transformation, arcanotech mecha, sorcery.
+  note: In 2085 a dying humanity fights the Migou invasion with giant mecha and dangerous
+    arcanotech while cults work to wake the Old Ones from within. Society is a militarized
+    police state, and every power has a cost for your mind. Expect to be drafted into the
+    war.
+
+- title: Cult Of The Lamb
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/d/d4/Cult_of_the_Lamb_Key_Art.png
+  origin_of_powers: Divine power from the faithful, the Red Crown, the Old Faith's gods, tarot
+    relics.
+  major_threats: The Bishops of the Old Faith (Leshy, Heket, Kallamar, Shamura), The One Who
+    Waits, heretics, dungeon beasts.
+  major_powers: The One Who Waits (Narinder), the Lamb and its cult, the Bishops, the Old
+    Faith.
+  note: A cartoonish but bloody world of anthropomorphic animals, where gods feed on the devotion
+    of their followers and heretics are hunted. You may found a cult of your own, but the
+    Bishops will treat it as a rival. Starvation, dissent and sickness can ruin a young following.
+  locations:
+  - name: Smuggler's Sanctuary
+    cost: 3
+    text: You appear in the Smuggler's Sanctuary, a hidden port where traders, fortune tellers
+      and gamblers gather, far from the Bishops' eyes.
+  - name: Darkwood
+    cost: -5
+    text: You appear in the Darkwood, the forest ruled by the Bishop Leshy, full of crusading
+      heretics and tangled paths.
+  - name: Anura
+    cost: -10
+    text: You appear in Anura, the land of mushrooms and frogs, ruled by the Bishop Heket.
+      Its poisonous flora and devoted followers make travel perilous.
+  - name: Anchordeep
+    cost: -10
+    text: You appear in Anchordeep, the flooded caverns under the control of the Bishop Kallamar,
+      where disease and crystals spread through the dark.
+  - name: Silk Cradle
+    cost: -15
+    text: You appear in the Silk Cradle, the web-filled domain of the Bishop Shamura, home
+      to the most dangerous of the Old Faith's followers.
+
+- title: Custom Robo
+  category: lighthearted
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/b/b0/Customrobologo_na.png
+  origin_of_powers: 'Custom Robo technology: small combat robots controlled by Commanders
+    through a neural link.'
+  major_threats: Criminal Commanders and illegal Robo parts, rogue research projects, organizations
+    misusing Robo technology.
+  major_powers: The Custom Robo Association, police Robo units, Robo makers, tournament champions.
+  note: A future Earth where Robo battles are a popular sport and a tool of both crime and
+    policing. Dangers exist but rarely threaten the world, and a skilled Commander is respected.
+    You may start as a new Commander.
+
+- title: Cyberpunk 2077
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg
+  origin_of_powers: Cyberware, netrunning, biotechnology, rogue AI, the Relic.
+  major_threats: Arasaka, Militech, the NUSA, Maelstrom and other gangs, cyberpsychosis, rogue
+    AIs beyond the Blackwall.
+  major_powers: Arasaka, Militech, the NUSA, NetWatch, Kang Tao, the Aldecaldos, the Voodoo
+    Boys, Night City's fixers.
+  super_abilities: Sandevistan, Kerenzikov, Mantis Blades, quickhacks, gorilla arms.
+  note: Night City in 2077 is a violent megacity ruled by corporations, where life is cheap
+    and chrome is everything. Too much cyberware risks cyberpsychosis, and the big corps take
+    an interest in anyone unusual. You may arrive before V's heist.
+  locations:
+  - name: Afterlife
+    cost: 3
+    text: You appear in the Afterlife, the legendary mercenary bar in Watson, run by Rogue
+      Amendiares. Fixers and legends drink here, and work is always available.
+  - name: Aldecaldo Camp
+    cost: 0
+    text: You appear at the Aldecaldo camp in the Badlands outside Night City. The nomad clan
+      values loyalty and family, and outsiders must earn their trust.
+  - name: Pacifica
+    cost: -15
+    text: You appear in Pacifica, the abandoned resort district now run by Voodoo Boys and
+      the Animals. The police do not come here.
+  - name: Arasaka Tower
+    cost: -20
+    text: You appear inside Arasaka Tower in the City Center, the fortress of the most powerful
+      corporation in the world. Security has no patience for intruders.
+  - name: Dogtown
+    cost: -20
+    text: 'You appear in Dogtown, the walled-off part of Pacifica ruled by Kurt Hansen and
+      the Barghest militia. Here the rules are simple: pay, fight or die.'

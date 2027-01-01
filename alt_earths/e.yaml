@@ -1,0 +1,325 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: Eclipse Phase
+  category: scifi
+  cost: -30
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Posthuman_Studios_Eclipse_Phase_2nd_ed_Roleplaying_game_cover_2019.jpg
+  origin_of_powers: 'Transhuman technology: uploaded egos, resleeving into morphs, nanotech,
+    and psi from the Exsurgent virus.'
+  major_threats: The Exsurgent virus, rogue TITAN remnants, the ETI, Pandora gate dangers,
+    hypercorp and Jovian tyranny.
+  major_powers: Planetary Consortium, Jovian Republic, Titanian Commonwealth, Firewall, Argonauts,
+    Autonomist Alliance, the Factors.
+  note: A post-apocalyptic transhuman solar system after the Fall, when the TITAN AIs destroyed
+    most of Earth. Death is a setback if you have backups, but the Exsurgent virus can rewrite
+    minds. Firewall fights extinction threats in secret.
+  locations:
+  - name: Earth
+    cost: -40
+    text: You appear on Earth, the ruined and interdicted homeworld, where TITAN war machines,
+      nanoswarms and exsurgents wait among the ashes.
+  - name: Titan
+    cost: 5
+    text: You appear on Titan, home of the Titanian Commonwealth, a technosocialist society
+      that values science and cooperation.
+  - name: Extropia
+    cost: 0
+    text: You appear in Extropia, the anarcho-capitalist asteroid habitat where everything
+      can be bought, including security and morphs.
+  - name: Jovian Republic
+    cost: -10
+    text: You appear in the Jovian Republic, a militarist bioconservative state that distrusts
+      AIs, uplifts and forks.
+  - name: Pandora Gate
+    cost: -20
+    text: You appear at the Pandora Gate, one of the wormholes the TITANs left behind, leading
+      to the unexplored and dangerous worlds beyond the solar system.
+
+- title: Edens Zero
+  category: scifi
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/b/b7/Edens_Zero_Volume_1_Cover.jpg
+  origin_of_powers: Ether Gear, abilities drawn from the cosmic energy Ether, plus advanced
+    technology and androids.
+  major_threats: The Demon King Drakken Joe, Elsie's rivals, Oración Seis Galaxy, the Digitalis
+    and the Chronophage.
+  major_powers: The Four Shining Stars, Shiki's crew of the Edens Zero, the Galactic Army,
+    Oración Seis Galaxy, Mother.
+  note: A space-fantasy cosmos called the Sakura Cosmos, with planets of every kind. Adventurers
+    and pirates roam it while the Chronophage eats time itself. It is a wild but hopeful place.
+  locations:
+  - name: Granbell
+    cost: 3
+    text: You appear in Granbell, the amusement park world where Shiki grew up among robots,
+      peaceful but isolated.
+  - name: The Edens Zero
+    cost: 10
+    text: You appear aboard the Edens Zero, the legendary ship of Shiki's crew, where allies
+      and adventure are waiting.
+
+- title: El Paso Elsewhere
+  category: horror
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/c/c2/El_Paso%2C_Elsewhere_cover.jpg
+  origin_of_powers: Supernatural forces of Draculae's ritual, and the strange painkillers
+    that keep you going.
+  major_threats: Draculae, vampires, werewolves, and the monsters of the endless motel.
+  major_powers: Draculae and her monstrous servants, James Savage.
+  note: A motel that sinks floor by floor into a nightmare realm, where a vampire queen is
+    preparing a ritual that could end the world. Nearly everything inside wants you dead.
+    You arrive at its door the night James Savage does.
+
+- title: Elfen Lied
+  category: horror
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/0/08/Elfen_Lied_manga_volume_1.jpg
+  origin_of_powers: 'Diclonius mutation: horned humans with invisible telekinetic arms called
+    vectors.'
+  major_threats: Lucy and other rampaging Diclonius, the Research Institute, Chief Kakuzawa
+    and his plans to repopulate the world with Diclonius.
+  major_powers: The National Research Institute of Diclonius, the Kakuzawa family, the Japanese
+    government and military.
+  super_abilities: Vectors (invisible telekinetic arms), extended vector range, cutting and
+    crushing force.
+  note: Modern Japan, where a secret institute experiments on Diclonius with brutal cruelty.
+    Diclonius vectors can tear a person apart in an instant, and their virus spreads through
+    touch. Expect secrecy, violence and tragedy.
+  locations:
+  - name: Diclonius Research Institute
+    cost: -20
+    text: You appear inside the National Research Institute of Diclonius, a secret island
+      facility where Diclonius are experimented on and regularly escape.
+  - name: Maple House
+    cost: 5
+    text: You appear at Maple House, the old inn where Kouta and Yuka look after strays, including
+      those on the run from the Institute.
+
+- title: Elite Dangerous
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Elite_Dangerous.png
+  origin_of_powers: 'Technology: frame shift drives, Engineer upgrades, Guardian and Thargoid
+    tech.'
+  major_threats: Thargoids, pirates, faction wars, bounty hunters, the dangers of deep space.
+  major_powers: Federation, Empire, Alliance, the Pilots' Federation, the Engineers, independent
+    factions.
+  note: The 34th century Milky Way, a galaxy of 400 billion stars and endless trade, war and
+    exploration. The Thargoid war threatens human space. You may start as a commander with
+    a ship.
+  locations:
+  - name: Sol
+    cost: 5
+    text: You appear in Sol, the heart of the Federation. Safe and well-defended, but requires
+      a permit to enter.
+  - name: Achenar
+    cost: 5
+    text: You appear in Achenar, the capital of the Empire, where status and patronage decide
+      everything.
+  - name: Shinrarta Dezhra
+    cost: 10
+    text: You appear in Shinrarta Dezhra, home system of the Pilots' Federation, where only
+      Elite-ranked and founders' commanders can trade.
+  - name: Colonia
+    cost: 0
+    text: You appear in Colonia, a growing frontier settlement 22,000 light years from Sol,
+      far from the major powers.
+  - name: Thargoid Maelstrom
+    cost: -30
+    text: You appear near a Thargoid Maelstrom, at the center of the alien invasion, where
+      ships are torn apart in seconds.
+
+- title: Elsword
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/f/fa/Elsword_logo.png
+  origin_of_powers: The El crystals, magic, demonic power, Nasod technology, and ancient Henir
+    time-space.
+  major_threats: Demons of the Demon Realm, Glaive, Henir and its void, rogue Nasods.
+  major_powers: The El Search Party, Velder Kingdom, Hamel, Nasods, the Demon Realm.
+  note: Elrios is a fantasy world powered by the El, which was lost and shattered. Demons
+    invade from another realm while the heroes hunt the El shards. It is an action-packed
+    world with many dungeons.
+  locations:
+  - name: Ruben
+    cost: 5
+    text: You appear in Ruben, the peaceful village where Elsword begins his journey, guarded
+      by the Tree of El.
+  - name: Velder
+    cost: -10
+    text: You appear in Velder, the kingdom capital besieged by demons from the Demon Realm.
+  - name: Hamel
+    cost: -10
+    text: You appear in Hamel, the city of water, overrun by demons and frozen by their generals.
+
+- title: Emperor's Domination
+  category: cultivation
+  cost: -25
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b147491-QEG7jl3Isez7.jpg
+  origin_of_powers: 'Cultivation: refining one''s physique, life wheel and fate palace toward
+    immortality.'
+  major_threats: Ancient immortals, the Darkness and its Dark Disaster, rival sects, the Ancient
+    Ming, the Heavens.
+  major_powers: Immortal Emperors, ancient sects and clans, the Nine Worlds, Li Qiye.
+  note: A brutal xianxia world of the Nine Worlds where strength is everything. Sects destroy
+    each other over treasures and insults. Ancient horrors wait behind the Heavens. The strong
+    prey on the weak.
+
+- title: Enchanted Arms
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/8/8d/Enchantarm.jpg
+  origin_of_powers: Ether, golems, and the Enchant Arm, which can absorb and control golem
+    power.
+  major_threats: Devil Golems, the Queen of the Cold, rampaging golems.
+  major_powers: Yokohama, London, the enchanters, golem armies.
+  note: A world of magic and machines still recovering from the Golem Wars, when the Devil
+    Golems almost destroyed humanity. Golems are used as servants and weapons. The Devil Golems
+    are stirring again.
+  locations:
+  - name: Enchant University
+    cost: 5
+    text: You appear at Enchant University in Yokohama, where young enchanters learn to control
+      ether and golems.
+  - name: London
+    cost: -5
+    text: You appear in London, a cold and hostile city with harsh rules toward anything linked
+      to golems.
+
+- title: Endless Space
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/0/07/Endless_Space_logo.png
+  origin_of_powers: Dust, the nanotech substance left by the ancient Endless, plus advanced
+    technology.
+  major_threats: The Cravers, the Vaulters, the Riftborn, the Hissho, Endless remnants, the
+    Harmony.
+  major_powers: United Empire, Sophons, Hissho, Cravers, Horatio, Unfallen, Vodyani, Lumeris.
+  note: A galaxy full of the ruins of the Endless, a lost civilization whose Dust gives godlike
+    power. Empires race to claim it while ancient threats wake. You may begin at the start
+    of either game.
+
+- title: Enter the Gungeon
+  category: isekai
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/1/16/Enter_the_Gungeon_cover_art.jpeg
+  origin_of_powers: Gun-based supernatural forces of the Gungeon, and blank shells that clear
+    bullets.
+  major_threats: The Gundead, Bullet Kin, the Lich and Bullet Hell, the Cult of the Gundead.
+  major_powers: The Lich, the Gungeoneers, the Breach community.
+  note: The Gungeon is a fortress on planet Gunymede, full of living bullets. It holds the
+    Gun That Can Kill the Past. Every floor is a firefight.
+  locations:
+  - name: The Breach
+    cost: 5
+    text: You appear in the Breach, the safe camp above the Gungeon, where shops and fellow
+      Gungeoneers help you prepare.
+  - name: Bullet Hell
+    cost: -30
+    text: You appear in Bullet Hell, the hidden deepest level of the Gungeon, where the Lich
+      holds court and bullets never stop flying.
+
+- title: Epic Battle Fantasy
+  category: fantasy
+  cost: 10
+  origin_of_powers: Magic, summons, and various weapons; spirits and gods meddle in mortal
+    affairs.
+  major_threats: Godcat, Akron, monsters, robots and bandits.
+  major_powers: Matt, Natalie, Lance, Anna, NoLegs, the gods.
+  note: A comic fantasy world of turn-based battles, puns and slimes. Monsters are everywhere
+    but rarely deadly. The worst threats are gods.
+
+- title: Epic Mickey
+  category: lighthearted
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/5/59/Epic_Mickey.jpg
+  origin_of_powers: Paint and thinner, which create and erase, and cartoon magic.
+  major_threats: The Shadow Blot, the Mad Doctor, Blotlings, the Phantom Blot.
+  major_powers: Oswald, the Gremlins, Wasteland's citizens, Yen Sid.
+  note: The Wasteland is a world of forgotten cartoons and theme parks. It is sad but not
+    too dangerous. The Shadow Blot threatens to destroy it.
+  locations:
+  - name: Mean Street
+    cost: 5
+    text: You appear on Mean Street, the Wasteland's main street, where forgotten cartoons
+      and Gremlins try to live normal lives.
+  - name: Dark Beauty Castle
+    cost: -15
+    text: You appear at Dark Beauty Castle, the twisted version of the Disney castle, home
+      of the Mad Doctor and near the Shadow Blot.
+
+- title: Epithet Erased
+  category: superhero
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e7/EpithetErasedLogo.png
+  origin_of_powers: 'Epithets: powers defined by a single word or phrase.'
+  major_threats: Epithet criminals, Ramsey Murdoch, Percival King's ambitions, Mera.
+  major_powers: The police, Prison Island, epithet users, Percival King, Giovanni.
+  note: A modern world where some people gain epithets, powers named by a single word. Creative
+    users can bend words into strange feats. Wealthy villains plot behind the scenes.
+  locations:
+  - name: Prison Island
+    cost: -10
+    text: You appear on Prison Island, a high-security island prison for epithet users, whose
+      inmates and guards are both dangerous.
+
+- title: Eureka
+  category: scifi
+  cost: 20
+  image: https://images.wikia.com/eureka/images/b/bc/Wiki.png
+  origin_of_powers: Science and experimental technology.
+  major_threats: Lab accidents, rogue experiments, government overreach, and time travel disasters.
+  major_powers: Global Dynamics, the Department of Defense, the town of Eureka.
+  note: A secret town in the Pacific Northwest where the world's greatest minds build the
+    future. Almost every week a project goes wrong. It is safe as long as you avoid what happens
+    in the labs.
+  locations:
+  - name: Global Dynamics
+    cost: 5
+    text: You appear in Global Dynamics, the massive research complex that employs Eureka's
+      greatest minds and hides its strangest projects.
+  - name: Café Diem
+    cost: 5
+    text: You appear in Café Diem, the town café where Vincent can cook anything and everyone
+      meets.
+  - name: Section 5
+    cost: -10
+    text: You appear in Section 5 of Global Dynamics, the classified area where the most dangerous
+      experiments are kept.
+
+- title: Everything, Everywhere, All at Once
+  category: other
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/1/1e/Everything_Everywhere_All_at_Once.jpg
+  origin_of_powers: 'Verse-jumping: linking to alternate selves to borrow their skills.'
+  major_threats: Jobu Tupaki, the Everything Bagel, the stress of the multiverse.
+  major_powers: Alpha-Waymond's resistance, Jobu Tupaki, the Alphaverse.
+  note: An infinite multiverse where tiny choices create new worlds. Jobu Tupaki threatens
+    to collapse it. Kindness may be the strongest power.
+  locations:
+  - name: The Alphaverse
+    cost: 5
+    text: You appear in the Alphaverse, the universe where verse jumping was invented, at
+      the center of the resistance against Jobu Tupaki.
+  - name: The Everything Bagel
+    cost: -30
+    text: You appear before Jobu Tupaki's Everything Bagel, a black hole that contains everything
+      and can consume all meaning and all selves.

@@ -1,0 +1,644 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: Gamera Franchise
+  category: creatures
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/7/71/Gamera_%28Showa_era%29.jpg
+  origin_of_powers: Ancient Atlantean bioengineering, the Earth's Mana, alien technology
+  major_threats: Gyaos swarms, Legion, Iris, Barugon, Guiron, Zigra and other hostile kaiju
+  major_powers: Gamera, the Japanese Self-Defense Forces, the government kaiju agencies
+  note: Giant monsters attack Japan and Gamera, a giant flying turtle, rises to defend humanity
+    and especially children. Gyaos breed fast and threaten to overrun the planet if left unchecked.
+    You may choose which era of films you arrive in.
+
+- title: Gantz
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/1/10/Gantz_vol._1.png
+  origin_of_powers: Alien technology provided by the Gantz sphere
+  major_threats: Aliens hunted in Gantz missions, vampires, the Catastrophe invasion, other
+    Gantz teams
+  major_powers: Gantz, the Osaka and Tokyo teams, the giant alien invaders, the vampires
+  super_abilities: Hunting suits, X-guns, invisibility, teleportation
+  note: When you die in this world, a black sphere may revive you and force you into missions
+    to hunt aliens in a deadly game. Each kill earns points, and reaching 100 points lets
+    you leave, revive someone, or gain stronger weapons. A massive alien invasion called the
+    Catastrophe is coming, so expect to fight for your life.
+  locations:
+  - name: Gantz Room
+    cost: -15
+    text: You appear in the Tokyo apartment that holds the Gantz sphere, just as the next
+      mission begins. You are now a player in its game.
+  - name: Osaka
+    cost: -25
+    text: You appear in Osaka during the mission against the Nurarihyon and its army of yokai.
+      The Osaka team is strong, reckless and cruel.
+
+- title: Gatchaman Crowds
+  category: superhero
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/4/4c/Gatchman_Crowds_promotional_image.jpg
+  origin_of_powers: NOTEs given by J.J. Robinson, alien technology, the GALAX app and CROWDS
+  major_threats: Berg Katze, misused CROWDS, mob violence, alien interference
+  major_powers: The Gatchaman, J.J. Robinson, GALAX and Rui Ninomiya, the Japanese government
+  super_abilities: Gatchaman suits, NOTE powers, CROWDS avatars
+  note: A near-future Tachikawa where a secret team of Gatchaman protects Earth from alien
+    threats using powers drawn from their NOTEs. The real danger is chaos spread through social
+    media and the alien Berg Katze who feeds on it. A calm, cooperative approach will get
+    you far here.
+
+- title: Geneforge
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/a/a2/Geneforge_III_Logo.jpg
+  origin_of_powers: 'Shaping: the art of creating and altering life with magic and essence,
+    canisters'
+  major_threats: Rogue creations, drakons, the Takers, rebel factions, the Shaper Council's
+    harsh law
+  major_powers: The Shapers and their Council, the Awakened, the Obeyers, the Takers, the
+    Barzites, the drakons
+  super_abilities: Shaping creations, battle magic, canister-boosted abilities
+  note: Shapers rule a great empire through life they create and command, and they enforce
+    strict laws against rogue creations and unauthorized shaping. The Geneforge, which grants
+    immense power and madness, has sparked a rebellion that grows into a war over the whole
+    Shaping system. You may choose which game you arrive in.
+  locations:
+  - name: Sucia Island
+    cost: -10
+    text: You appear on Sucia Island, the long-abandoned Shaper colony where the first Geneforge
+      was hidden. Rogue creations and sects fight over its secrets.
+  - name: Drypeak
+    cost: -5
+    text: You appear in Drypeak, a remote mountain region where the Shapers train their apprentices.
+      The rebellion is growing here too.
+
+- title: Ghost In The Shell
+  category: scifi
+  cost: 0
+  image: https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31023-iozeApEMjmPP.jpg
+  origin_of_powers: Cybernetics, cyberbrains, prosthetic bodies, AI
+  major_threats: Cyber terrorists, rogue hackers like the Laughing Man and the Puppet Master,
+    corrupt officials, the Individual Eleven
+  major_powers: Public Security Section 9, the Japanese government, the American Empire, megacorporations
+  super_abilities: Full-body prosthetics, thermoptic camouflage, cyberbrain hacking
+  note: A near-future Japan where most people have cyberbrains and many have fully prosthetic
+    bodies, which makes hacking a person's mind a real threat. Section 9 handles cyber crime
+    and terrorism with elite operatives. You may choose which version you arrive in.
+  locations:
+  - name: Section 9 Headquarters
+    cost: 10
+    text: You appear at the headquarters of Public Security Section 9, under the command of
+      Chief Aramaki. Major Kusanagi and her team are always looking for capable operatives.
+  - name: Dejima
+    cost: -15
+    text: You appear in Dejima, the refugee island off Kyushu where millions of Asian refugees
+      live in poverty. Tensions between refugees and the government are close to open war.
+
+- title: Ghostbusters
+  category: urban
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/2/2f/Ghostbusters_%281984%29_theatrical_poster.png
+  origin_of_powers: Psychokinetic energy, ghosts, ancient gods, Ghostbuster technology
+  major_threats: Gozer, Vigo, Garraka, ghosts and poltergeists, demonic cults
+  major_powers: The Ghostbusters, ancient gods and demons, New York's city government
+  super_abilities: Proton packs, ghost traps, PKE meters
+  note: You arrive in New York City, where ghosts are real and the Ghostbusters run a busy
+    business catching them. Most hauntings are a nuisance, but sometimes an ancient god tries
+    to end the world. You may choose which film you arrive in.
+  locations:
+  - name: The Firehouse
+    cost: 10
+    text: You appear in the Ghostbusters' firehouse headquarters in Manhattan. The team will
+      happily hire someone who can handle a ghost.
+  - name: Spook Central
+    cost: -15
+    text: You appear at 55 Central Park West, the apartment building designed as a gateway
+      for Gozer the Gozerian. Its rooftop temple is where the destroyer will come.
+
+- title: Ghostrunner
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/2/2c/Ghostrunner_cover_art.jpg
+  origin_of_powers: Cybernetic augmentation, ghostrunner technology, the Architect's AI
+  major_threats: Mara the Keymaster, Hel, Dharma Tower's enforcers, the Climbers' resistance,
+    the dangers of the wasteland
+  major_powers: Mara the Keymaster, the Architect, the Climbers, the ghostrunners
+  super_abilities: Cybernetic speed, wall running, Sensory Boost
+  note: After a cataclysm ruined the world, the last humans live in Dharma Tower, a vertical
+    megacity ruled with cruelty by the Keymaster. Cybernetic ninja called ghostrunners once
+    kept order, and now the tower is falling apart. Anyone with power will become a target
+    or a tool.
+
+- title: Girl Genius
+  category: scifi
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/8/82/Girlgeniuspromopic.jpg
+  origin_of_powers: The Spark (mad science genius), clank technology, constructs, and some
+    magic
+  major_threats: The Other, the Geisterdamen, mad Sparks, revenants, wasp eaters, the Storm
+    King's faction
+  major_powers: The Wulfenbach Empire, the Heterodyne family, the Jagermonsters, Mechanicsburg,
+    the Storm King's followers, the Knights of Jove
+  super_abilities: Spark inventing, constructs, clanks
+  note: A steampunk Europa ruled by mad scientists called Sparks, whose inventions often rampage
+    through towns. Baron Wulfenbach keeps the peace through an iron rule, but the long war
+    against the Other is not over. A Spark is easy to recognize, so expect to be recruited
+    or kidnapped.
+  locations:
+  - name: Castle Wulfenbach
+    cost: 10
+    text: You appear aboard Castle Wulfenbach, the Baron's flying fortress and the heart of
+      his empire. The Baron collects promising Sparks here, as students or hostages.
+  - name: Transylvania Polygnostic University
+    cost: 5
+    text: You appear at Transylvania Polygnostic University in Beetleburg, one of Europa's
+      great schools for Sparks. Its labs are open to the talented, and its experiments sometimes
+      escape.
+  - name: Mechanicsburg
+    cost: 0
+    text: You appear in Mechanicsburg, the Heterodyne town guarded by Jagermonsters. Its people
+      are cheerful, proud and used to danger.
+  - name: Sturmhalten
+    cost: -10
+    text: You appear in Sturmhalten, a city whose ruling family secretly serves the Other.
+      Its people are being turned into revenants.
+  - name: Castle Heterodyne
+    cost: -20
+    text: You appear inside Castle Heterodyne, the damaged and half-mad sentient castle of
+      the Heterodyne family. It kills prisoners and intruders in creative ways.
+
+- title: Girls Frontline
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/6/60/Girlsfrontline.png
+  origin_of_powers: Advanced robotics, Tactical Dolls, Collapse Fluid, Relic technology
+  major_threats: Sangvis Ferri, ELID, KCCO, Paradeus, Collapse radiation zones
+  major_powers: Griffin and Kryuger, Sangvis Ferri, KCCO, 16LAB, IOP, Paradeus, the New Soviet
+    Union government
+  super_abilities: Tactical Doll armies, neural cloud technology
+  note: After World War III and the spread of Collapse Fluid, much of the world is a poisoned
+    ruin. Private military companies like Griffin and Kryuger fight with android T-Dolls against
+    the rogue AI Sangvis Ferri. You may start as a commander at Griffin.
+  locations:
+  - name: Griffin and Kryuger Headquarters
+    cost: 10
+    text: You appear at Griffin and Kryuger's headquarters, where new commanders receive their
+      T-Dolls and assignments. The company is protective of its people.
+  - name: 16LAB
+    cost: 5
+    text: You appear at 16LAB, the research laboratory behind the AR T-Dolls. Its researchers
+      will be very interested in your abilities.
+  - name: Sangvis Ferri Territory
+    cost: -20
+    text: You appear in territory held by Sangvis Ferri, whose rogue AI kills or captures
+      any human it finds. Its Ringleaders are hunting.
+
+- title: Gloryhammer
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/commons/d/df/Gloryhammer_Rockharz_2025_22.jpg
+  origin_of_powers: Wizardry, unicorns, the Hammer of Glory, cosmic chaos magic
+  major_threats: Zargothrax the Dark Sorcerer, the Undead Unicorn army, the Chaos Wizards,
+    Astral Demons
+  major_powers: Angus McFife and the Hootsforce, the Kingdom of Fife, the Knights of Crail,
+    Zargothrax
+  super_abilities: Wizardry, hammer combat, unicorn riding
+  note: An over-the-top fantasy Scotland where the hero Angus McFife wields the Hammer of
+    Glory against the evil sorcerer Zargothrax. The story spans eras from medieval Fife to
+    a space future. Everything is loud, heroic and slightly ridiculous.
+  locations:
+  - name: Dunfermline
+    cost: 5
+    text: You appear in Dunfermline, capital of the Kingdom of Fife, home of Angus McFife.
+      Its people are loyal and its knights are ready to fight.
+  - name: Dundee
+    cost: -10
+    text: You appear in Dundee as Zargothrax's undead unicorn army invades. The city is burning
+      and chaos reigns.
+
+- title: God Eater
+  category: apocalypse
+  cost: -25
+  image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20849-TvJpY8iLEcYG.jpg
+  origin_of_powers: Oracle cells, God Arcs bonded to their wielders, Aragami biology
+  major_threats: The Aragami, the Nova, the Red Rain, corrupt Fenrir leadership
+  major_powers: Fenrir and its Far East Branch, the God Eaters, Blood unit
+  super_abilities: God Arc combat, devour mode, Blood Arts
+  note: Aragami made of Oracle cells devoured most of the world and its people, leaving only
+    fortified Fenrir branches. God Eaters wield living weapons made of the same cells to fight
+    back. Life outside the walls is short and harsh.
+  locations:
+  - name: Far East Branch
+    cost: 10
+    text: You appear in Fenrir's Far East Branch, one of the last fortified cities, whose
+      God Eaters fight the Aragami. A compatible candidate will quickly be drafted.
+  - name: Friar
+    cost: 5
+    text: You appear aboard the Friar, the mobile base of the Blood unit. It travels between
+      battlefields and its scientists study God Arcs.
+
+- title: GodBound
+  category: fantasy
+  cost: -5
+  origin_of_powers: Words of Creation, divine fragments, celestial engines, theotechnics
+  major_threats: The Uncreated, parasite gods, the Made Gods' remnants, misbegotten, rival
+    Godbound
+  major_powers: The nations of the Realm, the Made Gods, the Godbound, the angels of the Empty
+    Heaven
+  super_abilities: Divine Words, miracles
+  note: The Realm is a shattered world after humanity stormed Heaven and killed God, breaking
+    the machinery of creation. Godbound are mortals who have awakened shards of divine power
+    and can reshape nations. You start as a newly awakened Godbound.
+
+- title: Gods of Egypt
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/2/2f/Gods_of_Egypt_poster.jpg
+  origin_of_powers: Divine blood of the Egyptian gods
+  major_threats: Set and his armies, Apophis, divine monsters
+  major_powers: Ra, Horus, Set, Thoth, Hathor, the gods of Egypt
+  super_abilities: Divine transformation, golden blood
+  note: Egypt is a flat world ruled by giant gods who live among mortals. Set has seized the
+    throne and enslaved the people, while Horus seeks to reclaim his place. Divine politics
+    is dangerous, but the gods' world offers great rewards.
+  locations:
+  - name: Ra's Sky Barge
+    cost: 10
+    text: You appear aboard Ra's solar barge as it sails above the flat world. Ra fights the
+      serpent Apophis from here each night, and his favor is a great reward.
+  - name: The Underworld
+    cost: -20
+    text: You appear in the Underworld, where the souls of the dead are judged. Without gold
+      or merit, you will be lost among the dead.
+
+- title: Godzilla Franchise
+  category: creatures
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/commons/9/94/Godzilla_English_Logo.png
+  origin_of_powers: Nuclear radiation, alien technology, ancient Titans, mutation
+  major_threats: Godzilla, King Ghidorah, Destoroyah, Biollante, alien invaders such as the
+    Xiliens, Mechagodzilla
+  major_powers: Godzilla, Mothra, Monarch, the Japanese Self-Defense Forces, the JSDF anti-monster
+    units
+  note: Giant monsters roam the Earth, and cities are leveled in their battles. Godzilla can
+    be a destroyer or protector, while aliens and other kaiju threaten humanity directly.
+    You may choose which era or continuity you arrive in.
+  locations:
+  - name: Infant Island
+    cost: 5
+    text: You appear on Infant Island, home of Mothra and the Shobijin. Its people are peaceful,
+      and Mothra protects them.
+  - name: Monarch Base
+    cost: 10
+    text: You appear in a Monarch base, one of the outposts that studies and tracks the Titans.
+      Its scientists will want to know everything about you.
+  - name: Monster Island
+    cost: -10
+    text: You appear on Monster Island, where kaiju live side by side. It is peaceful until
+      the monsters fight.
+  - name: Skull Island
+    cost: -25
+    text: You appear on Skull Island, home of Kong and of the Skullcrawlers. Almost everything
+      on the island wants to eat you.
+
+- title: Granblue Fantasy
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Granblue_Fantasy_logo.png
+  origin_of_powers: Primal Beasts, Astral technology, Singularity bonds, crystals and sky
+    magic
+  major_threats: Primal Beasts, the Erste Empire, the Astrals, the Society, rogue Primarchs
+  major_powers: The Erste Empire, the Grandcypher crew, the Primarchs, the Astrals
+  super_abilities: Primal summoning, crystals, sky combat
+  note: A world of floating islands spread across sky realms, where airships carry adventurers
+    between islands. The Empire seeks to control Primal Beasts as weapons. You start in Zinkenstill
+    as the journey to Estalucia begins.
+  locations:
+  - name: Zinkenstill
+    cost: 3
+    text: You appear on Zinkenstill, the quiet island where Gran and Vyrn begin their journey.
+      It is peaceful, but the Empire is about to arrive.
+  - name: Port Breeze Archipelago
+    cost: 3
+    text: You appear in the Port Breeze Archipelago, a busy hub where airships are built and
+      repaired. It is a good place to find a crew.
+  - name: Grandcypher
+    cost: 10
+    text: You appear aboard the Grandcypher, the legendary airship that carries the skyfarers
+      toward Estalucia. Its crew welcomes anyone who wants adventure.
+  - name: Agastia
+    cost: -10
+    text: You appear in Agastia, the capital of the Erste Empire. The Empire studies Primal
+      Beasts and anyone with unusual power.
+
+- title: Grant Morrison’s 18 Days
+  category: fantasy
+  cost: -20
+  origin_of_powers: Divine descent, divine astras and spiritual power from the Hindu gods
+  major_threats: The Kauravas, Duryodhana and his allies, the coming Kali Yuga, world-ending
+    divine weapons
+  major_powers: The Pandavas, the Kauravas, Krishna, the god-born warriors
+  note: A retelling of the Mahabharata's war of Kurukshetra, where superhuman warriors fight
+    for 18 days at the end of a golden age. Weapons that can destroy worlds are used freely.
+    Whatever side you choose, the war will be catastrophic.
+  locations:
+  - name: Indraprastha
+    cost: 5
+    text: You appear in Indraprastha, the city of the Pandavas. Its warriors are preparing
+      for war.
+  - name: Hastinapura
+    cost: 0
+    text: You appear in Hastinapura, the capital of the Kauravas, where Duryodhana rules.
+      His court is full of intrigue and powerful warriors.
+  - name: Kurukshetra
+    cost: -20
+    text: You appear on the battlefield of Kurukshetra as the war begins. Divine weapons will
+      devastate anything around you.
+
+- title: Gravity Rush
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/0/0e/GravityRushPSVitaCover.png
+  origin_of_powers: Gravity shifting from the cat Dusty, Nevi powers, ancient city technology
+  major_threats: The Nevi, Gade's plots, the Ancient Gods, Kat's past
+  major_powers: Hekseville's city government, the military police, Raven, Kat
+  super_abilities: Gravity shifting, flight, stasis
+  note: Hekseville is a floating city above a great abyss, where gravity is controlled by
+    a powerful being. Monsters called Nevi attack the city, and the Gravity Shifter Kat protects
+    it. You may choose which game you arrive in.
+  locations:
+  - name: Jirga Para Lhao
+    cost: -5
+    text: You appear in Jirga Para Lhao, a floating city divided between a rich upper class
+      and a poor lower class. Tensions are high.
+  - name: The Rift Plane
+    cost: -10
+    text: You appear in the Rift Plane, a strange dimension full of Nevi and lost places.
+      Finding a way out will be difficult.
+
+- title: Greek Mythology
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/8/86/Achilles_Penthesileia_BM_B209.jpg
+  origin_of_powers: Divine blood, gods' blessings, magic, monster biology
+  major_threats: Petty and vengeful gods, monsters like the Hydra and the Chimera, the Titans,
+    curses
+  major_powers: Zeus and the Olympians, the Titans, heroes like Heracles, the city-states
+  super_abilities: Divine gifts, magic, monstrous strength
+  note: The world of Greek myth, where gods intervene in mortal affairs and heroes go on quests
+    against monsters. Offending a god can mean eternal punishment, so tread carefully. You
+    may choose which heroic age you arrive in.
+  locations:
+  - name: Mount Olympus
+    cost: 15
+    text: You appear on Mount Olympus, home of the gods. You are in the presence of Zeus and
+      his family, and their favor could make you a hero.
+  - name: Delphi
+    cost: 5
+    text: You appear in Delphi, the sacred site of Apollo's oracle. The Pythia's prophecies
+      guide kings and heroes.
+  - name: Chiron's Cave
+    cost: 10
+    text: You appear at the cave of the centaur Chiron on Mount Pelion, the teacher of heroes.
+      He will train you if he sees potential.
+  - name: Troy
+    cost: -15
+    text: You appear in Troy during the Greek siege. The gods have taken sides, and the city
+      is doomed.
+  - name: The Labyrinth
+    cost: -20
+    text: You appear in the Labyrinth on Crete, built by Daedalus to hold the Minotaur. The
+      Minotaur hunts its halls.
+  - name: The Underworld
+    cost: -25
+    text: You appear in the Underworld, the realm of Hades. Cerberus guards the exit, and
+      no living visitor leaves easily.
+  - name: Tartarus
+    cost: -40
+    text: You appear in Tartarus, the abyss where the Titans are imprisoned. It is the worst
+      place to be in this world.
+
+- title: Grrl Power
+  category: superhero
+  cost: 5
+  origin_of_powers: Alien technology, magic, mutation, and inborn superpowers; supers are
+    public and registered.
+  major_threats: Rogue supers, supervillain gangs, hostile alien species, rival intelligence
+    agencies.
+  major_powers: ARCHON (the U.S. government supers team), the Galactic Council, alien empires,
+    Maxima and other top-tier supers.
+  super_abilities: Flight, super strength, energy projection, shapeshifting, teleportation,
+    advanced alien gadgets.
+  note: A lighthearted superhero world where supers are publicly known and Earth has just
+    been noticed by a much larger galactic community. Governments recruit powerful newcomers
+    eagerly, and the bigger threats come from off-world.
+  locations:
+  - name: ARCHON Headquarters
+    cost: 10
+    text: You appear at the headquarters of ARCHON, the U.S. government's supers team. They
+      will be eager to recruit you.
+
+- title: Guild Wars
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/9/9f/Guildbox.jpg
+  origin_of_powers: Magic drawn from the world's leylines, divine blessings of the Six Gods,
+    and ancient races' magic.
+  major_threats: Elder Dragons and their corrupted minions, the Charr legions, the Mursaat
+    and White Mantle, Shiro Tagachi, undead hordes.
+  major_powers: The Six Gods, the human kingdoms of Kryta, Ascalon, Cantha, and Elona, the
+    Charr, the Norn, the Asura, the Sylvari, adventuring guilds.
+  super_abilities: Elementalist, necromancer, mesmer, monk, and ritualist magic, weapon mastery,
+    resurrection magic.
+  note: Tyria is a high-fantasy world of constant war where kingdoms fall to invasions and
+    awakening Elder Dragons can corrupt whole regions. Adventurers and guilds are respected
+    and can make a name quickly. You may choose to arrive in the era of either game.
+  locations:
+  - name: Lion's Arch
+    cost: 5
+    text: You appear in Lion's Arch, the great free port where all the races trade. Its pirates
+      and merchants welcome everyone.
+  - name: Divinity's Reach
+    cost: 5
+    text: You appear in Divinity's Reach, the capital of Kryta and the last great human city.
+      Its Seraph guard protect the city from centaurs and bandits.
+  - name: Rata Sum
+    cost: 5
+    text: You appear in Rata Sum, the floating cube city of the asura. Its colleges of magic
+      and technology are eager for new research.
+  - name: Hoelbrak
+    cost: 3
+    text: You appear in Hoelbrak, the great lodge of the norn in the Shiverpeaks. Heroes earn
+      legends here.
+  - name: The Grove
+    cost: 3
+    text: You appear in the Grove, the home of the sylvari beneath the Pale Tree. It is peaceful
+      and full of wonder.
+  - name: The Black Citadel
+    cost: -5
+    text: You appear in the Black Citadel, the fortress city of the charr legions. Humans
+      are not welcome here.
+  - name: Ascalon
+    cost: -15
+    text: You appear in Ascalon during the Searing, as the charr invade and the kingdom burns.
+      Survival is a struggle.
+  - name: Orr
+    cost: -30
+    text: You appear in Orr, the sunken kingdom raised from the sea by the Elder Dragon Zhaitan.
+      Its risen armies are endless.
+
+- title: Guilty Crown
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/9/9a/Guilty_Crown_Blu-ray_Volume_1.jpg
+  origin_of_powers: The Apocalypse Virus and the Power of the King, which draws Voids (weapons
+    shaped from a person's heart) out of others.
+  major_threats: The Apocalypse Virus, GHQ and its Anti Bodies, Daath, Gai and the Genesis
+    plan, the Lost Christmas fallout.
+  major_powers: GHQ (the occupying UN force), Funeral Parlor (the resistance), Daath, Inori
+    Yuzuriha and the Voids.
+  super_abilities: Void extraction, Voids with unique abilities, mecha (Endlaves), crystal
+    manipulation.
+  note: Near-future Japan lives under foreign occupation after an outbreak called Lost Christmas,
+    and the Apocalypse Virus can crystallize anyone it infects. Anyone with unusual power
+    will be hunted or recruited by GHQ or the resistance.
+  locations:
+  - name: Tennouzu High School
+    cost: 3
+    text: You appear at Tennouzu High School, where Shu Ouma studies. It is a quiet place
+      for now.
+  - name: Funeral Parlor Hideout
+    cost: 5
+    text: You appear in a Funeral Parlor hideout, the base of the resistance against GHQ.
+      Gai and his people will recruit you.
+  - name: Loop 7
+    cost: -15
+    text: You appear in Loop 7, the quarantine zone around the site of Lost Christmas. GHQ
+      enforces the quarantine violently and the Apocalypse Virus is everywhere.
+
+- title: Gunbuster
+  category: scifi
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/f/f9/GB_BR_DM_ENG_cover.jpg
+  origin_of_powers: Advanced human technology, giant robots, and psychic-like piloting talent.
+  major_threats: The Space Monsters, an endless swarm of giant alien organisms that attack
+    across the galaxy; time dilation that leaves behind everyone you know.
+  major_powers: The United Earth Space Force, the Buster Machines, Noriko Takaya and Kazumi
+    Amano.
+  super_abilities: Mecha piloting, near-lightspeed combat, Buster Beam and Buster Collider.
+  note: Humanity has spread into space and found itself at war with innumerable Space Monsters
+    that seem to see it as a disease. Near-lightspeed travel means years pass on Earth for
+    every mission, and the war lasts millennia.
+  locations:
+  - name: Okinawa Girls' High School
+    cost: 5
+    text: You appear at the Okinawa Girls' High School, a training school for pilots of the
+      space force. Its students train hard for the war.
+  - name: Eltreum
+    cost: 10
+    text: You appear aboard the Eltreum, the flagship of the space force. Its crew will recruit
+      you if you show potential.
+  - name: Galactic Center
+    cost: -30
+    text: You appear near the Galactic Center, where the Space Monsters are born in countless
+      numbers. Surviving even an hour here would be a miracle.
+
+- title: Gunnerkrigg Court
+  category: urban
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/b/bc/Gunnerkrigg_Court_Orientation.png
+  origin_of_powers: Etheric magic, robotics and science of the Court, fae and spirits of the
+    Gillitie Wood, psychopomps and gods.
+  major_threats: Coyote's trickery, fae creatures of the Wood, rogue robots, minotaurs and
+    other hostile beings, the Court's own secrets.
+  major_powers: The Court, the Gillitie Wood and Coyote, the ether-using Annie Carver and
+    Kat Donlan, Jeanne's ghost, psychopomps such as Ysengrin.
+  super_abilities: Etheric manipulation, guiding the dead, robotics, shapeshifting, blinker
+    stones that disrupt robots.
+  note: A strange British boarding school sits beside a wild forest full of spirits and fae,
+    with an uneasy truce between the two. Danger is real but mostly comes from curiosity and
+    old grudges. You may start as a student at the Court.
+  locations:
+  - name: Gillitie Wood
+    cost: -5
+    text: You appear in Gillitie Wood, the wild forest of spirits and fae across the river
+      from the Court. Coyote and his people are capricious.
+  - name: Annan Waters
+    cost: -10
+    text: You appear by the Annan Waters, the river that divides the Court from the Wood.
+      Its currents and its creatures have claimed many people.
+
+- title: Gurren Lagann
+  category: scifi
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/2/20/Gurren_Lagann_key_visual.jpg
+  origin_of_powers: 'Spiral Power: the evolving power of life and willpower that drives drills,
+    mecha, and growth.'
+  major_threats: The Anti-Spiral race, Lordgenome and the Beastmen, the Moon Labyrinth, Spiral
+    Nemesis.
+  major_powers: Team Dai-Gurren, Lordgenome's Spiral Kingdom, the Anti-Spirals, Simon and
+    Kamina, Gurren Lagann.
+  super_abilities: Spiral Power, Gunmen piloting, combining mecha, drill manipulation.
+  note: Humanity starts out living underground, hunted by Beastmen in giant Gunmen. Later
+    the Anti-Spirals threaten to destroy all life that evolves too far, on a scale up to whole
+    galaxies. Willpower is literally power here.
+  locations:
+  - name: Giha Village
+    cost: -5
+    text: You appear in Giha Village, an underground village where Simon and Kamina dig. Its
+      people fear the surface and the earthquakes.
+  - name: Dai-Gurren
+    cost: 5
+    text: You appear aboard the Dai-Gurren, the battleship of Team Dai-Gurren. They welcome
+      any fighter with guts.
+  - name: Kamina City
+    cost: 10
+    text: You appear in Kamina City, the capital humanity built after the fall of the Spiral
+      King. It is peaceful, for now.
+  - name: Teppelin
+    cost: -25
+    text: You appear in Teppelin, the capital of the Spiral King Lordgenome. His Beastmen
+      armies and Gunmen guard it.
+  - name: Anti-Spiral Homeworld
+    cost: -40
+    text: You appear on the home of the Anti-Spirals. They will destroy you and everything
+      near you.
+
+- title: Guyver
+  category: scifi
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/f/ff/Guyver_Viz-Manga_Volume1.jpg
+  origin_of_powers: 'Alien bioweapon technology left by the Creators: Guyver Units and Zoanoid
+    transformation.'
+  major_threats: Chronos Corporation, Zoanoids, Zoalords, Archanfel, the returning Creators.
+  major_powers: Chronos and its Zoalords, the Guyvers, Sho Fukamachi, Richard Guyot and Archanfel,
+    the Creators.
+  super_abilities: Bio-armor, high-frequency blades, pressure cannons, Mega Smasher, monster
+    transformation.
+  note: Chronos Corporation secretly turns humans into Zoanoid monsters and works to rule
+    the world, and it soon succeeds. Anyone with Guyver technology or similar power becomes
+    Chronos's top target.
+  locations:
+  - name: Chronos Japan Branch
+    cost: -20
+    text: You appear in the Chronos Japan Branch, where Zoanoids are made and Zoalords command.
+      Anyone with Guyver technology is a target.

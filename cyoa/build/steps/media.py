@@ -2,6 +2,7 @@
 
 from os import makedirs
 
+from PIL import Image
 from rich.progress import Progress
 
 from cyoa.build.errors import BuildError
@@ -9,6 +10,7 @@ from cyoa.build.registry import StepHandler, StepResult
 from cyoa.ops.media import (
   download_external_image,
   extract_embedded_image,
+  fit_image,
   list_all_images,
   optimize_embedded_image,
   optimize_file_image,
@@ -286,3 +288,67 @@ class MediaCleanStep(StepHandler):
 
     message = f"Deleted {deleted_count} unreferenced image files"
     return StepResult(success=True, message=message)
+
+
+class MediaFitStep(StepHandler):
+  """Bring the stored pictures of some objects to one aspect ratio."""
+
+  step_type = "media.fit"
+
+  def execute(self, context, params):
+    """Fit the pictures of objects whose id starts with a prefix.
+
+    Pictures in a row show at their own ratio, so a row mixing portraits and
+    landscapes has pictures of every height. Fitting leaves nothing out: the
+    picture is centered and the sides show it blurred (see fit_image). A picture
+    that already has the ratio is left as it is, so a second build changes
+    nothing.
+
+    Args:
+      context: Build context containing project data
+      params: Must contain "export_dir", "export_url", "aspect" ([width, height])
+              and "prefixes" (object id prefixes); optional "max_dim"
+
+    Returns:
+      StepResult with the number of pictures fitted
+    """
+    for name in ("export_dir", "export_url", "aspect", "prefixes"):
+      if name not in params:
+        raise BuildError(f"media.fit step requires '{name}' parameter")
+
+    export_dir = context.work_dir / params["export_dir"]
+    export_url = params["export_url"]
+    aspect_w, aspect_h = params["aspect"]
+    prefixes = tuple(params["prefixes"])
+    max_dim = tuple(params["max_dim"]) if params.get("max_dim") else None
+
+    fitted = kept = errors = 0
+    for image_info in list_all_images(context.project):
+      if not (image_info.obj_id or "").startswith(prefixes) or image_info.style_prop:
+        continue
+      url = image_info.image_data or ""
+      if not (image_info.image_is_url and url.startswith(export_url)):
+        continue
+      path = export_dir / url.removeprefix(export_url).strip("/")
+      if not path.is_file():
+        continue
+      try:
+        with Image.open(path) as image:
+          result = fit_image(image, aspect_w / aspect_h, max_dim)
+        if result is None:
+          kept += 1
+          continue
+        if path.suffix == ".webp":
+          result.save(path, format="webp", lossless=False, quality=100, method=4)
+        else:
+          result.save(path)
+        fitted += 1
+      except OSError as error:
+        errors += 1
+        context.console.log(f"[red]Error fitting {image_info.object_id}: {error}")
+
+    return StepResult(
+      success=errors == 0,
+      message=f"Fitted {fitted} pictures to {aspect_w}:{aspect_h}, "
+      f"{kept} already fit, {errors} errors",
+    )

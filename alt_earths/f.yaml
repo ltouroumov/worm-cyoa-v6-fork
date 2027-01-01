@@ -1,0 +1,667 @@
+# Alternate Earths added by the build (step "Alternate Earths", earths.build).
+#
+# Each entry becomes an Alternate Earth in the row of its category, sorted in with
+# the ones made in the editor. The build rebuilds them every run, so edit them here,
+# not in the editor. A world with the same title made in the editor wins: its entry
+# here is skipped.
+#
+#   title: the world's name; drawbacks and characters of a franchise link to it by
+#          this name
+#   category: the id of a category from alt_earth_categories.yaml (scifi, fantasy, ...)
+#   cost: CP, positive costs points (safe worlds), negative gives points (deadly
+#         worlds): -60, -40, -30, -25, -20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30
+#   image: an image URL; the build downloads it once into images/ (delete the stored
+#          obj-Earth--<Name>.webp to download it again)
+#   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
+
+- title: F.E.A.R.
+  category: horror
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/1/15/FEAR_DVD_box_art.jpg
+  origin_of_powers: Psychic power from the Origin and Perseus projects.
+  major_threats: Alma Wade, Paxton Fettel, Replica soldiers, Armacham black ops, psychic manifestations.
+  major_powers: Armacham Technology Corporation, the F.E.A.R. team, the U.S. military.
+  note: A near-future Fairport where Alma Wade's psychic rage has been unleashed. Replica
+    clone soldiers and nightmare visions fill the streets. You may choose when you arrive.
+  locations:
+  - name: Armacham Headquarters
+    cost: -15
+    text: You appear in the Armacham Technology Corporation headquarters, full of Replica
+      soldiers, security guards and dangerous secrets.
+  - name: Origin Facility
+    cost: -25
+    text: You appear at the Origin Facility, where Alma Wade was imprisoned, and the core
+      of her psychic rage.
+  - name: Auburn District
+    cost: -20
+    text: You appear in the Auburn District of Fairport, destroyed and haunted by Alma's power.
+
+- title: Fable - The Lost Chapters
+  category: fantasy
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/5/5b/Fablebox.jpg
+  origin_of_powers: Will, strength and skill, often from the Heroes' Guild.
+  major_threats: Jack of Blades, the Court, bandits, balverines, hobbes, trolls.
+  major_powers: The Heroes' Guild, the Archon's bloodline, Bowerstone, the Court.
+  note: Albion is a fairy-tale land of heroes, villages and monsters. Your deeds shape your
+    reputation and body. Jack of Blades seeks the Sword of Aeons.
+  locations:
+  - name: Heroes' Guild
+    cost: 10
+    text: You appear at the Heroes' Guild, where young heroes are trained in combat, skill
+      and Will.
+  - name: Bowerstone
+    cost: 5
+    text: You appear in Bowerstone, the largest town in Albion, lively and relatively safe,
+      with shops and taverns.
+  - name: Oakvale
+    cost: 3
+    text: You appear in Oakvale, a peaceful village by the sea, quiet unless bandits are on
+      the prowl.
+  - name: Darkwood
+    cost: -10
+    text: You appear in Darkwood, a dark forest full of bandits, hobbes and balverines.
+  - name: Bargate Prison
+    cost: -15
+    text: You appear in Bargate Prison, a cruel prison where inmates are tortured and forgotten.
+  - name: Northern Wastes
+    cost: -15
+    text: You appear in the Northern Wastes, an icy land of deadly beasts, mysteries and Jack's
+      followers.
+
+- title: Factorio & Satisfactory
+  category: scifi
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/0/08/Factorio_cover.png
+  origin_of_powers: Industrial technology, automation, and alien artifacts.
+  major_threats: Biters, spitters, and hostile alien fauna.
+  major_powers: FICSIT Inc., the engineers, the hostile natives.
+  note: You arrive as a pioneer on an alien planet with a toolkit. Build factories, mine resources
+    and fight the local wildlife. You may choose either world.
+  locations:
+  - name: Grass Fields
+    cost: 3
+    text: You appear in the Grass Fields, the gentlest of the pioneer landing zones, with
+      easy resources close by and little dangerous wildlife. It is the best place to get a
+      first factory running in peace.
+  - name: Dune Desert
+    cost: -5
+    text: You appear in the Dune Desert, a harsh landing zone of sand and rock where water
+      is scarce and good resource nodes are far apart. Building anything here takes patience
+      and long conveyor lines.
+
+- title: Fafner In The Azure
+  category: scifi
+  cost: -25
+  image: https://upload.wikimedia.org/wikipedia/en/2/24/Fafner_DVD1.jpg
+  origin_of_powers: Festum biology and the Fafner mecha.
+  major_threats: The Festum, assimilation, the Neo UN and Human Army.
+  major_powers: Tatsumiya Island, the Neo UN, the Festum, Azure Festum.
+  note: Earth is being assimilated by the Festum, alien silicon life that absorbs minds. Tatsumiya
+    Island hides the last Fafners. You may choose which season to start in.
+  locations:
+  - name: Tatsumiya Island
+    cost: 10
+    text: You appear on Tatsumiya Island, a quiet island hidden from the Festum and the Neo
+      UN alike. Beneath it lies Alvis, the fortress that builds and pilots the last Fafners,
+      and its people may recruit you once they learn what you can do.
+
+- title: Fairly Odd Parents
+  category: lighthearted
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/thumb/5/55/The_Fairly_OddParents_logo.svg/500px-The_Fairly_OddParents_logo.svg.png
+  origin_of_powers: Fairy magic, granted through wands and rules.
+  major_threats: Anti-Fairies, Pixies, the Darkness, Vicky.
+  major_powers: Fairy World, Jorgen Von Strangle, Pixies, Anti-Fairies.
+  note: A cartoon world where fairy godparents grant wishes. Magic is bound by Da Rules. It
+    is mostly safe.
+  locations:
+  - name: Dimmsdale
+    cost: 3
+    text: You appear in Dimmsdale, the ordinary suburban town where Timmy Turner lives with
+      his fairy godparents. Magic mishaps and eccentric neighbors are common, but real danger
+      is rare.
+  - name: Fairy World
+    cost: 10
+    text: You appear in Fairy World, the floating cloud realm where fairies live, work and
+      draw their magic. Jorgen Von Strangle enforces Da Rules here, so behave yourself around
+      the wands.
+  - name: Abracatraz
+    cost: -10
+    text: You appear inside Abracatraz, the magical prison that holds the most dangerous villains
+      of the fairy world. Getting out without help from the inmates or the guards will not
+      be easy.
+
+- title: 'FAITH: The Unholy Trinity'
+  category: horror
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/8/8d/Faith_cover.jpg
+  origin_of_powers: Faith and exorcism versus demonic possession.
+  major_threats: Demons, possessed people, cultists.
+  major_powers: The church, the demonic cult, the Martin family's haunted legacy.
+  note: A 1980s American backwoods town during the Satanic Panic, where possessions and demonic
+    cults are real. Your faith and a crucifix may save you.
+  locations:
+  - name: Martin House
+    cost: -15
+    text: You appear at the Martin house, the abandoned home in the woods where the Martin
+      family's possession began. Whatever was unleashed here still waits in its halls.
+
+- title: Fallen London
+  category: urban
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/Fallen_London_promotional.jpeg
+  origin_of_powers: The Correspondence, the Neath, and strange alchemy.
+  major_threats: Devils of Hell, the Masters of the Bazaar, Mr Eaten, the Judgements.
+  major_powers: The Masters of the Bazaar, Hell, the Admiralty, the Revolutionaries.
+  note: London has been stolen into a vast cave beneath the earth. Death is rarely permanent,
+    but madness is common. Everything is for sale.
+  locations:
+  - name: New Newgate Prison
+    cost: -10
+    text: You appear in a cell in New Newgate Prison, where most newcomers to the Neath begin
+      their stay. Escaping is expected, but the guards, the rats and your fellow prisoners
+      will all want something from you.
+  - name: Veilgarden
+    cost: 3
+    text: You appear in Veilgarden, the bohemian quarter of poets, artists and gardens of
+      strange flowers. It is a comfortable place to make friends and connections, if you can
+      avoid the absinthe-soaked intrigues.
+  - name: Spite
+    cost: -5
+    text: You appear in Spite, the crooked district of thieves, urchins and rooftop chases.
+      Opportunities abound for the light-fingered, and so do knives in the dark.
+  - name: The Forgotten Quarter
+    cost: -10
+    text: You appear in the Forgotten Quarter, the ruined district of older cities the Bazaar
+      once stole. Treasure hunters dig here for relics among tomb-colonists, cultists and
+      things best left buried.
+  - name: The Shuttered Palace
+    cost: 10
+    text: You appear within the Shuttered Palace, where the grieving Empress holds her court.
+      Patronage here can open doors across London, but courtly intrigue has ruined more than
+      one careless guest.
+  - name: The Brass Embassy
+    cost: -15
+    text: You appear at the Brass Embassy, the outpost of Hell in London. Its devils are courteous
+      and generous, and they are very interested in buying your soul.
+
+- title: Farscape
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/5/50/Farscape_Logo.jpg
+  origin_of_powers: Advanced alien biology and technology, wormholes.
+  major_threats: Peacekeepers, Scarrans, bounty hunters, Scorpius.
+  major_powers: Peacekeepers, Scarran Empire, Luxans, Nebari.
+  note: The Uncharted Territories, a lawless region of space where humans are unknown and
+    look like weak Sebaceans. The Peacekeepers and Scarrans edge toward open war over wormhole
+    technology. You may arrive aboard Moya.
+  locations:
+  - name: Moya
+    cost: 5
+    text: You appear aboard Moya, a living Leviathan ship crewed by a band of escaped prisoners.
+      It is home and transport, but the Peacekeepers are always hunting it.
+  - name: Peacekeeper Command Carrier
+    cost: -20
+    text: You appear aboard a Peacekeeper Command Carrier, a colossal warship full of soldiers
+      who will treat an unknown species as a prisoner or a specimen.
+  - name: Gammak Base
+    cost: -25
+    text: You appear in the Gammak Base, the hidden Peacekeeper research station where Scorpius
+      conducts his wormhole experiments. Anything unusual about you will make you his next
+      subject.
+  - name: Katratzi
+    cost: -30
+    text: You appear in Katratzi, a Scarran stronghold and one of the Empire's most secret
+      bases. The Scarrans who guard it torture and kill intruders without hesitation.
+
+- title: 'Fate: The Winx Saga'
+  category: urban
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/commons/1/10/Fate_The_Winx_Saga_Logo.png
+  origin_of_powers: Fairy magic tied to the elements.
+  major_threats: Burned Ones, Blood Witches, Rosalind.
+  major_powers: Alfea College, the Specialists, Solaria.
+  note: The Otherworld, home to fairies and specialists, separated from the human world. Alfea
+    teaches young fairies. Burned Ones lurk.
+  locations:
+  - name: Alfea College
+    cost: 10
+    text: You appear at Alfea College, the school that trains young fairies to control their
+      magic and Specialists to fight. It is protected by the Barrier and by its powerful headmistress.
+  - name: Beyond the Barrier
+    cost: -10
+    text: You appear in the woods beyond Alfea's Barrier, where the Burned Ones hunt anything
+      that moves. Getting back to safety will be a race.
+
+- title: Fear & Hunger
+  category: horror
+  cost: -60
+  image: https://upload.wikimedia.org/wikipedia/en/6/69/Fear_%26_Hunger.jpg
+  origin_of_powers: Old gods, new gods, rituals and dark magic.
+  major_threats: Gro-goroth, Sylvian, Rher, Vinushka, the God of the Depths, those seeking
+    to become New Gods, cultists, ghouls and monstrous abominations.
+  major_powers: The old gods, the would-be New Gods, the kingdom of Rondon, the city of Prehevil.
+  note: A grimdark low-fantasy world where cruel old gods feed on suffering and mortals scheme
+    to ascend as new gods. Mutilation, disease and madness are everyday dangers, and the Dungeons
+    of Fear and Hunger devour almost everyone who enters. Survival is in serious doubt.
+  locations:
+  - name: Prehevil
+    cost: -20
+    text: You appear in Prehevil during the festival of Termina, as the moon watches and the
+      city's strangers begin killing each other to ascend. Few will be alive in three days.
+  - name: The Dungeons of Fear and Hunger
+    cost: -30
+    text: You appear inside the Dungeons of Fear and Hunger beneath Rondon, a maze of cultists,
+      abominations and cruel traps. Almost no one who enters ever leaves.
+
+- title: Final Fantasy VI
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg
+  origin_of_powers: Magic from Espers, Magitek, and summoned spirits.
+  major_threats: Kefka Palazzo, the Gestahlian Empire, monsters.
+  major_powers: The Empire, the Returners, Figaro, the Espers.
+  note: A world where magic returns through Espers. Kefka becomes a god and ruins the world.
+    You may arrive before or after the collapse.
+  locations:
+  - name: Narshe
+    cost: 0
+    text: You appear in Narshe, a cold mining town where a frozen Esper was just discovered.
+      The Empire is coming for it, and the town guards trust no outsiders.
+  - name: Figaro Castle
+    cost: 10
+    text: You appear at Figaro Castle, the desert kingdom of King Edgar, who officially allies
+      with the Empire while secretly aiding the Returners. Its machinists and its ability
+      to burrow under the sand make it a safe haven.
+  - name: Returners' Hideout
+    cost: 5
+    text: You appear in the Returners' Hideout, the secret mountain base of the rebellion
+      against the Empire. Banon and his followers welcome anyone willing to fight.
+  - name: Zozo
+    cost: -5
+    text: You appear in Zozo, the rain-soaked town of thieves and liars. Nobody here tells
+      the truth, and everyone is after your purse.
+  - name: Vector
+    cost: -15
+    text: You appear in Vector, the Imperial capital, home to the Magitek Research Facility
+      where Espers are drained for power. Magic users are exactly what the Empire wants to
+      capture.
+  - name: Kefka's Tower
+    cost: -40
+    text: You appear in Kefka's Tower, the monstrous spire from which the mad god rules the
+      ruined world. Its halls are full of his strongest servants, and his Light of Judgment
+      falls on anything that displeases him.
+
+- title: Final Fantasy XIII
+  category: fantasy
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/4/47/Final_Fantasy_XIII_EU_box_art.jpg
+  origin_of_powers: fal'Cie and l'Cie bonds, crystals and magic.
+  major_threats: fal'Cie, Sanctum, PSICOM, Cie'th.
+  major_powers: Cocoon's Sanctum, Gran Pulse, the l'Cie.
+  note: A world of Cocoon and Gran Pulse ruled by fal'Cie. Becoming l'Cie means fulfilling
+    a Focus or turning into Cie'th.
+  locations:
+  - name: Eden
+    cost: 5
+    text: You appear in Eden, the capital of Cocoon and seat of the Sanctum. Its citizens
+      live in comfort, but the Sanctum watches closely for anyone touched by Pulse.
+  - name: Palumpolum
+    cost: 3
+    text: You appear in Palumpolum, one of Cocoon's largest and most prosperous cities. Life
+      is comfortable, though PSICOM patrols hunt fugitives in its streets.
+  - name: Bodhum
+    cost: -10
+    text: You appear in the seaside town of Bodhum just as a Pulse Vestige is found nearby.
+      The Sanctum is about to Purge the entire population to Pulse.
+  - name: Pulse Vestige
+    cost: -20
+    text: You appear inside the Pulse Vestige, home of a Pulse fal'Cie. Anyone who enters
+      risks being branded a l'Cie with an unknown Focus.
+  - name: Archylte Steppe
+    cost: -15
+    text: You appear on the Archylte Steppe, the vast plains of Gran Pulse, roamed by enormous
+      beasts that dwarf anything on Cocoon. There is no civilization nearby to help you.
+
+- title: Final Fantasy XIV
+  category: fantasy
+  cost: -5
+  image: https://upload.wikimedia.org/wikipedia/en/a/a1/Final_Fantasy_XIV%2C_A_Realm_Reborn_box_cover.jpg
+  origin_of_powers: Aether, the Echo, crystals, primal summoning, Allagan and Garlean technology
+  major_threats: The Ascians, primals and their tempered followers, the Garlean Empire, Dravanian
+    dragons, voidsent, the Final Days
+  major_powers: Grand Companies of Eorzea, the Scions of the Seventh Dawn, the Garlean Empire,
+    the Ascians, the great wyrms, the Twelve
+  super_abilities: Aetherial magic (black, white, summoner and more), combat jobs, the Echo,
+    limit breaks
+  note: You arrive on Hydaelyn shortly before the events of A Realm Reborn. Primals are summoned
+    by desperate beastmen and can temper the minds of anyone without the Blessing of Light.
+    The Ascians work behind the scenes toward a world-ending Rejoining, so expect to be drawn
+    into their plans if you show real power.
+  locations:
+  - name: Limsa Lominsa
+    cost: 5
+    text: You appear in Limsa Lominsa, the island city-state of sailors and former pirates
+      led by Admiral Merlwyb. Its Adventurers' Guild welcomes newcomers, though the Kobolds
+      and Sahagin threaten its shores.
+  - name: Gridania
+    cost: 5
+    text: You appear in Gridania, the forest city-state that lives by the will of the elementals
+      of the Black Shroud. Its people are wary of outsiders, but the Conjurers' Guild can
+      teach healing magic.
+  - name: Ul'dah
+    cost: 3
+    text: You appear in Ul'dah, the wealthy desert city-state ruled by merchants and the Syndicate.
+      Gil opens every door here, and the poor are left to fend for themselves.
+  - name: The Waking Sands
+    cost: 10
+    text: You appear at the Waking Sands, the headquarters of the Scions of the Seventh Dawn
+      in Vesper Bay. Minfilia and the Scions will recognize the Echo or any great power in
+      you and offer their guidance.
+  - name: Ishgard
+    cost: -5
+    text: You appear in Ishgard, the closed holy city locked in a thousand-year war with Nidhogg's
+      dragons. Outsiders are distrusted, and the heretics and the Inquisition are both dangerous.
+  - name: Castrum Meridianum
+    cost: -20
+    text: You appear in Castrum Meridianum, the Garlean Empire's great stronghold in Eorzea.
+      The Empire's legions and its ancient weapons will treat you as a spy.
+
+- title: Final Fantasy XVI
+  category: fantasy
+  cost: -15
+  image: https://upload.wikimedia.org/wikipedia/en/0/00/Final_Fantasy_XVI_cover_art.png
+  origin_of_powers: Mothercrystals, Bearers' innate magic, Dominants channeling the Eikons,
+    Ultima and the Akashic
+  major_threats: The Blight, warring nations, Eikon battles, Ultima and his Akashic, the cruelty
+    of the Bearer slave system
+  major_powers: The Grand Duchy of Rosaria, the Holy Empire of Sanbreque, the Iron Kingdom,
+    the Kingdom of Waloed, the Dhalmekian Republic, the Crystalline Dominion, Cid's Hideaway
+  super_abilities: Elemental magic, Eikon transformation, priming
+  note: Valisthea is a dying continent where the Blight spreads as the Mothercrystals drain
+    the land, and nations wage war over what remains. Bearers born with magic are branded
+    and enslaved, so using magic openly will mark you as one. Dominants are the living weapons
+    of their nations, and any clash between Eikons can level a city.
+  locations:
+  - name: Cid's Hideaway
+    cost: 10
+    text: You appear at Cid's Hideaway, the sanctuary for runaway Bearers and Dominants. Cid
+      and his people fight for a world where no one is branded for their magic.
+  - name: Rosalith Castle
+    cost: 5
+    text: You appear at Rosalith Castle, seat of the Grand Duchy of Rosaria, during the years
+      of peace before its fall. The Rosfield family rules here and the Phoenix watches over
+      the land.
+  - name: Oriflamme
+    cost: -5
+    text: You appear in Oriflamme, the capital of the Holy Empire of Sanbreque, where the
+      Emperor's court plots around its Dominants. Bearers here are property, and unusual power
+      invites scrutiny.
+  - name: The Kingdom of Waloed
+    cost: -20
+    text: You appear in Waloed, the brutal kingdom across the sea ruled by King Barnabas,
+      where Bearers are treated as disposable tools. Its armies are as merciless as its king.
+
+- title: Fire Force
+  category: urban
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/en/0/06/Fire_Force%2C_Volume_1.jpg
+  origin_of_powers: Pyrokinesis from Adolla Bursts, Adolla Links, Infernal transformation
+  major_threats: Infernals, the Evangelist and the White Clad, Haijima Industries' experiments,
+    the Great Cataclysm
+  major_powers: The Special Fire Force Companies, the Holy Sol Temple, the Tokyo Empire, Haijima
+    Industries, the Evangelist
+  super_abilities: First, Second and Third Generation pyrokinesis, Adolla Bursts
+  note: Tokyo is the last major city left after the Great Cataclysm, and any person may spontaneously
+    combust into a burning Infernal at any time. The Special Fire Force puts Infernals to
+    rest while the White Clad cult plots to recreate the Cataclysm. A strong pyrokinetic will
+    draw attention from both sides.
+  locations:
+  - name: Special Fire Force Company 8
+    cost: 10
+    text: You appear at the old church that serves as the base of Special Fire Force Company
+      8. Captain Obi and his team investigate the truth behind human combustion and welcome
+      capable newcomers.
+  - name: Asakusa
+    cost: 5
+    text: You appear in Asakusa, the old-fashioned district guarded by Company 7 and its captain
+      Shinmon Benimaru. Its residents take care of their own and respect strength.
+  - name: Haijima Industries
+    cost: -5
+    text: You appear at Haijima Industries, the powerful corporation behind much of Tokyo's
+      technology. It quietly studies and experiments on strong pyrokinetics.
+  - name: The Nether
+    cost: -20
+    text: You appear in the Nether, the old underground tunnels beneath Tokyo where the White
+      Clad hide and hunt. Infernals lurk in the dark, and the cult is always looking for new
+      candidates.
+  - name: Chinese Peninsula
+    cost: -25
+    text: You appear on the Chinese Peninsula, the wasteland outside Tokyo scorched by the
+      Great Cataclysm. Infernals roam freely and the Evangelist's forces operate in secret.
+
+- title: Firebreather
+  category: superhero
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/1/14/Firebreathertpb.jpg
+  origin_of_powers: Kaiju biology and the inheritance of kaiju parentage
+  major_threats: Belloc and other kaiju, the military, monster hunters, hostile kaiju factions
+  major_powers: The kaiju of the Monster Isles, Belloc, the US military, Duncan Rosenblatt
+  note: A world much like our own where giant monsters exist and occasionally rampage across
+    the land. Duncan, the half-kaiju son of Belloc, is trying to survive high school while
+    being pulled into his father's war. Anyone with unusual power will catch the eye of both
+    the government and the kaiju.
+  locations:
+  - name: Monster Isles
+    cost: -20
+    text: You appear on the Monster Isles, the homeland of the kaiju, where giant monsters
+      fight and rule. Humans are a curiosity or a snack here.
+
+- title: Fist Of The North Star
+  category: apocalypse
+  cost: -20
+  image: https://upload.wikimedia.org/wikipedia/en/c/ce/Fist_of_the_North_Star_1.png
+  origin_of_powers: 'Martial arts that manipulate the body''s pressure points and ki: Hokuto
+    Shinken, Nanto Seiken and other schools'
+  major_threats: Raoh and his army, the Holy Emperor Souther, raider gangs, warlords, tyrants
+    hoarding water and food
+  major_powers: Raoh (Ken-Oh), Kenshiro, the Nanto Six Sacred Stars, the Holy Emperor army,
+    the Gento Imperial Army
+  super_abilities: Hokuto Shinken, Nanto Seiken, Gento Koken, ki manipulation
+  note: The world is a wasteland after a nuclear war, where water and food are scarce and
+    the strong rule the weak. Masters of the deadly martial arts schools can cause a body
+    to explode from the inside with a touch. You arrive in the early days after the war, as
+    Kenshiro begins his journey.
+  locations:
+  - name: Village of Mamiya
+    cost: 3
+    text: You appear in Mamiya's village, a fortified farming settlement that defends itself
+      against raiders. Its people can use help and will shelter those who offer it.
+  - name: Southern Cross
+    cost: -15
+    text: You appear in Southern Cross, the city built by Shin of the Nanto Six Sacred Stars.
+      His gangs rule the streets with brutality.
+  - name: Holy Cross Mausoleum
+    cost: -20
+    text: You appear at the building site of the Holy Emperor Souther's great pyramid, where
+      enslaved children haul stone under the whip. Souther's army crushes anyone who resists.
+  - name: Cassandra
+    cost: -30
+    text: You appear in Cassandra, Raoh's prison city, where the strongest fighters are locked
+      away. Its jailers are as deadly as its inmates.
+
+- title: Forgotten Realms
+  category: fantasy
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/5/5e/Forgotten_Realms_-_Demon_Stone_Coverart.png
+  origin_of_powers: Arcane magic from the Weave, divine magic granted by gods, psionics, innate
+    magic of many races
+  major_threats: The Red Wizards of Thay, the Zhentarim, the Cult of the Dragon, drow, mind
+    flayers, liches, dragons, demons and devils
+  major_powers: The gods of Faerun, the Harpers, the Lords' Alliance, Waterdeep, Thay, Netheril's
+    remnants, Elminster and the Chosen of Mystra
+  super_abilities: Spellcasting, divine miracles, psionics
+  note: You arrive in Faerun on the world of Toril, a high fantasy setting full of adventurers,
+    dungeons and gods who walk the land. Danger is everywhere but so is opportunity, and adventuring
+    is an accepted profession. You may choose your starting year and region.
+  locations:
+  - name: Waterdeep
+    cost: 10
+    text: You appear in Waterdeep, the City of Splendors, the greatest city of the Sword Coast.
+      Its masked Lords, guilds and adventuring companies offer endless opportunity.
+  - name: Baldur's Gate
+    cost: 5
+    text: You appear in Baldur's Gate, the busy trade city of the Sword Coast. Its Flaming
+      Fist keeps a rough peace, and its underworld is ready to hire anyone.
+  - name: Neverwinter
+    cost: 5
+    text: You appear in Neverwinter, the Jewel of the North, a city of skilled crafters that
+      has known plague, war and volcanic ruin. Adventurers are always needed.
+  - name: Silverymoon
+    cost: 10
+    text: You appear in Silverymoon, the gem of the North, a city of scholars, bards and mages
+      protected by its mythal. Few places in Faerun are as welcoming.
+  - name: Candlekeep
+    cost: 15
+    text: You appear inside Candlekeep, the fortress library that holds the largest collection
+      of knowledge in Faerun. Its monks guard it fiercely, and its books can teach you almost
+      anything.
+  - name: Thay
+    cost: -20
+    text: You appear in Thay, ruled by the Red Wizards and the undead lich Szass Tam. Slaves
+      and the dead do the work, and foreign magic users are captured or killed.
+  - name: The Underdark
+    cost: -20
+    text: You appear in the Underdark, the vast cave network beneath Faerun filled with drow,
+      mind flayers, beholders and worse. Sunlight is a memory.
+  - name: Menzoberranzan
+    cost: -30
+    text: You appear in Menzoberranzan, the great drow city of the Underdark, ruled by the
+      priestesses of Lolth. Outsiders are slaves, sacrifices or entertainment.
+
+- title: Fossil Fighters
+  category: creatures
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/8/80/Fossil_Fighters_logo.png
+  origin_of_powers: Vivosaurs revived from fossils through cleaning and revival technology,
+    Dinaurian biology
+  major_threats: The BB Bandits, Guhnash, rogue Dinaurians, wild vivosaurs
+  major_powers: Vivosaur Island's Fighter Area, the Fossil Center, the Dinaurians, the top
+    Fossil Fighters
+  note: A cheerful world where people dig up fossils and revive them as vivosaurs to battle
+    in friendly competitions on Vivosaur Island. The BB Bandits cause trouble, and an ancient
+    alien threat lies beneath the island. You may choose which game you arrive in.
+  locations:
+  - name: Fossil Center
+    cost: 10
+    text: You appear at the Fossil Center on Vivosaur Island, where fossils are cleaned and
+      revived. The staff will gladly help a new Fossil Fighter get started.
+  - name: Greenhorn Plains
+    cost: 3
+    text: You appear on Greenhorn Plains, the gentle dig site where new Fossil Fighters find
+      their first fossils. Wild vivosaurs and BB Bandits are the worst you will meet here.
+
+- title: 'FTL: Faster Than Light'
+  category: scifi
+  cost: -10
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/FTL_Faster_Than_Light_Logo.svg/500px-FTL_Faster_Than_Light_Logo.svg.png
+  origin_of_powers: Advanced technology, alien biology, Zoltan energy and Mantis and Slug
+    psychic traits
+  major_threats: The Rebellion and its flagship, pirates, slavers, hostile alien patrols,
+    the Lanius
+  major_powers: The Galactic Federation, the Rebellion, the Engi, the Mantis, the Rockmen,
+    the Zoltan, the Slugs
+  note: The Federation is losing a civil war against the human-supremacist Rebellion, and
+    a single ship carries the data that could turn the tide. Space is full of pirates, slavers
+    and warring species, and the Rebel fleet sweeps sectors behind you. You may start aboard
+    the Kestrel or another ship.
+  locations:
+  - name: The Kestrel
+    cost: 5
+    text: You appear aboard the Kestrel, the Federation cruiser carrying data that could win
+      the war. Its small crew welcomes any help they can get.
+  - name: Zoltan Homeworlds
+    cost: 5
+    text: You appear in the Zoltan Homeworlds, the orderly sector of the energy-based Zoltan.
+      They are strict but fair, and their shields are the best in the galaxy.
+  - name: Mantis Homeworlds
+    cost: -15
+    text: You appear in the Mantis Homeworlds, home of the warlike Mantis. Their raiders board
+      and kill any ship they can catch.
+  - name: The Last Stand
+    cost: -30
+    text: You appear in the Last Stand, the final sector where the Federation fleet makes
+      its stand against the Rebel Flagship. Surviving the battle will take everything you
+      have.
+
+- title: Full Metal Panic
+  category: scifi
+  cost: 0
+  image: https://upload.wikimedia.org/wikipedia/en/d/d7/Lightfmpanic.jpg
+  origin_of_powers: Black Technology from the Whispered, Arm Slave mecha, the Lambda Driver
+  major_threats: Amalgam, terrorists, mercenaries, rogue Arm Slave pilots, Leonard Testarossa
+  major_powers: Mithril, Amalgam, the United States, the Soviet Union, the Whispered
+  super_abilities: Whispered knowledge, Lambda Driver
+  note: An alternate late 20th century where the Cold War never ended and giant Arm Slave
+    mecha dominate the battlefield. Hidden geniuses called Whispered unconsciously receive
+    knowledge of impossible technology, and secret organizations will kidnap or kill to control
+    them. You start in Japan near Jindai High School, around the time Sousuke is assigned
+    to protect Kaname.
+  locations:
+  - name: Jindai High School
+    cost: 5
+    text: You appear at Jindai High School in Tokyo, where Kaname Chidori studies and Sousuke
+      Sagara causes chaos. It is ordinary school life, with an occasional explosion.
+  - name: Tuatha de Danaan
+    cost: 15
+    text: You appear aboard the Tuatha de Danaan, Mithril's advanced submarine commanded by
+      Tessa Testarossa. You are in the safest place in the world, among some of its best soldiers.
+  - name: Merida Island
+    cost: 10
+    text: You appear on Merida Island, Mithril's secret base in the Pacific. Its soldiers
+      and Arm Slave pilots train here between missions.
+  - name: Helmajistan
+    cost: -20
+    text: You appear in Helmajistan, a war-torn country in Central Asia where guerrillas and
+      Soviet forces fight with Arm Slaves. Sousuke grew up on these battlefields.
+
+- title: Futurama
+  category: scifi
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Futurama_1999_logo.svg/500px-Futurama_1999_logo.svg.png
+  origin_of_powers: Technology of the year 3000, alien biology, occasional cosmic oddities
+  major_threats: Mom's Friendly Robot Company, the Brainspawn, the Omicronians, Zapp Brannigan's
+    incompetence, killer robots
+  major_powers: Earth's government, the Democratic Order of Planets (DOOP), MomCorp, Planet
+    Express, the Nibblonians
+  note: You arrive in New New York in the year 3000, a cheerful and absurd future where aliens,
+    robots and humans live together. Threats are frequent but rarely stick, and the world
+    bends toward comedy. Professor Farnsworth will gladly hire you, though the death rate
+    of his crews is high.
+  locations:
+  - name: Planet Express
+    cost: 10
+    text: You appear at Planet Express, Professor Farnsworth's delivery company. You are welcome
+      to join the crew, if you can survive the deliveries.
+  - name: Mars University
+    cost: 5
+    text: You appear at Mars University, where the Professor teaches and strange experiments
+      happen daily. Its students and scientists can help with almost anything.
+  - name: Old New York
+    cost: -5
+    text: You appear in Old New York, the ruined city beneath New New York, full of sewer
+      mutants and forgotten things. Getting back up to the surface is the first challenge.
+  - name: Robot Hell
+    cost: -15
+    text: You appear in Robot Hell, the fiery theme-park domain of the Robot Devil. He loves
+      deals, and no deal with him goes well.
+  - name: Omicron Persei 8
+    cost: -15
+    text: You appear on Omicron Persei 8, home of Lrrr and his giant Omicronians. They treat
+      humans as a snack and invade Earth when annoyed.
