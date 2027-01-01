@@ -42,6 +42,23 @@ steps:
       location_template: e0ejvo   # Shang Tu (Freedom Planet)
       open_all: SetOpen
 
+  # --- Crossover Companions: data files, sorted by type and by name of franchise ---
+  - name: "Crossover Companions"
+    uses: companions.build
+    with:
+      data: companions
+      categories: alt_earth_categories.yaml
+      tabs_row: v62t
+      all_button: AllCompanionSelection
+      template: glmbjt   # Nero (Devil May Cry)
+      image_dir: "${image_dir}"
+      image_url: "${image_url}"
+      # Tabs by the first letter of the franchise, next to the tabs by type;
+      # the ranges keep the ids of the letter tabs the companions had before
+      letters: [A-B, C-D, E-G, H, I-L, M, N-P, Q-R, S, T, U-Z]
+      # Companions a row should have: smaller letter ranges of a type share a row
+      min_objects: 12
+
   - name: "Fix image links"
     uses: patch
     with:
@@ -64,7 +81,8 @@ steps:
       max_dim: [1500, 1500]
       optimize_urls: true
 
-  # Pictures of the generated Alternate Earths: the same 5:3 as the others
+  # Pictures of the generated Alternate Earths and Crossover Companions: the same
+  # 5:3 as the others
   - name: "Fit generated pictures"
     uses: media.fit
     with:
@@ -72,7 +90,7 @@ steps:
       export_url: "${image_url}"
       aspect: [5, 3]
       max_dim: [1500, 900]
-      prefixes: ["Earth--"]
+      prefixes: ["Earth--", "Comp--"]
 
   - name: "Clean orphan images"
     uses: media.clean
@@ -100,12 +118,6 @@ steps:
   - name: "Sort paged sections"
     uses: rows.sort
     with: { config: balance.yaml }
-
-  - name: "Flag misplaced companions"
-    uses: patch
-    with:
-      patches:
-        - cyoa.patch:FlagMisplacedCompanions
 
   - name: "Balance Rows"
     uses: rows.balance

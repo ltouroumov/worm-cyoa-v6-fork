@@ -46,6 +46,101 @@ categories:
 default: other
 
 # Worlds made in the editor, by object id
+
+# Category of each Crossover Companion franchise that has no Alternate Earth of the
+# same name (build step "Crossover Companions", companions.build). A companion goes
+# under the category of the Alternate Earth named like its franchise, or of the
+# franchise listed here; otherwise under the default.
+franchises:
+  scifi:
+    - "BioShock 2"
+    - "BioShock Infinite"
+    - "DOOM"
+    - "Gundam 00"
+    - "Jovem Nerd Cyberpunk RPG"
+    - "Mega Man"
+    - "Neon Genesis Evangelion"
+    - "Transformers Animated"
+    - "WALL‑E"
+    - "Warhammer: 40k"
+  fantasy:
+    - "A Practical Guide to Evil"
+    - "Black Souls"
+    - "ChronoArk"
+    - "D&D"
+    - "Dark Souls III"
+    - "Final Fantasy"
+    - "Fullmetal Alchemist"
+    - "League of Legends"
+    - "Legend of Zelda: Breath of the Wild"
+    - "Legend of Zelda: Hyrule Warriors"
+    - "Legend of Zelda: Majora's Mask"
+    - "Legend of Zelda: Twilight Princess"
+    - "Magic: The Gathering"
+    - "Nanoha: Gears of Destiny"
+    - "She-Ra 2018"
+    - "Shinza Bansho"
+    - "Tower of God"
+  superhero:
+    - "Ben 10"
+    - "Ben 10: Omniverse"
+    - "DC Comics: Frequency by Cryptocism"
+    - "Fallen Hero Series"
+    - "inFAMOUS: First Light"
+    - "Invincible"
+    - "Marvel"
+    - "Super String Universe: Terror Man"
+  urban:
+    - "Hades II"
+    - "High School DxD"
+    - "High School DxD: Junior"
+    - "JoJo's Bizarre Adventure"
+    - "Jujutsu Kaisen Modulo"
+    - "Percy Jackson"
+    - "Persona 3"
+    - "Persona 3 FES: The Answer"
+    - "Persona 3 Portable"
+    - "Persona 4"
+    - "Persona 4 Arena"
+    - "Persona 4 Golden"
+    - "Persona 5"
+    - "Persona 5 Royal"
+    - "Persona 5 Strikers"
+    - "Persona 5 Tactica"
+  horror:
+    - "Five Nights at Freddy's: Fazbear Frights"
+    - "Ghostface VS"
+    - "Good Burger - Horror of the Old Gods"
+    - "Resident Evil/Biohazard"
+    - "Scarlet Hollow"
+    - "Sucker for Love"
+    - "The NOexistenceN of you AND me"
+  apocalypse:
+    - "NieR"
+    - "NieR/NieR: Automata"
+  isekai:
+    - "Mushoku Tensei"
+    - "Overlord"
+  lighthearted:
+    - "Disney"
+    - "Hazbin Hotel"
+    - "Helluva Boss"
+    - "Hololive"
+    - "Super Mario"
+    - "Yu-Gi-Oh! 5D's"
+    - "Yu-Gi-Oh! GX"
+  other:
+    - "Composite"
+    - "Evade the Hero and Flee"
+    - "His Soul is Marching On"
+    - "Homestuck"
+    - "Lt Ouroumov's Worm CYOA V17"
+    - "Plaything"
+    - "Snapcube Fan Dub"
+    - "SomacGuffin"
+    - "The Black Serpent"
+    - "VOCALOID"
+
 earths:
   scifi:
     - "ijct"  # Aliens vs Predator
