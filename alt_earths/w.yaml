@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: WALL-E
   category: scifi
@@ -27,6 +32,16 @@
     aboard the starliner Axiom, cared for entirely by robots. The real danger is the ship's
     autopilot, which is under orders never to return home. You may start on Earth with WALL-E
     or aboard the Axiom.
+  locations:
+  - name: The Axiom
+    cost: 5
+    text: You appear aboard the Axiom, the Buy n Large starliner where humanity drifts in
+      comfort. Robots handle everything, and AUTO watches for anything that threatens its
+      orders.
+  - name: WALL-E's Truck
+    cost: 0
+    text: You appear at WALL-E's home, a truck full of the treasures he has saved from the
+      trash of an abandoned Earth. You have a robot friend, a cockroach and a planet of garbage.
 
 - title: War of the Worlds
   category: scifi
@@ -40,6 +55,11 @@
   note: Victorian England, at the start of the Martian invasion. Cylinders land around London
     and tripods burn everything in their path while human armies are swept aside. The Martians
     will die of Earth's bacteria in a few weeks, if you can survive that long.
+  locations:
+  - name: Horsell Common
+    cost: -20
+    text: You appear on Horsell Common in Surrey, where the first Martian cylinder has landed.
+      Curious crowds gather around the pit, and the heat ray is about to emerge.
 
 - title: Warehouse 13
   category: urban
@@ -55,6 +75,15 @@
     and "snag, bag and tag" before they cause disasters. Most of the world is ordinary, but
     any old object might carry a curse. Joining the Warehouse is easy for someone with unusual
     talents.
+  locations:
+  - name: Warehouse 13
+    cost: 10
+    text: You appear inside Warehouse 13, among endless shelves of artifacts. Artie and the
+      agents will recruit you, once they are sure you have not touched anything.
+  - name: Leena's Bed and Breakfast
+    cost: 5
+    text: You appear at Leena's bed and breakfast in Univille, where the Warehouse agents
+      live. It is warm, safe and full of people who know about artifacts.
 
 - title: Wheel Of Time
   category: fantasy
@@ -69,6 +98,37 @@
   note: The Age is ending and the Last Battle approaches. A male channeler risks madness from
     the tainted half of the Source, and Aes Sedai and Seanchan alike will try to control any
     channeler they find. You may choose when in the series you arrive.
+  locations:
+  - name: White Tower
+    cost: 5
+    text: You appear in the White Tower of Tar Valon, the seat of the Aes Sedai. A woman who
+      can channel will be trained here, and a man who can channel will be gentled.
+  - name: Emond's Field
+    cost: 0
+    text: You appear in Emond's Field in the Two Rivers, a quiet farming village. It will
+      not stay quiet for long, as the Dark One's forces are coming for the young men living
+      here.
+  - name: Black Tower
+    cost: -5
+    text: You appear at the Black Tower, where the Asha'man train men to channel as weapons.
+      The power is real, the madness is too, and not every Asha'man is loyal to the Dragon.
+  - name: Aiel Waste
+    cost: -15
+    text: You appear in the Aiel Waste, a harsh desert where the Aiel clans live by ji'e'toh.
+      Outsiders who wander in rarely leave.
+  - name: Ebou Dar
+    cost: -15
+    text: You appear in Ebou Dar under Seanchan rule. Any woman who can channel is collared
+      as a damane, and the Seanchan are always watching.
+  - name: Shadar Logoth
+    cost: -30
+    text: You appear in the ruins of Shadar Logoth, a dead city consumed by Mashadar. The
+      fog kills anything it touches, and the evil of the place taints everything taken from
+      it.
+  - name: Shayol Ghul
+    cost: -40
+    text: You appear at Shayol Ghul in the Blight, where the Dark One's prison touches the
+      world. The Forsaken, Myrddraal and Trollocs gather here.
 
 - title: White Knight Chronicles
   category: fantasy
@@ -82,6 +142,11 @@
   note: A fantasy land where the Magi seek the ancient Incorruptus to restore the lost Yshrenian
     Empire. Whoever bonds with a knight can transform into a towering armored giant, and becomes
     a target for everyone who wants one.
+  locations:
+  - name: Balandor
+    cost: 5
+    text: You appear in the kingdom of Balandor, home of the White Knight. It is a peaceful
+      place for now, though the Magi are about to attack it.
 
 - title: Willy Wonka
   category: lighthearted
@@ -95,6 +160,12 @@
   note: A whimsical version of our world where a reclusive genius makes candy that does impossible
     things. Danger mostly comes to the rude and greedy. You may arrive in time for the Golden
     Ticket tour.
+  locations:
+  - name: Wonka's Chocolate Factory
+    cost: 10
+    text: You appear inside Willy Wonka's chocolate factory, among chocolate rivers, edible
+      gardens and working Oompa-Loompas. Behave politely and you may find a wonderful future
+      here.
 
 - title: Wings of Fire
   category: fantasy
@@ -108,6 +179,29 @@
   note: A continent ruled by tribes of intelligent dragons, where humans are small "scavengers"
     seen as pests or prey. Expect to be eaten unless you look or act like a dragon. You may
     arrive during the war or later at Jade Mountain.
+  locations:
+  - name: Jade Mountain Academy
+    cost: 10
+    text: You appear at Jade Mountain Academy, the school where young dragons of every tribe
+      learn to live together. The dragonets of destiny run it and protect their students.
+  - name: Rainforest Kingdom
+    cost: 3
+    text: You appear in the Rainforest Kingdom, home of the friendly and lazy RainWings. It
+      is one of the safest places in Pyrrhia, though they will keep you as a pet if they notice
+      you.
+  - name: Kingdom of Sand
+    cost: -5
+    text: You appear in the Kingdom of Sand, the desert home of the SandWings and the heart
+      of their succession war. Three sisters fight for the throne, and armies cross the dunes.
+  - name: Sky Kingdom
+    cost: -10
+    text: You appear in the Sky Kingdom, in the mountains of the SkyWings. Queen Scarlet has
+      her prisoners fight to the death in her arena for entertainment.
+  - name: Night Kingdom
+    cost: -20
+    text: You appear on the volcanic island where the NightWings hide their kingdom. They
+      are secretive, the volcano is failing, and outsiders who learn their secrets do not
+      leave.
 
 - title: Wiseman’s Grandchild
   category: isekai
@@ -121,6 +215,15 @@
   note: A comfortable fantasy kingdom where a reincarnated boy turns magic upside down with
     knowledge from modern Earth. Demons threaten neighboring nations, but powerful heroes
     are on your side. Strong magic gets the attention of royalty quickly.
+  locations:
+  - name: Earlshide Royal Academy
+    cost: 10
+    text: You appear at the Earlshide Royal Academy, the kingdom's best school of magic. Shin
+      and his friends study here, and a strong mage will rise quickly.
+  - name: Merlin's Forest Home
+    cost: 5
+    text: You appear at the forest home of Merlin Wolford, the Wiseman, where he raised Shin.
+      Merlin and Melinda are the strongest teachers in the kingdom.
 
 - title: Witchblade
   category: urban
@@ -149,6 +252,19 @@
   note: Mikado City is a front line against invaders from other worlds who open Gates to attack
     and to steal humans with high Trion. Border runs ranked squads that train and fight with
     Triggers. High Trion makes you both valuable and a target.
+  locations:
+  - name: Border Headquarters
+    cost: 10
+    text: You appear at Border Headquarters, the fortress in the middle of Mikado City's restricted
+      zone. Recruits with Trion are trained here and assigned to squads.
+  - name: Tamakoma Branch
+    cost: 5
+    text: You appear at the Tamakoma Branch, the small Border branch that is friendly to Neighbors.
+      Its agents are strong and welcoming to unusual recruits.
+  - name: Restricted Zone
+    cost: -10
+    text: You appear in the restricted zone of Mikado City, where Gates open without warning.
+      Trion soldiers come through here first, and Border is not always there in time.
 
 - title: Wuthering Waves
   category: scifi
@@ -161,3 +277,16 @@
   note: The world is rebuilding after the Lament, a catastrophe that reshaped Solaris-3 and
     filled it with Tacet Discords. Cities live with constant monster threats and Resonators
     defend them. The Fractsidus want to bring the Lament back.
+  locations:
+  - name: Jinzhou
+    cost: 5
+    text: You appear in Jinzhou, the walled city of Huanglong that holds the line against
+      Tacet Discords. Its Resonators defend it and it welcomes anyone who can help.
+  - name: Startorch Academy
+    cost: 10
+    text: You appear at Startorch Academy, where Resonators study the Lament and their own
+      powers. It offers protection and training, though its research interests many.
+  - name: Black Shores
+    cost: 5
+    text: You appear in the Black Shores, a mysterious organization on a secluded island.
+      They know more about the Lament than anyone else, and share it only when they choose.

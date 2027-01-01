@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: D.Gray-man
   category: urban
@@ -28,6 +33,24 @@
   note: An alternate late 19th century where the Millennium Earl turns the grieving into Akuma
     to end the world. Only Innocence can destroy Akuma, and the Black Order is not much kinder
     to its own members. You may arrive as Allen Walker joins the Order.
+  locations:
+  - name: Black Order Headquarters
+    cost: 5
+    text: You appear in the European Headquarters of the Black Order, the cliff-top fortress
+      where Exorcists live and train. It is well protected, though the Order's scientists
+      take a keen interest in anything unusual.
+  - name: Asia Branch
+    cost: 3
+    text: You appear in the Asia Branch of the Black Order, a hidden base under the guard
+      of Fo, its protective deity. It is quieter than Headquarters and no less curious.
+  - name: Noah's Ark
+    cost: -25
+    text: You appear aboard the Ark, the Millennium Earl's white city between dimensions,
+      where the Noah Family moves Akuma across the world.
+  - name: Edo
+    cost: -30
+    text: You appear in Edo, the capital of Japan, which has fallen entirely to the Earl.
+      Akuma roam the streets in countless numbers, and the Earl himself resides here.
 
 - title: Danganronpa
   category: grounded
@@ -43,6 +66,25 @@
   note: A world built around exceptionally talented students, which collapses into the Tragedy
     when Junko Enoshima spreads despair. Killing games trap the talented, so beware anyone
     who wants to lock you in a school. You may choose to arrive before or after the Tragedy.
+  locations:
+  - name: Hope's Peak Academy
+    cost: 3
+    text: You appear on the campus of Hope's Peak Academy, the government-backed school for
+      the Ultimates. Before the Tragedy it is a place of opportunity; after it, a killing
+      ground.
+  - name: Future Foundation Headquarters
+    cost: 0
+    text: You appear at the Future Foundation Headquarters, the organization working to rebuild
+      the world after the Tragedy. Its members are divided, and the despair they fight is
+      not far away.
+  - name: Jabberwock Island
+    cost: -10
+    text: You appear on Jabberwock Island, a tropical archipelago once a tourist resort. It
+      is the stage for a killing game, or a virtual world built to host one.
+  - name: Towa City
+    cost: -20
+    text: You appear in Towa City, the last functioning city after the Tragedy, now under
+      the terror of the Monokuma Kids and their army of Monokumas hunting adults.
 
 - title: Darksiders
   category: apocalypse
@@ -58,6 +100,19 @@
   note: Earth has been destroyed in a premature apocalypse; Heaven and Hell fight over the
     ruins while the Charred Council enforces the balance. Humanity is all but extinct. You
     may arrive a hundred years after the End War begins.
+  locations:
+  - name: Forge Lands
+    cost: 0
+    text: You appear in the Forge Lands, the realm of the Makers, giant craftsmen who built
+      creation. They are wary of Corruption and kind to those who help them.
+  - name: Kingdom of the Dead
+    cost: -15
+    text: You appear in the Kingdom of the Dead, the realm ruled by the Lord of Bones, where
+      souls wander and the dead guard their secrets.
+  - name: Black Throne
+    cost: -30
+    text: You appear at the Black Throne, the seat of the Destroyer's armies on the ruined
+      Earth. Demons crowd its halls, and angels rarely return from it.
 
 - title: Darkstalkers
   category: urban
@@ -71,6 +126,11 @@
   note: Monsters of the night live hidden alongside humanity, and fights for supremacy in
     Makai and on Earth spill into human cities. Pyron's arrival from space threatens to consume
     the world. You may arrive at Pyron's first invasion.
+  locations:
+  - name: Makai
+    cost: -20
+    text: You appear in Makai, the demon realm where the Aensland, Maximoff and Dohma houses
+      fight for the throne. Monsters are everywhere, and humans are rare prey.
 
 - title: Darling in the Franxx
   category: scifi
@@ -83,6 +143,19 @@
   note: A far future where humans live in mobile Plantations, kept immortal and emotionless
     by APE, while child pilots fight Klaxosaurs in FRANXX. The truth behind APE is far worse
     than the Klaxosaurs. You may arrive as Hiro meets Zero Two.
+  locations:
+  - name: Mistilteinn
+    cost: 5
+    text: You appear at Mistilteinn, the idyllic home of Squad 13 on Plantation 13. The parasites
+      living here are children, but the war is never far.
+  - name: The Garden
+    cost: -5
+    text: You appear in the Garden, the facility where APE raises and conditions children
+      into parasites. Those who fail are disposed of quietly.
+  - name: Gran Crevasse
+    cost: -25
+    text: You appear at the Gran Crevasse, the front line where APE's forces make their last
+      stand against the Klaxosaurs. Casualties are massive.
 
 - title: Darwin's Game
   category: urban
@@ -111,6 +184,35 @@
   note: A universe full of superheroes, villains and cosmic threats, where the world is endangered
     regularly and saved just as often. Heroes will notice you, as will villains looking for
     leverage. You may choose your era of comics.
+  locations:
+  - name: Justice League Watchtower
+    cost: 10
+    text: You appear aboard the Justice League Watchtower, the League's orbital base. You
+      are surrounded by the world's greatest heroes, who will certainly ask how you got in.
+  - name: Metropolis
+    cost: 5
+    text: You appear in Metropolis, the City of Tomorrow, under Superman's watch. It is bright
+      and safe most days, though LexCorp keeps an eye on anything unusual.
+  - name: Oa
+    cost: 3
+    text: You appear on Oa, the home of the Guardians of the Universe and the Green Lantern
+      Corps. The Corps will treat you fairly, and will certainly question you.
+  - name: Themyscira
+    cost: 0
+    text: You appear on Themyscira, the hidden island of the Amazons. Strangers, especially
+      men, are not welcome, but the Amazons value honor and courage.
+  - name: Gotham City
+    cost: -10
+    text: You appear in Gotham City, where crime and corruption run deep and Batman watches
+      from the rooftops. Its many villains are dangerous for everyone.
+  - name: Arkham Asylum
+    cost: -20
+    text: You appear inside Arkham Asylum, the asylum that holds Gotham's most dangerous criminals.
+      Breakouts happen regularly.
+  - name: Apokolips
+    cost: -40
+    text: You appear on Apokolips, the hellish world ruled by Darkseid, where the people are
+      ground down under his cruelty and the Parademons never sleep.
 
 - title: 'DC Comics: Absolute Superman'
   category: superhero
@@ -137,6 +239,31 @@
   note: 'The world of Batman: The Animated Series through Justice League Unlimited and Batman
     Beyond. You may choose which point in the timeline you arrive. Cadmus and the government
     worry about powerful newcomers.'
+  locations:
+  - name: Watchtower
+    cost: 10
+    text: You appear aboard the Watchtower, the Justice League's orbital headquarters. The
+      League is strong and fair, but you will be asked a lot of questions.
+  - name: Metropolis
+    cost: 5
+    text: You appear in Metropolis, Superman's city, home to the Daily Planet and LexCorp.
+      Crime is low, but Lex Luthor watches anyone of interest.
+  - name: Themyscira
+    cost: 0
+    text: You appear on Themyscira, the island of the Amazons. They are suspicious of outsiders,
+      especially men, but value honor.
+  - name: Gotham City
+    cost: -10
+    text: You appear in Gotham City, home to Batman and his rogues' gallery. The streets are
+      dangerous at night, and its villains are notorious.
+  - name: Arkham Asylum
+    cost: -20
+    text: You appear inside Arkham Asylum, the asylum for Gotham's most dangerous criminals.
+      Breakouts are frequent, and the inmates are unpredictable.
+  - name: Apokolips
+    cost: -40
+    text: You appear on Apokolips, Darkseid's hellish world of fire pits and Parademons. Escape
+      is nearly impossible.
 
 - title: 'DC Comics: Arrowverse'
   category: superhero
@@ -151,6 +278,31 @@
   note: A shared TV universe of vigilantes, speedsters, time travelers and aliens, mostly
     centered in Star City and Central City. Crises regularly threaten all of reality. You
     may arrive as Oliver Queen returns from the island.
+  locations:
+  - name: Waverider
+    cost: 5
+    text: You appear aboard the Waverider, the timeship of the Legends, with Gideon, its AI,
+      watching. The crew is chaotic but welcoming, and time travel comes with its own dangers.
+  - name: S.T.A.R. Labs
+    cost: 5
+    text: You appear inside S.T.A.R. Labs in Central City, the base of Team Flash. They are
+      helpful, but speedster trouble tends to come through here.
+  - name: DEO Headquarters
+    cost: 5
+    text: You appear at DEO Headquarters in National City, the government agency that handles
+      aliens, where Supergirl works with them.
+  - name: Star City
+    cost: -5
+    text: You appear in Star City, where crime and corruption are rampant and the Green Arrow
+      and his team fight in its alleys.
+  - name: Nanda Parbat
+    cost: -15
+    text: You appear in Nanda Parbat, the mountain fortress of the League of Assassins. Intruders
+      are killed or recruited.
+  - name: Lian Yu
+    cost: -20
+    text: You appear on Lian Yu, the island in the North China Sea where Oliver Queen was
+      stranded for years. It is full of mercenaries, prisoners and traps.
 
 - title: 'DC Comics: Batman Beyond'
   category: superhero
@@ -162,6 +314,19 @@
   note: A neon future Gotham decades after the original Batman retired. Gangs and corporate
     villains thrive, but the city is far from hopeless. You may arrive as Terry McGinnis takes
     up the suit.
+  locations:
+  - name: Batcave
+    cost: 10
+    text: You appear in the Batcave below Wayne Manor, where an aging Bruce Wayne guides Terry
+      McGinnis. Few places in Neo-Gotham are safer, if Bruce decides to trust you.
+  - name: Hamilton Hill High
+    cost: 3
+    text: You appear at Hamilton Hill High, Terry McGinnis's school, where ordinary teenage
+      life collides with the Jokerz and splicers.
+  - name: Wayne-Powers
+    cost: -5
+    text: You appear inside the Wayne-Powers building, Derek Powers's corporation, with its
+      illegal weapons research. Its security is aggressive toward anyone who sees too much.
 
 - title: 'DC Comics: CW Flash'
   category: superhero
@@ -174,6 +339,19 @@
   note: Central City after the S.T.A.R. Labs particle accelerator exploded and created dozens
     of metahumans. Speedster villains come with time travel and multiverse incursions. You
     may arrive just before the explosion.
+  locations:
+  - name: S.T.A.R. Labs
+    cost: 5
+    text: You appear inside S.T.A.R. Labs, the heart of Team Flash and the site of the particle
+      accelerator. Cisco and Caitlin can help you, but the lab attracts trouble.
+  - name: Jitters
+    cost: 3
+    text: You appear at CC Jitters, Central City's favorite coffee shop, where Barry, Iris
+      and their friends often gather.
+  - name: Iron Heights
+    cost: -15
+    text: You appear inside Iron Heights, Central City's maximum-security prison, which holds
+      metahumans as well as ordinary criminals.
 
 - title: 'DC Comics: DCEU'
   category: superhero
@@ -186,6 +364,23 @@
   note: A darker, grounded version of the DC universe where Superman's arrival forces the
     world to confront aliens and gods. You may arrive before the Black Zero event. Governments
     are wary of any powered person.
+  locations:
+  - name: Smallville
+    cost: 5
+    text: You appear in Smallville, Kansas, the quiet farm town where Clark Kent grew up.
+      It is peaceful, though it will not be spared when Krypton's survivors come.
+  - name: Themyscira
+    cost: 0
+    text: You appear on Themyscira, the hidden island of the Amazons. They mistrust outsiders
+      but honor courage.
+  - name: Atlantis
+    cost: -10
+    text: You appear in Atlantis, the underwater kingdom, where surface dwellers are viewed
+      with hostility and its kings are eager for war.
+  - name: Belle Reve
+    cost: -20
+    text: You appear inside Belle Reve, the maximum-security prison run by Amanda Waller,
+      where dangerous inmates are recruited into Task Force X.
 
 - title: 'DC Comics: DCU'
   category: superhero
@@ -198,6 +393,23 @@
   note: A world where metahumans have been known for centuries and Superman is already working.
     The government and corporations take an interest in any powered newcomer. You may arrive
     shortly before Superman.
+  locations:
+  - name: Fortress of Solitude
+    cost: 10
+    text: You appear in the Fortress of Solitude, Superman's Arctic refuge guarded by his
+      robots and Krypto. Superman will want to know who you are.
+  - name: Metropolis
+    cost: 5
+    text: You appear in Metropolis, where Superman protects the city and the Daily Planet
+      reports on him. LuthorCorp watches anyone powered.
+  - name: Belle Reve
+    cost: -15
+    text: You appear inside Belle Reve, the prison where Amanda Waller recruits expendable
+      inmates into Task Force X.
+  - name: Jarhanpur
+    cost: -20
+    text: You appear in Jarhanpur, the small nation threatened by Boravia's invasion. The
+      border is a war zone, and civilians are caught in the middle.
 
 - title: 'DC Comics: Hellblazer'
   category: urban
@@ -211,6 +423,15 @@
   note: A grimy, modern Britain where magic is real but always costs something. Demons and
     angels both play dirty, and the people around a magician tend to suffer for it. You may
     arrive in the late 1980s London of John Constantine.
+  locations:
+  - name: Ravenscar Secure Facility
+    cost: -15
+    text: You appear in Ravenscar Secure Facility, the psychiatric hospital where John Constantine
+      was once committed. Its staff and patients hide darker things than madness.
+  - name: Hell
+    cost: -40
+    text: You appear in Hell, where the First of the Fallen and his rivals rule the damned.
+      Leaving again will require a very good deal, or a very good trick.
 
 - title: 'DC Comics: Lucifer'
   category: urban
@@ -227,6 +448,19 @@
     Hell and opened a door to a cosmos of his own. Gods, angels and demons treat mortals as
     pieces in their games. Any power you show will draw the notice of beings who can unmake
     you.
+  locations:
+  - name: Lux
+    cost: 3
+    text: You appear in Lux, Lucifer Morningstar's piano bar in Los Angeles, run with Mazikeen.
+      Strange visitors from many realms come through here.
+  - name: The Silver City
+    cost: 0
+    text: You appear in the Silver City, Heaven's shining capital, where the angels serve
+      the Presence's order. Mortals are rarely welcome, but rarely harmed.
+  - name: Hell
+    cost: -30
+    text: You appear in Hell, abandoned by Lucifer and fought over by demons. Those left in
+      charge treat mortals as toys.
 
 - title: 'DC Comics: My Adventures With Superman'
   category: superhero
@@ -240,6 +474,19 @@
   note: A young Clark Kent has just started working at the Daily Planet in Metropolis alongside
     Lois Lane and Jimmy Olsen, and the age of heroes is only beginning. Government agencies
     are eager to capture or study anything super, and alien threats are growing in the background.
+  locations:
+  - name: Smallville
+    cost: 10
+    text: You appear in Smallville near the Kent farm, where Clark grew up with Ma and Pa
+      Kent. It is peaceful and friendly.
+  - name: Daily Planet
+    cost: 5
+    text: You appear at the Daily Planet in Metropolis, where Clark, Lois and Jimmy work as
+      interns. News travels fast, and so does trouble.
+  - name: Task Force X Base
+    cost: -15
+    text: You appear in a Task Force X facility, where General Lane and Amanda Waller study
+      and weaponize anything super. Escaping unnoticed is hard.
 
 - title: 'DC Comics: Smallville'
   category: superhero
@@ -254,6 +501,30 @@
     Kansas with Kryptonite, and people exposed to it develop strange and often dangerous powers.
     Anyone showing unusual abilities attracts the attention of Lex Luthor and his father Lionel.
     You may choose which season you arrive in.
+  locations:
+  - name: Kent Farm
+    cost: 10
+    text: You appear at the Kent farm, where Clark lives with Jonathan and Martha Kent. It
+      is safe and welcoming to those they trust.
+  - name: Smallville High
+    cost: 5
+    text: You appear at Smallville High, home of the Torch newspaper and many meteor-infected
+      students.
+  - name: The Talon
+    cost: 3
+    text: You appear in the Talon, Lana Lang's coffee shop and the town's social hub.
+  - name: Luthor Mansion
+    cost: -5
+    text: You appear inside the Luthor mansion, Lex Luthor's castle-like estate. Lex is curious
+      about anything unusual, and Lionel even more.
+  - name: Belle Reve
+    cost: -15
+    text: You appear in Belle Reve sanitarium, where meteor freaks and the inconvenient are
+      locked away and experimented on.
+  - name: Level 33.1
+    cost: -20
+    text: You appear in Level 33.1, LuthorCorp's secret facility where meteor-infected people
+      are held and studied. Few leave intact.
 
 - title: 'DC Comics: Teen Titans'
   category: superhero
@@ -268,6 +539,19 @@
   note: Jump City is protected by Robin, Starfire, Raven, Beast Boy and Cyborg from their
     T-shaped tower, while villain academies train young criminals like Jinx. The tone is mostly
     light, but Trigon's prophesied coming through Raven threatens the whole world.
+  locations:
+  - name: Titans Tower
+    cost: 10
+    text: You appear in Titans Tower, the T-shaped home of the Teen Titans on its island in
+      Jump City's bay. They will take you in if you are friendly, and pizza is frequent.
+  - name: Titans East Tower
+    cost: 5
+    text: You appear in Titans East Tower in Steel City, home of Bumblebee, Aqualad, Speedy
+      and Más y Menos.
+  - name: H.I.V.E. Academy
+    cost: -10
+    text: You appear in the H.I.V.E. Academy, the school for young villains. Its students
+      are dangerous, and its headmaster answers to Slade.
 
 - title: 'DC Comics: Young Justice'
   category: superhero
@@ -283,6 +567,27 @@
     missions while the Light manipulates governments and alien powers from the shadows. Metahuman
     trafficking and alien invasion escalate across the seasons. Expect to be manipulated,
     cloned or recruited if you stand out.
+  locations:
+  - name: Mount Justice
+    cost: 10
+    text: You appear inside Mount Justice, the Team's secret base carved into a mountain.
+      You are under the Justice League's protection, and its suspicion.
+  - name: Project Cadmus
+    cost: -15
+    text: You appear inside Project Cadmus, the genetics lab secretly run by the Light, where
+      clones and Genomorphs are made.
+  - name: Santa Prisca
+    cost: -15
+    text: You appear on Santa Prisca, the island where the Venom drug is produced, guarded
+      by the Kobra cult and Bane's men.
+  - name: Belle Reve
+    cost: -15
+    text: You appear inside Belle Reve, the metahuman prison in Louisiana, which has closer
+      ties to the Light than its guards admit.
+  - name: Bialya
+    cost: -20
+    text: You appear in Bialya, the desert nation ruled by Queen Bee, a member of the Light.
+      Metahuman trafficking is common here.
 
 - title: Dead Cells
   category: fantasy
@@ -296,6 +601,19 @@
     twisted monsters and has left the castle, prisons and villages full of hostile creatures.
     The Collector experiments with cells and immortality. Survivors are few and nowhere is
     safe.
+  locations:
+  - name: Prisoners' Quarters
+    cost: -15
+    text: You appear in the Prisoners' Quarters, the prison's lowest level, where zombies
+      and guards roam.
+  - name: Toxic Sewers
+    cost: -20
+    text: You appear in the Toxic Sewers beneath the prison, full of poisonous water, mutated
+      rats and worse.
+  - name: Throne Room
+    cost: -30
+    text: You appear in the Throne Room of High Peak Castle, where the Hand of the King guards
+      the absent King.
 
 - title: Deadman's Wonderland
   category: urban
@@ -312,6 +630,19 @@
     Wonderland sells executions and prisoner deathmatches as entertainment. Deadmen with blood
     powers are forced into Carnival Corpse fights. Anyone with odd abilities risks being imprisoned
     and experimented on.
+  locations:
+  - name: Scar Chain Hideout
+    cost: -10
+    text: You appear in the hidden hideout of Scar Chain, a group of prisoners planning to
+      escape Deadman Wonderland. They are friendly, but the guards are hunting them.
+  - name: Deadman Wonderland
+    cost: -25
+    text: You appear inside Deadman Wonderland, the prison theme park where inmates risk their
+      lives in deadly attractions for the entertainment of visitors.
+  - name: G Block
+    cost: -30
+    text: You appear in G Block, the secret wing where Deadmen are held and forced to fight
+      in the Carnival Corpse. Losing means losing a body part.
 
 - title: Death Note
   category: urban
@@ -325,6 +656,19 @@
   note: An ordinary modern world except for the Death Notes dropped by bored Shinigami. Kira
     kills anyone who opposes him once he learns their name and face, so keep your real name
     private. You may arrive before or after Light finds the notebook.
+  locations:
+  - name: Wammy's House
+    cost: 5
+    text: You appear at Wammy's House, the orphanage in England that raised L and his successors
+      Near and Mello. It is well hidden and full of brilliant children.
+  - name: Task Force Headquarters
+    cost: 5
+    text: You appear in the Kira investigation's headquarters, a high-security building built
+      by L. It is safe, but under heavy surveillance.
+  - name: Shinigami Realm
+    cost: -20
+    text: You appear in the Shinigami Realm, a barren wasteland where bored Shinigami gamble
+      and watch the human world. A human here is a curiosity, and Death Notes are everywhere.
 
 - title: Deltora Quest
   category: fantasy
@@ -338,6 +682,23 @@
   note: The kingdom of Deltora has fallen under the tyranny of the Shadow Lord after the Belt
     of Deltora was broken and its gems scattered. Spies, shape-shifting Ols and monsters guard
     the lands. You may start as the quest to recover the gems begins.
+  locations:
+  - name: Del
+    cost: -10
+    text: You appear in Del, the capital of Deltora, now under the Shadow Lord's Grey Guards.
+      The people starve while spies watch every street.
+  - name: Forests of Silence
+    cost: -15
+    text: You appear in the Forests of Silence, where monsters like Wennbar lurk and the first
+      gem of the Belt is hidden.
+  - name: City of the Rats
+    cost: -20
+    text: You appear in the City of the Rats, an abandoned city overrun by rats and guarded
+      by a monstrous serpent.
+  - name: Shadowlands
+    cost: -30
+    text: You appear in the Shadowlands, the Shadow Lord's domain, where prisoners are kept
+      in bleak factories.
 
 - title: Demon Accords
   category: urban
@@ -364,6 +725,33 @@
   note: The northern kingdom of Boletaria has been swallowed by a colorless Deep Fog unleashed
     when King Allant awakened the Old One, and demons feed on the souls of its people. The
     fog is spreading to the rest of the world. Death here can leave you a soulless husk.
+  locations:
+  - name: The Nexus
+    cost: 10
+    text: You appear in the Nexus, the quiet temple where the Maiden in Black tends the souls
+      of those who fight the Deep Fog. It is the one refuge in Boletaria, and the Archstones
+      there lead to every corner of the kingdom.
+  - name: Boletarian Palace
+    cost: -25
+    text: You appear at the gates of Boletarian Palace, seat of King Allant and overrun by
+      soulless soldiers, fire-breathing dragons and the demons who guard the old kingdom.
+  - name: Stonefang Tunnel
+    cost: -20
+    text: You appear deep in the Stonefang mines, where enslaved miners and fire-belching
+      demons dwell in the heat of the Dragon God's lair.
+  - name: Tower of Latria
+    cost: -30
+    text: You appear in the prison of the Tower of Latria, where the Mind Flayers wander the
+      cells and the Old Monk and Maneater wait on the towers above. Madness and death hang
+      in the air.
+  - name: Shrine of Storms
+    cost: -25
+    text: You appear at the wind-lashed Shrine of Storms, a coast of shadow-haunted ruins
+      and skeletal warriors where the Storm King rules the skies.
+  - name: Valley of Defilement
+    cost: -30
+    text: You appear in the Valley of Defilement, a plague-ridden swamp of filth and outcasts
+      where the ground itself poisons you and the Maiden Astraea keeps her grim court.
 
 - title: Demonbane
   category: horror
@@ -378,6 +766,16 @@
     with giant robots and a link to the Cthulhu Mythos. Grimoires grant great power at the
     cost of sanity, and Nyarlathotep manipulates events toward an endless loop. Only Demonbane
     stands against them.
+  locations:
+  - name: Miskatonic University
+    cost: 5
+    text: You appear at Miskatonic University, whose library holds grimoires and scholars
+      who know what the Black Lodge truly is. Knowledge is within reach here, and so is its
+      price.
+  - name: Hadou Financial Group Headquarters
+    cost: 10
+    text: You appear at the headquarters of the Hadou Financial Group, the power behind Arkham
+      City and the hidden base from which Demonbane is launched.
 
 - title: Desolate Era
   category: cultivation
@@ -404,6 +802,16 @@
   note: Ancient demons are reawakening and fusing with humans, and Satan plans to wipe humanity
     from the Earth. Paranoia turns humans against each other in brutal witch hunts against
     anyone suspected of being a demon. The world is heading for an apocalypse.
+  locations:
+  - name: Makimura Household
+    cost: 5
+    text: You appear near the Makimura family's home, where Akira Fudo lives with Miki and
+      her family. It is a warm place at the center of everything to come.
+  - name: The Sabbath
+    cost: -30
+    text: You appear in the middle of the Sabbath, the drug-fueled party where demons are
+      being called to possess the revelers. Whoever is not strong of will becomes a monster
+      or its prey.
 
 - title: Dexter’s Laboratory
   category: lighthearted
@@ -416,6 +824,15 @@
   note: A cartoon suburb where boy genius Dexter runs a vast secret laboratory behind his
     bedroom, which his sister Dee Dee keeps wrecking. Dangers are mostly comedic, and a sufficiently
     clever inventor can build almost anything.
+  locations:
+  - name: Dexter's Laboratory
+    cost: 10
+    text: You appear inside Dexter's secret laboratory behind his bedroom bookshelf, surrounded
+      by incredible inventions. Dexter will not be pleased, and Dee Dee is never far away.
+  - name: Mandark's Laboratory
+    cost: -5
+    text: You appear in the lair of Mandark, Dexter's jealous rival genius, filled with his
+      own dangerous machines and schemes.
 
 - title: Diablo
   category: fantasy
@@ -430,6 +847,36 @@
   note: Sanctuary was created by an angel and a demon and is a battlefield in the Eternal
     Conflict between Heaven and Hell. The Prime Evils keep returning to corrupt and slaughter
     its people. You may choose which game you arrive in.
+  locations:
+  - name: Tristram
+    cost: -15
+    text: You appear in the village of Tristram, above the cathedral whose catacombs lead
+      down to Hell and to the Lord of Terror himself.
+  - name: Lut Gholein
+    cost: 3
+    text: You appear in Lut Gholein, a wealthy desert trading city on the coast of Aranoch,
+      with merchants, guards and a sultan's palace to shelter you.
+  - name: Kurast
+    cost: -15
+    text: You appear in Kurast, a once great city of the Zakarum faith now choked by jungle,
+      where the Travincal hides the corrupted High Council and Mephisto's temple.
+  - name: Harrogath
+    cost: -10
+    text: You appear in Harrogath, the last barbarian stronghold beneath Mount Arreat, besieged
+      by Baal's armies.
+  - name: Westmarch
+    cost: 0
+    text: You appear in Westmarch, the great western kingdom and capital of the Sanctuary's
+      western lands, home of the Horadrim's last hopes and frequent target of angels and demons
+      alike.
+  - name: Pandemonium Fortress
+    cost: -20
+    text: You appear in Pandemonium Fortress, the ancient stronghold at the heart of the Eternal
+      Conflict, fought over by the armies of Heaven and Hell.
+  - name: The Burning Hells
+    cost: -40
+    text: You appear in the Burning Hells, the realm of the Prime Evils and their endless
+      legions of demons. Few mortals ever return.
 
 - title: Dino Crisis
   category: horror
@@ -441,6 +888,11 @@
   note: A secret research facility on Ibis Island has been overrun by dinosaurs pulled through
     time by Third Energy experiments. Velociraptors and a Tyrannosaurus hunt anyone left alive.
     Later events open time rifts that spread the problem further.
+  locations:
+  - name: Ibis Island Research Facility
+    cost: -15
+    text: You appear inside the research facility on Ibis Island just after the Third Energy
+      accident, with raptors in the corridors and a Tyrannosaurus roaming outside.
 
 - title: Dirk Gently
   category: urban
@@ -454,6 +906,15 @@
   note: A mostly ordinary England where the strange and absurd keep happening to people around
     Dirk Gently, a detective who believes in the fundamental interconnectedness of all things.
     Events are rarely lethal on a global scale, but causality here is deeply odd.
+  locations:
+  - name: Dirk Gently's Holistic Detective Agency
+    cost: 3
+    text: You appear in the cluttered London office of Dirk Gently, who will instantly suspect
+      your arrival is connected to everything else he is working on.
+  - name: St. Cedd's College
+    cost: 5
+    text: You appear at St. Cedd's College in Cambridge, near the rooms of Professor Chronotis,
+      whose study hides a working time machine.
 
 - title: Discworld
   category: fantasy
@@ -468,6 +929,35 @@
   note: A flat world carried on the backs of four elephants on the turtle Great A'Tuin, where
     belief shapes gods and stories shape reality. Ankh-Morpork is chaotic but run surprisingly
     well under Lord Vetinari. Magic in excess attracts the Things from the Dungeon Dimensions.
+  locations:
+  - name: Unseen University
+    cost: 10
+    text: You appear at Unseen University, the premier school of wizardry on the Disc, with
+      its Librarian, its L-space library and its well-fed faculty. Be careful what you read.
+  - name: Pseudopolis Yard
+    cost: 5
+    text: You appear at Pseudopolis Yard, headquarters of the Ankh-Morpork City Watch under
+      Commander Vimes. A good place to find protection, or a job.
+  - name: The Shades
+    cost: -10
+    text: You appear in the Shades, the oldest and worst slum of Ankh-Morpork, where the Watch
+      rarely goes and no one asks questions.
+  - name: Lancre
+    cost: 5
+    text: You appear in the small mountain kingdom of Lancre, home of the witches Granny Weatherwax
+      and Nanny Ogg, who keep it safe from elves and worse.
+  - name: Überwald
+    cost: -15
+    text: You appear in Überwald, a dark land of vampire aristocrats, werewolves, dwarf mines
+      and Igors. Fine if you know the rules, lethal if you do not.
+  - name: Death's Domain
+    cost: -5
+    text: You appear in the gray realm of Death, with his house, his garden and his granddaughter.
+      He is polite, but you are not supposed to be here.
+  - name: Dunmanifestin
+    cost: -20
+    text: You appear in Dunmanifestin, the home of the gods atop Cori Celesti. The gods are
+      petty, easily bored and fond of playing games with mortals.
 
 - title: Disgaea
   category: fantasy
@@ -480,6 +970,23 @@
   note: The Netherworlds are ruled by Overlords whose power can reach ridiculous heights through
     endless leveling. It is comedic but violent, with demons fighting constantly for the throne.
     You may choose which Netherworld you arrive in.
+  locations:
+  - name: Overlord's Castle
+    cost: 5
+    text: You appear in the castle of a Netherworld's Overlord, with its hordes of servants,
+      Prinnies and vassals. The current ruler may make you an ally or a target.
+  - name: Celestia
+    cost: 10
+    text: You appear in Celestia, the heavenly realm of angels, far calmer than the Netherworld
+      and mostly protected from its chaos.
+  - name: Item World
+    cost: -15
+    text: You appear inside an item, in the randomly generated floors of the Item World, where
+      its residents fight anyone who dares to climb for power.
+  - name: Carnage Dimension
+    cost: -40
+    text: You appear in the Carnage Dimension, the realm of the strongest and most savage
+      enemies of the Netherworld, where monsters reach impossible levels.
 
 - title: Dishonored
   category: fantasy
@@ -493,6 +1000,31 @@
   note: An industrial empire powered by whale oil, where Dunwall is collapsing under a rat
     plague and political conspiracy. Anyone with supernatural power is hunted as a heretic
     by the Overseers. You may choose which game you arrive in.
+  locations:
+  - name: Dunwall Tower
+    cost: 0
+    text: You appear in Dunwall Tower, seat of the Empire of the Isles. It is heavily guarded,
+      and its masters have little patience for unexpected arrivals.
+  - name: The Hound Pits Pub
+    cost: 5
+    text: You appear at the Hound Pits Pub, the hideout of the Loyalist conspirators who plan
+      to restore the rightful heir to the throne.
+  - name: Coldridge Prison
+    cost: -15
+    text: You appear inside Coldridge Prison, the fortress where the Empire locks away its
+      enemies, guarded by overseers and tall walls.
+  - name: The Flooded District
+    cost: -20
+    text: You appear in the Flooded District of Dunwall, abandoned to the rats, weepers and
+      Daud's Whalers.
+  - name: Karnaca
+    cost: 0
+    text: You appear in Karnaca, the sunny capital of Serkonos, full of corruption, clockwork
+      soldiers and bloodfly nests.
+  - name: The Void
+    cost: -15
+    text: You appear in the Void, the dark dream-realm of the Outsider, where time and space
+      mean little and he watches you with interest.
 
 - title: 'Disney: Frozen'
   category: fantasy
@@ -505,6 +1037,27 @@
   note: A peaceful Nordic kingdom where Elsa's ice powers and the spirits of the enchanted
     forest are the main magical forces. Threats are mostly political or come from imbalances
     in nature.
+  locations:
+  - name: Arendelle Castle
+    cost: 10
+    text: You appear in Arendelle Castle, home of the royal sisters, a safe and welcoming
+      place as long as you keep out of royal intrigues.
+  - name: Elsa's Ice Palace
+    cost: 5
+    text: You appear at Elsa's ice palace atop the North Mountain, a beautiful fortress of
+      living ice guarded by the snow giant Marshmallow.
+  - name: Valley of the Living Rock
+    cost: 5
+    text: You appear in the Valley of the Living Rock, home of the trolls, wise folk who understand
+      magic and love.
+  - name: Enchanted Forest
+    cost: -5
+    text: You appear in the Enchanted Forest, trapped behind the mist with the Northuldra
+      and Arendellian soldiers, near the elemental spirits.
+  - name: Ahtohallan
+    cost: -15
+    text: You appear at Ahtohallan, the glacier river that holds all the memories of the past,
+      beyond the perilous Dark Sea and its Water Nokk.
 
 - title: 'Disney: Hercules'
   category: fantasy
@@ -516,6 +1069,23 @@
   super_abilities: Godly strength, divine powers
   note: A comedic version of ancient Greece where the gods are real and Hades plots to free
     the Titans and overthrow Zeus. Monsters attack Thebes often, and heroes are celebrities.
+  locations:
+  - name: Mount Olympus
+    cost: 15
+    text: You appear on Mount Olympus, the home of the gods above the clouds, where Zeus may
+      choose to bless or test you.
+  - name: Thebes
+    cost: -5
+    text: You appear in Thebes, the Big Olive, a city constantly hit by monsters and disasters
+      sent by Hades.
+  - name: Phil's Island
+    cost: 5
+    text: You appear on the island of Philoctetes, the trainer of heroes, who may put you
+      through grueling but effective hero training.
+  - name: The Underworld
+    cost: -20
+    text: You appear in the Underworld, the realm of Hades, among lost souls, Pain and Panic
+      and the river of the dead.
 
 - title: 'Disney: Moana'
   category: fantasy
@@ -527,6 +1097,19 @@
   super_abilities: Shapeshifting via Maui's fish hook
   note: A Polynesian-inspired ocean world of islands, where demigods and the ocean itself
     take part in events. A curse spreads from the stolen Heart of Te Fiti until it is returned.
+  locations:
+  - name: Motunui
+    cost: 5
+    text: You appear on Motunui, Moana's home island, peaceful and welcoming, though the curse
+      of Te Kā is beginning to reach its reef.
+  - name: Lalotai
+    cost: -20
+    text: You appear in Lalotai, the Realm of Monsters, home of Tamatoa the giant crab and
+      many other dangers.
+  - name: Te Fiti
+    cost: -15
+    text: You appear near the island of Te Fiti, guarded by the lava demon Te Kā, who lashes
+      out at anything that comes near.
 
 - title: 'Disney: Tangled'
   category: fantasy
@@ -538,6 +1121,19 @@
   super_abilities: Healing and youth-restoring magic
   note: A small and mostly peaceful fairy-tale kingdom. Magic is rare and tied to the power
     of the Sundrop Flower, which some will kill to possess.
+  locations:
+  - name: Corona Castle
+    cost: 10
+    text: You appear in the royal castle of Corona, home of the king and queen, a safe and
+      pleasant place in a cheerful kingdom.
+  - name: Rapunzel's Tower
+    cost: 3
+    text: You appear near the hidden tower where Rapunzel is raised by Mother Gothel. Finding
+      it is easy; leaving it without angering Gothel is not.
+  - name: The Snuggly Duckling
+    cost: -5
+    text: You appear in the Snuggly Duckling, a tavern full of ruffians and thugs, who are
+      softer than they look but still thugs.
 
 - title: 'Disney: Wreck it Ralph'
   category: lighthearted
@@ -550,6 +1146,27 @@
   note: Video game characters live their own lives inside an arcade and can travel between
     games through the power strip. Dying outside your home game is permanent, so be careful
     where you wander.
+  locations:
+  - name: Game Central Station
+    cost: 3
+    text: You appear in Game Central Station, the hub inside the power strip that links every
+      game in Litwak's Arcade.
+  - name: Niceland
+    cost: 5
+    text: You appear in Niceland, the setting of Fix-It Felix Jr., with friendly Nicelanders
+      and Felix ready to fix anything.
+  - name: Sugar Rush
+    cost: 5
+    text: You appear in Sugar Rush, a candy-coated kart racing game whose royal court is not
+      as sweet as it seems.
+  - name: Hero's Duty
+    cost: -20
+    text: You appear in Hero's Duty, a first-person shooter full of Cy-Bugs that devour everything
+      and evolve into what they eat.
+  - name: The Internet
+    cost: -5
+    text: You appear inside the Internet, a vast city of websites, pop-ups and viruses. Slaughter
+      Race is just a click away.
 
 - title: Dofus
   category: fantasy
@@ -562,6 +1179,26 @@
   note: The World of Twelve is a colorful fantasy world shaped by twelve gods and the dragon
     eggs called Dofus. Bonta and Brakmar are in endless rivalry, and catastrophes like Ogrest's
     Chaos have flooded the land. You may choose the Dofus or Wakfu era.
+  locations:
+  - name: Incarnam
+    cost: 10
+    text: You appear in Incarnam, the sheltered land above the World of Twelve where new adventurers
+      are trained before they descend.
+  - name: Astrub
+    cost: 5
+    text: You appear in Astrub, a peaceful town that welcomes new adventurers, with plenty
+      of weak monsters to practice on.
+  - name: Bonta
+    cost: 5
+    text: You appear in Bonta, the white city of the angels, known for its order, knights
+      and long rivalry with Brakmar.
+  - name: Brakmar
+    cost: -10
+    text: You appear in Brakmar, the dark city of the demons, where crime and cruelty are
+      the norm.
+  - name: Emelka
+    cost: 3
+    text: You appear in Emelka, the quiet village where young Yugo grew up at the Inn of Alibert.
 
 - title: Doki Doki Literature Club
   category: horror
@@ -585,6 +1222,23 @@
   note: The Constant is a harsh wilderness world ruled by mysterious forces, where survival
     is the main challenge. Food, light and sanity are scarce, and nights are lethal. Seasons
     bring giant monsters and monster attacks.
+  locations:
+  - name: Pig Village
+    cost: 3
+    text: You appear near a pig village, whose residents can be befriended with food and will
+      fight for you until they turn into werepigs at the full moon.
+  - name: The Caves
+    cost: -15
+    text: You appear in the Caves beneath the Constant, a dark underground world full of spiders,
+      tentacles and depth worms.
+  - name: The Ruins
+    cost: -25
+    text: You appear in the Ruins of the Ancients, deep underground, where clockwork guardians
+      and Ancient Guardian wait among valuable relics and madness.
+  - name: Lunar Island
+    cost: -10
+    text: You appear on Lunar Island, an eerie island shaped by the moon's influence, where
+      sanity behaves strangely and the creatures are unusual.
 
 - title: Doraemon
   category: lighthearted
@@ -596,6 +1250,11 @@
   super_abilities: Futuristic gadgets
   note: A comfortable suburban Tokyo where the robot cat Doraemon pulls fantastic gadgets
     out of his 4D Pocket. Dangers are mostly comedic, though the movies bring larger adventures.
+  locations:
+  - name: Nobi Residence
+    cost: 10
+    text: You appear at the Nobi family home, where Doraemon lives in Nobita's closet and
+      has a pocket full of futuristic gadgets.
 
 - title: Dr Stone
   category: apocalypse
@@ -608,6 +1267,19 @@
   note: Thousands of years after humanity was turned to stone, Senku is rebuilding civilization
     from scratch through science. Technology is primitive and resources scarce. You may start
     when Senku wakes.
+  locations:
+  - name: Ishigami Village
+    cost: 5
+    text: You appear in Ishigami Village, home of the Kingdom of Science, where Senku rebuilds
+      civilization with the help of the villagers.
+  - name: Tsukasa Empire
+    cost: -10
+    text: You appear in the Tsukasa Empire, where Tsukasa revives only young and strong people
+      and destroys the statues of those he deems corrupt.
+  - name: Treasure Island
+    cost: -15
+    text: You appear on Treasure Island, ruled by Ibara and his guards, who can turn anyone
+      to stone with the petrification device.
 
 - title: Dragon's Dogma
   category: fantasy
@@ -620,6 +1292,23 @@
   note: Gransys is a fantasy land threatened by the Dragon, which picks the Arisen by stealing
     their heart. Monsters are giant and deadly, and the world is caught in a cycle the Seneschal
     oversees.
+  locations:
+  - name: Cassardis
+    cost: -5
+    text: You appear in the fishing village of Cassardis just as the Dragon is about to attack,
+      and may be the one whose heart is stolen.
+  - name: Gran Soren
+    cost: 5
+    text: You appear in Gran Soren, the capital of Gransys, with its duke, its Wyrm Hunt and
+      its many guilds.
+  - name: The Everfall
+    cost: -20
+    text: You appear in the Everfall, the chasm beneath Gran Soren that connects the world
+      to the Rift and the Seneschal.
+  - name: Bitterblack Isle
+    cost: -30
+    text: You appear on Bitterblack Isle, a cursed island whose dungeon is filled with the
+      strongest monsters in the world and where death repeats itself.
 
 - title: Dreamworks
   category: fantasy
@@ -632,6 +1321,27 @@
   note: 'You may choose which DreamWorks film world you enter: Shrek, Kung Fu Panda, How to
     Train Your Dragon, Puss in Boots or others. Each is a lighthearted adventure with occasional
     dangers.'
+  locations:
+  - name: Shrek's Swamp
+    cost: 3
+    text: You appear in Shrek's swamp. He prefers privacy, but the swamp is quiet and usually
+      safe.
+  - name: Far Far Away
+    cost: 5
+    text: You appear in the kingdom of Far Far Away, a fairy-tale city of royals, celebrities
+      and enchanted creatures.
+  - name: Jade Palace
+    cost: 10
+    text: You appear at the Jade Palace above the Valley of Peace, home of Master Shifu, the
+      Furious Five and the Dragon Warrior.
+  - name: Berk
+    cost: 5
+    text: You appear on the island of Berk, home to Vikings who live with dragons, or hunt
+      them, depending on when you arrive.
+  - name: Dragon's Nest
+    cost: -20
+    text: You appear at the volcanic Dragon's Nest, where the Red Death lives and forces other
+      dragons to feed it.
 
 - title: Dumbbell Nan-Kilo
   category: lighthearted
@@ -642,6 +1352,11 @@
   major_powers: Silverman Gym, its members
   note: A comedic modern Japan where a high schooler joins a gym and learns about fitness.
     There are no supernatural threats; the toughest challenges are workouts.
+  locations:
+  - name: Silverman Gym
+    cost: 5
+    text: You appear at Silverman Gym, where friendly trainers and members are happy to help
+      you reach your fitness goals.
 
 - title: Dune
   category: scifi
@@ -657,6 +1372,35 @@
   note: A feudal interstellar empire in which the spice on the desert planet Arrakis enables
     space travel. Assassinations and plots are everywhere, and Arrakis itself is deadly. You
     may start at the arrival of House Atreides on Arrakis.
+  locations:
+  - name: Caladan
+    cost: 10
+    text: You appear on Caladan, the ocean world and ancestral seat of House Atreides, a peaceful
+      place before the move to Arrakis.
+  - name: Arrakeen
+    cost: 0
+    text: You appear in Arrakeen, the capital of Arrakis, where House Atreides has taken charge
+      and Harkonnen spies are still everywhere.
+  - name: Sietch Tabr
+    cost: 5
+    text: You appear at Sietch Tabr, the hidden cave home of Stilgar's Fremen. If they accept
+      you, you gain the strongest allies of the desert.
+  - name: The Deep Desert
+    cost: -25
+    text: You appear in the deep desert of Arrakis, with no water, under a lethal sun and
+      over sandworms drawn by any rhythmic step.
+  - name: Giedi Prime
+    cost: -20
+    text: You appear on Giedi Prime, the industrial homeworld of House Harkonnen, where cruelty
+      is entertainment and the Baron's eye is everywhere.
+  - name: Kaitain
+    cost: 5
+    text: You appear on Kaitain, the capital world of the Padishah Emperor, full of luxury,
+      etiquette and lethal intrigue.
+  - name: Salusa Secundus
+    cost: -25
+    text: You appear on Salusa Secundus, the Imperial prison planet, a devastated world that
+      breeds the Sardaukar.
 
 - title: Dungeon Fighter Online
   category: fantasy
@@ -672,6 +1416,11 @@
   note: Arad is a fantasy world of dungeons and adventurers, shaken by the descent of the
     Apostles. Ghost-touched fighters wield curses like Kazan's ghost arm. Expect raids against
     world-ending monsters.
+  locations:
+  - name: Hendon Myre
+    cost: 5
+    text: You appear in Hendon Myre, the adventurer town of Arad, where guilds, trainers and
+      merchants prepare heroes for the dungeons.
 
 - title: Durarara!!
   category: urban
@@ -686,6 +1435,23 @@
   note: Modern Ikebukuro, Tokyo, a city where urban legends walk the streets and gangs, information
     brokers and yakuza scheme against each other. Danger is mostly human and local. Keep out
     of Izaya's games.
+  locations:
+  - name: Russia Sushi
+    cost: 5
+    text: You appear at Russia Sushi, the restaurant run by Simon Brezhnev, who is large,
+      friendly and very good at breaking up fights.
+  - name: Raira Academy
+    cost: 3
+    text: You appear at Raira Academy, the high school of Mikado, Masaomi and Anri, in the
+      middle of Ikebukuro's intrigues.
+  - name: Shinra's Apartment
+    cost: 5
+    text: You appear in the apartment of Shinra Kishitani, an underground doctor who lives
+      with Celty Sturluson, the headless rider.
+  - name: Izaya's Office
+    cost: -10
+    text: You appear in Izaya Orihara's office in Shinjuku. The informant will be delighted
+      to add you to his collection of interesting humans.
 
 - title: 'Dust: An Elysian Tail'
   category: fantasy
@@ -697,3 +1463,8 @@
   major_powers: The Moonblood Army, the free villages, Ahrah's line, Fidget's Nimbat kin.
   note: Falana is a world of anthropomorphic animals, scarred by the genocide of the Moonbloods.
     Villages are threatened by Gaius's army and wild beasts. It is beautiful but at war.
+  locations:
+  - name: Aurora Village
+    cost: 3
+    text: You appear in Aurora Village, a small peaceful village where Dust gets his first
+      request for help.

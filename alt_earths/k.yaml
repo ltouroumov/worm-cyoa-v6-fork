@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: K Project
   category: urban
@@ -26,6 +31,23 @@
   note: Modern Japan, where the Dresden Slate chooses Kings who can grant powers to their
     clans. The Kings must keep the peace, and if their power runs wild, a Sword of Damocles
     falls.
+  locations:
+  - name: Bar HOMRA
+    cost: 5
+    text: You appear in Bar HOMRA, the hangout of the Red Clan. The clansmen are rowdy and
+      quick to fight, but they look after their own.
+  - name: Scepter 4 Headquarters
+    cost: 5
+    text: You appear at the headquarters of Scepter 4, the Blue King's clan that polices people
+      with powers. It is orderly and safe, though the clan will want to know who you are.
+  - name: Ashinaka High School
+    cost: 0
+    text: You appear on the island campus of Ashinaka High School, where student life goes
+      on cheerfully. A King's assassination is about to turn the island upside down.
+  - name: Mihashira Tower
+    cost: -5
+    text: You appear in Mihashira Tower, the Gold King's seat and the place where the Dresden
+      Slate is kept. Intruders are noticed quickly.
 
 - title: Kaiju No. 8
   category: creatures
@@ -37,6 +59,16 @@
   super_abilities: Combat suits, kaiju transformation.
   note: Japan, where giant monsters appear regularly and the Defense Force fights them with
     weapons made from their dead. It is dangerous but organized.
+  locations:
+  - name: Tachikawa Base
+    cost: 5
+    text: You appear at the Defense Force's Third Division base in Tachikawa, home to Captain
+      Mina Ashiro's unit. Its officers are among the best monster fighters in Japan.
+  - name: Monster Sweeper Inc.
+    cost: 0
+    text: You appear on a cleanup crew of Monster Sweeper Inc., the company that clears away
+      the corpses of slain kaiju. The work is messy and underpaid, but it keeps you close
+      to the front.
 
 - title: Kamen Rider Build
   category: superhero
@@ -48,6 +80,19 @@
   super_abilities: Rider transformation.
   note: Japan, split into three nations by the Pandora Box Sky Wall, heading to war. An alien
     plots to use the box to destroy the planet.
+  locations:
+  - name: Cafe nascita
+    cost: 5
+    text: You appear in Cafe nascita in Touto, the coffee shop with a hidden lab beneath it
+      where Sento Kiryu builds his Rider gear. The coffee is terrible but the allies are good.
+  - name: The Sky Wall
+    cost: -10
+    text: You appear at the foot of the Sky Wall, the towering barrier that rose from Pandora's
+      Box and split Japan. Smash monsters and border troops patrol the area.
+  - name: Faust Laboratory
+    cost: -15
+    text: You appear in a hidden Faust laboratory, where people are kidnapped and turned into
+      Smash by Nebula Gas. Leaving unchanged will be a fight.
 
 - title: Kamen Rider Ex-Aid
   category: superhero
@@ -59,6 +104,16 @@
   super_abilities: Rider transformation.
   note: Japan, where a computer virus makes game characters into Bugster monsters that kill
     people. Doctors fight back with Rider systems.
+  locations:
+  - name: Seito University Hospital
+    cost: 5
+    text: You appear at Seito University Hospital, above the hidden Cyber Rescue Center where
+      the doctor Riders treat Bugster patients. It is a good place to learn what is happening
+      and to get help.
+  - name: Genm Corporation
+    cost: -10
+    text: You appear inside Genm Corporation, the game company behind the Rider Gashats and
+      the Bugster virus. Its president Kuroto Dan does not like uninvited guests.
 
 - title: Kamen Rider Gavv
   category: superhero
@@ -92,6 +147,20 @@
   super_abilities: Rider transformation.
   note: Near-future Japan, where AI robots called Humagears work alongside people but can
     be turned against them.
+  locations:
+  - name: Hiden Intelligence
+    cost: 5
+    text: You appear at the headquarters of Hiden Intelligence, the company that builds the
+      Humagears and the Zero-One system. President Aruto Hiden and his secretary Is are close
+      at hand.
+  - name: ZAIA Enterprise Japan
+    cost: -5
+    text: You appear in the Japanese branch of ZAIA Enterprise, Hiden's ruthless rival. Its
+      executives want the Humagear business for themselves and will use anyone to get it.
+  - name: Daybreak Town
+    cost: -10
+    text: You appear in Daybreak Town, the ruined site of the Humagear disaster twelve years
+      ago. The terrorist group MetsubouJinrai hides here.
 
 - title: Kane Pixels’ The Backrooms
   category: horror
@@ -102,6 +171,15 @@
   major_powers: Async Research Institute.
   note: An endless network of empty rooms beyond reality, discovered by a 1990s research institute.
     You may arrive inside the Complex or at Async.
+  locations:
+  - name: Async Research Institute
+    cost: 5
+    text: You appear at the Async Research Institute, which studies the Backrooms through
+      a carefully guarded portal. You are on the safe side of the door, for now.
+  - name: The Complex
+    cost: -10
+    text: You appear deep inside the Complex, among endless yellow rooms. Entities roam here,
+      and the way out is anything but certain.
 
 - title: Katalepsis
   category: urban
@@ -112,6 +190,19 @@
   super_abilities: Brain math, homo abyssus transformation.
   note: Modern England, where reality is thin and those who touch Outside gain powers and
     danger.
+  locations:
+  - name: Evelyn's House
+    cost: 5
+    text: You appear in Evelyn Saye's house in Sharrowford, warded against the things from
+      Outside. Its mage owner is prickly but knows more than almost anyone.
+  - name: Sharrowford University
+    cost: 0
+    text: You appear at the university in Sharrowford where Heather Morell studies. Ordinary
+      student life goes on while the city's mages and monsters lurk out of sight.
+  - name: Outside
+    cost: -40
+    text: You appear Outside, the vast abyss beyond reality that breaks the minds of those
+      who see it. Coming back whole is not guaranteed.
 
 - title: Katana Zero
   category: scifi
@@ -139,6 +230,12 @@
   note: A stylized feudal Japan where a handful of martial artists are walking disasters.
     The Shogunate is quietly hunting the twelve Deviant Blades, and anyone who holds one becomes
     a target. You may arrive before or during Togame's sword hunt.
+  locations:
+  - name: Fushou Island
+    cost: 3
+    text: You appear on Fushou Island, the remote island where Shichika Yasuri lives and trains
+      in the swordless Kyotouryuu style. It is quiet, isolated and about to be visited by
+      Togame.
 
 - title: Katekyo Hitman Reborn
   category: urban
@@ -156,6 +253,24 @@
     and Rings. Strong Flames draw recruitment offers and assassination attempts alike, and
     the Vindice punish anyone who breaks Mafia law. You may start in Namimori around the time
     Reborn arrives.
+  locations:
+  - name: Namimori Middle School
+    cost: 3
+    text: You appear at Namimori Middle School, where Tsuna Sawada is a student and Hibari
+      Kyoya's Disciplinary Committee rules the halls. The Vongola's home tutor is never far
+      away.
+  - name: Vongola Headquarters
+    cost: 0
+    text: You appear at the Vongola Family's headquarters in Italy, the heart of the most
+      powerful Mafia Family. Outsiders are watched closely.
+  - name: Kokuyo Land
+    cost: -10
+    text: You appear in Kokuyo Land, a ruined amusement park used as a hideout by Mukuro Rokudo
+      and his gang. Illusions and ambushes await.
+  - name: Melone Base
+    cost: -15
+    text: You appear in the Millefiore's Melone Base under Namimori in the future, where the
+      Vongola have been hunted almost to extinction.
 
 - title: Kekkaishi
   category: urban
@@ -171,6 +286,15 @@
   note: Modern Japan, but at night ayakashi gather around Karasumori, a land that feeds them
     power. Barrier masters guard it while the Shadow Organization watches from behind the
     scenes. Strong newcomers will be noticed and either recruited or watched closely.
+  locations:
+  - name: Sumimura House
+    cost: 5
+    text: You appear at the Sumimura family home, one of the two barrier-master families that
+      guard Karasumori. They train their heirs hard but protect their own.
+  - name: Karasumori Site
+    cost: -5
+    text: You appear at the school grounds on Karasumori land at night, when ayakashi come
+      in search of its power. Only the two young barrier masters stand in their way.
 
 - title: Kengan Ashura
   category: cultivation
@@ -187,6 +311,19 @@
   note: Modern Japan, where corporations settle business disputes through bare-knuckle fights
     between hired gladiators. The matches are lethal and the stakes are company assets, but
     outside the arena life is ordinary. You may arrive before the Kengan Annihilation Tournament.
+  locations:
+  - name: Nogi Group
+    cost: 5
+    text: You appear at the headquarters of the Nogi Group, a major Kengan Association company.
+      Its chairman is always looking for new fighters.
+  - name: Ganryu Island
+    cost: -5
+    text: You appear on Ganryu Island as the Kengan Annihilation Tournament begins. The island
+      is full of company bosses, their fighters and those who would kill them.
+  - name: Kure Village
+    cost: -15
+    text: You appear in the hidden village of the Kure clan, a family of assassins who train
+      from birth. Strangers are rarely welcome.
 
 - title: Kengan Ashura/Omega
   category: cultivation
@@ -203,6 +340,19 @@
   note: 'The full span of Kengan Ashura and Kengan Omega: corporations fight with hired gladiators,
     and the shadowy Worm is moving against the Kengan Association. Fights can kill and the
     Worm infiltrates everything. You may arrive in either era.'
+  locations:
+  - name: Ganryu Island
+    cost: -5
+    text: You appear on Ganryu Island as the Kengan Annihilation Tournament begins. The island
+      is full of company bosses, their fighters and those who would kill them.
+  - name: Purgatory
+    cost: 0
+    text: You appear at the arena of Purgatory, the fighting organization that rivals the
+      Kengan Association. Its fighters are eager for a test against outsiders.
+  - name: Kure Village
+    cost: -15
+    text: You appear in the hidden village of the Kure clan, a family of assassins who train
+      from birth. Strangers are rarely welcome.
 
 - title: Kid Icarus Uprising
   category: fantasy
@@ -217,6 +367,19 @@
   note: Gods wage open war over humanity, which mostly suffers as collateral damage. The Underworld
     Army swarms the skies, the Forces of Nature think humans should be wiped out, and the
     Aurum may invade. Pick a god's patronage or keep your head down.
+  locations:
+  - name: Palutena's Temple
+    cost: 5
+    text: You appear in Palutena's Temple in Skyworld, home of the goddess of light and her
+      angel Pit. It is the safest place in a world at war.
+  - name: Reset Bomb Forest
+    cost: -15
+    text: You appear in a forest created by Viridi's Reset Bombs, where nature has wiped out
+      everything human. The Forces of Nature guard it jealously.
+  - name: The Underworld
+    cost: -25
+    text: You appear in the Underworld, the realm of Medusa and Hades. Their armies swarm
+      everywhere.
 
 - title: Kiddy Grade
   category: scifi
@@ -234,6 +397,11 @@
     behind cheerful smiles. The Union's elite Nouvlesse treat ordinary people as disposable,
     and the deeper secrets of the ES project are dark. Agents with unusual powers will be
     recruited or hunted.
+  locations:
+  - name: GOTT Headquarters
+    cost: 5
+    text: You appear at the headquarters of GOTT, the Galactic Union's trade and tariff organization.
+      Its ES Members handle the Union's dirtiest problems.
 
 - title: Kids Next Door
   category: lighthearted
@@ -249,6 +417,19 @@
   note: A cartoon suburbia where kids fight a secret war against adult tyranny. Villains are
     absurd and rarely deadly. Arrive as a kid to join the Kids Next Door, but beware of decommissioning
     on your thirteenth birthday.
+  locations:
+  - name: Sector V Treehouse
+    cost: 15
+    text: You appear in the treehouse of Sector V, Numbuh One's team of operatives. The place
+      is full of homemade 2x4 technology and kids ready to help.
+  - name: The Moonbase
+    cost: 10
+    text: You appear on the Kids Next Door Moonbase, the headquarters of the global organization.
+      Supreme Leader and Global Command are right there.
+  - name: Father's Mansion
+    cost: -10
+    text: You appear in the mansion of Father, the most feared adult villain. Delightful Children
+      and traps lurk in every hallway.
 
 - title: Kill La Kill
   category: scifi
@@ -264,6 +445,23 @@
   note: Life Fibers secretly control human fashion and plan to consume humanity. Honnouji
     Academy rules its town through ranked uniforms, while REVOCS prepares a world-ending event.
     Clothing here is dangerous, so watch what you wear.
+  locations:
+  - name: Honnouji Academy
+    cost: -5
+    text: You appear at Honnouji Academy, where Satsuki Kiryuin rules through ranked Goku
+      Uniforms. No-star students are crushed if they step out of line.
+  - name: Honnouji Slums
+    cost: 0
+    text: You appear in the No-Star slums at the foot of Honnouji's hill, near the Mankanshoku
+      family's home. The people are poor but warm.
+  - name: Nudist Beach Headquarters
+    cost: 5
+    text: You appear at the hidden base of Nudist Beach, the resistance fighting the Life
+      Fibers. They will arm you if you join their cause.
+  - name: REVOCS Headquarters
+    cost: -15
+    text: You appear in the headquarters of REVOCS, the Kiryuin fashion empire that serves
+      the Life Fibers. Ragyo Kiryuin is never far away.
 
 - title: Killing Bites
   category: cultivation
@@ -292,6 +490,19 @@
   note: A bright cartoon world where supervillains are mostly bumbling and a teenage cheerleader
     saves the day. Threats are real but rarely lethal. You may arrive in Middleton around
     the start of the series.
+  locations:
+  - name: Middleton High School
+    cost: 10
+    text: You appear at Middleton High School, where Kim Possible and Ron Stoppable go to
+      class between missions. Wade can get you anywhere quickly.
+  - name: Global Justice Headquarters
+    cost: 5
+    text: You appear in the headquarters of Global Justice, the secret agency that fights
+      supervillains. Dr. Betty Director keeps a close eye on newcomers.
+  - name: Drakken's Lair
+    cost: -10
+    text: You appear in one of Dr. Drakken's secret lairs while he plots to take over the
+      world. Shego is much more dangerous than her boss.
 
 - title: King of Fighters
   category: cultivation
@@ -306,6 +517,11 @@
   note: A world of tournaments where the fighting circuit hides ancient powers and global
     conspiracies. Each tournament tends to draw out a hidden enemy trying to revive Orochi
     or harvest fighters. You may choose which tournament saga you arrive in.
+  locations:
+  - name: South Town
+    cost: 0
+    text: You appear in South Town, the crime-ridden city where many of the world's fighters
+      gather. Street brawls are daily, and the city's crime lords are watching.
 
 - title: Kingdom Rush
   category: fantasy
@@ -319,6 +535,11 @@
   note: A high-fantasy kingdom constantly besieged by waves of monsters. Linirea depends on
     its fortified towers and heroes to hold the roads. Expect frequent invasions and plenty
     of work for a capable fighter.
+  locations:
+  - name: Vez'nan's Dark Tower
+    cost: -20
+    text: You appear inside the Dark Tower of the wizard Vez'nan, the heart of the armies
+      besieging Linirea. His monsters and demons are everywhere.
 
 - title: Kingkiller Chronicles
   category: fantasy
@@ -331,6 +552,23 @@
   note: A medieval world where magic is learned through study, and the University is the center
     of arcane learning. The Chandrian erase anyone who looks into them too closely. You may
     arrive during Kvothe's time at the University.
+  locations:
+  - name: The University
+    cost: 10
+    text: You appear at the University, the world's center of arcane learning. If you can
+      pay the tuition, the masters and the Archives are yours.
+  - name: The Eolian
+    cost: 5
+    text: You appear at the Eolian in Imre, the finest music house near the University. Talent
+      earns you patrons here.
+  - name: Tarbean
+    cost: -10
+    text: You appear in the slums of Tarbean, a vast, cruel port city where street children
+      starve. Watch your purse.
+  - name: The Fae
+    cost: -15
+    text: You appear in the realm of the Fae, where time runs strangely. Felurian is here,
+      and mortals who meet her rarely come back unchanged.
 
 - title: Knight and Magic
   category: isekai
@@ -346,6 +584,15 @@
   note: A fantasy kingdom where giant magical robots protect towns from enormous beasts. Engineering
     talent is worth as much as combat skill, and nations race to build better Silhouette Knights.
     You may start in Fremmevira.
+  locations:
+  - name: Laihiala Academy
+    cost: 5
+    text: You appear at the Laihiala Academy, where the Fremmevilla Kingdom trains Silhouette
+      Knight pilots and engineers. Ernesti Echevalier studies here.
+  - name: Bocuse Great Forest
+    cost: -15
+    text: You appear deep in the Bocuse Great Forest, full of giant beasts that even a Silhouette
+      Knight squad fears.
 
 - title: Knights of Sidonia
   category: scifi
@@ -383,6 +630,11 @@
   super_abilities: Magic, skills, Summon Bears
   note: A gentle fantasy world that feels like a game. Monsters exist but are manageable,
     and adventurers can make a comfortable living. You may arrive at Crimonia.
+  locations:
+  - name: Crimonia
+    cost: 5
+    text: You appear in Crimonia, the peaceful town where Yuna builds her bear-shaped house
+      and businesses. Her friends make it one of the safest places in the kingdom.
 
 - title: Kyou Kara Maou!
   category: isekai
@@ -398,3 +650,12 @@
   note: A fantasy world where the demon kingdom Shin Makoku tries to keep peace with suspicious
     human nations. Its Maou is a Japanese teenager who wants peace. Watch out for the Forbidden
     Boxes, sealed horrors that tempt everyone.
+  locations:
+  - name: Blood Pledge Castle
+    cost: 10
+    text: You appear in Blood Pledge Castle, seat of the Maou of Shin Makoku, surrounded by
+      his loyal retainers. The Demon Kingdom will protect you.
+  - name: Great Shimaron
+    cost: -10
+    text: You appear in Great Shimaron, the most powerful and hostile human nation. Demons
+      and their friends are not welcome.

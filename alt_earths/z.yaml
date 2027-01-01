@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Zenless Zone Zero
   category: urban
@@ -27,6 +32,20 @@
   note: New Eridu is the last great city after Hollows destroyed most of civilization. Hollows
     can appear anywhere and are lethal to enter without a Proxy or resistance to Ether. The
     city thrives on Hollow resources but is always one disaster away from collapse.
+  locations:
+  - name: Sixth Street
+    cost: 5
+    text: You appear on Sixth Street, next to the Random Play video store run by Belle and
+      Wise. They are secretly Proxies who guide people through the Hollows.
+  - name: Outer Ring
+    cost: -5
+    text: You appear in the Outer Ring, the wasteland beyond New Eridu. Bikers like the Sons
+      of Calydon rule here, and Hollows are never far.
+  - name: Hollow Zero
+    cost: -25
+    text: You appear in Hollow Zero, the first and largest Hollow, at the heart of the old
+      city. Ethereals and corruption are everywhere, and without a Proxy you will lose your
+      way.
 
 - title: Zoeys Extraordinary Playlist
   category: grounded
@@ -36,6 +55,11 @@
   major_powers: Zoey Clarke, SPRQ Point, the Clarke family.
   note: Present-day San Francisco with no villains or monsters. Zoey hears people's feelings
     as songs. A gentle world that is easy to live in.
+  locations:
+  - name: SPRQ Point
+    cost: 3
+    text: You appear at SPRQ Point, the tech company in San Francisco where Zoey works as
+      a coder. Long hours, good coworkers and a lot of singing.
 
 - title: Zoids
   category: scifi

@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Xenoblade Chronicles
   category: scifi
@@ -24,6 +29,23 @@
   note: All life exists on the bodies of two dead titans, Bionis and Mechonis, frozen in battle.
     The Homs are being hunted by the Mechon, and something bigger than the war is pulling
     the strings. You may choose which Xenoblade game's world you arrive in.
+  locations:
+  - name: Colony 9
+    cost: 3
+    text: You appear in Colony 9, a Homs settlement on the leg of the Bionis. It is peaceful
+      for now, and the Monado is kept here.
+  - name: Alcamoth
+    cost: 5
+    text: You appear in Alcamoth, the floating capital of the High Entia at the top of the
+      Bionis. It is beautiful, well defended and very proud.
+  - name: Galahad Fortress
+    cost: -25
+    text: You appear in Galahad Fortress, the Mechon stronghold guarding the approach to Mechonis.
+      Armies of Mechon and their Faced commanders patrol its halls.
+  - name: Agniratha
+    cost: -20
+    text: You appear in Agniratha, the abandoned city of the Machina on Mechonis. Its ruins
+      are quiet but the Mechon have not forgotten it.
 
 - title: Xenosaga
   category: scifi
@@ -37,6 +59,19 @@
   note: Thousands of years in the future, humanity has spread across the galaxy and lost Earth.
     Ghostly Gnosis attack ships and colonies and are immune to most weapons. Ancient forces
     fight over the Zohar while the universe moves toward a planned end.
+  locations:
+  - name: Elsa
+    cost: 5
+    text: You appear aboard the Elsa, a small freighter with a crew that has a talent for
+      getting into trouble. It becomes a second home for KOS-MOS, Shion and their allies.
+  - name: Kukai Foundation
+    cost: 5
+    text: You appear at the Kukai Foundation, the colony run by Gaignun Kukai. Its leaders
+      have secrets, but they protect their own.
+  - name: Woglinde
+    cost: -15
+    text: You appear aboard the Woglinde, the Galaxy Federation battleship where KOS-MOS is
+      being tested. A Gnosis attack is about to tear it apart.
 
 - title: Xiaolin Showdown
   category: cultivation
@@ -50,3 +85,12 @@
   note: Magical artifacts keep activating around the world, and the Xiaolin monks race their
     enemies to them in Xiaolin Showdowns. The stakes are high but the tone is light. Most
     fights end with a rival winning or losing an item, not with death.
+  locations:
+  - name: Xiaolin Temple
+    cost: 10
+    text: You appear at the Xiaolin Temple, where Master Fung trains the young monks and the
+      Shen Gong Wu are kept. A good heart and some talent will make you welcome.
+  - name: Chase Young's Lair
+    cost: -10
+    text: You appear in the lair of Chase Young, a Heylin warrior who has given up his humanity
+      for power. His jungle cats guard it, and he is always looking for a new apprentice.

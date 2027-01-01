@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: ULTRAKILL
   category: horror
@@ -26,6 +31,24 @@
     turned to the only remaining fuel: blood, which is plentiful in Hell. Hell is the setting,
     with nine layers ruled by brutal masters, and Heaven itself is corrupt. Mankind is dead.
     Blood is fuel. Hell is full.'
+  locations:
+  - name: Limbo
+    cost: -20
+    text: You appear in Limbo, the first layer of Hell, a false paradise of endless halls
+      and empty gardens. The husks and demons here are the weakest Hell has to offer, which
+      is still very dangerous.
+  - name: Lust
+    cost: -25
+    text: You appear in Lust, a layer of storm-swept city streets where the damned are tossed
+      by winds forever. It is crowded with husks, and worse things wait beneath.
+  - name: Wrath
+    cost: -30
+    text: You appear in Wrath, the flooded layer of Hell where a ship sails over an endless
+      sea. The Leviathan swims in these waters.
+  - name: Violence
+    cost: -30
+    text: You appear in Violence, a layer of boiling blood and brutal war. Its defenders are
+      among the deadliest things in Hell, and the machines that fight here do not hold back.
 
 - title: Ultraman Series
   category: creatures
@@ -38,6 +61,21 @@
   note: Earth is regularly attacked by kaiju and alien invaders, and Ultras from the Land
     of Light defend it together with human defense teams. You may choose which series you
     arrive in.
+  locations:
+  - name: Land of Light
+    cost: 10
+    text: You appear in the Land of Light in Nebula M78, home of the Ultras and the Space
+      Garrison. Its people are kind and powerful, and they train those who would defend the
+      universe.
+  - name: Science Patrol Headquarters
+    cost: 5
+    text: You appear at the headquarters of the Science Patrol, the human team that fights
+      kaiju alongside Ultraman. They are always short on help and quick to accept anyone who
+      can fight.
+  - name: Monster Graveyard
+    cost: -15
+    text: You appear in the Monster Graveyard, the drifting region of space where the souls
+      of defeated kaiju rest. They do not always stay at rest.
 
 - title: Undead Unluck
   category: superhero
@@ -73,6 +111,15 @@
   note: Modern Europe, where vampires and lycans fight an ancient war hidden from humans.
     Death Dealers hunt lycans, while the Corvinus bloodline is the key to both species. Later
     films show humans discovering and purging both races.
+  locations:
+  - name: Ordoghaz
+    cost: 5
+    text: You appear at Ordoghaz, the vampire coven's mansion outside Budapest. It is heavily
+      guarded and full of Death Dealers, though its politics can be as deadly as any lycan.
+  - name: Lycan Den
+    cost: -15
+    text: You appear in the lycan stronghold hidden in the tunnels beneath the city. Lucian's
+      pack is preparing for war, and they are very interested in bloodlines.
 
 - title: UQ Holder
   category: urban
@@ -85,6 +132,19 @@
   note: A future sequel to Negima, where magic is public and the Magic World is linked with
     Earth. Immortals are feared and hunted, and UQ Holder protects them. You arrive in the
     early 22nd century.
+  locations:
+  - name: UQ Holder Headquarters
+    cost: 10
+    text: You appear at the headquarters of UQ Holder, the secret society that shelters immortals.
+      Evangeline leads it, and its members will protect and train anyone with an unusual nature.
+  - name: Amenomihashira
+    cost: 0
+    text: You appear in Amenomihashira, the city built around the great orbital elevator.
+      It is a bustling mix of magic and technology where many factions have agents.
+  - name: Mundus Magicus
+    cost: -5
+    text: You appear in the Magic World, a realm of dragons, demi-humans and powerful mages.
+      It is wondrous and much more dangerous than Earth.
 
 - title: Usogui
   category: grounded
@@ -111,3 +171,9 @@
   note: 'Spring 1945: Germany unleashes superhumans to stave off defeat, and the war turns
     into a superhuman arms race. Civilians die by the millions and every side will want to
     capture, use or kill you. This is a brutal and bleak war story.'
+  locations:
+  - name: Berlin
+    cost: -20
+    text: You appear in Berlin in the spring of 1945, where Germany's first Übermenschen are
+      being unleashed. The city is a target for every army in Europe and every superhuman
+      program.

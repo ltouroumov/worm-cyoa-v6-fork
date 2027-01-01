@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Quantum Break
   category: scifi
@@ -29,3 +34,14 @@
     time called stutters will grow until time ends entirely. Monarch Solutions controls the
     city and hunts anyone with chronon abilities. You may arrive just before the experiment
     goes wrong.
+  locations:
+  - name: Riverport University
+    cost: -10
+    text: You appear at Riverport University the night Paul Serene and Will Joyce run the
+      time machine experiment. Soon time will fracture around you, and Monarch Solutions will
+      lock down the campus.
+  - name: Monarch Tower
+    cost: -20
+    text: You appear inside Monarch Tower, the headquarters of Monarch Solutions and Paul
+      Serene. Its security is tight, its soldiers carry chronon equipment, and Serene knows
+      more about the future than anyone.

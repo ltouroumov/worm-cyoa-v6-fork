@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Patapon
   category: lighthearted
@@ -24,6 +29,11 @@
   super_abilities: Rhythm-based command and invocation of miracles such as rain and wind.
   note: A stylized world where the eyeball-like Patapons march toward Earth's End to see IT.
     Battles are won by drum and rhythm. You may arrive as an Almighty leading a tribe.
+  locations:
+  - name: Patapolis
+    cost: 5
+    text: You appear in Patapolis, the Patapons' home base and the place where their army
+      rests and prepares for marching. It is the safest place for a newly arrived Almighty.
 
 - title: Path of Exile
   category: fantasy
@@ -39,6 +49,31 @@
   note: Wraeclast, a cursed continent where Oriath exiles its criminals, overrun by monsters
     and the legacy of a fallen empire. Gods rise and fall here, and cosmic beings battle across
     the Atlas of Worlds. Death is cheap, power is abundant.
+  locations:
+  - name: Oriath
+    cost: 5
+    text: You appear in Oriath, the island nation that sends its criminals to Wraeclast. It
+      is civilized and well defended, but the Templars rule it with a harsh hand.
+  - name: Lioneye's Watch
+    cost: 0
+    text: You appear at Lioneye's Watch, a small outpost of exiles on the coast of Wraeclast.
+      It offers some shelter and trade, but danger is never far away.
+  - name: Highgate
+    cost: 0
+    text: You appear in Highgate, a mountain settlement of Wraeclast. It is one of the few
+      towns where people can live in relative peace.
+  - name: Twilight Strand
+    cost: -10
+    text: You appear on the Twilight Strand, the beach where exiles wash up from Oriath. Drowned
+      corpses rise to attack anyone who lands here.
+  - name: Sarn
+    cost: -15
+    text: You appear in the ruined city of Sarn, the old capital of the Eternal Empire. Undead
+      and corrupted creatures roam its streets.
+  - name: Belly of the Beast
+    cost: -25
+    text: You appear in the Belly of the Beast, inside the corpse of a monstrous god beneath
+      Wraeclast. Its flesh and its guardians are deadly.
 
 - title: Perfect World
   category: cultivation
@@ -53,6 +88,23 @@
   note: A brutal xianxia world where cultivators fight for scarce resources and young geniuses
     compete for supreme bones. The universe faces a catastrophe from beyond, and only the
     strongest survive. You may begin at Stone Village.
+  locations:
+  - name: Stone Village
+    cost: 5
+    text: You appear in Stone Village, a small village in the Great Wilderness protected by
+      its Willow God, where Shi Hao grew up. Its villagers are friendly and simple.
+  - name: Heavenly Mending Pavilion
+    cost: 5
+    text: You appear in the Heavenly Mending Pavilion, a prestigious sect where young geniuses
+      are trained. Its resources are rich, but rivalry among disciples is fierce.
+  - name: Great Wilderness
+    cost: -10
+    text: You appear in the Great Wilderness, where ancient beasts and primal tribes fight
+      over scarce resources. Only the strong survive.
+  - name: Imperial Pass
+    cost: -25
+    text: You appear at Imperial Pass, the fortress guarding the border against the invaders
+      from beyond. War here is constant, and experts of the highest level die in its battles.
 
 - title: Phantasy Star
   category: scifi
@@ -65,6 +117,23 @@
   super_abilities: Techniques, photon weapons, android abilities.
   note: A science-fantasy star system of planets, spaceships and Techniques, threatened repeatedly
     by the Profound Darkness. You may choose which game you arrive in.
+  locations:
+  - name: Camineet
+    cost: 3
+    text: You appear in Camineet, a town on Palma where Alis Landale's journey began. Its
+      people live under the oppression of King Lassic.
+  - name: Paseo
+    cost: 5
+    text: You appear in Paseo, the capital of Motavia. It is the center of the planet's government
+      and Mother Brain's system.
+  - name: Dezoris
+    cost: -10
+    text: You appear on Dezoris, a frozen planet home to the Dezorians. It is harsh and dangerous
+      for an unprepared traveler.
+  - name: Lassic's Air Castle
+    cost: -20
+    text: You appear in King Lassic's floating Air Castle, the seat of the corrupted tyrant
+      of Algol. His monsters and servants guard every hall.
 
 - title: 'Phi Brain: Kami no Puzzle'
   category: grounded
@@ -77,6 +146,12 @@
   note: A modern world where puzzle solving is a high-stakes sport and dangerous puzzles can
     kill those who fail. Physical threats are limited. Great minds are drawn into the race
     for the Puzzle of God.
+  locations:
+  - name: Baumkuchen Academy
+    cost: 5
+    text: You appear at Baumkuchen Academy, the school Kaito Daimon attends and a gathering
+      place for puzzle solvers. It puts you close to Kaito and his friends, and to the puzzles
+      sent to challenge them.
 
 - title: Phineas and Ferb
   category: lighthearted
@@ -89,6 +164,20 @@
   note: Danville, a cheerful town where two brothers make something incredible every day of
     summer vacation and evil scientists never really manage to do harm. Danger is mild and
     quickly undone.
+  locations:
+  - name: Flynn-Fletcher Backyard
+    cost: 5
+    text: You appear in the Flynn-Fletcher family's backyard in Danville, where Phineas and
+      Ferb build something amazing every day of summer. Candace is probably trying to bust
+      them.
+  - name: Perry's Lair
+    cost: 3
+    text: You appear in Agent P's secret lair under the Flynn-Fletcher house, a base of the
+      OWCA. Major Monogram may want to know how you got in.
+  - name: Doofenshmirtz Evil Incorporated
+    cost: 0
+    text: You appear in Doofenshmirtz Evil Incorporated, the tower where Dr. Doofenshmirtz
+      builds his latest -inator. His plans are rarely dangerous, but his traps are real.
 
 - title: Pillars of Eternity
   category: fantasy
@@ -103,6 +192,31 @@
   note: A dark fantasy world where souls are reincarnated and gods hide a terrible secret.
     Colonial wars and religious tensions dominate the eastern reach. You may choose which
     game you arrive in.
+  locations:
+  - name: Caed Nua
+    cost: 10
+    text: You appear in Caed Nua, a ruined stronghold in the Dyrwood that can be restored
+      into a fortress of your own. It has its own dangers and lies above the Endless Paths.
+  - name: Twin Elms
+    cost: 3
+    text: You appear in Twin Elms, the sacred city of the Glanfathans in the White March.
+      Its people are wary of outsiders but relatively safe.
+  - name: Defiance Bay
+    cost: 0
+    text: You appear in Defiance Bay, the largest city of the Dyrwood. It is a center of trade
+      and politics, torn by riots over the Hollowborn crisis.
+  - name: Neketaka
+    cost: 0
+    text: You appear in Neketaka, the Huana capital of the Deadfire Archipelago. Colonial
+      powers and pirates compete for influence here.
+  - name: Gilded Vale
+    cost: -5
+    text: You appear in Gilded Vale, a Dyrwood village where hollowborn children are born
+      and the villagers hang suspects from the Great Tree.
+  - name: Endless Paths of Od Nua
+    cost: -20
+    text: You appear in the Endless Paths of Od Nua, a vast dungeon beneath Caed Nua full
+      of monsters and ancient secrets. Each level is deadlier than the last.
 
 - title: Pirates of the Caribbean
   category: fantasy
@@ -115,6 +229,32 @@
   note: The Golden Age of Piracy in a Caribbean full of curses, ghosts and sea gods. Pirates,
     navies and companies fight over the sea and legendary treasure. Supernatural trouble follows
     anyone who takes the wrong coin.
+  locations:
+  - name: Port Royal
+    cost: 5
+    text: You appear in Port Royal, a British colony in Jamaica protected by the Royal Navy.
+      It is safe, orderly and unfriendly to pirates.
+  - name: Shipwreck Cove
+    cost: 0
+    text: You appear in Shipwreck Cove, the pirates' fortress and meeting place of the Brethren
+      Court. Pirates feel safe here, others do not.
+  - name: Tortuga
+    cost: -5
+    text: You appear in Tortuga, a lawless pirate port full of taverns, brawls and crews looking
+      for hands. You can find a ship here, or lose your purse.
+  - name: Isla de Muerta
+    cost: -15
+    text: You appear on Isla de Muerta, the hidden island where the cursed Aztec gold is kept.
+      The cursed crew of the Black Pearl guards it, and the gold curses anyone who takes a
+      coin.
+  - name: The Flying Dutchman
+    cost: -25
+    text: You appear aboard the Flying Dutchman, the ghost ship commanded by Davy Jones. Its
+      crew are bound to serve for a hundred years, and he would be pleased to add you.
+  - name: Davy Jones' Locker
+    cost: -30
+    text: You appear in Davy Jones' Locker, an endless white desert of the afterlife. Escaping
+      requires more than luck.
 
 - title: Pixels
   category: scifi
@@ -148,6 +288,11 @@
   major_powers: Crazy Dave, the plants, Penny, Dr. Zomboss, Suburbia.
   note: A cartoon suburb where zombies march on houses and sentient plants defend them. The
     danger is real but slow and goofy. You may choose which game you arrive in.
+  locations:
+  - name: Zomburbia
+    cost: -10
+    text: You appear in Zomburbia, the town the zombies took over and turned into Dr. Zomboss's
+      home. Zombies roam its streets.
 
 - title: Platinum End
   category: urban
@@ -172,6 +317,19 @@
   note: You wake up in Aperture Science Enrichment Center, an enormous underground laboratory
     run by a murderous AI. The Combine has taken the surface. Escaping is hard; surviving
     the tests is harder.
+  locations:
+  - name: Relaxation Vault
+    cost: 0
+    text: You appear in a Relaxation Vault, a test subject's cell in the Enrichment Center.
+      GLaDOS will soon begin the tests.
+  - name: Old Aperture
+    cost: -15
+    text: You appear in Old Aperture, the abandoned test facilities buried deep beneath the
+      Enrichment Center. It is dark, decrepit, and full of old experiments.
+  - name: GLaDOS's Chamber
+    cost: -20
+    text: You appear in GLaDOS's central chamber, face to face with the AI that runs Aperture
+      Science. She is paranoid, murderous and delighted to have a new test subject.
 
 - title: Powder Mage
   category: fantasy
@@ -186,6 +344,23 @@
   note: 'A flintlock fantasy world in turmoil: a revolution has overthrown the king of Adro
     and the gods are returning. Powder mages consume gunpowder for enhanced strength and senses
     and can fire bullets across miles. You may start in Adopest just after the coup.'
+  locations:
+  - name: Adopest
+    cost: 0
+    text: You appear in Adopest, the capital of Adro, just after Field Marshal Tamas's coup.
+      The city is in turmoil as the new regime hunts royalists and Kez agents.
+  - name: Skyline Palace
+    cost: -10
+    text: You appear in Skyline Palace, the former seat of the king and his Royal Cabal, now
+      silent after the coup. The palace still holds secrets and the curses of dying Privileged.
+  - name: Budwiel
+    cost: -15
+    text: You appear in Budwiel, the Adran border city facing the Kez army. It is on the front
+      line of the war.
+  - name: South Pike Mountain
+    cost: -15
+    text: You appear on South Pike Mountain, the giant peak overlooking Adopest where the
+      god Kresimir is expected to return. Kez forces and Privileged fight for control of it.
 
 - title: Powerpuff Girls
   category: superhero
@@ -198,6 +373,21 @@
   super_abilities: Flight, super strength, laser eyes, speed.
   note: Townsville, a cartoon city where monsters and villains attack daily and three super-powered
     girls save the day before bedtime. Danger is constant but always resolved.
+  locations:
+  - name: Utonium Household
+    cost: 10
+    text: You appear in the quiet suburban home of Professor Utonium, right next to his lab
+      and the girls' bedroom. The strongest heroes in Townsville live here, and they are usually
+      home before bedtime.
+  - name: Monkey Mountain
+    cost: -5
+    text: You appear on the slopes of the dormant volcano that houses Mojo Jojo's observatory
+      lair. Mojo is always plotting, and anyone wandering near his doorstep is likely to be
+      caught up in his latest scheme.
+  - name: Pokey Oaks Kindergarten
+    cost: 3
+    text: You appear at Pokey Oaks Kindergarten, where Ms. Keane teaches the Powerpuff Girls.
+      It is a cheerful, safe place, and the heroes are never far away during school hours.
 
 - title: Powerpuff Girls Z
   category: superhero
@@ -209,6 +399,16 @@
   super_abilities: Magical girl transformations with weapons.
   note: New Townsville in an anime magical girl style, where the Z rays have given powers
     to the girls and turned others into monsters. The villains are mostly comic.
+  locations:
+  - name: Professor Utonium's Laboratory
+    cost: 10
+    text: You appear in the laboratory of Professor Utonium and his son Ken, the base of the
+      Powerpuff Girls Z. Here the Chemical Z research is done and the girls are called in
+      whenever a monster appears.
+  - name: Mojo Jojo's Volcano
+    cost: -5
+    text: You appear inside the volcano where Mojo Jojo builds his giant robots. He is more
+      bumbling than deadly, but his machines still pack a punch.
 
 - title: Preacher
   category: urban
@@ -222,6 +422,22 @@
   note: A dark and violent American road trip where God has abandoned his post in Heaven and
     the Grail controls a secret bloodline of Jesus. The Saint of Killers can kill anything.
     Heaven itself may want you.
+  locations:
+  - name: Annville
+    cost: 0
+    text: You appear in the dusty Texas town of Annville, where Jesse Custer preaches at his
+      father's church. The town is full of small sins and strange people, and Genesis is about
+      to come crashing down on it.
+  - name: Masada
+    cost: -20
+    text: You appear inside Masada, the fortress headquarters of the Grail, a secret organization
+      guarding the bloodline of Jesus. Herr Starr and his soldiers do not take kindly to intruders,
+      or to anyone who could threaten their plans.
+  - name: Angelville
+    cost: -15
+    text: You appear at Angelville, the Louisiana plantation of Jesse's cruel grandmother
+      Marie L'Angelle. Her enforcers Jody and T.C. do whatever she says, and people who cross
+      the family tend to vanish into the swamp.
 
 - title: Prey
   category: scifi
@@ -235,6 +451,21 @@
   note: Talos-1, a space station orbiting the Moon in 2032, overrun by shapeshifting alien
     Typhon. Anything can be a Mimic and there is no escape. The Typhon will reach Earth if
     not stopped.
+  locations:
+  - name: Morgan Yu's Apartment
+    cost: 0
+    text: You appear in Morgan Yu's apartment, the fake life simulation at the heart of the
+      Neuromod Division. It seems safe at first, but the Typhon are already loose beyond its
+      walls.
+  - name: Psychotronics
+    cost: -15
+    text: You appear in the Psychotronics lab on Talos-1, where TranStar studied the captured
+      Typhon. Specimens have broken free and the halls are crawling with Mimics and Phantoms.
+  - name: Arboretum
+    cost: -5
+    text: You appear in the Arboretum, the lush botanical heart of Talos-1 that connects to
+      the Crew Quarters and Executive Suite. Survivors still hide in parts of the station
+      nearby, though the Typhon hunt here too.
 
 - title: Primal
   category: fantasy
@@ -258,6 +489,27 @@
   note: New York City during a viral outbreak, quarantined by a ruthless military. The infection
     turns people into monsters and Blackwatch will kill anyone who knows too much. You may
     choose which game you arrive in.
+  locations:
+  - name: Penn Station
+    cost: -5
+    text: You appear in Penn Station, where Alex Mercer first woke up in the Gentek morgue
+      nearby. The infection has not yet spread far, but Blackwatch is already searching for
+      anyone who escaped.
+  - name: Hive
+    cost: -25
+    text: You appear inside an infected Hive in the heart of the Red Zone. Hunters, Walkers
+      and worse guard the outbreak's spawning grounds, and Blackwatch strike teams shoot at
+      anything that comes out.
+  - name: Gentek Headquarters
+    cost: -15
+    text: You appear inside Gentek's headquarters in Manhattan, the company behind the Blacklight
+      virus. Its labs hold vital secrets about the outbreak, guarded by Blackwatch soldiers
+      who kill witnesses.
+  - name: Red Zone
+    cost: -20
+    text: You appear in the Red Zone of New York Zero, the quarantined district overrun by
+      the infection. Civilians there are already doomed, and the military has orders to let
+      no one out.
 
 - title: Psyren
   category: scifi
@@ -270,3 +522,13 @@
   note: A modern Japan where red telephone cards summon people to Psyren, a ruined future
     world filled with monsters. Those who survive gain PSI. The future can be changed, but
     the price is high.
+  locations:
+  - name: Elmore Wood
+    cost: 5
+    text: You appear at Elmore Wood, the orphanage run by Elmore Tenjuin that gathers children
+      with PSI potential. It is hidden and guarded by the children's powers, though it is
+      a target for those who want them.
+  - name: Psyren Future
+    cost: -20
+    text: You appear in the ruined future world of Psyren, a wasteland filled with Taboo monsters
+      and the forces of W.I.S.E. Survivors are few and the land itself can kill you.

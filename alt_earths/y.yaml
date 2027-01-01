@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Yakuza
   category: grounded
@@ -25,6 +30,23 @@
   note: Modern Japan, centered on the red-light district of Kamurocho, where yakuza power
     struggles keep spilling into the streets. A strong fighter can win respect quickly, but
     power draws schemers. You may choose which game you arrive in.
+  locations:
+  - name: Kamurocho
+    cost: 0
+    text: You appear in Kamurocho, Tokyo's red-light district and the heart of yakuza politics.
+      Street fights, scams and side jobs wait on every corner.
+  - name: Sotenbori
+    cost: 0
+    text: You appear in Sotenbori, Osaka's neon entertainment district, in Omi Alliance territory.
+      Cabarets, street fighters and gangsters are everywhere.
+  - name: Tojo Clan Headquarters
+    cost: -5
+    text: You appear at the Tojo Clan headquarters, where the chairman and his captains meet.
+      Its halls are full of power, and of ambitious men who want more.
+  - name: Morning Glory Orphanage
+    cost: 5
+    text: You appear at the Morning Glory orphanage in Okinawa, run by Kazuma Kiryu. It is
+      quiet and warm, and Kiryu protects its children fiercely.
 
 - title: 'Yakuza: Like a Dragon'
   category: grounded
@@ -39,6 +61,11 @@
   note: Japan after the Tojo Clan's decline, mostly in the Yokohama district of Ijincho, where
     three foreign and local gangs share an uneasy peace. Dangerous for ordinary people, but
     full of friends and side jobs for anyone who can fight.
+  locations:
+  - name: Survive Bar
+    cost: 5
+    text: You appear in Survive Bar in Ijincho, where Ichiban Kasuga and his party gather.
+      A friendly place with good drinks and people who will fight for you.
 
 - title: Yo-kai Watch
   category: creatures
@@ -53,6 +80,11 @@
   note: A small town where invisible Yo-kai cause bad moods, forgetfulness and odd luck. With
     a Yo-kai Watch you can see them and make friends with them. Most problems are small and
     comic.
+  locations:
+  - name: Yo-kai World
+    cost: -5
+    text: You appear in the Yo-kai World, ruled by King Enma. It is full of Yo-kai who may
+      or may not like humans.
 
 - title: Yomi no Tsugai
   category: urban
@@ -77,6 +109,23 @@
   note: Our world sits between Spirit World and Demon World, and a barrier keeps the strongest
     demons out. Spirit Detectives deal with demons that slip through. Strong fighters get
     pulled into tournaments and demon politics.
+  locations:
+  - name: Genkai's Temple
+    cost: 10
+    text: You appear at Genkai's temple in the mountains, where the old master trains fighters
+      in Spirit Wave. Her training is brutal, but few teachers are better.
+  - name: Spirit World
+    cost: 5
+    text: You appear in Spirit World, where Koenma and his ogres judge the dead. They will
+      recruit someone with power, and watch them closely.
+  - name: Hanging Neck Island
+    cost: -15
+    text: You appear on Hanging Neck Island, the site of the Dark Tournament. Demon teams
+      fight to the death for the entertainment of rich humans.
+  - name: Demon World
+    cost: -25
+    text: You appear in Demon World, ruled by the three kings Raizen, Yomi and Mukuro. Only
+      the strong survive here, and humans are prey.
 
 - title: Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita
   category: isekai
@@ -90,6 +139,11 @@
   note: 'A fantasy world that has been at peace for centuries: humans, demons and gods get
     along, and summoned heroes only hold a festival. The strongest beings are friendly if
     you are polite. Easy to live in and full of powerful friends.'
+  locations:
+  - name: Albert Ducal Residence
+    cost: 5
+    text: You appear at the residence of Lilia Albert, the duchess who hosts the summoned
+      heroes. She is kind and overworked, and her household will take good care of you.
 
 - title: Yuusha, Yamemasu
   category: isekai
@@ -102,3 +156,8 @@
     hero Leo.
   note: After the hero won the war against the demons, humanity turned on him. Now he works
     for the defeated Demon Lord to rebuild her army. Both sides fear anyone too strong.
+  locations:
+  - name: Demon Lord's Castle
+    cost: 0
+    text: You appear at the Demon Lord's castle, where Echidna and her Four Heavenly Kings
+      are rebuilding their army. They are short on help and wary of strangers.

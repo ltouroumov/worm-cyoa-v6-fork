@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Eclipse Phase
   category: scifi
@@ -27,6 +32,27 @@
   note: A post-apocalyptic transhuman solar system after the Fall, when the TITAN AIs destroyed
     most of Earth. Death is a setback if you have backups, but the Exsurgent virus can rewrite
     minds. Firewall fights extinction threats in secret.
+  locations:
+  - name: Earth
+    cost: -40
+    text: You appear on Earth, the ruined and interdicted homeworld, where TITAN war machines,
+      nanoswarms and exsurgents wait among the ashes.
+  - name: Titan
+    cost: 5
+    text: You appear on Titan, home of the Titanian Commonwealth, a technosocialist society
+      that values science and cooperation.
+  - name: Extropia
+    cost: 0
+    text: You appear in Extropia, the anarcho-capitalist asteroid habitat where everything
+      can be bought, including security and morphs.
+  - name: Jovian Republic
+    cost: -10
+    text: You appear in the Jovian Republic, a militarist bioconservative state that distrusts
+      AIs, uplifts and forks.
+  - name: Pandora Gate
+    cost: -20
+    text: You appear at the Pandora Gate, one of the wormholes the TITANs left behind, leading
+      to the unexplored and dangerous worlds beyond the solar system.
 
 - title: Edens Zero
   category: scifi
@@ -40,6 +66,15 @@
     Oración Seis Galaxy, Mother.
   note: A space-fantasy cosmos called the Sakura Cosmos, with planets of every kind. Adventurers
     and pirates roam it while the Chronophage eats time itself. It is a wild but hopeful place.
+  locations:
+  - name: Granbell
+    cost: 3
+    text: You appear in Granbell, the amusement park world where Shiki grew up among robots,
+      peaceful but isolated.
+  - name: The Edens Zero
+    cost: 10
+    text: You appear aboard the Edens Zero, the legendary ship of Shiki's crew, where allies
+      and adventure are waiting.
 
 - title: El Paso Elsewhere
   category: horror
@@ -68,6 +103,15 @@
   note: Modern Japan, where a secret institute experiments on Diclonius with brutal cruelty.
     Diclonius vectors can tear a person apart in an instant, and their virus spreads through
     touch. Expect secrecy, violence and tragedy.
+  locations:
+  - name: Diclonius Research Institute
+    cost: -20
+    text: You appear inside the National Research Institute of Diclonius, a secret island
+      facility where Diclonius are experimented on and regularly escape.
+  - name: Maple House
+    cost: 5
+    text: You appear at Maple House, the old inn where Kouta and Yuka look after strays, including
+      those on the run from the Institute.
 
 - title: Elite Dangerous
   category: scifi
@@ -81,6 +125,27 @@
   note: The 34th century Milky Way, a galaxy of 400 billion stars and endless trade, war and
     exploration. The Thargoid war threatens human space. You may start as a commander with
     a ship.
+  locations:
+  - name: Sol
+    cost: 5
+    text: You appear in Sol, the heart of the Federation. Safe and well-defended, but requires
+      a permit to enter.
+  - name: Achenar
+    cost: 5
+    text: You appear in Achenar, the capital of the Empire, where status and patronage decide
+      everything.
+  - name: Shinrarta Dezhra
+    cost: 10
+    text: You appear in Shinrarta Dezhra, home system of the Pilots' Federation, where only
+      Elite-ranked and founders' commanders can trade.
+  - name: Colonia
+    cost: 0
+    text: You appear in Colonia, a growing frontier settlement 22,000 light years from Sol,
+      far from the major powers.
+  - name: Thargoid Maelstrom
+    cost: -30
+    text: You appear near a Thargoid Maelstrom, at the center of the alien invasion, where
+      ships are torn apart in seconds.
 
 - title: Elsword
   category: fantasy
@@ -93,6 +158,17 @@
   note: Elrios is a fantasy world powered by the El, which was lost and shattered. Demons
     invade from another realm while the heroes hunt the El shards. It is an action-packed
     world with many dungeons.
+  locations:
+  - name: Ruben
+    cost: 5
+    text: You appear in Ruben, the peaceful village where Elsword begins his journey, guarded
+      by the Tree of El.
+  - name: Velder
+    cost: -10
+    text: You appear in Velder, the kingdom capital besieged by demons from the Demon Realm.
+  - name: Hamel
+    cost: -10
+    text: You appear in Hamel, the city of water, overrun by demons and frozen by their generals.
 
 - title: Emperor's Domination
   category: cultivation
@@ -118,6 +194,15 @@
   note: A world of magic and machines still recovering from the Golem Wars, when the Devil
     Golems almost destroyed humanity. Golems are used as servants and weapons. The Devil Golems
     are stirring again.
+  locations:
+  - name: Enchant University
+    cost: 5
+    text: You appear at Enchant University in Yokohama, where young enchanters learn to control
+      ether and golems.
+  - name: London
+    cost: -5
+    text: You appear in London, a cold and hostile city with harsh rules toward anything linked
+      to golems.
 
 - title: Endless Space
   category: scifi
@@ -142,6 +227,15 @@
   major_powers: The Lich, the Gungeoneers, the Breach community.
   note: The Gungeon is a fortress on planet Gunymede, full of living bullets. It holds the
     Gun That Can Kill the Past. Every floor is a firefight.
+  locations:
+  - name: The Breach
+    cost: 5
+    text: You appear in the Breach, the safe camp above the Gungeon, where shops and fellow
+      Gungeoneers help you prepare.
+  - name: Bullet Hell
+    cost: -30
+    text: You appear in Bullet Hell, the hidden deepest level of the Gungeon, where the Lich
+      holds court and bullets never stop flying.
 
 - title: Epic Battle Fantasy
   category: fantasy
@@ -162,6 +256,15 @@
   major_powers: Oswald, the Gremlins, Wasteland's citizens, Yen Sid.
   note: The Wasteland is a world of forgotten cartoons and theme parks. It is sad but not
     too dangerous. The Shadow Blot threatens to destroy it.
+  locations:
+  - name: Mean Street
+    cost: 5
+    text: You appear on Mean Street, the Wasteland's main street, where forgotten cartoons
+      and Gremlins try to live normal lives.
+  - name: Dark Beauty Castle
+    cost: -15
+    text: You appear at Dark Beauty Castle, the twisted version of the Disney castle, home
+      of the Mad Doctor and near the Shadow Blot.
 
 - title: Epithet Erased
   category: superhero
@@ -172,6 +275,11 @@
   major_powers: The police, Prison Island, epithet users, Percival King, Giovanni.
   note: A modern world where some people gain epithets, powers named by a single word. Creative
     users can bend words into strange feats. Wealthy villains plot behind the scenes.
+  locations:
+  - name: Prison Island
+    cost: -10
+    text: You appear on Prison Island, a high-security island prison for epithet users, whose
+      inmates and guards are both dangerous.
 
 - title: Eureka
   category: scifi
@@ -183,6 +291,19 @@
   note: A secret town in the Pacific Northwest where the world's greatest minds build the
     future. Almost every week a project goes wrong. It is safe as long as you avoid what happens
     in the labs.
+  locations:
+  - name: Global Dynamics
+    cost: 5
+    text: You appear in Global Dynamics, the massive research complex that employs Eureka's
+      greatest minds and hides its strangest projects.
+  - name: Café Diem
+    cost: 5
+    text: You appear in Café Diem, the town café where Vincent can cook anything and everyone
+      meets.
+  - name: Section 5
+    cost: -10
+    text: You appear in Section 5 of Global Dynamics, the classified area where the most dangerous
+      experiments are kept.
 
 - title: Everything, Everywhere, All at Once
   category: other
@@ -193,3 +314,12 @@
   major_powers: Alpha-Waymond's resistance, Jobu Tupaki, the Alphaverse.
   note: An infinite multiverse where tiny choices create new worlds. Jobu Tupaki threatens
     to collapse it. Kindness may be the strongest power.
+  locations:
+  - name: The Alphaverse
+    cost: 5
+    text: You appear in the Alphaverse, the universe where verse jumping was invented, at
+      the center of the resistance against Jobu Tupaki.
+  - name: The Everything Bagel
+    cost: -30
+    text: You appear before Jobu Tupaki's Everything Bagel, a black hole that contains everything
+      and can consume all meaning and all selves.

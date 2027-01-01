@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Babylon 5
   category: scifi
@@ -26,6 +31,19 @@
   note: 'Ten years after the Earth-Minbari War, the Babylon 5 station is the last best hope
     for peace, but an ancient war between the Shadows and the Vorlons is about to resume.
     Telepaths are tightly controlled by Psi Corps. Start Time: 2257, the first season.'
+  locations:
+  - name: Babylon 5
+    cost: 5
+    text: You appear aboard Babylon 5, the station where humans and aliens meet to keep peace.
+      Captain Sheridan and the station's security can keep you safe, and everyone passes through.
+  - name: Down Below
+    cost: -5
+    text: You appear in Down Below, the station's forgotten underbelly where lurkers without
+      credits or jobs live. Crime and hunger are everywhere, but nobody asks questions.
+  - name: Z'ha'dum
+    cost: -40
+    text: You appear on Z'ha'dum, the ancient homeworld of the Shadows. Their ships, servants
+      and the Shadows themselves are all around you, and few who come here leave.
 
 - title: Back to the Future
   category: scifi
@@ -37,6 +55,11 @@
   note: 'A comfortable small-town America where the only real danger is a careless time machine.
     Changing the past rewrites the future and can erase people. Start Time: October 1985 in
     Hill Valley.'
+  locations:
+  - name: Doc Brown's Garage
+    cost: 10
+    text: You appear in Doc Brown's garage laboratory in Hill Valley, packed with clocks and
+      inventions. Doc is brilliant and eager, and his DeLorean is never far away.
 
 - title: Baka & Test
   category: lighthearted
@@ -48,6 +71,17 @@
   note: Fumizuki Academy lets students summon avatars whose strength equals their test scores
     and fight class wars for better facilities. Danger is limited to embarrassment and the
     occasional beating. Studying is your strongest power here.
+  locations:
+  - name: Fumizuki Academy Class A
+    cost: 5
+    text: You appear in Class A of Fumizuki Academy, with reclining seats, free refreshments
+      and the school's top scorers as classmates. Expect the other classes to target you in
+      every Summoned Beast War.
+  - name: Fumizuki Academy Class F
+    cost: 0
+    text: You appear in Class F, among rotting tatami mats, broken low tables and the school's
+      worst students. Akihisa, Yuuji and the FFF Inquisition are your classmates, so you will
+      be dragged into every scheme to overthrow Class A.
 
 - title: Baki the Grappler
   category: cultivation
@@ -63,6 +97,20 @@
   note: Modern Earth, where a handful of fighters can defeat armies bare-handed through training
     alone. Yujiro Hanma is the strongest creature on Earth and nations bow to him by treaty.
     The underground arena welcomes anyone who wants a fight.
+  locations:
+  - name: Underground Arena
+    cost: -10
+    text: You appear in the Tokugawa family's underground arena beneath Tokyo Dome, where
+      anything goes and fighters are regularly maimed. Mitsunori Tokugawa will happily put
+      you on the card if you look like you can fight.
+  - name: Shinshinkai Dojo
+    cost: 5
+    text: You appear at Doppo Orochi's Shinshinkai karate dojo. It is one of the best places
+      in Japan to learn to fight, as long as you can survive the training.
+  - name: Arizona State Prison
+    cost: -15
+    text: You appear inside Arizona State Prison, home of Biscuit Oliva, the Unchained. Inmates
+      here are dangerous, and the prison's real ruler takes an interest in anyone strong.
 
 - title: Bakugan
   category: creatures
@@ -75,6 +123,20 @@
   note: Bakugan from Vestroia have rained down on Earth and kids use them in card battles
     that shape the fate of both worlds. Losing a battle can send a Bakugan to the Doom Dimension.
     You may choose which season you start in.
+  locations:
+  - name: Vestroia
+    cost: -5
+    text: You appear in Vestroia, the home world of the Bakugan. It is split into six elemental
+      worlds and, depending on the season, may be collapsing under Naga's corruption or occupied
+      by the Vexos.
+  - name: Wardington City
+    cost: 5
+    text: You appear in Wardington, Dan Kuso's hometown, where Bakugan first fell from the
+      sky. The Battle Brawlers are nearby, and so are most of the world's brawlers.
+  - name: New Vestroia
+    cost: -10
+    text: You appear in New Vestroia, where the Vestal Vexos rule and hunt free Bakugan. The
+      Bakugan Resistance hides in the wilds and welcomes anyone willing to fight.
 
 - title: Baldur's Gate 3
   category: fantasy
@@ -89,6 +151,36 @@
   note: 'The Sword Coast is under threat from an army of tadpole-infected cultists answering
     to an Elder Brain. Start Time: aboard the nautiloid, with a tadpole of your own unless
     your powers protect you. Gods meddle freely in this world.'
+  locations:
+  - name: Emerald Grove
+    cost: 5
+    text: You appear in the Emerald Grove, a druid sanctuary sheltering tiefling refugees.
+      It is as safe as it gets near the goblin camp, though the druids are in the middle of
+      a ritual that would seal the grove off from the refugees.
+  - name: Goblin Camp
+    cost: -15
+    text: You appear in the Shattered Sanctum, the goblin camp ruled by the Absolute's three
+      True Souls. Everyone here is a cultist, and most of them would kill you for sport.
+  - name: Moonrise Towers
+    cost: -25
+    text: You appear in Moonrise Towers, the stronghold of the cult of the Absolute in the
+      Shadow-Cursed Lands. Ketheric Thorm rules here, and the shadow curse outside kills anyone
+      without protection.
+  - name: Baldur's Gate
+    cost: 0
+    text: You appear in the lower city of Baldur's Gate, the great city of the Sword Coast.
+      The Flaming Fist keeps order, but the Dead Three's Chosen are already moving behind
+      the scenes.
+  - name: Last Light Inn
+    cost: 5
+    text: You appear at the Last Light Inn, a fortified inn protected by the selûnite Isobel's
+      light in the middle of the Shadow-Cursed Lands. The Harpers are here, as are refugees
+      with nowhere else to go.
+  - name: Underdark
+    cost: -15
+    text: You appear in the Underdark, a lightless world beneath the Sword Coast. Duergar,
+      drow and hook horrors prowl the caves, and the Myconid Colony is one of the few friendly
+      spots.
 
 - title: Baldur’s Gate
   category: fantasy
@@ -103,6 +195,28 @@
   note: The Sword Coast is in an iron crisis, and Bhaal's mortal children are being hunted.
     You may choose to start in Candlekeep at the start of the first game or later in the saga,
     including Shadows of Amn and Throne of Bhaal.
+  locations:
+  - name: Candlekeep
+    cost: 10
+    text: You appear in Candlekeep, a fortified library on a cliff where the monks guard the
+      knowledge of Faerûn. Gorion and his ward live here, and assassins are already on their
+      way.
+  - name: Baldur's Gate
+    cost: 0
+    text: You appear in the city of Baldur's Gate, the trade capital of the Sword Coast. The
+      Iron Throne and the Flaming Fist pull strings over a city short on iron.
+  - name: Athkatla
+    cost: -5
+    text: You appear in Athkatla, the City of Coin in Amn, where the Cowled Wizards ban unlicensed
+      magic. Thieves' guilds and vampires fight a shadow war beneath the streets.
+  - name: Irenicus's Dungeon
+    cost: -20
+    text: You appear in a cell of Jon Irenicus's dungeon beneath Athkatla, among the victims
+      of his experiments. He is looking for new test subjects.
+  - name: Spellhold
+    cost: -20
+    text: You appear on the island of Brynnlaw, at Spellhold, the asylum where the Cowled
+      Wizards lock away rogue mages. Its masters serve Irenicus, not the Cowled Wizards.
 
 - title: 'Baoh: The Visitor'
   category: scifi
@@ -114,6 +228,11 @@
   note: Modern Japan in the 1980s, where a secret organization creates bioweapons like Baoh,
     a parasite that turns its host into an unstoppable living weapon. Doress will want to
     capture or dissect anyone with obvious powers.
+  locations:
+  - name: Doress Research Facility
+    cost: -15
+    text: You appear inside a Doress research facility where bioweapons are created and tested.
+      If the scientists notice you, you will end up in a tank next to Ikuro.
 
 - title: Bartimaeus Sequence
   category: urban
@@ -128,6 +247,19 @@
   note: An alternate modern London where an elite of magicians rule a British Empire through
     enslaved spirits, while commoners have no rights. Magicians intrigue constantly, and anyone
     with power will be either recruited or eliminated. Some commoners have resilience to magic.
+  locations:
+  - name: Whitehall
+    cost: 0
+    text: You appear in Whitehall, the heart of the magician government of the British Empire.
+      Ministers and their spirits watch everyone, and a stranger here will be noticed quickly.
+  - name: Tower of London
+    cost: -15
+    text: You appear in the Tower of London, the prison where the government holds traitors,
+      dissenters and spirits. Its jailers use magic to extract confessions.
+  - name: Prague
+    cost: -5
+    text: You appear in Prague, once the heart of magic in Europe and now a fading city under
+      British rule. Old magicians and their secrets still linger in its streets.
 
 - title: Bastard!!
   category: fantasy
@@ -142,6 +274,11 @@
   note: A post-apocalyptic fantasy world built on the ruins of our own, where demons, angels
     and wizards fight over the fate of humanity. Wars here are fought with spells that level
     cities. The sealed god of destruction is waiting to awaken.
+  locations:
+  - name: Meta-Rikana
+    cost: 0
+    text: You appear in the capital of the Kingdom of Meta-Rikana, the last kingdom of humanity
+      still standing. It is under siege from the armies of the Four Lords of Havoc.
 
 - title: Battle Angel Alita
   category: scifi
@@ -155,6 +292,26 @@
   note: 'A post-apocalyptic future where the people of the Scrapyard live beneath the floating
     city Zalem, which takes their resources and gives nothing back. Life is cheap and cyborg
     bodies can be bought and stolen. Start Time: when Ido finds Alita.'
+  locations:
+  - name: Scrapyard
+    cost: -5
+    text: You appear in the Scrapyard, the Iron City beneath Zalem, where trash from the floating
+      city keeps people alive. Hunter-warriors chase bounties, and organ thieves go after
+      anyone who looks weak.
+  - name: Ido's Clinic
+    cost: 5
+    text: You appear near Daisuke Ido's cybernetics clinic, a doctor who repairs cyborgs for
+      little or no money. Ido is also a hunter-warrior at night.
+  - name: Motorball Stadium
+    cost: 0
+    text: You appear at the Motorball stadium, where cyborg players race and fight in front
+      of the whole Scrapyard. Skilled players become stars, while the rest are wrecked on
+      the track.
+  - name: Zalem
+    cost: 15
+    text: You appear in Zalem, the floating city above the Scrapyard, where residents live
+      comfortably. Nobody from below is supposed to get in, and the city holds secrets about
+      its own people.
 
 - title: Battle Cats
   category: lighthearted
@@ -180,6 +337,24 @@
   note: 'The Dou Qi Continent values strength above all, and the strong prey on the weak.
     Alchemists and owners of Heavenly Flames are courted and hunted alike. Start Time: Xiao
     Yan''s fall from genius in the Wutan City clan.'
+  locations:
+  - name: Wutan City
+    cost: 5
+    text: You appear in Wutan City, in the Jia Ma Empire, home of the Xiao Clan. Xiao Yan
+      is still the clan's fallen genius, and the powers around him are small.
+  - name: Canaan Academy
+    cost: 10
+    text: You appear at Canaan Academy, a powerful academy on the edge of the Black Corner
+      Region. The academy trains talented students, and the Heavenly Fire is sealed beneath
+      its grounds.
+  - name: Black Corner Region
+    cost: -15
+    text: You appear in the Black Corner Region, a lawless land ruled by criminals, exiles
+      and cruel sects. Strength is the only law, and the weak are killed or enslaved.
+  - name: Tagoer Desert
+    cost: -5
+    text: You appear in the Tagoer Desert, home of the Snake People and their Queen Medusa.
+      Outsiders are rarely welcome, and the desert hides Heavenly Flames.
 
 - title: Battlestar Galactica
   category: scifi
@@ -192,6 +367,20 @@
   note: The Twelve Colonies have just been nuked by the Cylons, and the survivors flee in
     a ragtag fleet in search of Earth. Cylons look like humans and may be among you. You may
     choose the reimagined series or the original series.
+  locations:
+  - name: Galactica
+    cost: 5
+    text: You appear aboard the Battlestar Galactica, the old warship that leads the fleet
+      of survivors. It is the safest place in the fleet, though Cylons may be among the crew.
+  - name: Caprica
+    cost: -25
+    text: You appear on Caprica, the capital of the Twelve Colonies, just after the nuclear
+      attack. Cylon Centurions hunt the last survivors in the ruins.
+  - name: New Caprica
+    cost: -15
+    text: You appear on New Caprica, the colony the survivors settled on before the Cylons
+      came back and occupied it. The people live under Cylon rule while the resistance fights
+      back.
 
 - title: Be More Chill
   category: scifi
@@ -214,6 +403,15 @@
   note: Albuquerque, New Mexico, in the 2000s, where the threats are drug lords, lawyers and
     very bad decisions. You may choose to start in Better Call Saul (2002) or Breaking Bad
     (2008).
+  locations:
+  - name: Los Pollos Hermanos
+    cost: -5
+    text: You appear in a Los Pollos Hermanos restaurant in Albuquerque, the front for Gus
+      Fring's drug empire. Gus notices everyone who looks out of place.
+  - name: Casa Tranquila
+    cost: 3
+    text: You appear at Casa Tranquila, a retirement community in Albuquerque. It is a quiet
+      place, though Hector Salamanca lives here in Breaking Bad.
 
 - title: Beware of Chicken
   category: cultivation
@@ -226,6 +424,20 @@
   note: 'A xianxia world that is gentler than most, where a reincarnated man has quit the
     cultivation rat race to become a farmer. Cultivation sects remain treacherous and ambitious.
     Start Time: Jin''s arrival in the Azure Hills.'
+  locations:
+  - name: Fa Ram
+    cost: 10
+    text: You appear at Fa Ram, Jin Rou's farm in the Azure Hills. Big D, the rooster, and
+      the other animals are cultivating, and the farm is peaceful and welcoming.
+  - name: Verdant Hill
+    cost: 5
+    text: You appear in Verdant Hill, a small town in the Azure Hills near Jin's farm. The
+      people are kind, and the farm is a short walk away.
+  - name: Cloudy Sword Sect
+    cost: -5
+    text: You appear at the Cloudy Sword Sect, the powerful sect Jin left at the start of
+      the story. Cultivators here respect only strength and may treat you as a rival or a
+      disciple.
 
 - title: BIONICLE
   category: fantasy
@@ -240,6 +452,24 @@
   note: 'The Matoran Universe is a giant robot body that houses an entire civilization, and
     its Great Spirit has fallen into sleep. Makuta Teridax plans to take control of it. Start
     Time: the Toa Mata wash up on the island of Mata Nui.'
+  locations:
+  - name: Metru Nui
+    cost: 5
+    text: You appear in Metru Nui, the great island-city of the Matoran at the center of the
+      Matoran Universe. It is peaceful for now, but the Makuta and the Dark Hunters are watching
+      it.
+  - name: Mata Nui
+    cost: 0
+    text: You appear on the island of Mata Nui, where the Matoran live in villages while the
+      Rahi, controlled by Makuta, attack them. The Toa are on their way.
+  - name: Karzahni
+    cost: -20
+    text: You appear in the realm of Karzahni, a cruel being who repairs broken Matoran badly.
+      It is a gloomy land of twisted plants and sad Matoran.
+  - name: Voya Nui
+    cost: -10
+    text: You appear on Voya Nui, a broken piece of land rising from the Southern Continent.
+      The Piraka have enslaved the Matoran and are hunting the Mask of Life.
 
 - title: Blame!
   category: scifi
@@ -256,6 +486,12 @@
     expanding, larger than a solar system. Humans have lost the Net Terminal Gene, so the
     Safeguard treats nearly every person as an illegal resident to be exterminated. Food,
     water and safe ground are scarce, and help is likely thousands of floors away.'
+  locations:
+  - name: Electro-Fishers' Village
+    cost: -5
+    text: You appear near the Electro-Fishers' village, one of the few human settlements in
+      the City. The villagers are weak and afraid, and Silicon Life and Safeguards attack
+      them regularly.
 
 - title: Blame! / Aposimz
   category: scifi
@@ -287,6 +523,16 @@
     that fuels magic is poison at low altitude. The Novus Orbis Librarium controls society
     while schemers manipulate time loops from the shadows. You may choose which game you arrive
     in.
+  locations:
+  - name: Kagutsuchi
+    cost: -10
+    text: You appear in the hierarchical city of Kagutsuchi, one of the last cities built
+      on the mountains. The Library controls the city, and Ragna the Bloodedge is coming for
+      it.
+  - name: Ikaruga
+    cost: -10
+    text: You appear in the ruins of Ikaruga, a hierarchical city that fought the Library
+      in the Ikaruga Civil War. The place is full of soldiers, rebels and hidden ruins.
 
 - title: Blood+
   category: urban
@@ -300,6 +546,15 @@
     only one who can kill them with her blood. Her sister Diva is spreading Chiropterans across
     the world with the help of powerful corporate backers. The story begins in Okinawa in
     2005.
+  locations:
+  - name: Okinawa
+    cost: 0
+    text: You appear in Okinawa, where Saya lives as a normal high school girl. Chiropterans
+      have started attacking, and the Red Shield is coming for her.
+  - name: Red Shield Ship
+    cost: 5
+    text: You appear aboard the Red Shield's ship, the organization that fights the Chiropterans.
+      They will be interested in what you can do.
 
 - title: Blue Dragon
   category: fantasy
@@ -328,6 +583,15 @@
     True Cross Order trains exorcists to fight them. Satan seeks a body strong enough to hold
     him, and the Illuminati are working to merge Assiah and Gehenna. Contact with demons can
     give the 'temptaint' that lets a person see them.
+  locations:
+  - name: True Cross Academy
+    cost: 10
+    text: You appear at True Cross Academy, the school for exorcists hidden in True Cross
+      Town. You can train as an Exwire under teachers like Yukio Okumura.
+  - name: Gehenna Gate
+    cost: -20
+    text: You appear near an open Gehenna Gate, where demons pour into Assiah. The Order of
+      the True Cross is fighting to close it.
 
 - title: Blue Lock
   category: lighthearted
@@ -340,6 +604,12 @@
   note: A modern Earth focused on soccer, where Japan runs a radical training facility to
     create the world's best egoist striker. There are no supernatural threats; the dangers
     are rivals and the end of a football career. You may join as a player or watch from outside.
+  locations:
+  - name: Blue Lock Facility
+    cost: 5
+    text: You appear in the Blue Lock facility, where 300 high school strikers compete for
+      the chance to become the world's best. Lose and you are out of the Japanese national
+      team forever.
 
 - title: 'BNA: Brand New Animal'
   category: urban
@@ -353,6 +623,15 @@
   note: Beastmen live openly but are distrusted by humans, and many live in the special district
     Anima City. Prejudice is strong outside, and a corporate plot aims to use a virus to turn
     beastmen into tools. Begins as Michiru Kagemori arrives in Anima City.
+  locations:
+  - name: Anima City
+    cost: 5
+    text: You appear in Anima City, the beastman sanctuary city. Beastmen can live freely
+      here, but the city has its own secrets.
+  - name: Sylvasta Pharmaceuticals
+    cost: -10
+    text: You appear at the headquarters of Sylvasta Pharmaceuticals, the corporation that
+      secretly works against beastmen. Its president Alan Sylvasta has plans for Anima City.
 
 - title: Boloverse
   category: scifi
@@ -376,6 +655,11 @@
     called Brigadors are paid to tear it apart and take control. The armored suits and walkers
     have the industrial style of Maschinen Krieger. Expect constant urban warfare and little
     rule of law.
+  locations:
+  - name: Solo Nobre
+    cost: -20
+    text: You appear in Solo Nobre, a city in chaos after the death of its Great Leader, while
+      Brigadors in tanks and mechs destroy everything around them.
 
 - title: Brooklyn 99
   category: lighthearted
@@ -386,6 +670,11 @@
   major_powers: The NYPD, the 99th Precinct under Captain Raymond Holt
   note: A modern New York City seen through the comedy of the 99th Precinct. No one has powers,
     and the worst threats are ordinary criminals. A very safe and comfortable world.
+  locations:
+  - name: 99th Precinct
+    cost: 5
+    text: You appear at the 99th Precinct in Brooklyn, home of Jake Peralta, Captain Holt
+      and the rest of the squad. It is a funny, safe place with good detectives nearby.
 
 - title: Buffyverse
   category: urban
@@ -398,6 +687,19 @@
   note: Vampires and demons live hidden in a modern world, gathering around the Hellmouth
     beneath Sunnydale, California. A Slayer chosen in each generation fights them with a Watcher's
     guidance. You may choose to start in Sunnydale or in Los Angeles.
+  locations:
+  - name: Sunnydale
+    cost: -10
+    text: You appear in Sunnydale, California, a town on top of the Hellmouth. Vampires and
+      demons prowl its streets every night.
+  - name: Sunnydale High School Library
+    cost: 5
+    text: You appear in the library of Sunnydale High School, where Rupert Giles watches over
+      the Slayer. The Hellmouth is right beneath your feet.
+  - name: Wolfram & Hart
+    cost: -15
+    text: You appear in the Los Angeles office of Wolfram & Hart, a law firm that serves the
+      Senior Partners. The lawyers here have demons and dark magic on their side.
 
 - title: Bungo Stray Dogs
   category: superhero
@@ -413,6 +715,16 @@
     city. The Armed Detective Agency handles cases the police cannot, while terrorists like
     Fyodor plot to wipe out ability users. Ability users from overseas regularly come into
     the city.
+  locations:
+  - name: Armed Detective Agency
+    cost: 5
+    text: You appear at the office of the Armed Detective Agency in Yokohama, home to Dazai,
+      Atsushi and Ranpo. They take in ability users who need help.
+  - name: Port Mafia Headquarters
+    cost: -15
+    text: You appear inside the headquarters of the Port Mafia, the criminal organization
+      that rules Yokohama at night. Ogai Mori wants dangerous people to work for him, and
+      anyone who refuses will be killed.
 
 - title: Buzz Lightyear of Star Command
   category: lighthearted
@@ -424,3 +736,12 @@
   note: A bright, cartoonish galaxy where Space Rangers of Star Command protect the Galactic
     Alliance. Evil Emperor Zurg keeps scheming to take over the galaxy, but his plans rarely
     last. A fun, adventurous world.
+  locations:
+  - name: Star Command
+    cost: 10
+    text: You appear at Star Command, the headquarters of the Space Rangers and the Galactic
+      Alliance. Buzz Lightyear and his team are here, and recruits are always welcome.
+  - name: Planet Z
+    cost: -15
+    text: You appear on Planet Z, the home of Evil Emperor Zurg. Grubs and robots will capture
+      you for Zurg's experiments.

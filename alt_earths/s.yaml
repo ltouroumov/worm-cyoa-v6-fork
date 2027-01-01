@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Sabrina the Teenage Witch
   category: urban
@@ -24,6 +29,15 @@
   super_abilities: Spellcasting, transformation, teleportation, conjuration
   note: A sitcom suburb where a teenage witch learns magic while hiding it from mortals. Problems
     are mostly comedic and rarely dangerous. You may arrive in Westbridge.
+  locations:
+  - name: Spellman House
+    cost: 5
+    text: You appear at the Spellman house in Westbridge, home to Sabrina, her aunts Hilda
+      and Zelda, and their cat Salem. Behind the linen closet lies a portal to the Other Realm.
+  - name: The Other Realm
+    cost: 0
+    text: You appear in the Other Realm, the magical dimension of the witches. It is governed
+      by the Witches' Council, whose rules are strict and strange.
 
 - title: Samurai Deeper Kyo
   category: cultivation
@@ -36,6 +50,11 @@
   note: Japan after the Battle of Sekigahara, where legendary swordsmen fight and the secretive
     Mibu clan rules from the shadows. Powerful warriors are everywhere and fights are deadly.
     You may arrive soon after Sekigahara.
+  locations:
+  - name: Mibu Lands
+    cost: -20
+    text: You appear in the lands of the Mibu clan, the secret rulers of Japan. Their warriors
+      are the strongest in the land and do not welcome outsiders.
 
 - title: Samurai Jack
   category: fantasy
@@ -47,6 +66,11 @@
   note: A future ruled by the shape-shifting demon Aku, full of robots, aliens and monsters.
     Aku is nearly invincible to anything but Jack's sword. You may choose to arrive in Jack's
     past or Aku's future.
+  locations:
+  - name: Aku's Fortress
+    cost: -30
+    text: You appear in the fortress of Aku, the demon master of the future. He will kill
+      or enslave you at once unless you can stand against him.
 
 - title: Schedule 1
   category: grounded
@@ -68,6 +92,12 @@
   super_abilities: Superhuman martial arts, shape-shifting, Stan powers
   note: A comedic island world where a bumbling assassin takes cheap jobs. Behind the comedy
     lies a war between powerful nations and deadly assassins. You may arrive on Chicken Island.
+  locations:
+  - name: Chicken Island
+    cost: 5
+    text: You appear on Chicken Island, a sleepy island where Seven works cheap assassination
+      jobs out of a barber shop with his partner Dai Bo. It is quiet and silly, far from the
+      wars of the great powers.
 
 - title: Scooby Doo
   category: lighthearted
@@ -107,6 +137,17 @@
   note: A world where countless anomalies threaten reality, held back by a secret organization
     that contains them. Anything anomalous, including you, risks being captured and contained.
     Many anomalies can end the world.
+  locations:
+  - name: Site-19
+    cost: -15
+    text: You appear inside Site-19, the Foundation's largest containment site, home to hundreds
+      of anomalies. Its security is tight and any unknown person is detained or worse, and
+      breaches happen.
+  - name: Three Portlands
+    cost: 0
+    text: You appear in Three Portlands, a hidden city for anomalous people, shops and groups.
+      The Foundation has a harder time reaching you here, but its residents are strange and
+      often dangerous.
 
 - title: Scribblenauts
   category: lighthearted
@@ -141,6 +182,20 @@
   super_abilities: Shinobi techniques, combat arts, resurrection
   note: A war-torn Ashina in the Sengoku period, on the brink of invasion. Immortality is
     both a curse and a weapon. You may arrive as the Interior Ministry attacks.
+  locations:
+  - name: Ashina Castle
+    cost: -10
+    text: You appear inside Ashina Castle, the home of the Ashina clan and its old lord, Isshin.
+      The castle is a fortress preparing for invasion by the Interior Ministry, and strangers
+      are treated as spies.
+  - name: Senpou Temple
+    cost: -15
+    text: You appear in Senpou Temple on Mt. Kongo, where monks seek immortality through twisted
+      means. Centipede-infested monks and strange rites make it a dangerous place.
+  - name: Dilapidated Temple
+    cost: 5
+    text: You appear at the Dilapidated Temple, where the Sculptor carves Buddha statues in
+      quiet. It is a refuge from the war around Ashina.
 
 - title: Sense8
   category: scifi
@@ -164,6 +219,15 @@
   note: A post-apocalyptic world where a virus wiped out most adults and vampires rule the
     survivors. Humanity fights back with cursed demon weapons. You may start with the Imperial
     Demon Army in Shinjuku.
+  locations:
+  - name: Sanguinem
+    cost: -25
+    text: You appear in Sanguinem, the underground vampire city beneath Tokyo where human
+      children are kept as livestock and harvested for blood. Escape is nearly impossible.
+  - name: Shinjuku
+    cost: 0
+    text: You appear in Shinjuku, the stronghold of the Japanese Imperial Demon Army. It is
+      protected by cursed gear and human soldiers, but the vampires attack often.
 
 - title: Shadow of War
   category: fantasy
@@ -175,6 +239,15 @@
   super_abilities: Wraith powers, domination of orcs, elven light
   note: Mordor during Sauron's rise, overrun by orc armies with a hierarchy of captains who
     remember you. You may arrive at the fall of Minas Ithil.
+  locations:
+  - name: Minas Ithil
+    cost: -15
+    text: You appear in Minas Ithil, the last great city of Gondor in Mordor, just before
+      the Nazgul come. The siege will soon begin, and the city will fall.
+  - name: Nurnen
+    cost: -5
+    text: You appear in the green land of Nurnen, by the sea in southern Mordor. It is less
+      dangerous than the rest, but orc armies still control much of it.
 
 - title: Shadowhunters
   category: urban
@@ -192,6 +265,19 @@
     where Nephilim hunt demons under the strict and often cruel Law of the Clave. Anyone with
     obvious supernatural power will be pressed to declare themselves a Shadowhunter or Downworlder
     and follow the Accords. You may arrive just before Clary Fray learns what she is.
+  locations:
+  - name: New York Institute
+    cost: 5
+    text: You appear at the New York Institute, a Shadowhunter base hidden in an old church.
+      The Lightwoods and Jace live here, and it is protected against demons.
+  - name: Idris
+    cost: -5
+    text: You appear in Idris, the hidden homeland of the Shadowhunters, near the city of
+      Alicante. Strangers are suspected by the Clave.
+  - name: Hotel Dumort
+    cost: -15
+    text: You appear in Hotel Dumort, the lair of the New York vampire clan. Its vampires
+      are not known for kindness to intruders.
 
 - title: Shaman King
   category: urban
@@ -209,6 +295,15 @@
     500 years the Shaman Fight decides who will merge with the Great Spirit and become Shaman
     King, and this time Hao Asakura intends to win and wipe out ordinary humanity. You may
     arrive as the tournament is about to begin.
+  locations:
+  - name: Funbari Onsen
+    cost: 5
+    text: You appear at Funbari Onsen, the inn where Yoh Asakura lives and trains under Anna
+      Kyoyama. It is a lively home for shamans and spirits.
+  - name: Patch Village
+    cost: -10
+    text: You appear in Patch Village, the hidden desert village where the Shaman Fight is
+      held. The strongest shamans in the world gather here, including Hao and his followers.
 
 - title: Shikkakumon no Saikyō Kenja
   category: isekai
@@ -226,6 +321,12 @@
     world's magic and swordsmanship have fallen far below their old level, much of it twisted
     by demons who spread false teachings. A powerful newcomer will stand out quickly and draw
     the demons' attention.
+  locations:
+  - name: Second Royal Academy
+    cost: 5
+    text: You appear at the Second Royal Academy of the Kingdom of Ales, where Mathias studies.
+      It trains students in magic and the sword, and its teachers are eager to learn from
+      real talent.
 
 - title: 'Shin Megami Tensei: Digital Devil Saga'
   category: apocalypse
@@ -242,6 +343,15 @@
     promise of Nirvana, and the Atma virus forces its hosts to eat others or lose themselves
     to hunger. Beyond it lies a dying world where the Sun turns people to stone and the Karma
     Society hunts the infected. You may arrive in the Junkyard or the real world.
+  locations:
+  - name: The Junkyard
+    cost: -20
+    text: You appear in the Junkyard, a rainy battlefield where tribes fight for the promise
+      of Nirvana. The Atma virus will make you hungry for the flesh of others.
+  - name: Karma Temple
+    cost: -15
+    text: You appear inside the Karma Temple, the tower at the center of the Junkyard watched
+      over by the Karma Society. Its secrets are well guarded.
 
 - title: Shinka no Mi
   category: isekai
@@ -269,6 +379,15 @@
   note: A cheerful retro fantasy land of knights, relics and treasure. The Enchantress rules
     from the Tower of Fate with her eight knights, but none of them are beyond a determined
     hero.
+  locations:
+  - name: Village
+    cost: 5
+    text: You appear in the village, a cheerful town of merchants and adventurers. Shops and
+      friendly faces make it the best base for anyone starting a quest.
+  - name: Tower of Fate
+    cost: -15
+    text: You appear at the foot of the Tower of Fate, the home of the Enchantress. The Order
+      of No Quarter guards the way.
 
 - title: Sifu
   category: cultivation
@@ -296,6 +415,13 @@
     advanced physics experiment and huge machines in the countryside. Most days are calm,
     but the technology is poorly understood and things go wrong in eerie ways. You may choose
     which book you arrive in.
+  locations:
+  - name: The Loop
+    cost: 0
+    text: You appear on Mälaröarna, above the Loop, the vast underground particle accelerator
+      of the Riksenergi research facility. Strange machines, robots and unexplained phenomena
+      are part of daily life here, and curious locals keep running into things nobody fully
+      understands.
 
 - title: Sirius the Jaeger
   category: urban
@@ -325,6 +451,12 @@
   note: The Demon King's castle has fallen to a human crusade, and the surviving demons are
     hunted while Carleon's heroes and adventurers march on. Taking a side means facing either
     the human empire or a desperate remnant of demons.
+  locations:
+  - name: Demon King's Castle
+    cost: -10
+    text: You appear in the ruined Demon King's Castle just after Carleon's army stormed it.
+      Adventurers and soldiers are still hunting the surviving demons through its halls, and
+      anyone found here is treated as one of them.
 
 - title: Skulduggery Pleasant
   category: urban
@@ -339,6 +471,23 @@
   note: A hidden magical community lives beside ordinary Ireland and the world, ruled by Sanctuaries
     and plagued by would-be gods and plotters bent on bringing back the Faceless Ones. Taking
     a chosen name protects you from people who could control you through your true name.
+  locations:
+  - name: Irish Sanctuary
+    cost: 5
+    text: You appear in the Irish Sanctuary, hidden beneath a Dublin wax museum, the seat
+      of the Elders and the Cleavers who keep Ireland's magical community in line. It is the
+      best place to learn the rules of the hidden world, though Sanctuary politics can be
+      as deadly as any villain.
+  - name: Roarhaven
+    cost: 0
+    text: You appear in Roarhaven, a sorcerer town beside a dark lake that was long a haven
+      for the bitter and the fanatical. Magic is practiced openly here, and not everyone in
+      town welcomes strangers.
+  - name: Midnight Hotel
+    cost: 5
+    text: You appear in the Midnight Hotel, a hotel that moves from place to place and shelters
+      sorcerers who need to hide. It is one of the safest places to rest in the magical world,
+      as long as you respect its rules.
 
 - title: Skyforge
   category: fantasy
@@ -366,6 +515,21 @@
   note: Skylands is a bright floating-island realm at the center of the universe, protected
     by the Skylanders. Kaos is persistent but rarely a serious threat to someone with real
     power.
+  locations:
+  - name: Skylanders Academy
+    cost: 5
+    text: You appear at Skylanders Academy, where new Skylanders and Portal Masters train
+      under Master Eon and his heroes. It is well defended and the perfect place to learn
+      how Skylands works.
+  - name: Cloudcracker Prison
+    cost: -5
+    text: You appear in Cloudcracker Prison just as Kaos blows it open. Dozens of freed villains
+      are scattering across Skylands, and some of them are still right next to you.
+  - name: Kaos' Fortress
+    cost: -5
+    text: You appear in Kaos' Fortress, surrounded by his minions and his mother's schemes.
+      The place is more ridiculous than deadly, but it is still full of trolls, cyclopses
+      and traps.
 
 - title: Skyrim Mod
   category: fantasy
@@ -380,6 +544,33 @@
   note: The modded province of Skyrim, where the Dragonborn and a host of colorful followers
     such as Inigo walk the land. Civil war and the return of the dragons make it dangerous,
     but adventuring is profitable and power is easy to earn.
+  locations:
+  - name: Helgen
+    cost: -10
+    text: You appear in a cart heading to Helgen on the day of the execution. Alduin is about
+      to descend on the town, and you will have to flee the burning keep with Imperials and
+      Stormcloaks alike.
+  - name: Whiterun
+    cost: 3
+    text: You appear in Whiterun, the trading hub at the heart of Skyrim, home of Dragonsreach
+      and the Companions at Jorrvaskr. Work is plentiful and the guards keep the peace, at
+      least until the dragons start showing up.
+  - name: College of Winterhold
+    cost: 10
+    text: You appear at the College of Winterhold, the last great school of magic in Skyrim,
+      which teaches anyone who proves they can cast a spell. Its library and masters are a
+      treasure, though the townsfolk distrust mages and something old is buried beneath the
+      college.
+  - name: High Hrothgar
+    cost: 5
+    text: You appear at High Hrothgar, the monastery of the Greybeards high up the Throat
+      of the World. The masters of the Way of the Voice live here in silence, and the climb
+      keeps almost everyone else away.
+  - name: Blackreach
+    cost: -10
+    text: You appear in Blackreach, a vast glowing cavern beneath Skyrim full of ancient Dwemer
+      ruins. Falmer, Chaurus and Dwarven machines guard its treasures, and the way back to
+      the surface is far from obvious.
 
 - title: Slay The Princess
   category: horror
@@ -404,6 +595,12 @@
   note: Robotnik rules Mobius from his industrial capital, turning citizens into robots while
     the hedgehog siblings and the Resistance search for their mother. Be warned that roboticization
     is everywhere, and the tyranny is real.
+  locations:
+  - name: Robotropolis
+    cost: -15
+    text: You appear in Robotropolis, Robotnik's polluted industrial capital, where his SWATbots
+      patrol the streets and roboticize anyone who resists. The nobility serve him, and the
+      poor survive in the shadows of his factories.
 
 - title: Sonnie’s Edge
   category: scifi
@@ -426,6 +623,17 @@
   note: A comedic small-town Japan where a floating land called Synapse watches from the sky.
     Angeloids are weapons capable of destroying the world, but most days are comedic chaos.
     You may arrive when Ikaros first falls to Earth.
+  locations:
+  - name: Sakurai Household
+    cost: 5
+    text: You appear at Tomoki Sakurai's house, where the Angeloids who fell from the sky
+      end up living. Expect daily comedic disasters, but also the protection of some of the
+      strongest beings in the world.
+  - name: Synapse
+    cost: -10
+    text: You appear on Synapse, the floating land above Sorami Town, where the Master toys
+      with the Angeloids and looks down on everyone below. An intruder here is at the mercy
+      of a bored and cruel god-like ruler.
 
 - title: Sorcerer’s Apprentice
   category: urban
@@ -438,6 +646,12 @@
   note: Modern New York, where a hidden war between Merlin's heirs and Morgana's followers
     comes to a head. The threats are few and focused, and anyone with power will be pulled
     into it.
+  locations:
+  - name: Arcana Cabana
+    cost: 5
+    text: You appear in Arcana Cabana, Balthazar Blake's cluttered antique shop in New York,
+      which hides relics of Merlin's heirs. Balthazar is close by and may be willing to teach
+      you, though Morgana's followers are hunting for what lies here.
 
 - title: Soul Eater
   category: urban
@@ -452,6 +666,21 @@
   note: A strange world of grinning suns and gothic cities, kept in balance by Lord Death
     and his academy of weapons and meisters. The release of the Kishin Asura spreads madness
     everywhere, and even allies may lose their minds. You may arrive before the Kishin awakens.
+  locations:
+  - name: DWMA
+    cost: 10
+    text: You appear at the Death Weapon Meister Academy in Death City, where Lord Death trains
+      meisters and their weapons to hunt evil souls. It is the safest place in the world,
+      and the best place to learn to fight, as long as you stay on Lord Death's good side.
+  - name: Baba Yaga Castle
+    cost: -15
+    text: You appear in Baba Yaga Castle, the fortress of Arachne's organization Arachnophobia.
+      Its soldiers and scientists are everywhere, and the madness spreading from its mistress
+      seeps into all who stay.
+  - name: The Moon
+    cost: -25
+    text: You appear on the grinning Moon, where the Kishin Asura spreads his madness over
+      the world. Only the strongest meisters and weapons can survive this close to him.
 
 - title: Soulcalibur
   category: fantasy
@@ -467,6 +696,17 @@
   note: The 16th-century world of warriors chasing two legendary swords. Soul Edge consumes
     souls and corrupts its wielders, and Soul Calibur demands its own price. You may choose
     which game you arrive in.
+  locations:
+  - name: Ostrheinsburg
+    cost: -20
+    text: You appear at Ostrheinsburg, the ruined castle where Nightmare and Soul Edge make
+      their home. The cursed sword's minions and malfested haunt the halls, and its corruption
+      creeps into anyone who lingers.
+  - name: Astral Chaos
+    cost: -25
+    text: You appear in Astral Chaos, the strange dimension where the spirits of Soul Edge
+      and Soul Calibur clash. Warriors from across history fight here, and escaping is never
+      simple.
 
 - title: Soulsborne
   category: fantasy
@@ -481,6 +721,28 @@
   note: Decaying worlds where every kingdom has fallen to curse, plague or cosmic horror,
     and nearly everyone is mad or hostile. Survival is possible but bleak, and death may not
     be the end. You may choose which game you arrive in.
+  locations:
+  - name: Northern Undead Asylum
+    cost: -10
+    text: You appear in a cell of the Northern Undead Asylum, where the cursed Undead of Lordran
+      are locked away to go Hollow. An Asylum Demon guards the way out.
+  - name: Firelink Shrine
+    cost: 5
+    text: You appear at Firelink Shrine, a rare place of rest with a bonfire, a Fire Keeper
+      and a few weary souls. It is as close to safety as these worlds get.
+  - name: Anor Londo
+    cost: -15
+    text: You appear in Anor Londo, the city of the gods, bathed in eternal sunlight. Silver
+      Knights, giant sentinels and the city's masters guard it against trespassers.
+  - name: Yharnam
+    cost: -25
+    text: You appear in Yharnam on the night of the Hunt, where beast-plagued citizens and
+      frenzied hunters fill the streets. The Healing Church's secrets run deeper than its
+      blood, and the night only gets worse.
+  - name: Hunter's Dream
+    cost: 5
+    text: You appear in the Hunter's Dream, a quiet workshop with the Doll and Gehrman the
+      First Hunter. It offers rest and upgrades, but you are bound to the Hunt while you remain.
 
 - title: Soushuu Senshinkan Gakuen Hachimyoujin
   category: urban
@@ -494,6 +756,12 @@
   note: An alternate Japan where the Taisho era never ended, and students of the military
     academy fight with the power of dreams. Dream users at the top of the scale hold godlike
     power, and some have dangerous goals.
+  locations:
+  - name: Senshinkan Academy
+    cost: 5
+    text: You appear at the Senshinkan Academy, the military school where students train in
+      Kantan dream powers. You will be trained and protected, but the academy is at the center
+      of the plots that threaten the nation.
 
 - title: Sousou no Frieren
   category: fantasy
@@ -507,6 +775,17 @@
   note: A gentle fantasy world after the Demon King's death, where adventurers and mages wander
     quietly while demons remain cunning and deadly. You may arrive when Frieren begins her
     journey to Aureole.
+  locations:
+  - name: Äußerst
+    cost: 5
+    text: You appear in Äußerst, the lake city of the Continental Magic Association in the
+      Northern Lands, where the First-Class Mage Exam is held. Powerful mages gather here,
+      and Serie herself may be watching.
+  - name: Northern Plateau
+    cost: -15
+    text: You appear on the Northern Plateau, the most dangerous region of the north, still
+      infested with demons and monsters long after the Demon King's death. Travelers are required
+      to have escorts, and many never return.
 
 - title: Space Engineers
   category: scifi
@@ -565,6 +844,21 @@
     Man and Barnacle Boy.
   note: A cheerful underwater town of cartoon absurdity, where nothing is ever truly dangerous
     and the biggest threat is Plankton's latest scheme for the Krabby Patty formula.
+  locations:
+  - name: Krusty Krab
+    cost: 3
+    text: You appear in the Krusty Krab, Bikini Bottom's most popular restaurant, with SpongeBob
+      flipping patties and Mr. Krabs watching every penny. Plankton is always scheming across
+      the street.
+  - name: Chum Bucket
+    cost: 0
+    text: You appear in the Chum Bucket, Plankton's failed restaurant and secret lair. Plankton
+      and Karen are planning to steal the Krabby Patty secret formula, and they might want
+      your help.
+  - name: Rock Bottom
+    cost: -5
+    text: You appear in Rock Bottom, a deep, dark trench full of strange creatures and confusing
+      bus schedules. Getting back out is the hard part.
 
 - title: Spy Kids
   category: lighthearted
@@ -575,6 +869,20 @@
   major_powers: The OSS, the Spy Kids, the Cortez family, and various villains.
   note: A colorful world of family spies and outlandish gadgets. The threats are comedic,
     and the technology is fantastic.
+  locations:
+  - name: OSS Headquarters
+    cost: 10
+    text: You appear at OSS Headquarters, home base of the spy agency and its gadget labs.
+      Agents here might recruit you, especially if you are young and talented.
+  - name: Floop's Castle
+    cost: -5
+    text: You appear at Fegan Floop's castle, where his TV studio hides a lab full of Fooglies
+      and robot children. It is colorful and bizarre, and guests are not always allowed to
+      leave.
+  - name: Game Over
+    cost: -10
+    text: You appear inside Game Over, the Toymaker's virtual reality game that traps its
+      players. You must fight through its levels to escape.
 
 - title: SSS Class Suicide Hunter
   category: isekai
@@ -600,6 +908,16 @@
   note: Earth has been irradiated by Gamilas planet bombs and has one year left, and humanity's
     hope lies with the Yamato on its voyage to Iscandar. Every later war threatens Earth again.
     You may choose which series you arrive in.
+  locations:
+  - name: Yamato
+    cost: 10
+    text: You appear aboard the Space Battleship Yamato, humanity's last hope, as it prepares
+      for its voyage to Iscandar. The crew is elite and the Wave Motion Gun is unmatched,
+      though Gamilas will throw everything at the ship.
+  - name: Gamilas
+    cost: -20
+    text: You appear on Gamilas, the heart of the empire that is bombarding Earth. Its armies
+      are vast, and any human found here is an enemy.
 
 - title: Star Fox
   category: scifi
@@ -610,6 +928,19 @@
   major_powers: The Cornerian Army, Star Fox, Star Wolf, and the Lylat System's planets.
   note: The Lylat System of animal pilots and space wars, where mercenary teams decide the
     fates of entire planets. The wars are dangerous, but the Cornerian Army is strong.
+  locations:
+  - name: Great Fox
+    cost: 10
+    text: You appear aboard the Great Fox, the mothership of the Star Fox team. Fox McCloud
+      and his wingmates are nearby, and ROB 64 keeps the ship running.
+  - name: Corneria
+    cost: 5
+    text: You appear on Corneria, the capital planet of the Lylat System and home of the Cornerian
+      Army. It is well defended, but it is also the first target of any invasion.
+  - name: Venom
+    cost: -20
+    text: You appear on Venom, the toxic planet where Andross built his fortress and his army.
+      Its defenses are deadly, and few pilots have ever come back.
 
 - title: Star Ocean
   category: scifi
@@ -635,6 +966,11 @@
     Glitch, and the Novakid.
   note: A vast universe of procedurally varied planets, alien civilizations and endless exploration,
     after the destruction of Earth by the Ruin. Danger is common but manageable.
+  locations:
+  - name: The Outpost
+    cost: 5
+    text: You appear at the Outpost, a hub of traders and adventurers built around the ancient
+      Ark. It is a safe place to rest, resupply and find work.
 
 - title: Stardust, the Super Wizard
   category: superhero
@@ -663,6 +999,16 @@
     the Gap erased everyone's memory of the past. Drift travel makes the galaxy open to explorers,
     mercenaries and traders, but wars with the Swarm and the Azlanti are never far off. You
     start on Absalom Station in the Pact Worlds.
+  locations:
+  - name: Lorespire Complex
+    cost: 10
+    text: You appear at the Lorespire Complex, headquarters of the Starfinder Society on Absalom
+      Station. The Society is eager to recruit explorers and can offer training, missions
+      and access to its archives.
+  - name: Eox
+    cost: -10
+    text: You appear on Eox, the undead world ruled by the Bone Sages. The atmosphere is thin
+      and deadly for the living, and its necromancers see visitors as experiments.
 
 - title: Stellar Blade
   category: scifi
@@ -680,6 +1026,19 @@
     colony and in Xion, a single desert city. Most of the surface is ruins full of monsters,
     and the truth about the war and about Mother Sphere is darker than the colony admits.
     You arrive on Earth around the time EVE's squad makes its landing.
+  locations:
+  - name: Xion
+    cost: 5
+    text: You appear in Xion, the last human city on Earth, where Orcal and its people live
+      behind strong defenses. It is a place of rest and trade in a world of monsters.
+  - name: Eidos 7
+    cost: -10
+    text: You appear in Eidos 7, a ruined city crawling with Naytiba, where EVE's squad first
+      lands. Every street and ruin hides monsters.
+  - name: Matrix 11
+    cost: -15
+    text: You appear in Matrix 11, a ruined industrial zone swarming with Naytiba and old
+      machines. Survival here takes strength, speed and luck.
 
 - title: Stellaris
   category: scifi
@@ -714,6 +1073,24 @@
     surface and hunt people with gifts like the Shine. The Dark Tower links every world in
     Stephen King's books, and the Crimson King wants to topple it. Keep away from towns like
     Derry and from anyone who notices how strongly you shine.
+  locations:
+  - name: Derry
+    cost: -20
+    text: You appear in Derry, Maine, a town where children vanish and the adults never seem
+      to notice. Something lives in the sewers, and it feeds every twenty-seven years.
+  - name: Castle Rock
+    cost: -5
+    text: You appear in Castle Rock, Maine, a small town where strange shops, rabid dogs and
+      dark secrets seem to cluster. It is quieter than Derry, but not by much.
+  - name: Overlook Hotel
+    cost: -20
+    text: You appear in the Overlook Hotel, closed for the winter and cut off by snow. The
+      hotel is hungry, and it is especially fond of people who shine.
+  - name: Mid-World
+    cost: -10
+    text: You appear in Mid-World, the decaying realm of the Gunslingers, where the world
+      has moved on. The Beams are failing, and the Crimson King's servants hunt anyone who
+      might protect the Dark Tower.
 
 - title: Subnautica/Natural Selection
   category: scifi
@@ -731,6 +1108,20 @@
     its monstrous hives, threatens colonies across space. Planet 4546B is a beautiful alien
     ocean full of predators, alien ruins and the original source of the plague. You may start
     as a crash survivor on 4546B or as a Frontiersman on a colony fighting the Kharaa.
+  locations:
+  - name: Safe Shallows
+    cost: 3
+    text: You appear in the Safe Shallows of Planet 4546B, a gentle reef near the wrecked
+      Aurora. Food and materials are plentiful, and predators are few.
+  - name: Aurora
+    cost: -10
+    text: You appear inside the wreck of the Aurora, leaking radiation and crawling with Cave
+      Crawlers and fires. The ship holds valuable technology, if you can survive long enough
+      to reach it.
+  - name: Lost River
+    cost: -20
+    text: You appear in the Lost River, a deep underground river of brine and ghost leviathans.
+      It is beautiful and terrifying, and leads to the planet's darkest secrets.
 
 - title: Super Fuzz
   category: superhero
@@ -775,6 +1166,16 @@
     and his team of robot monkeys from the Super Robot. Skeleton King and his master, the
     Dark One, are bent on consuming the universe. You arrive in Shuggazoom when Chiro first
     finds the Super Robot.
+  locations:
+  - name: Super Robot
+    cost: 10
+    text: You appear inside the Super Robot, home of the Hyperforce, just as Chiro discovers
+      it. The monkeys are eager to train a new hero, and the robot's technology is at your
+      disposal.
+  - name: Citadel of Bone
+    cost: -20
+    text: You appear in the Citadel of Bone, Skeleton King's fortress in deep space. His Formless
+      minions guard every hall, and the Dark One's power lingers here.
 
 - title: Super Sentai
   category: superhero
@@ -820,3 +1221,9 @@
   note: Modern Japan, where the Noise, monsters that turn people to carbon on touch, attack
     cities and only singing girls in Symphogear armor can fight them. Every season brings
     a larger threat drawn from ancient myth. You arrive around the start of the first season.
+  locations:
+  - name: Lydian Private Academy
+    cost: 5
+    text: You appear at Lydian Private Academy, the music school that secretly hides Section
+      2's headquarters beneath it. Symphogear users and their commanders are close by, and
+      the Noise often target the area.

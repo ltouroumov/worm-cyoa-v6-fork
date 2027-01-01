@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Nano Machine
   category: cultivation
@@ -26,6 +31,17 @@
     from his descendant in the future. Factional politics inside the Cult are deadly, and
     the Orthodox and Unorthodox factions are always close to war. Being strong attracts both
     allies and assassins.
+  locations:
+  - name: Demonic Cult Academy
+    cost: -5
+    text: You appear in the academy of the Demonic Cult, where the Cult's children and recruits
+      are trained to become its future warriors. Competition is brutal, and the factions fighting
+      over the succession do not hesitate to kill rivals.
+  - name: Murim Alliance Headquarters
+    cost: 5
+    text: You appear at the headquarters of the Murim Alliance, the union of the Orthodox
+      sects. It is well guarded and relatively safe, but anyone tied to the Demonic Cult is
+      hunted here.
 
 - title: Negima
   category: urban
@@ -41,6 +57,35 @@
   note: A cheerful school-comedy world that grows into an epic fantasy, centered on Mahora
     Academy and the hidden Magic World. Mages hide their abilities from ordinary people. The
     Magic World itself is less stable than it looks.
+  locations:
+  - name: Mahora Academy
+    cost: 10
+    text: You appear in Mahora Academy, a huge school city secretly protected by its mages
+      and the World Tree's barrier. It is a safe, cheerful place to live, as long as you respect
+      the secrecy of magic.
+  - name: Evangeline's Resort
+    cost: 5
+    text: You appear inside Evangeline A.K. McDowell's resort, a miniature world in a bottle
+      where one day inside lasts only one hour outside. It is perfect for training, if the
+      vampire who owns it agrees to let you stay.
+  - name: Library Island
+    cost: -5
+    text: You appear on Library Island, Mahora's enormous library full of traps, golems and
+      forbidden magic books. The deeper levels hide secrets and guardians that ordinary students
+      never see.
+  - name: Megalomesembria
+    cost: 0
+    text: You appear in Megalomesembria, the capital of the Magic World's human nations and
+      seat of its council. It is rich and powerful, but its senate hides the truth about the
+      Magic World.
+  - name: New Ostia
+    cost: 0
+    text: You appear in New Ostia, a neutral city of the Magic World that hosts a famous gladiator
+      tournament. It is full of fighters, bounty hunters and travelers between the worlds.
+  - name: Graveyard Master's Palace
+    cost: -25
+    text: You appear in the Graveyard Master's Palace above Old Ostia, the stronghold of Cosmo
+      Entelecheia. Its servants are powerful and plan to end the Magic World.
 
 - title: Neon White
   category: other
@@ -54,6 +99,11 @@
   note: You arrive in Heaven as one of the Neons, sinners given a chance to earn a permanent
     place by exterminating demons in timed competitions. The winner earns a permanent stay,
     everyone else returns to Hell. Heaven is hiding something.
+  locations:
+  - name: Hell
+    cost: -20
+    text: You appear in Hell, the place where sinners who lose the competition are sent back
+      to. Escaping it to earn a place in Heaven will not be easy.
 
 - title: Next Gen
   category: scifi
@@ -66,6 +116,12 @@
   note: A futuristic city where robots are everywhere and IQ Robotics dominates daily life.
     A corporate plot to control all the robots is underway. Most people are friendly and the
     world is bright and colorful.
+  locations:
+  - name: IQ Robotics Headquarters
+    cost: -5
+    text: You appear at IQ Robotics' headquarters, the tech company whose robots are everywhere
+      in the city. It is the center of the plot to take over the world's robots, and its security
+      does not welcome intruders.
 
 - title: 'NieR: Replicant'
   category: fantasy
@@ -80,6 +136,33 @@
   note: A melancholic world over a thousand years after humanity's collapse, where scattered
     villages fight off Shades and a deadly illness called the Black Scrawl. Things are rarely
     what they seem here. You may choose to arrive in the Replicant or Gestalt version.
+  locations:
+  - name: The Village
+    cost: 5
+    text: You appear in the village where Nier and Yonah live, one of the last safe havens
+      in the region. Its library and its guardian Popola are there to help you, and its walls
+      keep most Shades out.
+  - name: Seafront
+    cost: 3
+    text: You appear in Seafront, a peaceful harbor town on the coast. It is one of the liveliest
+      places left in the world and a good place to trade.
+  - name: Facade
+    cost: -5
+    text: You appear in Facade, a desert city ruled by a code of hundreds of strict laws enforced
+      by masked people. Outsiders who break a rule unknowingly are in serious trouble.
+  - name: The Aerie
+    cost: -10
+    text: You appear in the Aerie, a village built on a cliff whose people hate and fear outsiders.
+      Shades attack from the valleys, and the villagers' distrust can be as dangerous as the
+      monsters.
+  - name: Lost Shrine
+    cost: -15
+    text: You appear in the Lost Shrine, a ruined temple full of Shades and the traps of the
+      ancients. It is where Grimoire Weiss awaits, but also where many travelers disappear.
+  - name: Shadowlord's Castle
+    cost: -30
+    text: You appear in the Shadowlord's Castle, the seat of the ruler of the Shades. Its
+      halls are full of the most powerful Shades and the castle's deadly guardians.
 
 - title: Night Angel
   category: fantasy
@@ -92,6 +175,24 @@
   note: A dark fantasy world of assassins called wetboys, criminal guilds and magic-wielding
     empires. Cenaria is rotting from within as Khalidor prepares to invade. Life is cheap
     and betrayal is common.
+  locations:
+  - name: Castle Cenaria
+    cost: -5
+    text: You appear inside Castle Cenaria, the seat of Cenaria's weak king and its nobles.
+      It is full of plots, and Khalidorian agents already move through its halls.
+  - name: The Warrens
+    cost: -15
+    text: You appear in the Warrens, Cenaria's slums, where the Sa'kage rules and guild children
+      kill for bread. Life here is cheap, and wetboys hunt their contracts in the shadows.
+  - name: The Hole
+    cost: -25
+    text: You appear at the bottom of the Hole, Cenaria's worst prison, a pit where the condemned
+      are thrown and left to fight over scraps. Almost no one climbs out alive.
+  - name: Castle Khaliras
+    cost: -25
+    text: You appear in Castle Khaliras, the seat of the Godking of Khalidor and his meisters.
+      Its vir-wielders and the Godking's cruelty make it one of the most dangerous places
+      in Midcyru.
 
 - title: Night at the Museum
   category: lighthearted
@@ -104,6 +205,20 @@
   note: A modern New York where an ancient Egyptian tablet brings museum exhibits to life
     after dark. The world is gentle and mostly safe. The animated exhibits turn back to wax
     and stone at sunrise.
+  locations:
+  - name: American Museum of Natural History
+    cost: 10
+    text: You appear in New York's Museum of Natural History, where the Tablet of Ahkmenrah
+      brings the exhibits to life every night. Teddy Roosevelt, Rexy and the other exhibits
+      can become your friends, if you survive the first night.
+  - name: Smithsonian Institution
+    cost: 5
+    text: You appear in the Smithsonian in Washington, where the exhibits also come to life
+      at night. The archives hold villains like Kahmunrah, Ivan the Terrible and Napoleon.
+  - name: British Museum
+    cost: 5
+    text: You appear in London's British Museum, where the Tablet of Ahkmenrah's magic also
+      works. Ahkmenrah's parents and Sir Lancelot live here.
 
 - title: Nightside
   category: urban
@@ -117,6 +232,21 @@
   note: A hidden, perpetually dark city at the heart of London where it is always three in
     the morning and anything can be bought. Gods and monsters walk the streets, and the wrong
     deal can cost your soul. Few people come here for good reasons.
+  locations:
+  - name: Strangefellows
+    cost: 5
+    text: You appear at Strangefellows, the oldest bar in the world and the Nightside's unofficial
+      neutral ground. Alex Morrisey runs it, and his bouncers keep trouble from getting out
+      of hand.
+  - name: Rats Alley
+    cost: -10
+    text: You appear in Rats Alley, where the Nightside's forgotten and broken live among
+      its refuse. It is home to the desperate and to those who prey on them.
+  - name: Street of the Gods
+    cost: -15
+    text: You appear on the Street of the Gods, lined with churches of every deity, real or
+      imagined. Many of its gods are petty, hungry for worship and dangerous to those who
+      offend them.
 
 - title: Nikke Goddess of Victory
   category: apocalypse
@@ -130,6 +260,20 @@
   note: Earth's surface has been conquered by the Raptures, machine invaders that drove humanity
     underground into the Ark. Combat androids called Nikkes fight to retake the surface under
     human Commanders. The surface is extremely dangerous.
+  locations:
+  - name: The Ark
+    cost: 10
+    text: You appear in the Ark, the underground city where humanity hides from the Raptures.
+      It is safe from the surface war, but its politics are rigid and the Central Government
+      keeps many secrets.
+  - name: Outpost
+    cost: 0
+    text: You appear in the Outpost, the forward base on the surface where a Commander leads
+      his Nikkes. It is a front line but also a home base with supplies and allies.
+  - name: The Surface
+    cost: -25
+    text: You appear on the surface, in territory taken over by the Raptures. Without Nikkes
+      to protect you, surviving until help arrives is very unlikely.
 
 - title: No. 1 Sentai Gozyuger
   category: superhero
@@ -164,6 +308,16 @@
     organization called the Union. Ordinary humans are fodder for the Union's experiments.
     Staying near Ye Ran High School puts you under strong protection, but also at the center
     of every conflict.
+  locations:
+  - name: Ye Ran High School
+    cost: 10
+    text: You appear at Ye Ran High School, whose principal is Frankenstein and where the
+      Noblesse Cadis Etrama Di Raizel attends class. Few places on Earth are better protected,
+      but every conflict eventually finds its way here.
+  - name: Lukedonia
+    cost: 5
+    text: You appear in Lukedonia, the hidden island home of the Nobles and their Lord. The
+      Nobles are powerful and proud, and they do not take kindly to unexpected guests.
 
 - title: Noita
   category: fantasy
@@ -179,6 +333,28 @@
   note: A Finnish-folklore pixel world where every pixel is simulated, and a single misplaced
     spell can burn, flood or explode an entire cave. The Mountain hides vast secrets and the
     Work, but nearly everyone who goes down dies. Angering the Gods brings relentless pursuit.
+  locations:
+  - name: Mines
+    cost: 0
+    text: You appear at the entrance of the Mines, the first layer of the Mountain where every
+      witch's descent begins. It is dangerous but the weakest of the layers below.
+  - name: Holy Mountain
+    cost: 5
+    text: You appear in a Holy Mountain, one of the sacred rest areas between the layers of
+      the Mountain. You can heal and buy wands and spells here, but damaging the Holy Mountain
+      angers the gods.
+  - name: Hiisi Base
+    cost: -15
+    text: You appear in the Hiisi Base, the fortified stronghold of the Hiisi clans full of
+      shotgunners, snipers and explosives. Fighting here tends to end in fire.
+  - name: The Laboratory
+    cost: -25
+    text: You appear in the Laboratory at the bottom of the Mountain, where Kolmisilmä guards
+      the path to the Work. Most witches never get this far, and those who do rarely survive.
+  - name: The Tower
+    cost: -30
+    text: You appear inside the Tower, a hidden challenge where the Mountain's layers are
+      stacked and every enemy is stronger. Only the most skilled witches survive its ascent.
 
 - title: Nowhere Stars
   category: urban
@@ -205,3 +381,22 @@
   note: Modern Japan with a hidden yokai society organized like clans of the night. Power
     comes from inspiring Fear, and yokai war over territory and humans' attention. You may
     join the Nura Clan's night parade or the Keikain onmyoji.
+  locations:
+  - name: Nura Clan Main House
+    cost: 10
+    text: You appear at the Nura Clan's main house in Ukiyoe Town, home of the Supreme Commander
+      of the yokai and his Hyakki Yakō. Its yokai will protect you if you earn their loyalty.
+  - name: Keikain Main House
+    cost: 5
+    text: You appear at the Keikain family's estate in Kyoto, the foremost onmyoji clan of
+      Japan. Its exorcists will train those with talent but distrust anyone friendly with
+      yokai.
+  - name: Tōno Village
+    cost: -5
+    text: You appear in Tōno village, a hidden yokai settlement where the fiercest fighters
+      train. It is not for the weak, but it is the best place to learn to use Fear.
+  - name: Kyoto
+    cost: -25
+    text: You appear in Kyoto while Hagoromo Gitsune's armies attack the city's seals to revive
+      Nue. Yokai from every clan fight in the streets, and the onmyoji are hard-pressed to
+      hold them back.

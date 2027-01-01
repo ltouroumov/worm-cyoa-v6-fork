@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Mabinogi
   category: fantasy
@@ -26,6 +31,24 @@
   note: Erinn is a Celtic-inspired fantasy world of peaceful villages like Tir Chonaill, surrounded
     by dungeons and Fomor raids. It is quite livable, and it rewards learning many skills.
     As a Milletian, you may revive after death.
+  locations:
+  - name: Tir Chonaill
+    cost: 5
+    text: You appear in Tir Chonaill, the peaceful village where every new adventurer starts.
+      Its friendly residents teach skills, and the fields and dungeon nearby are gentle training
+      grounds.
+  - name: Dunbarton
+    cost: 3
+    text: You appear in Dunbarton, a busy trading town with a school, a bank and plenty of
+      work. It is a comfortable base for someone ready to move past village life.
+  - name: Emain Macha
+    cost: 0
+    text: You appear in Emain Macha, the grand city around Lord Lugh's castle and the church.
+      Politics and religious tensions run deep beneath its festivals.
+  - name: Alby Dungeon
+    cost: -5
+    text: You appear inside the Alby Dungeon near Tir Chonaill, among spiders, rats and goblins.
+      It is the easiest dungeon in Erinn, but not something to wander without a weapon.
 
 - title: Magi Craft Meister
   category: isekai
@@ -57,6 +80,30 @@
   note: An Arabian Nights inspired world where Dungeons rise from the earth and whoever conquers
     one gains a Djinn's power. Great empires fight wars of unification while Al-Thamen pushes
     the world toward ruin. Conquering a Dungeon is the fastest way to power.
+  locations:
+  - name: Sindria
+    cost: 10
+    text: You appear in Sindria, the island kingdom of Sinbad, protected by a powerful barrier
+      and the Eight Generals. It welcomes refugees and talent, and it is one of the safest
+      places in the world.
+  - name: Magnostadt
+    cost: 5
+    text: You appear in Magnostadt, the nation of magicians and its great academy. Mages are
+      trained well here, but those without magic are kept in the lowest district, and the
+      city hides dark secrets.
+  - name: Rakushou
+    cost: -5
+    text: You appear in Rakushou, the capital of the Kou Empire, a military power set on unifying
+      the world. Its princes are strong and ambitious, and Al-Thamen has deep roots in the
+      imperial court.
+  - name: Balbadd
+    cost: -10
+    text: You appear in the port city of Balbadd, where a corrupt king lets the slums starve
+      while the Fog Troupe robs the nobles. The city is on the edge of a revolution.
+  - name: Dark Continent
+    cost: -30
+    text: You appear on the Dark Continent, a blighted land beyond the known world where Dark
+      Djinn and strange creatures roam. Few return from here.
 
 - title: Magic Kaito
   category: grounded
@@ -70,6 +117,11 @@
   note: A modern Japan of heists, magicians and detectives, close to ordinary life. The only
     real danger comes from the criminal Organization seeking the immortality gem Pandora.
     Very safe for a powerful newcomer.
+  locations:
+  - name: Ekoda High School
+    cost: 3
+    text: You appear at Ekoda High School, where Kaito Kuroba and Aoko Nakamori are classmates.
+      Heists, magic tricks and detectives are never far from its halls.
 
 - title: Magicka
   category: fantasy
@@ -83,6 +135,12 @@
   note: 'Midgård is a comedic Nordic fantasy world full of monsters, gods and pop culture
     jokes. The main danger is magic itself: spells combine in powerful and very lethal ways.
     A careful wizard can thrive here.'
+  locations:
+  - name: Aldrheim
+    cost: 5
+    text: You appear in Aldrheim, the castle of the Order of Magicks where young wizards learn
+      to combine the elements. The teachers are helpful, as long as you do not set them on
+      fire.
 
 - title: 'Magicka: The Ninth Element'
   category: fantasy
@@ -120,6 +178,36 @@
   note: Maple World is a colorful fantasy world full of monsters to fight and towns to settle
     in. Most areas are safe, but the Black Mage threatens all worlds. You may choose which
     era of the story you arrive in.
+  locations:
+  - name: Maple Island
+    cost: 5
+    text: You appear on Maple Island, the small, peaceful island where new adventurers learn
+      the basics against snails and mushrooms. Nothing here is very dangerous.
+  - name: Henesys
+    cost: 5
+    text: You appear in Henesys, the friendly town of bowmen on Victoria Island. Its fields
+      are full of weak monsters, perfect for training.
+  - name: Ellinia
+    cost: 3
+    text: You appear in Ellinia, the forest town of magicians, built into giant trees. Its
+      mages can teach you, and its woods hold slimes and fairies.
+  - name: Kerning City
+    cost: 0
+    text: You appear in Kerning City, the shady town of thieves on Victoria Island. It is
+      a fine place to learn stealth, less so to walk alone at night.
+  - name: Orbis
+    cost: 3
+    text: You appear in Orbis, the floating city of the goddess, high above the clouds of
+      Ossyria. It is peaceful and beautiful, and a gateway to El Nath and the depths below.
+  - name: Leafre
+    cost: 0
+    text: You appear in Leafre, the village of the Halflingers at the edge of the Minar Forest.
+      Dragons and wyverns fill the surrounding woods, and it lies near the path to the Temple
+      of Time.
+  - name: Arcane River
+    cost: -25
+    text: You appear along the Arcane River, the strange realms near the Black Mage's power.
+      The monsters here are far beyond anything on Victoria Island.
 
 - title: Martial World
   category: cultivation
@@ -148,6 +236,37 @@
   note: A world of superheroes on the brink of cosmic war, as the Infinity Stones draw invaders
     to Earth again and again. Heroes are plentiful, and so are threats that could kill half
     the universe. You may choose where in the timeline you arrive.
+  locations:
+  - name: Avengers Tower
+    cost: 10
+    text: You appear at Avengers Tower in New York, the base of Earth's mightiest heroes.
+      It is protected and well equipped, though you will have to explain who you are very
+      quickly.
+  - name: Wakanda
+    cost: 10
+    text: You appear in Wakanda, the hidden African nation built on vibranium and the most
+      advanced technology on Earth. Its people guard their secrets fiercely, but they can
+      be powerful allies.
+  - name: Kamar-Taj
+    cost: 10
+    text: You appear at Kamar-Taj in Kathmandu, where the Masters of the Mystic Arts train
+      new sorcerers. Its libraries hold spells that can bend reality.
+  - name: Asgard
+    cost: 5
+    text: You appear in Asgard, the golden realm of Odin and the Asgardians. Its warriors
+      are mighty, and its politics are dangerous.
+  - name: Knowhere
+    cost: -10
+    text: You appear on Knowhere, the mining colony inside the skull of a dead Celestial.
+      It is full of smugglers, thieves and collectors with no interest in rules.
+  - name: Sakaar
+    cost: -20
+    text: You appear on Sakaar, the garbage planet ruled by the Grandmaster. Newcomers are
+      often captured and forced to fight in his arena.
+  - name: Sokovia
+    cost: -15
+    text: You appear in Sokovia, a small Eastern European country where HYDRA experiments
+      and unrest are everywhere. Ultron's attack is not far away.
 
 - title: 'Marvel: Spiderverse'
   category: superhero
@@ -161,6 +280,16 @@
   note: A multiverse of Spider-People, each guarding a version of New York. Interfering with
     a world's canon events can bring the Spider Society down on you. You may choose which
     universe you arrive in.
+  locations:
+  - name: Nueva York
+    cost: -10
+    text: You appear in Nueva York on Earth-928, the home of the Spider Society and Miguel
+      O'Hara. Surrounded by Spider-People, you will quickly be asked who you are and where
+      you belong.
+  - name: Earth-65
+    cost: 0
+    text: You appear on Earth-65, Gwen Stacy's world, where Peter Parker is dead and Spider-Woman
+      is wanted by the police. It is a tense New York, but close to the story's heart.
 
 - title: Mary Poppins
   category: lighthearted
@@ -172,6 +301,12 @@
   note: 'Edwardian London with a touch of magic: tea parties on the ceiling, adventures inside
     chalk paintings, and chimney sweeps dancing on rooftops. There is no real danger here.
     A perfect place for a rest.'
+  locations:
+  - name: 17 Cherry Tree Lane
+    cost: 5
+    text: You appear at 17 Cherry Tree Lane, the home of the Banks family. The children are
+      a handful, but this is where the magic of Mary Poppins is most likely to come through
+      the door.
 
 - title: Maryoku Cheat na Majo ni Narimashita
   category: isekai
@@ -195,6 +330,12 @@
   note: A world where magic decides your social standing, and people without it are hunted
     down. Easton Magic Academy is the center of the story. If you lack magic, or seem to,
     expect trouble.
+  locations:
+  - name: Easton Magic Academy
+    cost: 10
+    text: You appear at Easton Magic Academy, the elite school where students compete for
+      the title of Divine Visionary. It is a place to grow strong, but hiding a lack of magic
+      here is risky.
 
 - title: 'Massive-verse: Radiant Black'
   category: superhero
@@ -231,6 +372,12 @@
   note: A galaxy of competing alien empires racing to colonize, research and conquer. Planets
     fall to fleets and invasions, and only one empire can win. You may start with a colony
     or a home world of your own.
+  locations:
+  - name: Orion
+    cost: -30
+    text: You appear on Orion, the legendary planet of a vanished ancient race, guarded by
+      the overwhelming warship called the Guardian. Its treasures are unmatched, but no young
+      empire can survive its guard.
 
 - title: Max Steel
   category: superhero
@@ -242,6 +389,16 @@
   note: A modern Earth where a secret organization guards against alien Ultralinks and corporate
     villains. A teenager with T.U.R.B.O. energy is the main defender. Manageable dangers,
     with lots of tech to gain.
+  locations:
+  - name: N-Tek Headquarters
+    cost: 10
+    text: You appear at N-Tek headquarters, the secret organization that fights Ultralinks
+      and Dredd's forces. Its agents are well trained and well equipped, and may be interested
+      in recruiting you.
+  - name: Copper Canyon
+    cost: 3
+    text: You appear in Copper Canyon, the town where Max McGrath lives and goes to school.
+      Ultralinks and villains tend to show up here first.
 
 - title: Mazinger
   category: scifi
@@ -256,6 +413,15 @@
   note: A Japan of super robots defending humanity from mad scientists and ancient empires.
     Battles with giant machines wreck cities regularly. You may choose which Mazinger series
     you arrive in.
+  locations:
+  - name: Photon Power Laboratory
+    cost: 10
+    text: You appear at the Photon Power Laboratory, home base of Mazinger Z and its pilot
+      Koji Kabuto. It is defended well, but Dr. Hell's mechanical beasts attack it regularly.
+  - name: Bardos Island
+    cost: -20
+    text: You appear on Bardos Island, Dr. Hell's secret base in the Aegean Sea, where he
+      builds his mechanical beasts. His minions Baron Ashura and Count Brocken guard it.
 
 - title: Mazinger Z
   category: scifi
@@ -268,6 +434,15 @@
   note: Koji Kabuto pilots Mazinger Z to stop Dr. Hell's mechanical beasts from conquering
     the world. Giant robot battles are common, and Dr. Hell is relentless. A world of super
     robots and the tech to build them.
+  locations:
+  - name: Photon Power Laboratory
+    cost: 10
+    text: You appear at the Photon Power Laboratory, home base of Mazinger Z and its pilot
+      Koji Kabuto. It is defended well, but Dr. Hell's mechanical beasts attack it regularly.
+  - name: Bardos Island
+    cost: -20
+    text: You appear on Bardos Island, Dr. Hell's secret base in the Aegean Sea, where he
+      builds his mechanical beasts. His minions Baron Ashura and Count Brocken guard it.
 
 - title: Medabots
   category: lighthearted
@@ -292,6 +467,11 @@
   note: A school world where gifted students have absurd powers and the student council fights
     increasingly odd threats. Most conflicts are school battles, not world-ending wars. You
     can start as a student at Hakoniwa Academy.
+  locations:
+  - name: Hakoniwa Academy
+    cost: 5
+    text: You appear at Hakoniwa Academy, the school of Medaka Kurokami's student council
+      and its gifted, abnormal students. Strange conflicts are part of daily life here.
 
 - title: Mega Man X
   category: scifi
@@ -304,6 +484,15 @@
   note: In the 22nd century, humans and Reploids share the world while virus-infected Mavericks
     wage war again and again. Cities and space colonies are regular battlefields. You may
     choose which game you arrive in.
+  locations:
+  - name: Maverick Hunter HQ
+    cost: 10
+    text: You appear at Maverick Hunter headquarters, home of X, Zero and the Hunters who
+      fight rogue Reploids. It is well defended, though it is also a frequent target.
+  - name: Sigma's Fortress
+    cost: -25
+    text: You appear inside Sigma's fortress, guarded by his strongest Mavericks and defensive
+      systems. Intruders are not welcome.
 
 - title: Mega Man Zero
   category: scifi
@@ -315,6 +504,15 @@
   note: A century after the Elf Wars, the world is scarred and energy is scarce, and Neo Arcadia
     hunts Reploids as Mavericks to spare humanity. The Resistance fights for survival. Expect
     constant warfare and few safe places.
+  locations:
+  - name: Resistance Base
+    cost: 5
+    text: You appear at the Resistance base, where Ciel leads Reploids fleeing Neo Arcadia.
+      They are underequipped but will welcome help.
+  - name: Neo Arcadia
+    cost: -20
+    text: You appear in Neo Arcadia, the utopian capital where humans live in peace while
+      Reploids are retired as Mavericks. Its guardians and Pantheon soldiers hunt any threat.
 
 - title: Megamind
   category: superhero
@@ -328,6 +526,15 @@
   note: A bright, cartoonish Metro City where the battles between hero and villain are more
     show than slaughter. The real danger only appears if someone irresponsible gets real power.
     You may arrive before or after Metro Man's 'death'.
+  locations:
+  - name: Megamind's Evil Lair
+    cost: 0
+    text: You appear in Megamind's evil lair, among his brainbots and Minion. It is dramatic
+      rather than deadly, and the villain might enjoy a new audience.
+  - name: Metro City Prison
+    cost: -5
+    text: You appear inside Metro City Prison, where Megamind has spent much of his life.
+      Getting out will take some cleverness.
 
 - title: Megaton Rainfall
   category: superhero
@@ -359,6 +566,11 @@
     by the secret Men in Black agency. Most people never learn the truth, because anyone who
     sees too much gets neuralyzed. Expect the MIB to notice you quickly and either recruit
     you or register you.
+  locations:
+  - name: MIB Headquarters
+    cost: 10
+    text: You appear at Men in Black headquarters in New York, surrounded by agents and aliens.
+      You will be noticed, questioned and perhaps recruited, if you are not neuralyzed first.
 
 - title: Merlin
   category: fantasy
@@ -373,6 +585,19 @@
   note: A legendary Britain where magic is outlawed in Camelot on pain of death. Using magic
     openly in Uther's reign is a fast way to the pyre. You may arrive at any point during
     Merlin's time in Camelot.
+  locations:
+  - name: Camelot
+    cost: 0
+    text: You appear in Camelot, the seat of King Uther's court, where magic is punishable
+      by death. Gaius and Merlin may help you, if you can stay hidden.
+  - name: Ealdor
+    cost: 3
+    text: You appear in Ealdor, Merlin's small home village beyond Camelot's borders. It is
+      simple and quiet, but raiders sometimes trouble it.
+  - name: Isle of the Blessed
+    cost: -10
+    text: You appear on the Isle of the Blessed, the ancient center of the Old Religion's
+      power. Its magic is strong, and it attracts priestesses and those who seek to use it.
 
 - title: Metal Slug & Advance Wars
   category: grounded
@@ -427,6 +652,11 @@
   note: A cartoonish world where supervillainy is a career with conventions, rankings and
     loans from the Bank of Evil. Threats are colorful and rarely lethal. Minions will happily
     follow whoever they decide is the biggest villain around.
+  locations:
+  - name: Villain-Con
+    cost: 0
+    text: You appear at Villain-Con in Orlando, the largest gathering of villains in the world.
+      Everyone here is looking for talent, or an opponent.
 
 - title: Miraculous Ladybug
   category: superhero
@@ -440,6 +670,15 @@
   note: Paris looks like a normal city, but strong negative emotions can turn anyone into
     a supervillain for a day. Ladybug's Miraculous Cure repairs almost all damage after each
     battle, so the world stays bright and safe. Secret identities matter a great deal here.
+  locations:
+  - name: Collège Françoise Dupont
+    cost: 5
+    text: You appear at Collège Françoise Dupont, where Marinette and Adrien go to school.
+      Akuma attacks happen here often, but the heroes are never far.
+  - name: Agreste Mansion
+    cost: -10
+    text: You appear in the Agreste mansion, the guarded home of fashion designer Gabriel
+      Agreste. It hides the secret lair of Hawk Moth himself.
 
 - title: Misfits
   category: superhero
@@ -481,6 +720,15 @@
   note: A world of secret agents where a new mastermind threatens global catastrophe every
     few years. Spy agencies are paranoid and will notice anyone with unusual abilities. You
     may choose which of the three spy worlds, or a merged version, you arrive in.
+  locations:
+  - name: Kingsman Tailor Shop
+    cost: 10
+    text: You appear at the Kingsman tailor shop on Savile Row, the front for an independent
+      intelligence service. Its agents are gentlemen, and may see a recruit in you.
+  - name: MI6 Headquarters
+    cost: 5
+    text: You appear at MI6 headquarters in London, home of the 00 agents and Q's gadget lab.
+      You will be questioned, but you may be useful.
 
 - title: MobuSeka
   category: isekai
@@ -496,6 +744,23 @@
     women hold most social power and men must compete for marriage. Ancient human technology
     lies buried in the ruins and can make an adventurer very powerful. Wars with the Principality
     are coming.
+  locations:
+  - name: Holfort Kingdom Academy
+    cost: 5
+    text: You appear at the Academy in the royal capital, where the noble children of Holfort
+      study and the heroines of the otome game meet their love interests. The school offers
+      education, contacts and adventuring licenses, but its social hierarchy is ruthless to
+      anyone of low standing.
+  - name: Bartfort Barony
+    cost: 0
+    text: You appear on the Bartfort family's small, remote floating island, a poor border
+      barony far from the intrigues of the capital. It is quiet and out of the way, but also
+      close to the sky routes where air pirates prey on the weak.
+  - name: Principality of Fanoss
+    cost: -10
+    text: You appear in the Principality of Fanoss, the hostile state that commands monsters
+      through its magic flute and is preparing for war with Holfort. Outsiders are watched
+      closely, and anyone suspected of spying for Holfort is dealt with harshly.
 
 - title: Monty Python and the Holy Grail
   category: lighthearted
@@ -509,6 +774,29 @@
   note: An absurd medieval Britain where logic is optional and coconut halves stand in for
     horses. Most dangers are silly, but a few are lethal. Mind the rabbit, know your swallow
     airspeeds, and watch out for the modern police.
+  locations:
+  - name: Camelot
+    cost: 5
+    text: You appear at Camelot, home of King Arthur and the Knights of the Round Table. It
+      is a silly place, but it is also the safest spot to join the quest for the Holy Grail.
+  - name: Forest of the Knights Who Say Ni
+    cost: -5
+    text: You appear in the forest guarded by the Knights Who Say Ni. They will not let you
+      pass until you bring them a shrubbery, and they are very particular about shrubberies.
+  - name: French-Held Castle
+    cost: -5
+    text: You appear beneath the walls of a castle held by very rude French soldiers. Expect
+      insults, taunts and the occasional livestock launched from the battlements.
+  - name: Bridge of Death
+    cost: -15
+    text: You appear at the Bridge of Death, spanning the Gorge of Eternal Peril. Its keeper
+      asks each traveler three questions, and anyone who answers wrongly is hurled into the
+      gorge.
+  - name: Cave of Caerbannog
+    cost: -20
+    text: You appear at the mouth of the Cave of Caerbannog, guarded by a small white rabbit
+      that has killed every knight foolish enough to underestimate it. Without a Holy Hand
+      Grenade, leave quickly.
 
 - title: Mortal Instruments
   category: urban
@@ -523,6 +811,36 @@
   note: A hidden world beneath modern New York and beyond, where angel-blooded Shadowhunters
     hunt demons and police an uneasy peace with Downworlders. The Clave is rigid and suspicious
     of anything it cannot classify. You may arrive at any point in the series.
+  locations:
+  - name: New York Institute
+    cost: 10
+    text: You appear inside the New York Institute, a Shadowhunter stronghold disguised as
+      an abandoned church. It holds weapons, training rooms and a library on demons, but its
+      residents will want to know exactly who you are.
+  - name: Alicante
+    cost: 5
+    text: You appear in Alicante, the city of glass towers in Idris, homeland of the Shadowhunters
+      and seat of the Clave. It is well protected by its demon towers, but the Clave is rigid
+      and does not tolerate outsiders who break the Law.
+  - name: Seelie Court
+    cost: -10
+    text: You appear in the Seelie Court, the underground realm of the faerie queen. The fae
+      cannot lie but are masters of deception, and eating or drinking anything offered here
+      can bind you to them.
+  - name: Silent City
+    cost: -10
+    text: You appear in the Silent City, the ossuary beneath New York where the Silent Brothers
+      keep the dead, the Mortal Sword and the Clave's prisoners. Intruders are rarely welcome,
+      and the Brothers can read your mind.
+  - name: Hotel Dumort
+    cost: -15
+    text: You appear in the Hotel Dumort, an abandoned Spanish Harlem hotel that serves as
+      the lair of New York's vampire clan. Humans who wander in tend to end up as dinner.
+  - name: Edom
+    cost: -30
+    text: You appear in Edom, a demon realm of ash and ruin where the Shadowhunters of that
+      world were wiped out long ago. Its skies are ruled by demons and Sebastian Morgenstern's
+      corrupted followers.
 
 - title: Mother Of Learning
   category: fantasy
@@ -538,6 +856,26 @@
     to suffer a coordinated invasion during its summer festival. Behind it lies a plan to
     free a primordial. You may arrive at the start of the school year, possibly inside the
     time loop.
+  locations:
+  - name: Cyoria Royal Academy of Magical Arts
+    cost: 10
+    text: You appear at the Royal Academy of Magical Arts in Cyoria, Eldemar's leading school
+      of magic. You can study under skilled teachers and gain access to its library, but the
+      invasion during the summer festival will strike the city around you.
+  - name: Cirin
+    cost: 0
+    text: You appear in Cirin, a quiet provincial town far from Cyoria. It is safe and unremarkable,
+      and it is where Zorian Kazinski grew up.
+  - name: Cyoria Dungeon
+    cost: -15
+    text: You appear in the Dungeon beneath Cyoria, a vast underground maze of monsters and
+      mana-rich caverns under the city. Its upper layers are patrolled, but the deeper levels
+      hide dangerous creatures and the invaders' secret preparations.
+  - name: Iasku Mansion
+    cost: -25
+    text: You appear at Iasku Mansion, the heavily warded hideout of the invasion plotters
+      and the Cult of the Dragon Below. Powerful mages and necromancers guard it, and they
+      do not let witnesses leave.
 
 - title: Mothra Franchise
   category: creatures
@@ -552,6 +890,17 @@
   note: Earth is guarded by the benevolent giant moth Mothra and her tiny priestesses, but
     ancient monsters keep awakening to destroy life. Kaiju battles flatten cities. You may
     choose which era of Mothra films you arrive in.
+  locations:
+  - name: Infant Island
+    cost: 5
+    text: You appear on Infant Island, Mothra's home, guarded by her tiny priestesses and
+      the island's people. Mothra protects this place, but the outside world keeps coming
+      to exploit it.
+  - name: Tokyo
+    cost: -10
+    text: You appear in the middle of Tokyo, a city that giant monsters seem drawn to again
+      and again. Whenever a kaiju comes ashore, this is where the fighting and destruction
+      are worst.
 
 - title: Mr. Robot
   category: grounded
@@ -565,6 +914,26 @@
     economy and a hacker collective plans to erase its debt records. There are no supernatural
     threats, but the Dark Army kills anyone who becomes inconvenient. You may arrive before
     or after the 5/9 hack.
+  locations:
+  - name: Allsafe Cybersecurity
+    cost: 3
+    text: You appear at Allsafe Cybersecurity, the firm that protects E Corp's networks and
+      where Elliot Alderson works. It is a good place to get close to E Corp's systems without
+      drawing attention.
+  - name: fsociety Arcade
+    cost: -5
+    text: You appear in the abandoned Coney Island arcade where fsociety plans its attack
+      on E Corp. Joining them puts you at the heart of the 5/9 hack, and on the FBI's and
+      the Dark Army's radar.
+  - name: E Corp Headquarters
+    cost: -5
+    text: You appear at E Corp's headquarters in Manhattan, the center of the world's largest
+      conglomerate. Its executives are powerful and ruthless, and security here watches everyone.
+  - name: Washington Township Plant
+    cost: -15
+    text: You appear at the Washington Township power plant, where an E Corp cover-up killed
+      workers and where Whiterose's secret project is being hidden. The Dark Army guards this
+      place and kills anyone who gets too close.
 
 - title: Mugen Gacha Level 9999
   category: isekai
@@ -579,6 +948,12 @@
   note: A fantasy world where humans are the weakest race, scorned by the other tribes and
     treated as disposable. The Abyss is a deadly dungeon where those who fail die. Gacha Gift
     holders can summon absurdly strong servants and items.
+  locations:
+  - name: The Abyss
+    cost: -30
+    text: You appear in the Abyss, the deadly dungeon where Light was betrayed and left to
+      die. Its monsters slaughter anyone below an extraordinary level of power, and no one
+      who has fallen this deep has ever been seen again.
 
 - title: Mulawin / Encantadia
   category: fantasy
@@ -594,6 +969,32 @@
   note: A Philippine fantasy world where elemental kingdoms fight over the four gems of Encantadia,
     and winged guardians, the Mulawin, battle the dark Ravena. Wars between kingdoms are constant.
     You may choose to arrive in Encantadia or the Mulawin world.
+  locations:
+  - name: Lireo
+    cost: 5
+    text: You appear in Lireo, the diamond kingdom of the diwata ruled by the queen and her
+      Sang'gre daughters. It is the strongest realm of Encantadia, but also the first target
+      of every enemy seeking the gems.
+  - name: Adamya
+    cost: 3
+    text: You appear in Adamya, the peaceful water kingdom of the Adamyans. It is one of the
+      calmest places in Encantadia, though its allies often drag it into war.
+  - name: Sapiro
+    cost: 0
+    text: You appear in Sapiro, the proud human kingdom of Encantadia. Its rulers fight to
+      keep their lands and their gem against rival kingdoms.
+  - name: Hathoria
+    cost: -15
+    text: You appear in Hathoria, the fiery warrior kingdom of the Hathors, who seek to conquer
+      Lireo and seize the gems. Outsiders are treated as spies or slaves.
+  - name: Avila
+    cost: 5
+    text: You appear in Avila, the hidden home of the Mulawin, the winged guardians who protect
+      humanity. They are wary of strangers but will shelter those who fight against Ravena.
+  - name: Ravenum
+    cost: -15
+    text: You appear in Ravenum, the dark realm of Ravena and her followers. Its rulers hate
+      humans and the Mulawin alike, and strangers rarely leave unharmed.
 
 - title: My House of Horror
   category: horror
@@ -608,6 +1009,12 @@
   note: A modern Chinese city where real ghosts hide behind urban legends and haunted places,
     and a horror theme park may be the safest place to face them. The worst specters are extremely
     dangerous. Kind ghosts can become loyal allies.
+  locations:
+  - name: Chen Ge's Haunted House
+    cost: 10
+    text: You appear in Chen Ge's haunted house in New Century Park, a horror attraction whose
+      staff are real ghosts loyal to its owner. It is the safest place in the city to face
+      the supernatural, and the starting point of its scenarios.
 
 - title: My Neighbor Totoro
   category: lighthearted
@@ -620,6 +1027,16 @@
   note: Rural Japan in the 1950s, gentle and peaceful, where friendly forest spirits appear
     to those with innocent hearts. There are no villains. A quiet life in the countryside
     awaits.
+  locations:
+  - name: Kusakabe House
+    cost: 5
+    text: You appear near the old country house the Kusakabe family has just moved into, with
+      its soot sprites in the corners. Satsuki and Mei live here, and the forest where Totoro
+      sleeps is close by.
+  - name: Great Camphor Tree
+    cost: 5
+    text: You appear beneath the giant camphor tree in the forest by the shrine, where Totoro
+      and the smaller spirits live. Innocent visitors may be welcomed by them.
 
 - title: 'My Next Life as a Villainess: All Routes Lead to Doom!'
   category: isekai
@@ -633,3 +1050,14 @@
   note: A gentle otome-game kingdom where noble life is comfortable and magic is common but
     mostly weak. The greatest danger is dark magic, which requires a human life to obtain.
     If you take Katarina's place, avoid the routes that end in exile or death.
+  locations:
+  - name: Claes Manor
+    cost: 5
+    text: You appear at the estate of the Duke Claes family, home of Katarina and her adopted
+      brother Keith. Life here is comfortable and warm, and Katarina's vegetable garden is
+      behind the manor.
+  - name: Magic Academy
+    cost: 5
+    text: You appear at the Magic Academy, where noble children with magic study for two years
+      and the events of Fortune Lover take place. You are surrounded by the kingdom's future
+      leaders, and by the plots that could ruin them.

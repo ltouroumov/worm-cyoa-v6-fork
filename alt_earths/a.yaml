@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: A Record of a Mortal's Journey to Immortality
   category: cultivation
@@ -28,6 +33,26 @@
     herbs, pills and treasures, and trust is a luxury. Mortals are beneath notice and caution
     is the best way to survive. You start in the mortal lands of the Heavenly South region.
   note: Flying swords, spells, talismans, puppets, body refinement, spirit insects.
+  locations:
+  - name: Seven Mysteries Sect
+    cost: 3
+    text: You appear at the Seven Mysteries Sect, a mortal martial arts sect in Yue State
+      where Han Li began his path. Cultivators barely notice this place, giving you quiet
+      time to find your footing.
+  - name: Yellow Maple Valley
+    cost: 5
+    text: You appear in Yellow Maple Valley, one of the Seven Great Sects of Yue State. It
+      takes in disciples with spiritual roots and offers techniques and resources, though
+      its members fight fiercely over both.
+  - name: Blood Forbidden Trial Grounds
+    cost: -20
+    text: You appear inside the Blood Forbidden Trial Grounds, where young disciples of the
+      Yue sects are sent to kill each other for spirit herbs. Nobody will mind if one more
+      body is left behind.
+  - name: Scattered Star Seas
+    cost: -10
+    text: You appear among the countless islands of the Scattered Star Seas, where rogue cultivators,
+      sects and sea demon beasts fight over every resource. It is lawless, rich and deadly.
 
 - title: A Returner’s Magic Should Be Special
   category: isekai
@@ -44,6 +69,16 @@
     the start of Desir Arman's second chance, when the future can still be changed by preparing
     the right people in time.
   note: Spellcasting, swordsmanship, aura, mana manipulation.
+  locations:
+  - name: Hebrion Academy
+    cost: 10
+    text: You appear at Hebrion Academy, the most prestigious school for young mages and warriors
+      on the continent. Its teachers, library and training are among the best, and Desir Arman
+      is among the students.
+  - name: Shadow World
+    cost: -30
+    text: You appear inside the Shadow World, the labyrinth of shadow that will one day swallow
+      humanity. Its monsters grow stronger with every stage, and very few who enter ever leave.
 
 - title: Ace Attorney
   category: grounded
@@ -58,6 +93,21 @@
     and murders are common, but life is safe for those who avoid being framed. If you are
     accused, find a good defense attorney. You may choose which game you arrive in.
   note: Spirit channeling, magatama that see psyche-locks, perceiving lies.
+  locations:
+  - name: Wright & Co. Law Offices
+    cost: 5
+    text: You appear at the small law office where Phoenix Wright and his assistants take
+      on cases nobody else will. If you are ever wrongly accused, the best defense attorney
+      around is right here.
+  - name: Kurain Village
+    cost: 5
+    text: You appear in Kurain Village, a quiet mountain village and home of the Kurain school
+      of spirit channeling. Its mediums can call the dead, and its politics run deeper than
+      they look.
+  - name: Kingdom of Khura'in
+    cost: -10
+    text: You appear in the Kingdom of Khura'in, where the Defense Culpability Act punishes
+      lawyers alongside their clients. Being accused of a crime here is almost a death sentence.
 
 - title: Adventure Of Conrad Stargard
   category: grounded
@@ -71,6 +121,16 @@
   note: Thirteenth-century Poland, a few years before the Mongols ride into Europe and destroy
     everything in their path. Life is rough and violent, but a newcomer with modern knowledge
     and the will to build can change history as Conrad Stargard did.
+  locations:
+  - name: Okoitz
+    cost: 5
+    text: You appear at Okoitz, the estate of Count Lambert where Conrad Stargard built his
+      first mills and factories. The Count rewards useful newcomers, and a mind with modern
+      knowledge can make its fortune here.
+  - name: Cracow
+    cost: 0
+    text: You appear in Cracow, seat of the Duke and one of the largest towns in Poland. Nobles,
+      merchants and churchmen crowd its streets, and the right patron can open every door.
 
 - title: Age of Wonders
   category: fantasy
@@ -86,6 +146,17 @@
     with armies and cities. Powerful mages shape the world, and anyone with power soon gets
     drawn into the struggles. You may choose which game you arrive in.
   note: Spellcasting, summoning, enchanting armies, hero abilities.
+  locations:
+  - name: Valley of Wonders
+    cost: 5
+    text: You appear in the Valley of Wonders, ancient homeland of the elves and seat of the
+      Elven Court. It is beautiful and full of magic, but the war between the Keepers and
+      the Cult of Storms often reaches it.
+  - name: Shadow World
+    cost: -20
+    text: You appear in the Shadow World, the dark realm beneath the surface world where Shadow
+      Demons and exiled races dwell. Light is scarce and nearly everything here wants to eat
+      you.
 
 - title: 'Age of Wonders: Planetfall'
   category: scifi
@@ -114,6 +185,26 @@
     its players into a deadly cosmic game whose prize is the creation of a new universe. Many
     sessions are doomed. You may choose to arrive before the game is played or join a session.
   note: Sylladex captchalogue, God Tier abilities, time travel, alchemy, troll psionics.
+  locations:
+  - name: Prospit
+    cost: 5
+    text: You appear on Prospit, the golden moon of light where Prospitians serve the White
+      Queen. Dreamers wake here, and the clouds of Skaia show glimpses of the future.
+  - name: Derse
+    cost: -10
+    text: You appear on Derse, the purple moon at the edge of the Incipisphere ruled by the
+      Black Queen. Its agents are hostile, and the Horrorterrors whisper from the Furthest
+      Ring nearby.
+  - name: Alternia
+    cost: -20
+    text: You appear on Alternia, the brutal homeworld of the trolls. Young trolls fight to
+      survive, adults are sent offworld to serve the Empire, and enormous lusii and drones
+      roam.
+  - name: The Felt's Manor
+    cost: -15
+    text: You appear in the manor of the Felt, the time-bending gang of Lord English. Its
+      members take a dim view of intruders, and their master's influence touches everything
+      in the house.
 
 - title: 'AI: The Somnium Files'
   category: scifi
@@ -128,6 +219,12 @@
     of witnesses and suspects. The danger is mostly murder and conspiracy, not war. You may
     choose which game you arrive in.
   note: Psync into dreams, X-ray and thermal vision through the AI-Ball.
+  locations:
+  - name: ABIS Headquarters
+    cost: 5
+    text: You appear at the Advanced Brain Investigation Squad's headquarters under the Tokyo
+      police. Agents like Kaname Date use the Psync machine here to enter suspects' dreams,
+      and the squad always needs help on its cases.
 
 - title: Air Gear
   category: lighthearted
@@ -143,6 +240,16 @@
     and fight in Parts Wars for territory and the Regalia. Fights are brutal, but most of
     the danger can be avoided by staying out of the skating world.
   note: 'Air Trek Roads: Wind, Flame, Thorn, Gravity, Bloody Road and more.'
+  locations:
+  - name: Higashi Middle School
+    cost: 3
+    text: You appear at Higashi Middle School, home of Ikki Minami and the Storm Rider team
+      Kogarasumaru. Air Trek battles are settled in its streets and gyms.
+  - name: Trophaeum Tower
+    cost: -10
+    text: You appear in Trophaeum Tower, the huge tower at the center of the Air Trek world
+      where the Kings compete for the Sky Regalia. The strongest Riders and the people behind
+      the Tower watch anyone who climbs it.
 
 - title: 'Ajin: Demi-Human'
   category: urban
@@ -158,6 +265,12 @@
     on as research subjects. A newcomer with powers of their own will be noticed by both the
     government and Sato.
   note: Immortality through revival, IBM black ghosts, the flood of ghosts.
+  locations:
+  - name: Ajin Research Facility
+    cost: -20
+    text: You appear inside a secret government facility where captured Ajin are killed and
+      revived again and again for experiments. If anyone learns what you are, you will never
+      leave.
 
 - title: AKIRA
   category: scifi
@@ -172,6 +285,16 @@
     which was destroyed in the last war. Government experiments on children with psychic powers
     are close to causing another catastrophe.
   note: Telekinesis, psychic powers, precognition.
+  locations:
+  - name: Harukiya
+    cost: 0
+    text: You appear at the Harukiya bar, the hangout of Kaneda's Capsules biker gang in Neo-Tokyo.
+      It is rowdy but friendly, and a good place to hear about the city's trouble.
+  - name: Olympic Stadium Site
+    cost: -10
+    text: You appear at the Olympic Stadium construction site in Neo-Tokyo, built over the
+      chamber where the army keeps Akira frozen. Soldiers, Espers and the Colonel's men all
+      watch this place.
 
 - title: 'Alice: Madness Returns'
   category: horror
@@ -187,6 +310,20 @@
     exists as a twisted inner world that is falling apart. You start near Alice Liddell after
     her release from the asylum.
   note: Vorpal Blade, shrinking, floating, hysteria.
+  locations:
+  - name: Houndsditch Home for Wayward Children
+    cost: -5
+    text: You appear at the orphanage run by Dr. Angus Bumby in Victorian London. The children
+      are mistreated, the doctor hides a monstrous secret, and the streets around it are poor
+      and dangerous.
+  - name: Rutledge Asylum
+    cost: -10
+    text: You appear in Rutledge Asylum, where Alice Liddell was locked away after her family
+      burned. The staff are cruel and the patients are worse.
+  - name: Wonderland
+    cost: -15
+    text: You appear in Wonderland itself, twisted and crumbling as Alice's mind breaks. The
+      Infernal Train and the Ruin tear through it, and beauty and horror sit side by side.
 
 - title: Alien
   category: scifi
@@ -198,6 +335,26 @@
   note: A future of interstellar colonies where a single xenomorph can wipe out a ship or
     a settlement, and the corporation that owns everything wants it captured as a weapon,
     whatever the cost in lives. You may choose which film or game you arrive in.
+  locations:
+  - name: Gateway Station
+    cost: 5
+    text: You appear on Gateway Station, the busy space station in Earth orbit where Weyland-Yutani
+      holds its hearings. It is as safe as this universe gets, far from any xenomorph.
+  - name: USCSS Nostromo
+    cost: -20
+    text: You appear aboard the commercial towing ship Nostromo on its way home, shortly before
+      it answers a strange signal from LV-426. A small crew, a hidden corporate order and
+      an unseen passenger are in your future.
+  - name: Sevastopol Station
+    cost: -20
+    text: You appear on Sevastopol Station, a decaying trading station orbiting a gas giant.
+      A xenomorph stalks its corridors, the androids are turning hostile and the survivors
+      trust nobody.
+  - name: Hadley's Hope
+    cost: -25
+    text: You appear in Hadley's Hope, the terraforming colony on LV-426, just as contact
+      with the colonists is lost. The hive below is already growing, and the Colonial Marines
+      are on their way.
 
 - title: All Tomorrows
   category: scifi
@@ -224,6 +381,17 @@
     arrests them and Red Flag plans a revolt. A newcomer with powers will be recruited or
     hunted.
   note: Hyperkinetics, hypercognition, enhanced senses, mind control, electromagnetic sight.
+  locations:
+  - name: Dr. Rosen's Office
+    cost: 5
+    text: You appear at Dr. Lee Rosen's office in New York, where his team of Alphas is based.
+      He helps people with abilities and works cases for the government, and he would welcome
+      you.
+  - name: Binghamton
+    cost: -15
+    text: You appear inside Binghamton, the secret government facility where dangerous Alphas
+      are locked away without trial. Many inmates are subjected to experiments, and the guards
+      do not ask questions.
 
 - title: Altered Carbon
   category: scifi
@@ -236,6 +404,17 @@
     into new bodies called sleeves, so death is rare for the rich. Society is a corrupt hierarchy
     ruled by the near-immortal Meths.
   note: Envoy intuition, resleeving, combat sleeves.
+  locations:
+  - name: Bay City
+    cost: 0
+    text: You appear in Bay City on Earth, a neon-soaked metropolis where the Meths live in
+      towers above the clouds and everyone else lives below. Cortical stacks mean death is
+      rarely final, but bodies are cheap.
+  - name: Harlan's World
+    cost: -5
+    text: You appear on Harlan's World, home of the Harlan family and once the heart of Quellcrist
+      Falconer's uprising. Old revolution, orbital defense platforms and ruthless aristocrats
+      shape life there.
 
 - title: American Vampire
   category: urban
@@ -272,6 +451,12 @@
   super_abilities: An afterlife shaped like a Japanese high school, where young people who
     died with regrets stay until they pass on. You cannot die permanently here.
   note: Angel Player, harmonics, Hand Sonic.
+  locations:
+  - name: SSS Headquarters
+    cost: 5
+    text: You appear in the principal's office of the afterlife school, which the Shinda Sekai
+      Sensen uses as its headquarters. Yuri and her rebels will recruit you into their war
+      against Angel.
 
 - title: Animaniacs
   category: lighthearted
@@ -283,6 +468,11 @@
   super_abilities: A cartoon world where the Warner siblings run wild on the studio lot and
     toon logic rules. You will not die but you may be hit by a frying pan.
   note: Hammerspace, toon durability, slapstick.
+  locations:
+  - name: Warner Bros. Water Tower
+    cost: 5
+    text: You appear at the water tower on the Warner Bros. studio lot, home of Yakko, Wakko
+      and Dot. Expect chaos, gags and very little peace and quiet.
 
 - title: Animator vs. Animation
   category: lighthearted
@@ -306,6 +496,20 @@
   super_abilities: Modern Earth is secretly invaded by parasitic Yeerks that take over human
     hosts. Anyone could be a controller, and a small group of teens fights back.
   note: Morphing, Andalite tail blades, thought-speak.
+  locations:
+  - name: Wildlife Rehabilitation Clinic
+    cost: 5
+    text: You appear in Cassie's barn, the wildlife rehabilitation clinic her family runs.
+      The Animorphs meet here, and the animals are handy for acquiring new morphs.
+  - name: Hork-Bajir Valley
+    cost: 0
+    text: You appear in the hidden valley where the free Hork-Bajir live with Toby and their
+      allies. It is a sanctuary from the Yeerks, as long as nobody leads them to it.
+  - name: Yeerk Pool
+    cost: -30
+    text: You appear in the Yeerk Pool beneath the town, where Controllers bring their Yeerks
+      to feed and new hosts are dragged into the pool. Hundreds of Controllers and Hork-Bajir
+      warriors guard it.
 
 - title: Anthem
   category: scifi
@@ -318,6 +522,15 @@
     Creation still reshapes the land. Humans survive in walled cities, while Freelancers in
     Javelin suits venture out.
   note: Javelin exosuits, Anthem magic.
+  locations:
+  - name: Fort Tarsis
+    cost: 5
+    text: You appear in Fort Tarsis, a walled frontier town where Freelancers rest between
+      expeditions. Its walls keep out the worst of the wilds and the Anthem's cataclysms.
+  - name: Heart of Rage
+    cost: -25
+    text: You appear near the Heart of Rage, a raging Anthem cataclysm that reshapes the land
+      around it. Storms of shaper energy and monsters make it deadly even for Javelins.
 
 - title: Apex Legends/Titanfall
   category: scifi
@@ -331,6 +544,15 @@
     IMC wars against the Militia and later the Apex Games entertain the masses. You may choose
     which game you arrive in.
   note: Pilot abilities, Titans.
+  locations:
+  - name: Kings Canyon
+    cost: -10
+    text: You appear in Kings Canyon on Solace, where the Apex Games are held. The Legends
+      and the guns of the Games are all around, and so are the leviathans and prowlers.
+  - name: Typhon
+    cost: -20
+    text: You appear on Typhon, the IMC research world where the Fold Weapon is being built.
+      Militia Pilots, IMC soldiers and Titans fight across its jungles and facilities.
 
 - title: APOSIMZ
   category: scifi
@@ -353,6 +575,12 @@
   super_abilities: After World War III, the utopian city of Olympus rebuilds society with
     bioroids and advanced tech. The world outside is still dangerous.
   note: Cybernetics, landmates.
+  locations:
+  - name: Olympus
+    cost: 5
+    text: You appear in Olympus, the utopian city built after World War Three where humans
+      and bioroids live under the guidance of Gaia. ESWAT protects it, but politics and terrorism
+      are never far away.
 
 - title: Aquarion
   category: scifi
@@ -364,6 +592,12 @@
   super_abilities: After the Great Cataclysm, the Shadow Angels harvest humans for their life
     force, and Deava's pilots fight back with the giant robot Aquarion.
   note: Element powers, merging into Aquarion.
+  locations:
+  - name: DEAVA
+    cost: 10
+    text: You appear at the base of DEAVA, the organization that pilots the Vector machines
+      and Aquarion against the Shadow Angels. Its academy trains Element users, and you would
+      be welcome.
 
 - title: Archdemon's Dilemma
   category: fantasy
@@ -377,6 +611,11 @@
     hunts them. Zagan, a feared archdemon, has bought the elf Nephy and is learning to love
     her.
   note: Sorcery, magic circles, curses.
+  locations:
+  - name: Zagan's Castle
+    cost: 5
+    text: You appear at the castle of the archdemon Zagan. He is feared, but his household
+      is surprisingly kind, and few sorcerers dare attack it.
 
 - title: Arifureta
   category: isekai
@@ -393,6 +632,20 @@
     and demons for his amusement. The Seven Great Labyrinths hold Ancient Magic that can rival
     the gods, but they are brutal to clear. You may arrive alongside the summoned class or
     on your own.
+  locations:
+  - name: Kingdom of Heiligh
+    cost: 5
+    text: You appear in the Kingdom of Heiligh, the human capital where Hajime's classmates
+      were summoned as heroes. The Holy Church's priests rule in Ehit's name, and they take
+      an interest in anyone unusual.
+  - name: Haltina Sea of Trees
+    cost: -5
+    text: You appear in the Haltina Sea of Trees, a misty forest home of the beastmen, who
+      hide from slavers there. Outsiders get lost quickly, and the beastmen distrust humans.
+  - name: Orcus Great Dungeon
+    cost: -20
+    text: You appear in the depths of the Orcus Great Dungeon, one of the seven great labyrinths
+      built by the Liberators. Its lower floors are full of monsters that almost killed Hajime.
 
 - title: 'Ark Survival: Evolved'
   category: scifi
@@ -408,6 +661,15 @@
     by prehistoric and mythological beasts that can be tamed. The ARKs orbit a ruined Earth
     and are part of a project to restore it, but Element corruption is spreading. You may
     choose which ARK you start on.
+  locations:
+  - name: Redwood Forest
+    cost: -10
+    text: You appear in the redwood forest of the Island, with giant trees and thick cover.
+      Resources are rich, but packs of predators hunt in the shadows.
+  - name: Volcano
+    cost: -15
+    text: You appear on the volcano at the center of the Island, rich in metal and rare materials.
+      Lava, heat and the monsters that roam its slopes make it a dangerous first home.
 
 - title: Armored Core
   category: scifi
@@ -421,6 +683,12 @@
   note: A grim future where corporations rule a ruined world and mercenary mech pilots fight
     their wars for pay. Every faction will try to use you and loyalty is rare. You may choose
     which game you arrive in, from the original Armored Core to Fires of Rubicon.
+  locations:
+  - name: Rubicon 3
+    cost: -20
+    text: You appear on Rubicon 3, the planet scorched by the Fires of Ibis where corporations
+      and the Liberation Front fight over Coral. Mercenaries and walking battleships leave
+      little room for a newcomer.
 
 - title: Artix Entertainment
   category: fantasy
@@ -435,6 +703,19 @@
     with alarming regularity. Heroes are common and well loved, and nearly anyone can learn
     a class. You may choose to arrive in the setting of AdventureQuest, DragonFable, MechQuest,
     or AdventureQuest Worlds.
+  locations:
+  - name: Battleon
+    cost: 5
+    text: You appear in Battleon, the small town of heroes in Lore. It is often attacked by
+      monsters, but its heroes, shopkeepers and Artix are always ready to help.
+  - name: Swordhaven
+    cost: 3
+    text: You appear in Swordhaven, the kingdom of King Alteon and the most powerful human
+      realm in Lore. Its knights and castle offer protection and opportunity.
+  - name: Doomwood
+    cost: -10
+    text: You appear in Doomwood, a cursed forest overrun by undead. The paladins of Artix
+      fight a war against the necromancers here.
 
 - title: Assassination Classroom
   category: lighthearted
@@ -450,6 +731,12 @@
     a class of misfit students how to kill him before the year ends. He is kind, impossibly
     fast, and protective of his students. Starting Point: the beginning of the school year
     in Class 3-E.'
+  locations:
+  - name: Class 3-E
+    cost: 10
+    text: You appear at the mountain school building of Class 3-E, where Koro-sensei teaches
+      his students how to kill him. You could not ask for a better teacher, as long as the
+      government does not blow up the classroom.
 
 - title: Asterix The Gaul
   category: lighthearted
@@ -463,6 +750,16 @@
   note: The year is 50 BC and all Gaul is occupied by the Romans, except one small village
     that holds out thanks to a magic potion. Danger is real but cartoonish, and the Romans
     mostly suffer bruises. Expect boar feasts and a lot of travel.
+  locations:
+  - name: The Gaulish Village
+    cost: 10
+    text: You appear in the indomitable Gaulish village, where Asterix, Obelix and the druid
+      Getafix hold off Rome with magic potion. The feasts are generous and the Romans are
+      always afraid.
+  - name: Rome
+    cost: 0
+    text: You appear in Rome, capital of Julius Caesar's empire. Arenas, senators, slave traders
+      and legionaries make it a place of opportunity and danger.
 
 - title: Astroboy
   category: scifi
@@ -476,6 +773,11 @@
   note: A future Metro City where humans and robots live side by side, and the question of
     robot rights shapes politics and crime alike. Most threats are local and Astro Boy usually
     handles them. You may choose the manga, the 1980s anime, or the 2003 anime version.
+  locations:
+  - name: Ministry of Science
+    cost: 10
+    text: You appear at the Ministry of Science in Metro City, home of Dr. Ochanomizu and
+      Astro Boy. Robotics research is at your fingertips, and Astro is ready to protect you.
 
 - title: Asura's Wrath
   category: scifi
@@ -487,6 +789,15 @@
   note: Gaea is ruled by cybernetic demigods who harvest human souls for Mantra to fight the
     Gohma, a planet-scale infestation. Gods fight at planetary scale and humans are fuel.
     Chakravartin is testing the world for a successor and will notice anyone who stands out.
+  locations:
+  - name: Karma Fortress
+    cost: -20
+    text: You appear in the Karma Fortress, the Seven Deities' flagship in orbit above Gaea.
+      It gathers human souls for Mantra, and the demigods watch it closely.
+  - name: Naraka
+    cost: -30
+    text: You appear in Naraka, the underworld where the souls of the dead are lost. Few find
+      the way back, and Asura himself had to climb out of it.
 
 - title: 'Atlantis: The Lost Empire'
   category: fantasy
@@ -501,6 +812,15 @@
     people slowly forgetting their own technology. Outside of the expedition's betrayal, this
     is a world of adventure and discovery. You may join the expedition or start in Atlantis
     itself.
+  locations:
+  - name: Atlantis
+    cost: 10
+    text: You appear in the hidden city of Atlantis, where Kida and her people live in peace.
+      Their language and crystals are still a mystery, and they are cautious of outsiders.
+  - name: The Leviathan
+    cost: -15
+    text: You appear near the Leviathan, the giant mechanical guardian that protects the way
+      to Atlantis. It attacks anything that comes too close.
 
 - title: Atomic Heart
   category: scifi
@@ -514,6 +834,12 @@
     and robots that do all labor. At Facility 3826 the robots have turned on their masters
     and the facility is full of killer machines and mutated life. The Kollektiv neural network
     is about to link every mind in the Union.
+  locations:
+  - name: Facility 3826
+    cost: -25
+    text: You appear in Facility 3826, the huge Soviet research complex where the robots have
+      turned on their makers. Rampaging machines, mutants and Kollektiv's secrets fill the
+      place.
 
 - title: Avalon Code
   category: fantasy
@@ -540,6 +866,24 @@
   note: Seventy years after Aang's war, Republic City is an industrial metropolis with radios,
     cars and probending. Each season brings a new threat that can topple governments. Non-benders
     are the majority, but chi blocking and technology level the field.
+  locations:
+  - name: Air Temple Island
+    cost: 10
+    text: You appear on Air Temple Island in Republic City's harbor, home of Tenzin's family
+      and the new Air Nomads. Korra trains here, and the Airbenders keep it peaceful.
+  - name: Zaofu
+    cost: 5
+    text: You appear in Zaofu, the metal city founded by Suyin Beifong. It is rich, open-minded
+      and heavily defended, but its leaders do not trust outsiders.
+  - name: Ba Sing Se
+    cost: -5
+    text: You appear in Ba Sing Se, capital of the Earth Kingdom, where the people suffer
+      under its queen. Airbenders are being pressed into service, and the kingdom is close
+      to collapse.
+  - name: Spirit World
+    cost: -10
+    text: You appear in the Spirit World, where spirits reflect the mood of those around them.
+      Lose your calm and the land turns dark and hostile.
 
 - title: Azumanga Daioh
   category: lighthearted
@@ -562,3 +906,8 @@
   note: In near-future Japan, people born with Septimas are called Adepts and are hunted,
     controlled or experimented on by the Sumeragi Group. Adepts with an obvious power will
     be tracked down. You may choose which game you start in.
+  locations:
+  - name: Sumeragi Institute
+    cost: -15
+    text: You appear at a Sumeragi Institute facility, where the Sumeragi Group keeps Adepts
+      for experiments and research. Its guards and Adepts hunt anyone who escapes.

@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Jack the Giant Slayer
   category: fantasy
@@ -23,6 +28,13 @@
   major_powers: The kingdom of Cloister, King Brahmwell, the giants, the holder of the crown.
   note: A medieval fairy-tale kingdom where a beanstalk reaches the realm of giants in the
     sky. As long as the crown that commands the giants is held, they stay above.
+  locations:
+  - name: Cloister
+    cost: 5
+    text: You appear in the capital of the kingdom of Cloister, under King Brahmwell.
+  - name: Gantua
+    cost: -20
+    text: You appear in Gantua, the land of the giants in the sky, where humans are eaten.
 
 - title: James Cameron's Avatar
   category: scifi
@@ -37,6 +49,22 @@
   note: Pandora, a lush moon of Alpha Centauri where humans mine and the native Na'vi resist.
     The wildlife is dangerous and the forest is alive. You may choose which film you arrive
     in.
+  locations:
+  - name: Hell's Gate
+    cost: 0
+    text: You appear at Hell's Gate, the RDA's fortified base on Pandora, with its soldiers,
+      scientists and the Avatar program.
+  - name: Hometree
+    cost: 5
+    text: You appear at Hometree, the giant tree where the Omaticaya clan lives. The RDA wants
+      what lies beneath it.
+  - name: Hallelujah Mountains
+    cost: -10
+    text: You appear among the floating Hallelujah Mountains, home of the banshees and dangerous
+      predators.
+  - name: Awa'atlu
+    cost: 5
+    text: You appear in Awa'atlu, the reef village of the Metkayina clan, far from the RDA.
 
 - title: Jentry Chau vs. the Underworld
   category: urban
@@ -63,6 +91,14 @@
   note: Edo-period Japan, where condemned criminals are sent to a mysterious island to find
     the elixir of life. The island is beautiful and deadly, and its rulers turn people into
     flowers.
+  locations:
+  - name: Shinsenkyo
+    cost: -25
+    text: You appear on Shinsenkyo, the paradise island where convicts and executioners hunt
+      for the Elixir of Life among monsters.
+  - name: Horai
+    cost: -30
+    text: You appear in Horai, the palace of the Tensen at the heart of the island.
 
 - title: Jimmy Neutron
   category: lighthearted
@@ -73,6 +109,15 @@
   major_powers: Jimmy Neutron, Retroville, King Goobot and the Yokians.
   note: A bright cartoon suburb where a boy inventor keeps saving the town from his own experiments
     and from aliens. Almost nothing is truly lethal.
+  locations:
+  - name: Jimmy's Lab
+    cost: 10
+    text: You appear in Jimmy Neutron's secret lab under his clubhouse in Retroville, full
+      of inventions and Goddard.
+  - name: Yokus
+    cost: -15
+    text: You appear on Yokus, the homeworld of King Goobot and the Yokians, who want to sacrifice
+      humans to Poultra.
 
 - title: John Wick
   category: grounded
@@ -84,6 +129,15 @@
   super_abilities: Elite martial arts and marksmanship.
   note: A world where the criminal underworld runs on strict rules, gold coins and markers.
     Breaking them makes you the target of every assassin in the city.
+  locations:
+  - name: The Continental
+    cost: 10
+    text: You appear in the Continental Hotel in New York, managed by Winston, where no business
+      may be conducted on its grounds.
+  - name: The Bowery
+    cost: 0
+    text: You appear in the domain of the Bowery King, a network of homeless spies and messengers
+      beneath New York.
 
 - title: Journey to the West
   category: cultivation
@@ -98,6 +152,31 @@
   note: A mythic version of ancient China full of gods, immortals and demons. A monk travels
     to India for scriptures, guarded by powerful disciples, and every demon on the road wants
     a piece of him.
+  locations:
+  - name: Flower Fruit Mountain
+    cost: 10
+    text: You appear on Flower Fruit Mountain, the home of Sun Wukong and his monkey tribe,
+      behind the Water Curtain Cave.
+  - name: Heavenly Palace
+    cost: 5
+    text: You appear in the Heavenly Palace of the Jade Emperor, among the celestial court
+      and its armies.
+  - name: Dragon Palace of the Eastern Sea
+    cost: 0
+    text: You appear in the underwater palace of the Dragon King of the Eastern Sea, full
+      of treasures.
+  - name: Chang'an
+    cost: 3
+    text: You appear in Chang'an, the capital of the Tang Dynasty, where the monk Tang Sanzang
+      begins his journey west.
+  - name: Flaming Mountains
+    cost: -15
+    text: You appear in the Flaming Mountains, where fire burns endlessly and the Bull Demon
+      King and Princess Iron Fan hold sway.
+  - name: Thunderclap Monastery
+    cost: 10
+    text: You appear at the Thunderclap Monastery on Vulture Peak, the home of the Buddha
+      and the final destination of the pilgrims.
 
 - title: Judge Dee
   category: grounded
@@ -124,6 +203,16 @@
   super_abilities: Game avatar skills, extra lives.
   note: Ordinary towns where a cursed board game can trap players or unleash the jungle. Inside
     the game, players have only a few lives.
+  locations:
+  - name: Parrish Mansion
+    cost: -5
+    text: You appear in the old Parrish mansion in Brantford, New Hampshire, where the Jumanji
+      board lies waiting to be played. Rolling the dice can unleash stampedes, monsoons and
+      a hunter who never stops.
+  - name: Inside the Game
+    cost: -15
+    text: You appear inside Jumanji itself as a player avatar, deep in the jungle with a set
+      of strengths, weaknesses and only three lives. The only way out is to finish the game.
 
 - title: Jungle Juice
   category: superhero
@@ -147,3 +236,21 @@
   major_powers: InGen, BioSyn, the dinosaurs, governments.
   note: A modern world where dinosaurs were brought back to life, first on an island park
     and later released across the world. You may choose which film you arrive in.
+  locations:
+  - name: Isla Nublar
+    cost: -10
+    text: You appear on Isla Nublar as the park's security systems fail, leaving the paddock
+      fences dead and the raptors loose. Rescue is a long way off.
+  - name: Isla Sorna
+    cost: -15
+    text: You appear on Isla Sorna, InGen's abandoned Site B, where dinosaurs have bred freely
+      for years. There are no guests or staff here, only herds, predators and the ruins of
+      the labs.
+  - name: Jurassic World
+    cost: -5
+    text: You appear in the Jurassic World resort on Isla Nublar among thousands of tourists.
+      The park is safe until one of its attractions gets out.
+  - name: Biosyn Valley
+    cost: -5
+    text: You appear in Biosyn's sanctuary in the Dolomites, a guarded research compound surrounded
+      by relocated dinosaurs. The company's secrets are worth a lot, and so is its security.

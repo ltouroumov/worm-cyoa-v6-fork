@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: Gamera Franchise
   category: creatures
@@ -38,6 +43,15 @@
     to hunt aliens in a deadly game. Each kill earns points, and reaching 100 points lets
     you leave, revive someone, or gain stronger weapons. A massive alien invasion called the
     Catastrophe is coming, so expect to fight for your life.
+  locations:
+  - name: Gantz Room
+    cost: -15
+    text: You appear in the Tokyo apartment that holds the Gantz sphere, just as the next
+      mission begins. You are now a player in its game.
+  - name: Osaka
+    cost: -25
+    text: You appear in Osaka during the mission against the Nurarihyon and its army of yokai.
+      The Osaka team is strong, reckless and cruel.
 
 - title: Gatchaman Crowds
   category: superhero
@@ -67,6 +81,15 @@
     strict laws against rogue creations and unauthorized shaping. The Geneforge, which grants
     immense power and madness, has sparked a rebellion that grows into a war over the whole
     Shaping system. You may choose which game you arrive in.
+  locations:
+  - name: Sucia Island
+    cost: -10
+    text: You appear on Sucia Island, the long-abandoned Shaper colony where the first Geneforge
+      was hidden. Rogue creations and sects fight over its secrets.
+  - name: Drypeak
+    cost: -5
+    text: You appear in Drypeak, a remote mountain region where the Shapers train their apprentices.
+      The rebellion is growing here too.
 
 - title: Ghost In The Shell
   category: scifi
@@ -80,6 +103,15 @@
   note: A near-future Japan where most people have cyberbrains and many have fully prosthetic
     bodies, which makes hacking a person's mind a real threat. Section 9 handles cyber crime
     and terrorism with elite operatives. You may choose which version you arrive in.
+  locations:
+  - name: Section 9 Headquarters
+    cost: 10
+    text: You appear at the headquarters of Public Security Section 9, under the command of
+      Chief Aramaki. Major Kusanagi and her team are always looking for capable operatives.
+  - name: Dejima
+    cost: -15
+    text: You appear in Dejima, the refugee island off Kyushu where millions of Asian refugees
+      live in poverty. Tensions between refugees and the government are close to open war.
 
 - title: Ghostbusters
   category: urban
@@ -92,6 +124,15 @@
   note: You arrive in New York City, where ghosts are real and the Ghostbusters run a busy
     business catching them. Most hauntings are a nuisance, but sometimes an ancient god tries
     to end the world. You may choose which film you arrive in.
+  locations:
+  - name: The Firehouse
+    cost: 10
+    text: You appear in the Ghostbusters' firehouse headquarters in Manhattan. The team will
+      happily hire someone who can handle a ghost.
+  - name: Spook Central
+    cost: -15
+    text: You appear at 55 Central Park West, the apartment building designed as a gateway
+      for Gozer the Gozerian. Its rooftop temple is where the destroyer will come.
 
 - title: Ghostrunner
   category: scifi
@@ -122,6 +163,28 @@
     through towns. Baron Wulfenbach keeps the peace through an iron rule, but the long war
     against the Other is not over. A Spark is easy to recognize, so expect to be recruited
     or kidnapped.
+  locations:
+  - name: Castle Wulfenbach
+    cost: 10
+    text: You appear aboard Castle Wulfenbach, the Baron's flying fortress and the heart of
+      his empire. The Baron collects promising Sparks here, as students or hostages.
+  - name: Transylvania Polygnostic University
+    cost: 5
+    text: You appear at Transylvania Polygnostic University in Beetleburg, one of Europa's
+      great schools for Sparks. Its labs are open to the talented, and its experiments sometimes
+      escape.
+  - name: Mechanicsburg
+    cost: 0
+    text: You appear in Mechanicsburg, the Heterodyne town guarded by Jagermonsters. Its people
+      are cheerful, proud and used to danger.
+  - name: Sturmhalten
+    cost: -10
+    text: You appear in Sturmhalten, a city whose ruling family secretly serves the Other.
+      Its people are being turned into revenants.
+  - name: Castle Heterodyne
+    cost: -20
+    text: You appear inside Castle Heterodyne, the damaged and half-mad sentient castle of
+      the Heterodyne family. It kills prisoners and intruders in creative ways.
 
 - title: Girls Frontline
   category: scifi
@@ -135,6 +198,19 @@
   note: After World War III and the spread of Collapse Fluid, much of the world is a poisoned
     ruin. Private military companies like Griffin and Kryuger fight with android T-Dolls against
     the rogue AI Sangvis Ferri. You may start as a commander at Griffin.
+  locations:
+  - name: Griffin and Kryuger Headquarters
+    cost: 10
+    text: You appear at Griffin and Kryuger's headquarters, where new commanders receive their
+      T-Dolls and assignments. The company is protective of its people.
+  - name: 16LAB
+    cost: 5
+    text: You appear at 16LAB, the research laboratory behind the AR T-Dolls. Its researchers
+      will be very interested in your abilities.
+  - name: Sangvis Ferri Territory
+    cost: -20
+    text: You appear in territory held by Sangvis Ferri, whose rogue AI kills or captures
+      any human it finds. Its Ringleaders are hunting.
 
 - title: Gloryhammer
   category: fantasy
@@ -149,6 +225,15 @@
   note: An over-the-top fantasy Scotland where the hero Angus McFife wields the Hammer of
     Glory against the evil sorcerer Zargothrax. The story spans eras from medieval Fife to
     a space future. Everything is loud, heroic and slightly ridiculous.
+  locations:
+  - name: Dunfermline
+    cost: 5
+    text: You appear in Dunfermline, capital of the Kingdom of Fife, home of Angus McFife.
+      Its people are loyal and its knights are ready to fight.
+  - name: Dundee
+    cost: -10
+    text: You appear in Dundee as Zargothrax's undead unicorn army invades. The city is burning
+      and chaos reigns.
 
 - title: God Eater
   category: apocalypse
@@ -161,6 +246,15 @@
   note: Aragami made of Oracle cells devoured most of the world and its people, leaving only
     fortified Fenrir branches. God Eaters wield living weapons made of the same cells to fight
     back. Life outside the walls is short and harsh.
+  locations:
+  - name: Far East Branch
+    cost: 10
+    text: You appear in Fenrir's Far East Branch, one of the last fortified cities, whose
+      God Eaters fight the Aragami. A compatible candidate will quickly be drafted.
+  - name: Friar
+    cost: 5
+    text: You appear aboard the Friar, the mobile base of the Blood unit. It travels between
+      battlefields and its scientists study God Arcs.
 
 - title: GodBound
   category: fantasy
@@ -186,6 +280,15 @@
   note: Egypt is a flat world ruled by giant gods who live among mortals. Set has seized the
     throne and enslaved the people, while Horus seeks to reclaim his place. Divine politics
     is dangerous, but the gods' world offers great rewards.
+  locations:
+  - name: Ra's Sky Barge
+    cost: 10
+    text: You appear aboard Ra's solar barge as it sails above the flat world. Ra fights the
+      serpent Apophis from here each night, and his favor is a great reward.
+  - name: The Underworld
+    cost: -20
+    text: You appear in the Underworld, where the souls of the dead are judged. Without gold
+      or merit, you will be lost among the dead.
 
 - title: Godzilla Franchise
   category: creatures
@@ -199,6 +302,23 @@
   note: Giant monsters roam the Earth, and cities are leveled in their battles. Godzilla can
     be a destroyer or protector, while aliens and other kaiju threaten humanity directly.
     You may choose which era or continuity you arrive in.
+  locations:
+  - name: Infant Island
+    cost: 5
+    text: You appear on Infant Island, home of Mothra and the Shobijin. Its people are peaceful,
+      and Mothra protects them.
+  - name: Monarch Base
+    cost: 10
+    text: You appear in a Monarch base, one of the outposts that studies and tracks the Titans.
+      Its scientists will want to know everything about you.
+  - name: Monster Island
+    cost: -10
+    text: You appear on Monster Island, where kaiju live side by side. It is peaceful until
+      the monsters fight.
+  - name: Skull Island
+    cost: -25
+    text: You appear on Skull Island, home of Kong and of the Skullcrawlers. Almost everything
+      on the island wants to eat you.
 
 - title: Granblue Fantasy
   category: fantasy
@@ -212,6 +332,23 @@
   note: A world of floating islands spread across sky realms, where airships carry adventurers
     between islands. The Empire seeks to control Primal Beasts as weapons. You start in Zinkenstill
     as the journey to Estalucia begins.
+  locations:
+  - name: Zinkenstill
+    cost: 3
+    text: You appear on Zinkenstill, the quiet island where Gran and Vyrn begin their journey.
+      It is peaceful, but the Empire is about to arrive.
+  - name: Port Breeze Archipelago
+    cost: 3
+    text: You appear in the Port Breeze Archipelago, a busy hub where airships are built and
+      repaired. It is a good place to find a crew.
+  - name: Grandcypher
+    cost: 10
+    text: You appear aboard the Grandcypher, the legendary airship that carries the skyfarers
+      toward Estalucia. Its crew welcomes anyone who wants adventure.
+  - name: Agastia
+    cost: -10
+    text: You appear in Agastia, the capital of the Erste Empire. The Empire studies Primal
+      Beasts and anyone with unusual power.
 
 - title: Grant Morrison’s 18 Days
   category: fantasy
@@ -223,6 +360,19 @@
   note: A retelling of the Mahabharata's war of Kurukshetra, where superhuman warriors fight
     for 18 days at the end of a golden age. Weapons that can destroy worlds are used freely.
     Whatever side you choose, the war will be catastrophic.
+  locations:
+  - name: Indraprastha
+    cost: 5
+    text: You appear in Indraprastha, the city of the Pandavas. Its warriors are preparing
+      for war.
+  - name: Hastinapura
+    cost: 0
+    text: You appear in Hastinapura, the capital of the Kauravas, where Duryodhana rules.
+      His court is full of intrigue and powerful warriors.
+  - name: Kurukshetra
+    cost: -20
+    text: You appear on the battlefield of Kurukshetra as the war begins. Divine weapons will
+      devastate anything around you.
 
 - title: Gravity Rush
   category: superhero
@@ -235,6 +385,15 @@
   note: Hekseville is a floating city above a great abyss, where gravity is controlled by
     a powerful being. Monsters called Nevi attack the city, and the Gravity Shifter Kat protects
     it. You may choose which game you arrive in.
+  locations:
+  - name: Jirga Para Lhao
+    cost: -5
+    text: You appear in Jirga Para Lhao, a floating city divided between a rich upper class
+      and a poor lower class. Tensions are high.
+  - name: The Rift Plane
+    cost: -10
+    text: You appear in the Rift Plane, a strange dimension full of Nevi and lost places.
+      Finding a way out will be difficult.
 
 - title: Greek Mythology
   category: fantasy
@@ -248,6 +407,35 @@
   note: The world of Greek myth, where gods intervene in mortal affairs and heroes go on quests
     against monsters. Offending a god can mean eternal punishment, so tread carefully. You
     may choose which heroic age you arrive in.
+  locations:
+  - name: Mount Olympus
+    cost: 15
+    text: You appear on Mount Olympus, home of the gods. You are in the presence of Zeus and
+      his family, and their favor could make you a hero.
+  - name: Delphi
+    cost: 5
+    text: You appear in Delphi, the sacred site of Apollo's oracle. The Pythia's prophecies
+      guide kings and heroes.
+  - name: Chiron's Cave
+    cost: 10
+    text: You appear at the cave of the centaur Chiron on Mount Pelion, the teacher of heroes.
+      He will train you if he sees potential.
+  - name: Troy
+    cost: -15
+    text: You appear in Troy during the Greek siege. The gods have taken sides, and the city
+      is doomed.
+  - name: The Labyrinth
+    cost: -20
+    text: You appear in the Labyrinth on Crete, built by Daedalus to hold the Minotaur. The
+      Minotaur hunts its halls.
+  - name: The Underworld
+    cost: -25
+    text: You appear in the Underworld, the realm of Hades. Cerberus guards the exit, and
+      no living visitor leaves easily.
+  - name: Tartarus
+    cost: -40
+    text: You appear in Tartarus, the abyss where the Titans are imprisoned. It is the worst
+      place to be in this world.
 
 - title: Grrl Power
   category: superhero
@@ -263,6 +451,11 @@
   note: A lighthearted superhero world where supers are publicly known and Earth has just
     been noticed by a much larger galactic community. Governments recruit powerful newcomers
     eagerly, and the bigger threats come from off-world.
+  locations:
+  - name: ARCHON Headquarters
+    cost: 10
+    text: You appear at the headquarters of ARCHON, the U.S. government's supers team. They
+      will be eager to recruit you.
 
 - title: Guild Wars
   category: fantasy
@@ -279,6 +472,39 @@
   note: Tyria is a high-fantasy world of constant war where kingdoms fall to invasions and
     awakening Elder Dragons can corrupt whole regions. Adventurers and guilds are respected
     and can make a name quickly. You may choose to arrive in the era of either game.
+  locations:
+  - name: Lion's Arch
+    cost: 5
+    text: You appear in Lion's Arch, the great free port where all the races trade. Its pirates
+      and merchants welcome everyone.
+  - name: Divinity's Reach
+    cost: 5
+    text: You appear in Divinity's Reach, the capital of Kryta and the last great human city.
+      Its Seraph guard protect the city from centaurs and bandits.
+  - name: Rata Sum
+    cost: 5
+    text: You appear in Rata Sum, the floating cube city of the asura. Its colleges of magic
+      and technology are eager for new research.
+  - name: Hoelbrak
+    cost: 3
+    text: You appear in Hoelbrak, the great lodge of the norn in the Shiverpeaks. Heroes earn
+      legends here.
+  - name: The Grove
+    cost: 3
+    text: You appear in the Grove, the home of the sylvari beneath the Pale Tree. It is peaceful
+      and full of wonder.
+  - name: The Black Citadel
+    cost: -5
+    text: You appear in the Black Citadel, the fortress city of the charr legions. Humans
+      are not welcome here.
+  - name: Ascalon
+    cost: -15
+    text: You appear in Ascalon during the Searing, as the charr invade and the kingdom burns.
+      Survival is a struggle.
+  - name: Orr
+    cost: -30
+    text: You appear in Orr, the sunken kingdom raised from the sea by the Elder Dragon Zhaitan.
+      Its risen armies are endless.
 
 - title: Guilty Crown
   category: scifi
@@ -295,6 +521,19 @@
   note: Near-future Japan lives under foreign occupation after an outbreak called Lost Christmas,
     and the Apocalypse Virus can crystallize anyone it infects. Anyone with unusual power
     will be hunted or recruited by GHQ or the resistance.
+  locations:
+  - name: Tennouzu High School
+    cost: 3
+    text: You appear at Tennouzu High School, where Shu Ouma studies. It is a quiet place
+      for now.
+  - name: Funeral Parlor Hideout
+    cost: 5
+    text: You appear in a Funeral Parlor hideout, the base of the resistance against GHQ.
+      Gai and his people will recruit you.
+  - name: Loop 7
+    cost: -15
+    text: You appear in Loop 7, the quarantine zone around the site of Lost Christmas. GHQ
+      enforces the quarantine violently and the Apocalypse Virus is everywhere.
 
 - title: Gunbuster
   category: scifi
@@ -309,6 +548,19 @@
   note: Humanity has spread into space and found itself at war with innumerable Space Monsters
     that seem to see it as a disease. Near-lightspeed travel means years pass on Earth for
     every mission, and the war lasts millennia.
+  locations:
+  - name: Okinawa Girls' High School
+    cost: 5
+    text: You appear at the Okinawa Girls' High School, a training school for pilots of the
+      space force. Its students train hard for the war.
+  - name: Eltreum
+    cost: 10
+    text: You appear aboard the Eltreum, the flagship of the space force. Its crew will recruit
+      you if you show potential.
+  - name: Galactic Center
+    cost: -30
+    text: You appear near the Galactic Center, where the Space Monsters are born in countless
+      numbers. Surviving even an hour here would be a miracle.
 
 - title: Gunnerkrigg Court
   category: urban
@@ -325,6 +577,15 @@
   note: A strange British boarding school sits beside a wild forest full of spirits and fae,
     with an uneasy truce between the two. Danger is real but mostly comes from curiosity and
     old grudges. You may start as a student at the Court.
+  locations:
+  - name: Gillitie Wood
+    cost: -5
+    text: You appear in Gillitie Wood, the wild forest of spirits and fae across the river
+      from the Court. Coyote and his people are capricious.
+  - name: Annan Waters
+    cost: -10
+    text: You appear by the Annan Waters, the river that divides the Court from the Wood.
+      Its currents and its creatures have claimed many people.
 
 - title: Gurren Lagann
   category: scifi
@@ -340,6 +601,27 @@
   note: Humanity starts out living underground, hunted by Beastmen in giant Gunmen. Later
     the Anti-Spirals threaten to destroy all life that evolves too far, on a scale up to whole
     galaxies. Willpower is literally power here.
+  locations:
+  - name: Giha Village
+    cost: -5
+    text: You appear in Giha Village, an underground village where Simon and Kamina dig. Its
+      people fear the surface and the earthquakes.
+  - name: Dai-Gurren
+    cost: 5
+    text: You appear aboard the Dai-Gurren, the battleship of Team Dai-Gurren. They welcome
+      any fighter with guts.
+  - name: Kamina City
+    cost: 10
+    text: You appear in Kamina City, the capital humanity built after the fall of the Spiral
+      King. It is peaceful, for now.
+  - name: Teppelin
+    cost: -25
+    text: You appear in Teppelin, the capital of the Spiral King Lordgenome. His Beastmen
+      armies and Gunmen guard it.
+  - name: Anti-Spiral Homeworld
+    cost: -40
+    text: You appear on the home of the Anti-Spirals. They will destroy you and everything
+      near you.
 
 - title: Guyver
   category: scifi
@@ -355,3 +637,8 @@
   note: Chronos Corporation secretly turns humans into Zoanoid monsters and works to rule
     the world, and it soon succeeds. Anyone with Guyver technology or similar power becomes
     Chronos's top target.
+  locations:
+  - name: Chronos Japan Branch
+    cost: -20
+    text: You appear in the Chronos Japan Branch, where Zoanoids are made and Zoalords command.
+      Anyone with Guyver technology is a target.

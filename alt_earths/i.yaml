@@ -13,6 +13,11 @@
 #   image: an image URL; the build downloads it once into images/ (delete the stored
 #          obj-Earth--<Name>.webp to download it again)
 #   origin_of_powers, major_threats, major_powers, super_abilities, note: the text
+#   locations: starting locations, shown as "<name> (<title>)" among the Alternate
+#              Earth Locations and open only with this world
+#     name: the place, without the franchise
+#     cost: CP as above: -40, -30, -25, -20, -15, -10, -5, 0, 3, 5, 10, 15
+#     text: what starting there means
 
 - title: I was reincarnated as the 7th prince
   category: isekai
@@ -23,6 +28,12 @@
   major_powers: The Kingdom of Saloum, the church, demons, Lloyd and his allies.
   note: A fantasy kingdom where a magic-obsessed prince toys with powerful enemies. Danger
     is real but the tone is light, and magic is endlessly worth studying.
+  locations:
+  - name: Royal Castle of Saloum
+    cost: 10
+    text: You appear in the royal castle of the Kingdom of Saloum, near the seventh prince
+      Lloyd, who spends his days studying magic. Its libraries and court mages are a treasure
+      for anyone who wants to learn.
 
 - title: I'm the Evil Lord of an Intergalactic Empire!
   category: isekai
@@ -34,6 +45,11 @@
   super_abilities: Mobile knight piloting, swordsmanship, lifespan extension.
   note: A galactic empire run by decadent nobles, where a lord who aims to be evil ends up
     being admired. Political intrigue is more dangerous than space battles.
+  locations:
+  - name: Banfield Territory
+    cost: 10
+    text: You appear in the territory of House Banfield, ruled by Liam Banfield, who believes
+      himself a tyrant but governs surprisingly well. His fleet keeps the pirates away.
 
 - title: Ice Cream Man
   category: horror
@@ -78,6 +94,15 @@
   super_abilities: Necroplasm, angelic weapons, regeneration, superhuman strength.
   note: A dark, violent shared world where Heaven and Hell fight a war for souls. Mortals
     are drawn into their war. You may choose the era or setting.
+  locations:
+  - name: Rat City
+    cost: -5
+    text: You appear in the alleys of Rat City in New York, where Spawn watches over the homeless
+      and criminals and demons prowl.
+  - name: Hell
+    cost: -40
+    text: You appear in Hell, ruled by Malebolgia and his kind, where damned souls are turned
+      into soldiers for the war against Heaven.
 
 - title: In Stars and Time
   category: fantasy
@@ -90,6 +115,15 @@
   note: A cozy but sad fantasy kingdom where everything is frozen in time. A small party sets
     out to defeat the King, and a time loop drags on. You may arrive at the start of their
     journey.
+  locations:
+  - name: Dormont
+    cost: 0
+    text: You appear in Dormont, the village at the foot of the House of Change, where time
+      has been frozen and loops keep repeating.
+  - name: House of Change
+    cost: -20
+    text: You appear inside the House of Change, the King's domain, full of Sadnesses and
+      Craft-wielding defenders.
 
 - title: In/Spectre
   category: urban
@@ -121,6 +155,15 @@
     leaving humanity to fight back from the ruins. You may arrive just before the invasion
     or in the reverse-engineered, rebuilt world twenty years later, when the aliens come back
     in force.
+  locations:
+  - name: Area 51
+    cost: 5
+    text: You appear at Area 51, where the government studies the alien craft in secret and
+      where the counterattack will be planned.
+  - name: Alien Mothership
+    cost: -40
+    text: You appear aboard the alien mothership in orbit, surrounded by the invaders who
+      plan to strip Earth bare.
 
 - title: Indian in the Cupboard
   category: lighthearted
@@ -149,6 +192,11 @@
   note: A world inspired by Southeast Asian and other cultures, where a young woman named
     Ajna can absorb people into her mind and call on them in battle. Warlords hunt for power
     and a goddess watches over a world she may decide to end.
+  locations:
+  - name: Kaanpur
+    cost: 5
+    text: You appear in Kaanpur, the great city at the heart of the world, where many cultures
+      meet and Ajna's journey leads.
 
 - title: Infinite Stratos
   category: scifi
@@ -165,6 +213,12 @@
     since only women could pilot them, the world's balance of power shifted. Life centers
     on the IS Academy, which is lively but full of rival representatives and occasional terrorist
     attacks.
+  locations:
+  - name: IS Academy
+    cost: 10
+    text: You appear at IS Academy, the island school in Japan where pilots of the Infinite
+      Stratos are trained under Chifuyu Orimura's strict eye. Its students include representative
+      candidates from many nations, and attacks on the academy are not unheard of.
 
 - title: Inkheart
   category: urban
@@ -180,6 +234,15 @@
   note: An ordinary modern world where reading aloud can bring things out of books, and send
     people into them. Villains pulled from stories cause havoc, and the Inkworld beyond the
     page is a medieval fantasy realm of fairies, minstrels and cruel lords.
+  locations:
+  - name: Inkworld
+    cost: -10
+    text: You appear in the Inkworld, the land of Fenoglio's book, where the Adderhead rules
+      Argenta and the Black Prince's strolling players resist him.
+  - name: Capricorn's Village
+    cost: -10
+    text: You appear in Capricorn's mountain village in Italy, where his black jackets guard
+      the stolen treasures and prisoners of a villain read out of a book.
 
 - title: Inside Out
   category: lighthearted
@@ -194,6 +257,15 @@
   note: An ordinary, gentle modern world where every person has a crew of emotions guiding
     them from inside their head. You may visit the mind world of Riley or of others, where
     the worst danger is losing a memory or getting stuck in the subconscious.
+  locations:
+  - name: Headquarters
+    cost: 5
+    text: You appear in Headquarters, the control room of a mind, beside Joy, Sadness, Anger,
+      Fear and Disgust.
+  - name: Subconscious
+    cost: -5
+    text: You appear in the Subconscious, where troublemakers and deep fears are locked away,
+      including Jangles the clown.
 
 - title: Inspector Gadget
   category: lighthearted
@@ -221,6 +293,23 @@
   note: Feudal Japan, during the Warring States era, overrun with yokai and torn by war, where
     the shattered Shikon Jewel draws every demon in the land. A well connects it to modern
     Tokyo.
+  locations:
+  - name: Kaede's Village
+    cost: 5
+    text: You appear in Kaede's village in the Feudal Era, beside the Bone-Eater's Well. The
+      old priestess and Inuyasha's group often rest here.
+  - name: Higurashi Shrine
+    cost: 10
+    text: You appear at the Higurashi Shrine in modern Tokyo, where Kagome lives and where
+      the well leads back to the Feudal Era.
+  - name: Mount Hakurei
+    cost: -15
+    text: You appear at Mount Hakurei, the sacred mountain whose barrier purifies demons and
+      where Naraku hides to rebuild himself.
+  - name: Naraku's Castle
+    cost: -20
+    text: You appear in Naraku's castle, surrounded by miasma, his incarnations and demon
+      servants.
 
 - title: Inuyashiki
   category: scifi
@@ -263,6 +352,22 @@
   super_abilities: Warcasting, gun magic, bonded warbeasts, alchemy.
   note: A steam-and-sorcery continent of Immoren, where nations fight with giant war machines
     and magic. Wars never truly end here, and undead fleets and dragons lurk at the edges.
+  locations:
+  - name: Caspia
+    cost: 5
+    text: You appear in Caspia, the City of Walls and capital of Cygnar, defended by warjacks
+      and the Cygnaran Army.
+  - name: Korsk
+    cost: 0
+    text: You appear in Korsk, the capital of Khador, a cold and militaristic city gearing
+      up for war.
+  - name: Five Fingers
+    cost: -5
+    text: You appear in Five Fingers, the lawless port city of Ord ruled by criminal syndicates.
+  - name: Scharde Islands
+    cost: -25
+    text: You appear in the Scharde Islands, home of Cryx, where Lord Toruk's undead and pirates
+      rule.
 
 - title: Irredeemable
   category: superhero
@@ -291,3 +396,8 @@
   note: A fantasy world just after the True Demon King's death, now crowded with dangerously
     powerful individuals who could each threaten nations. Aureatia holds a tournament to name
     the Hero, and everyone plots for advantage.
+  locations:
+  - name: Aureatia
+    cost: 5
+    text: You appear in Aureatia, capital of the kingdom, where the Twenty-Nine Officials
+      are holding a tournament to name the true Hero.
