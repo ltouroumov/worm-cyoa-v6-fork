@@ -1,0 +1,324 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Gabriel
+  franchise: ULTRAKILL
+  cost: 45
+  image: https://ultrakill.wiki.gg/images/GabrielCustomRender.png?69a785
+  alias: Judge of Hell, Apostate of Hate
+  alignment: Lawful Neutral
+  gender: Male
+  sex: None
+  age: Ancient
+  power: An archangel and Heaven's Judge of Hell, one of its strongest warriors. He teleports,
+    summons holy swords and spears, and fights with overwhelming speed and skill. Cut off
+    from the Light of God he weakens over time, but he remains a devastating duelist.
+  appearance: Inhuman (radiant armored angel)
+  civilian_identity: Judge of Hell
+  quality_of_life: Poor (wounded pride, doubts about Heaven)
+
+- name: Minos Prime
+  franchise: ULTRAKILL
+  cost: 48
+  image: https://ultrakill.wiki.gg/images/Minos_Prime.webp?47c6d2
+  alias: King Minos
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: The soul of King Minos, freed from his corpse and wielding the full power of a Prime
+    Soul. He fights with brutal speed, serpent attacks and explosive martial arts that can
+    wipe out most opponents in seconds. He despises Heaven's corruption and wants to liberate
+    the damned.
+  appearance: Inhuman (glowing soul of a king)
+  civilian_identity: None
+  quality_of_life: Poor (imprisoned in Hell)
+
+- name: Sisyphus Prime
+  franchise: ULTRAKILL
+  cost: 48
+  image: https://ultrakill.wiki.gg/images/SisyphusPrime_FullBody1.png?4dbc3a
+  alias: King of the Rebels
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Ancient
+  power: The soul of Sisyphus empowered as a Prime Soul, with shockwaves, teleporting strikes
+    and overwhelming blows. He sees battle as a chance to prove himself and enjoys every fight.
+    One of the strongest beings in Hell.
+  appearance: Inhuman (glowing soul)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs (free and eager for a challenge)
+
+- name: V2
+  franchise: ULTRAKILL
+  cost: 22
+  image: https://ultrakill.wiki.gg/images/V2.webp?788b45
+  alignment: True Neutral
+  gender: None
+  sex: None
+  age: Unknown
+  power: A second-generation war machine built as an upgraded model of V1. It is fast, agile
+    and armed with an arsenal of guns, runs on blood, and heals by absorbing it. It is a fierce
+    and proud fighter that holds grudges.
+  appearance: Inhuman (red humanoid machine)
+  civilian_identity: None
+  quality_of_life: Poor (has to keep fighting for blood)
+
+- name: Ultraman
+  franchise: Ultraman Series
+  cost: 48
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b83901-kLhaEirzlHQu.png
+  alias: Shin Hayata, Ultraman Hayata
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: About 20,000 years
+  power: A member of the Space Garrison from the Land of Light who merged with the human Shin
+    Hayata. He can grow to giant size, fly, and fire the Specium Ray that destroys kaiju,
+    but he can only stay on Earth for about three minutes at a time. As a human he is a capable
+    member of the Science Patrol.
+  appearance: Inhuman (silver and red giant)
+  civilian_identity: Science Patrol member (as Shin Hayata)
+  quality_of_life: Good
+
+- name: Ultraseven
+  franchise: Ultraman Series
+  cost: 48
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b130210-kPNqQDqHnzc2.png
+  alias: Dan Moroboshi
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: About 17,000 years
+  power: An Ultra from the Land of Light who takes the human form of Dan Moroboshi. He grows
+    to giant size, fights with the boomerang Eye Slugger and fires the Wide Shot. He is a
+    veteran defender of Earth and a skilled tactician.
+  appearance: Inhuman (red giant)
+  civilian_identity: Ultra Guard member (as Dan Moroboshi)
+  quality_of_life: Good
+
+- name: Andy
+  franchise: Undead Unluck
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b158749-W1XmNGmRJphS.png
+  alias: Undead, Victor
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: 'A Negator with the ability Undead: he regenerates from any wound and cannot die.
+    He fights by turning his own body into weapons, firing severed limbs and bones, and pairs
+    his power with Fuuko''s to reach God-level attacks. He wants to find a true death at Fuuko''s
+    hand.'
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Fuuko Izumo
+  franchise: Undead Unluck
+  cost: 38
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b158750-VTbFjpOOnmu5.png
+  alias: Unluck
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: Her Negator ability Unluck brings misfortune in proportion to how much she touches
+    someone, from bad luck to falling meteors. Direct skin contact with her has killed people.
+    She learns to control and aim it over time, and she is brave and stubborn.
+  appearance: Beautiful
+  civilian_identity: None (former shut-in who loves manga)
+  quality_of_life: Poor (her power made her isolated)
+
+- name: Juiz
+  franchise: Undead Unluck
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b173518-78goGX9D8Jwb.png
+  alias: Unjustice
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Over 100 years across loops
+  power: The leader of the Union's Round Table, whose ability Unjustice punishes anyone who
+    tries to do injustice to her. She is a skilled fighter and strategist who remembers previous
+    loops and has fought God's rules for ages.
+  appearance: Beautiful
+  civilian_identity: Union leader
+  quality_of_life: Poor (the weight of many lost worlds)
+
+- name: Shen
+  franchise: Undead Unluck
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b160089-NDVQurh5CEDL.png
+  alias: Untruth
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A martial artist whose ability Untruth forces anyone he likes to move against their
+    own will. His kung fu is very good, and he fights for fun and for his friends.
+  appearance: Handsome
+  civilian_identity: Union member
+  quality_of_life: Good
+
+- name: Tatiana
+  franchise: Undead Unluck
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b167313-xxvUs7qjCrXH.png
+  alias: Untouchable
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Young
+  power: Her ability Untouchable creates a repulsive field around her that she cannot turn
+    off, so she lives inside a protective suit. It makes her nearly impossible to hurt and
+    lets her blast enemies away. She is quiet but loyal.
+  appearance: Cute
+  civilian_identity: Union member
+  quality_of_life: Poor (can never touch anyone)
+
+- name: Selene
+  franchise: Underworld
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/e/ec/Selene_%28Underworld%29.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Over 600 years
+  power: A vampire Death Dealer, one of the best lycan hunters of her clan. She has vampire
+    strength, speed and healing, and is an expert with firearms. After drinking from Michael
+    she grew much stronger, able to walk in sunlight.
+  appearance: Beautiful
+  civilian_identity: Death Dealer
+  quality_of_life: Poor (hunted by every side)
+
+- name: Karin Yuki
+  franchise: UQ Holder
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/88840-WcKXOc37Q5d8.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Young looking, centuries old
+  power: An immortal whose body is nearly impossible to harm, making her one of the toughest
+    members of UQ Holder. She is devoted to Yukihime and stays calm in battle.
+  appearance: Beautiful
+  civilian_identity: Member of UQ Holder
+  quality_of_life: Good
+
+- name: Kirie Sakurame
+  franchise: UQ Holder
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/88841-QORgHUlbWtN0.png
+  alias: UQ Holder Number 9
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Young
+  power: The sponsor of UQ Holder, a rich heiress whose power Reset and Restart returns her
+    to a save point when she dies. She is a poor fighter but a clever and demanding planner.
+  appearance: Cute
+  civilian_identity: Rich heiress
+  quality_of_life: Good
+
+- name: Kuromaru Tokisaka
+  franchise: UQ Holder
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/88843-f2RaOTddIYr5.png
+  alignment: Lawful Good
+  gender: None (will choose at 16)
+  sex: None
+  age: '14'
+  power: A member of the immortal Phoenix clan who regenerates and revives from death. A skilled
+    swordsman of the Shinmei-ryu who trained to kill immortals.
+  appearance: Cute
+  civilian_identity: Member of UQ Holder
+  quality_of_life: Good
+
+- name: Touta Konoe
+  franchise: UQ Holder
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/88839-BdE6bE7RwL90.png
+  alias: UQ Holder Number 7
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: An artificial immortal with vampire regeneration who can use Magia Erebea and Gravity
+    Blade techniques. He grows very quickly in power. He is reckless but always protects his
+    friends.
+  appearance: Handsome
+  civilian_identity: Member of UQ Holder
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yukihime
+  franchise: UQ Holder
+  cost: 56
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b953-bzJcvvlETj3X.jpg
+  alias: Evangeline A.K. McDowell, Dark Evangel
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Over 700 years
+  power: The true identity of Evangeline A.K. McDowell, an ancient vampire mage and founder
+    of UQ Holder. She commands overwhelming ice and dark magic, is practically immortal, and
+    has centuries of combat experience.
+  appearance: Beautiful
+  civilian_identity: Founder of UQ Holder
+  quality_of_life: It Has its Ups and Downs
+
+- name: Baku Madarame
+  franchise: Usogui
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b68809-LZYV3JSwA64w.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: A gambling genius who won huge wagers against impossible odds. He reads people, detects
+    lies and builds multi-layered traps, and is willing to risk his life on anything. No powers,
+    only an unmatched mind.
+  appearance: Handsome
+  civilian_identity: Gambler
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kaji Takaomi
+  franchise: Usogui
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b134946-YaQG6cpYgE3A.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A former debtor who becomes Baku's partner. He is not especially strong or clever
+    at first, but he grows into a sharp gambler and a reliable ally.
+  appearance: Average
+  civilian_identity: Baku's assistant
+  quality_of_life: It Has its Ups and Downs
+
+- name: Marco
+  franchise: Usogui
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b75228-2hqrQHbzL83p.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Young adult
+  power: A huge man with the mind of a child and enormous physical strength. He is a monstrous
+    fighter who can break people apart, and becomes very loyal to Baku.
+  appearance: Average
+  civilian_identity: Bodyguard
+  quality_of_life: It Has its Ups and Downs

@@ -1,0 +1,312 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Ryuji Goda
+  franchise: Yakuza
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/f/fa/RyujiRender.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '34'
+  power: The Dragon of Kansai, a huge and enormously strong fighter raised in the Omi Alliance.
+    He is one of the few men who can match Kiryu blow for blow. He is proud and lives for
+    a worthy fight.
+  appearance: Handsome
+  civilian_identity: Yakuza
+  quality_of_life: Poor
+
+- name: Jibanyan
+  franchise: Yo-kai Watch
+  cost: 7
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b162152-12KGEgbSWcA3.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Cat Yo-kai
+  power: A cat Yo-kai who was once a pet cat hit by a truck. He fights with rapid paw strikes,
+    his Paws of Fury, and trains to beat trucks. He is lazy and loves chocolate bars.
+  appearance: Cute
+  civilian_identity: Yo-kai
+  quality_of_life: Good
+
+- name: Komasan
+  franchise: Yo-kai Watch
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b210075-YVM6VIrx1S0r.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A lion-dog Yo-kai from the countryside who can summon spirit flames. He is shy and
+    amazed by city life. He is a minor Yo-kai with little fighting power.
+  appearance: Cute
+  civilian_identity: Yo-kai
+  quality_of_life: Good
+
+- name: Whisper
+  franchise: Yo-kai Watch
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b162153-9bR1iZGvwpNn.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Over 190 years
+  power: A ghostly Yo-kai butler who claims to be an expert on Yo-kai, though he often looks
+    things up in secret. He has little fighting power. He floats, can pass through walls and
+    is good at getting into and out of trouble.
+  appearance: Inhuman (white ghost)
+  civilian_identity: Butler
+  quality_of_life: Good
+
+- name: Asa
+  franchise: Yomi no Tsugai
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b270810-RDnZzM4DtLyn.png
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Teenager
+  power: Yuru's twin sister, separated from him as a child. She is a Tsugai master and fighter
+    in her own right. She is confident and determined to reunite with her brother.
+  appearance: Beautiful
+  civilian_identity: Tsugai master
+  quality_of_life: It Has its Ups and Downs
+
+- name: Yuru
+  franchise: Yomi no Tsugai
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b270811-RA1UwUhCSFiF.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: A boy from a remote mountain village who is a master hunter and expert with the bow.
+    He is bound to the twin Tsugai Left and Right, powerful guardian spirits who can fight
+    for him and transform. He is calm, perceptive and deadly when he needs to be.
+  appearance: Handsome
+  civilian_identity: Hunter
+  quality_of_life: It Has its Ups and Downs
+
+- name: Botan
+  franchise: Yu Yu Hakusho
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b734-Coza0NrWAC7W.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A ferry girl of Spirit World who guides the souls of the dead and flies on an oar.
+    She assists the Spirit Detectives with information and minor barrier and healing skills.
+    She is cheerful and clumsy.
+  appearance: Beautiful
+  civilian_identity: Ferry girl
+  quality_of_life: Good
+
+- name: Genkai
+  franchise: Yu Yu Hakusho
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b735-C85KgkJl660I.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Around 70
+  power: A master of spirit energy techniques who trained Yusuke and passed her Spirit Wave
+    Orb to him. She is an elite fighter who can still defeat strong demons despite her age.
+    She is strict, gruff and caring underneath.
+  appearance: Average (elderly)
+  civilian_identity: Martial arts master
+  quality_of_life: Okay
+
+- name: Hiei
+  franchise: Yu Yu Hakusho
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b732-rg4H7yyv3LRo.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown (young demon)
+  power: A fire demon swordsman of extreme speed with a Jagan Eye that grants telepathy and
+    sight. He can summon the Dragon of the Darkness Flame, a black flame dragon of enormous
+    power. He is cold and aloof but loyal in the end.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Kazuma Kuwabara
+  franchise: Yu Yu Hakusho
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n730-H6SRWfoiFjBR.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: Yusuke's rival and friend, who can create a sword from his spirit energy and sense
+    spirits. He later gains the Dimension Sword, which can cut through dimensions and barriers.
+    He is loud but honorable and never hits women.
+  appearance: Average
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Kurama
+  franchise: Yu Yu Hakusho
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b731-cv0jfjVrD09V.jpg
+  alias: Shuichi Minamino, Yoko Kurama
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: 16 (demon over 1000 years)
+  power: A legendary fox demon thief reborn in a human body. He controls plants, using a rose
+    whip and deadly demon plants, and can return to his demon form. He is a genius strategist
+    who is calm and polite.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Raizen
+  franchise: Yu Yu Hakusho
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/13837.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: One of the Three Kings of Demon World and Yusuke's demon ancestor. In his prime he
+    was the strongest demon in existence, fighting on a scale that could level large areas.
+    He starved himself for centuries because of a promise to a human woman.
+  appearance: Handsome
+  civilian_identity: King of Demon World
+  quality_of_life: Bad (starving himself)
+
+- name: Shinobu Sensui
+  franchise: Yu Yu Hakusho
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3106-boGJvvIaEfKW.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Around 30
+  power: A former Spirit Detective who mastered Sacred Energy, a power above spirit energy.
+    He has seven personalities with different skills. He tried to open a tunnel to Demon World
+    to destroy humanity.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Younger Toguro
+  franchise: Yu Yu Hakusho
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/7176.jpg
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Around 50
+  power: A human who became a demon for power and can raise his muscle mass in stages up to
+    100 percent. At full power his strength and pressure overwhelm most demons. He is calm
+    and seeks only a worthy opponent.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Yusuke Urameshi
+  franchise: Yu Yu Hakusho
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b729-V6GlADOEZv3x.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: A delinquent who died and was revived as a Spirit Detective. He fires spirit energy
+    blasts and is a fierce brawler who later awakens demon blood. He is one of the strongest
+    fighters in all three worlds.
+  appearance: Handsome
+  civilian_identity: Spirit Detective
+  quality_of_life: It Has its Ups and Downs
+
+- name: Alice
+  franchise: Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b289816-cLRTawqd5K64.jpg
+  alias: Phantom King, Shalltear
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Thousands of years
+  power: The Phantom King, one of the Six Kings, who hides under countless identities. She
+    is a master of illusion, information and disguise, with power on the level of the other
+    Six Kings. She is playful and often broke.
+  appearance: Cute
+  civilian_identity: Shop owner, spymaster
+  quality_of_life: Good
+
+- name: Isis Remnant
+  franchise: Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita
+  cost: 58
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b289800-vmVGkSeVOkgQ.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Thousands of years
+  power: The Death King, one of the Six Kings. Her aura of death kills those around her, and
+    she has the raw power to destroy huge areas. She is gentle and lonely.
+  appearance: Beautiful
+  civilian_identity: Six King
+  quality_of_life: It Has its Ups and Downs (isolated by her power)
+
+- name: Kaito Miyama
+  franchise: Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b261554-L0lBMBc5FTm7.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '20'
+  power: An ordinary young man who was caught up in a hero summoning. He has no combat power,
+    but a gift for befriending the most powerful beings of the world, gods and Six Kings included.
+    He can use the power of his friends' blessings in small ways.
+  appearance: Average
+  civilian_identity: Visitor from another world
+  quality_of_life: Good (rich and surrounded by powerful friends)
+
+- name: Lilia Albert
+  franchise: Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b275522-Y8PYqc7tLMiL.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A duchess and former princess who hosts Kaito. She is a strong knight and swordswoman,
+    one of the stronger humans of her world. She is serious and often overwhelmed by Kaito's
+    connections.
+  appearance: Beautiful
+  civilian_identity: Duchess
+  quality_of_life: Good (wealthy, stressed)
+
+- name: Echidna
+  franchise: Yuusha, Yamemasu
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b252703-RAOA2ze3N8lv.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Unknown (appears young)
+  power: The Demon Lord who led the demons against humanity and lost. She is a powerful mage
+    and fighter in her own right, though far weaker than Leo. She is determined to rebuild
+    her army and protect her people.
+  appearance: Beautiful
+  civilian_identity: Demon Lord
+  quality_of_life: It Has its Ups and Downs

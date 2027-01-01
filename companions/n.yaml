@@ -1,0 +1,445 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Asuna Kagurazaka
+  franchise: Negima
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b679-yiiTzSmky0iI.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '14'
+  power: A student with the rare Magic Cancel, which nullifies most magic that touches her.
+    She fights with a huge sword from her pactio and is a strong physical fighter.
+  appearance: Beautiful (mismatched eyes)
+  civilian_identity: Student at Mahora Academy
+  quality_of_life: Good
+
+- name: Chachamaru Karakuri
+  franchise: Negima
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/984.jpg
+  alignment: Lawful Neutral
+  gender: Female
+  sex: None
+  age: '2'
+  power: A gynoid built by Mahora's engineers and serving Evangeline. She is strong, can fly
+    with rocket boosters, has built-in weapons and hacking abilities, and cares for cats.
+  appearance: Attractive (robotic ears)
+  civilian_identity: Student, Evangeline's servant
+  quality_of_life: Good
+
+- name: Chao Lingshen
+  franchise: Negima
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1000.jpg
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '14'
+  power: A genius scientist who came from the future. She has advanced technology, including
+    a time-travel device, and is a skilled martial artist and mage.
+  appearance: Cute
+  civilian_identity: Student at Mahora Academy
+  quality_of_life: Good
+
+- name: Evangeline A.K. McDowell
+  franchise: Negima
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b953-bzJcvvlETj3X.jpg
+  alias: Dark Evangel, Evangeline, Eva
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Over 600 years
+  power: A legendary vampire mage, the Dark Evangel. Her ice magic can freeze a large area
+    and she is a master of marionette fighting. At full power she is one of the strongest
+    mages in the world.
+  appearance: Cute (eternally looks 10)
+  civilian_identity: Student at Mahora Academy
+  quality_of_life: It Has its Ups and Downs (sealed in school for years)
+
+- name: Fate Averruncus
+  franchise: Negima
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/10928.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: None
+  age: Unknown
+  power: An artificial apostle created by the Life Maker. He is a master of earth and stone
+    magic, with petrification spells and near-impenetrable defenses.
+  appearance: Handsome (white hair)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Konoka Konoe
+  franchise: Negima
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/981.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '14'
+  power: A cheerful girl with huge latent magical power. Her healing magic, amplified by her
+    pactio, can restore nearly any wound.
+  appearance: Cute
+  civilian_identity: Student at Mahora Academy
+  quality_of_life: Good
+
+- name: Kotaro Inugami
+  franchise: Negima
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4321.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '10'
+  power: A half wolf demon boy and Negi's rival, with strong inugami shadow dogs and ki techniques.
+    He can transform into a powerful beast form.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Negi Springfield
+  franchise: Negima
+  cost: 38
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b146-GT7uL72yhble.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '10'
+  power: A child prodigy mage who teaches a class at Mahora Academy. He is a fast learner
+    with enormous magical power, skilled in wind and lightning spells, Chinese martial arts
+    and the forbidden Magia Erebea. He makes pactio contracts with his students.
+  appearance: Cute
+  civilian_identity: Teacher at Mahora Academy
+  quality_of_life: It Has its Ups and Downs
+
+- name: Setsuna Sakurazaki
+  franchise: Negima
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/744.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: A swordswoman of the Shinmei-ryu school and half bird-demon. She is a top-tier sword
+    fighter who can cut through spirits and fly with her white wings.
+  appearance: Beautiful
+  civilian_identity: Student, Konoka's bodyguard
+  quality_of_life: Good
+
+- name: Emil
+  franchise: 'NieR: Replicant'
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138302-go34ax4StuCc.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teens
+  power: A gentle boy who was once a weapon; his eyes could petrify anything they saw. After
+    his transformation he has a skeletal form with immense magical power, able to destroy
+    large numbers of Shades at once.
+  appearance: Inhuman (skeletal form)
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Grimoire Weiss
+  franchise: 'NieR: Replicant'
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b317452-GA8CNdnjZuSr.png
+  alias: Weiss
+  alignment: Lawful Good
+  gender: Male
+  sex: None
+  age: Over 1000 years
+  power: A sentient magic book with a haughty personality. He grants his partner powerful
+    sealed verses, including dark lances and shields, and has deep knowledge of magic.
+  appearance: Inhuman (floating book)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Yonah
+  franchise: 'NieR: Replicant'
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b138305-mBwIxbwnmnQr.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Child
+  power: Nier's younger sister, sick with the Black Scrawl. She is sweet and brave, with no
+    combat ability.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: Poor (chronically sick)
+
+- name: Anis
+  franchise: Nikke Goddess of Victory
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b366386-UXq0eyJkln3T.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A cheerful Nikke of the Counters squad who fights with a grenade launcher. She has
+    the strength and durability of a combat android and years of experience surviving on the
+    surface.
+  appearance: Beautiful
+  civilian_identity: Soldier of the Counters squad
+  quality_of_life: It Has its Ups and Downs
+
+- name: Cadis Etrama Di Raizel
+  franchise: Noblesse
+  cost: 58
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b48967-JZb8UWYqYKFP.jpg
+  alias: Rai, the Noblesse
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 820 years
+  power: The Noblesse, protector of all Nobles, whose blood manipulation, mind control and
+    soul weapon-level power surpass even the Lord's. A single attack from him can erase armies,
+    but every use of his power drains his life force. Kind and quiet, he protects the humans
+    around him without hesitation.
+  appearance: Handsome (ethereally so, with red eyes)
+  civilian_identity: High school student at Ye Ran High School
+  quality_of_life: Good (ramen and Frankenstein's coffee)
+
+- name: Frankenstein
+  franchise: Noblesse
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b48753-li5DHzOcqkuT.jpg
+  alias: Director Lee
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 820 years
+  power: A genius human scientist who modified his own body and bound the soul weapon Dark
+    Spear, which grants him destructive dark energy on par with Clan Leaders. He is a master
+    of technology and modification and Raizel's devoted servant.
+  appearance: Handsome
+  civilian_identity: Chairman of Ye Ran High School
+  quality_of_life: Good
+
+- name: M-21
+  franchise: Noblesse
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b88243-Vy5UL7xexPAl.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A former Union experiment who carries the heart of a werewolf, granting superhuman
+    strength, speed, regeneration and claws. Through training and further modification he
+    grows into a capable fighter against Union agents.
+  appearance: Handsome
+  civilian_identity: Security guard at Ye Ran High School
+  quality_of_life: Okay
+
+- name: Muzaka
+  franchise: Noblesse
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b126417-zdW8iM9qZj6u.jpg
+  alias: Werewolf Lord
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 800 years
+  power: The former Lord of the werewolves and one of the strongest beings in the world, a
+    match for Raizel in his prime. He is capable of wiping out an army in his transformed
+    state.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs (long imprisoned and embittered)
+
+- name: Regis K. Landegre
+  franchise: Noblesse
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/54209.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A Landegre Noble, skilled in fire-based blood field attacks and mind control. Proud
+    and earnest, he is a strong fighter by human standards, though young by Noble standards.
+  appearance: Handsome
+  civilian_identity: High school student at Ye Ran High School
+  quality_of_life: Good
+
+- name: Seira J. Loyard
+  franchise: Noblesse
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/56355.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Over 100 years
+  power: Head of the Loyard Clan, wielder of its soul weapon, a giant scythe, and skilled
+    in blood field techniques. Quiet and gentle, she is a very powerful Noble.
+  appearance: Beautiful
+  civilian_identity: High school student at Ye Ran High School
+  quality_of_life: Good
+
+- name: Takeo
+  franchise: Noblesse
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b61477-CO1m9uvgipRy.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A modified human and former Union agent, a master sniper with enhanced senses, strength
+    and reflexes.
+  appearance: Handsome
+  civilian_identity: Security guard at Ye Ran High School
+  quality_of_life: Good
+
+- name: Tao
+  franchise: Noblesse
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b56123-Il69XOlPFGSP.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A modified human and former Union agent whose specialty is hacking and electronic
+    warfare. His modifications let him fight with energy blades and superhuman speed.
+  appearance: Handsome
+  civilian_identity: Security guard at Ye Ran High School
+  quality_of_life: Good
+
+- name: Mina
+  franchise: Noita
+  cost: 30
+  image: https://noita.wiki.gg/images/Player_Noita.png?df823a
+  alias: The Noita
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A silent witch who descends into the Mountain armed with wands she rebuilds from
+    spells she finds, casting fire, acid, explosions, teleportation and far stranger magic.
+    With the right wand combination, she can dig through solid rock, melt whole caverns or
+    rain down near endless destruction, though one miscast can also kill her. She levitates
+    and can drink almost any liquid or potion she finds.
+  appearance: Inhuman (a small purple-robed pixel witch)
+  civilian_identity: None
+  quality_of_life: Bad (everything in the Mountain wants her dead)
+
+- name: Gyūki
+  franchise: Nurarihyon no Mago
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/16601.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Over 300 years
+  power: An ox-demon yokai and a senior officer of the Nura Clan, master of the Nejireme mountain.
+    He is a deadly swordsman and one of the clan's strongest veterans.
+  appearance: Handsome
+  civilian_identity: Captain of the Nura Clan
+  quality_of_life: Good
+
+- name: Kurotabō
+  franchise: Nurarihyon no Mago
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b19434-4G2P5oHvN1CZ.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 300 years
+  power: A yokai monk and one of the Nura Clan's Sandaime's strongest guards, he conceals
+    countless weapons in his robes. He was born from rumors about a warrior monk protecting
+    children.
+  appearance: Handsome
+  civilian_identity: Nura Clan officer
+  quality_of_life: Good
+
+- name: Rihan Nura
+  franchise: Nurarihyon no Mago
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b34223-SWS8DDACkTqQ.jpg
+  alias: Second Commander of the Nura Clan
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Deceased in the present; appears in the past
+  power: Rikuo's half yokai father and the second leader of the Nura Clan, a charismatic lord
+    whose mastery of Fear and Matoi made him one of the strongest yokai of his time.
+  appearance: Handsome
+  civilian_identity: Leader of the Nura Clan
+  quality_of_life: Good
+
+- name: Rikuo Nura
+  franchise: Nurarihyon no Mago
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/12953.jpg
+  alias: Third Heir of the Nura Clan
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: 12-13
+  power: A quarter yokai who becomes a confident yokai lord at night. He inherited Nurarihyon's
+    Kyōka Suigetsu, which lets him become imperceptible and slip past attacks, and he masters
+    Matoi, fusing with his followers' Fear to wield their powers. He grows into one of the
+    strongest yokai of his era.
+  appearance: Handsome
+  civilian_identity: Middle school student
+  quality_of_life: Good
+
+- name: Tsurara Oikawa
+  franchise: Nurarihyon no Mago
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/16599.jpg
+  alias: Yuki-Onna
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 100 years
+  power: A snow woman yokai and Rikuo's devoted bodyguard. She can freeze her foes with icy
+    breath and blizzard-like attacks.
+  appearance: Cute
+  civilian_identity: Middle school student (undercover)
+  quality_of_life: Good
+
+- name: Yura Keikain
+  franchise: Nurarihyon no Mago
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b17957-TWHd1tqMOqKT.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '13'
+  power: A prodigious onmyoji of the Keikain family who commands shikigami such as the wolf
+    Rōzoku and the flowing water Hagun. She is powerful enough to fight major yokai.
+  appearance: Cute
+  civilian_identity: Middle school student
+  quality_of_life: Okay
+
+- name: Yoo Yeonha
+  franchise: The Novel's Extra
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b324780-zHmHPeAisGyZ.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: A calculating heiress of the Yoo family and a Cube cadet who fights with spirit and
+    mind-based abilities. Her real strength lies in her business sense, political acumen and
+    her family's resources.
+  appearance: Beautiful
+  civilian_identity: Cadet at Cube, chaebol heiress
+  quality_of_life: Good

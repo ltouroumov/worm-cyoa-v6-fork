@@ -1,0 +1,1255 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Cerberus
+  franchise: Cardcaptor Sakura
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2897-Ckmv1Y2i9hZZ.jpg
+  alias: Kero-chan
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: The guardian beast of the Clow Cards, with a small form and a large lion form. He
+    controls fire and has great power as a guardian.
+  appearance: Cute (small form), Inhuman (lion form)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Eriol Hiiragizawa
+  franchise: Cardcaptor Sakura
+  cost: 55
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3456-zuOlvxijKqkB.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Over 100 years (looks 10)
+  power: The reincarnation of Clow Reed, one of the strongest magicians ever. He can warp
+    reality and time with his magic.
+  appearance: Handsome
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Sakura Kinomoto
+  franchise: Cardcaptor Sakura
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2671-DflaemZz0xJo.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '10'
+  power: The mistress of the Clow Cards and later the Sakura Cards, with magic covering teleportation,
+    time and creation. Her power grows strong enough to rival Clow Reed. She is cheerful and
+    kind.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Syaoran Li
+  franchise: Cardcaptor Sakura
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/d/d4/Syaoran_Li.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '10'
+  power: A descendant of Clow Reed trained in martial arts and magic. He uses a sword and
+    elemental talismans.
+  appearance: Handsome
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Tomoyo Daidouji
+  franchise: Cardcaptor Sakura
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3120-oZ4uB6NX5ReK.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '10'
+  power: Sakura's best friend, with no magic but talent in singing, fashion and filming. She
+    makes Sakura's costumes.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Yue
+  franchise: Cardcaptor Sakura
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3613-T0NHyrgxfyYb.jpg
+  alias: Yukito Tsukishiro
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: The moon guardian of the Clow Cards, with flight and strong magic. He hides as the
+    human Yukito Tsukishiro.
+  appearance: Handsome
+  civilian_identity: High school student (as Yukito)
+  quality_of_life: Good
+
+- name: Dola
+  franchise: Castle in The Sky
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8525-gYwQaCzrGZGp.png
+  alias: Captain Dola
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Elderly
+  power: Dola is the tough, loud leader of a family of sky pirates and the captain of the
+    airship Tiger Moth. She is a shrewd tactician, a skilled pilot and far stronger than an
+    old woman should be. Her sons obey her every word.
+  appearance: Average (wild braided hair)
+  civilian_identity: Sky pirate captain
+  quality_of_life: Good (free and adventurous, with a devoted crew)
+
+- name: Muska
+  franchise: Castle in The Sky
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8526-n5aqtiPrcbYA.png
+  alias: Colonel Muska, Romuska Palo Ul Laputa
+  alignment: Neutral Evil
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Muska is a government agent and, secretly, a descendant of the Laputan royal line.
+    He can read the ancient Laputan script and commands soldiers and agents. He is a good
+    shot and ruthlessly cunning, and with the Aetherium he could control Laputa's robots and
+    weapons.
+  appearance: Handsome (sharp suit and dark glasses)
+  civilian_identity: Government agent
+  quality_of_life: Good (influential and well funded)
+
+- name: Pazu
+  franchise: Castle in The Sky
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8524-GsNaG6GxiZrP.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Around 12
+  power: No supernatural powers. Pazu is a hardworking mining town apprentice mechanic, brave,
+    agile and good with machines. He dreams of proving that his father really saw Laputa.
+  appearance: Average (friendly boy in work clothes)
+  civilian_identity: Apprentice mechanic in a mining town
+  quality_of_life: It Has its Ups and Downs (orphan who works hard, but has kind neighbors)
+
+- name: Sheeta
+  franchise: Castle in The Sky
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8523-G9vNbbLN1aJI.png
+  alias: Lusheeta Toel Ul Laputa
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Around 12
+  power: Sheeta is the rightful heir to the royal line of Laputa and carries the Aetherium
+    levitation crystal, which can make her float and respond to ancient Laputan commands.
+    She knows old spells of her family, including the Spell of Destruction. Otherwise she
+    is a kind, brave girl with no combat skills.
+  appearance: Cute
+  civilian_identity: Farm girl
+  quality_of_life: Poor (hunted by government agents and pirates for her crystal)
+
+- name: Barathrum
+  franchise: Caves of Qud
+  cost: 6
+  image: https://wiki.cavesofqud.com/images/7/70/Barathrum_the_old.png
+  alias: Barathrum the Old
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Several centuries old
+  power: Barathrum is an ancient, immensely knowledgeable Urshiib, a mutated cave bear, and
+    the founder of the Barathrumites of Grit Gate. He is a master tinker who can understand
+    and rebuild the technology of the fallen civilization. He is wise and patient rather than
+    a fighter.
+  appearance: Inhuman (an old, quill-covered bear)
+  civilian_identity: Leader of the Barathrumites
+  quality_of_life: Okay (respected leader with a safe enclave, but hunted by enemies of technology)
+
+- name: Paige Matthews
+  franchise: Charmed
+  cost: 16
+  image: https://upload.wikimedia.org/wikipedia/en/f/fd/Rose_McGowan_as_Paige.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Mid 20s
+  power: Paige is half witch and half Whitelighter. She can orb, teleporting herself and calling
+    objects to her hands, and she can heal in some situations. She replaces Prue in the Power
+    of Three.
+  appearance: Beautiful
+  civilian_identity: Social worker
+  quality_of_life: It Has its Ups and Downs
+
+- name: Phoebe Halliwell
+  franchise: Charmed
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/d/d0/Alyssa_Milano_as_Phoebe.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Mid 20s to 30s
+  power: Phoebe has premonitions of the past and future, later becoming empathic and briefly
+    able to levitate. She is a skilled martial artist. She is part of the Power of Three and
+    the best of the sisters at writing spells.
+  appearance: Beautiful
+  civilian_identity: Advice columnist
+  quality_of_life: It Has its Ups and Downs (career success, but a chaotic love life and constant
+    danger)
+
+- name: Piper Halliwell
+  franchise: Charmed
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/Holly_Marie_Combs_as_Piper.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late 20s to 30s
+  power: Piper can freeze time around her and later blow up molecules, making her one of the
+    strongest offensive witches of her time. Her powers grow as she gains control of her emotions.
+    She is also part of the Power of Three.
+  appearance: Beautiful
+  civilian_identity: Restaurant and nightclub owner
+  quality_of_life: It Has its Ups and Downs (loving family, but demons always interrupt)
+
+- name: Prue Halliwell
+  franchise: Charmed
+  cost: 18
+  image: https://static.wikia.nocookie.net/charmed/images/6/60/Season-2-prue-06.jpg/revision/latest?cb=20120108045841
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Around 30
+  power: Prue is the eldest of the Charmed Ones, with telekinesis she can direct through her
+    eyes and hands, later strong enough to throw demons through walls. She later gains astral
+    projection. With her sisters she shares the Power of Three, which can vanquish very powerful
+    demons.
+  appearance: Beautiful
+  civilian_identity: Photographer
+  quality_of_life: It Has its Ups and Downs (constant demon attacks and a hard private life)
+
+- name: Alice Arisuin
+  franchise: Chivalry Of A Failed Knight
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/126840-pmsaPfps6tK7.jpg
+  alias: Nagi Arisuin
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Teen
+  power: Alice is Shizuku's roommate and a Blazer who controls shadows, able to travel and
+    strike through them. Before coming to Hagun he worked as an assassin for a criminal organization.
+    He is observant and very good at reading people.
+  appearance: Handsome (feminine mannerisms)
+  civilian_identity: Student at Hagun Academy
+  quality_of_life: Okay
+
+- name: Ikki Kurogane
+  franchise: Chivalry Of A Failed Knight
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b88265-2MlVZH85EPpR.png
+  alias: Worst One, Another One
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: Ikki is an F-Rank Blazer with very little magical power, but he is a sword genius
+    who can steal and perfect any sword style he sees. His Device is the katana Intetsu. With
+    Ittou Shura he can pour all his power into one minute of overwhelming strength.
+  appearance: Handsome
+  civilian_identity: Student at Hagun Academy
+  quality_of_life: It Has its Ups and Downs (scorned by his family, but finally rising)
+
+- name: Shizuku Kurogane
+  franchise: Chivalry Of A Failed Knight
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b89340-EtOtef39IHr7.png
+  alias: Lorelei
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '15'
+  power: Shizuku is Ikki's younger sister, a B-Rank Blazer who controls water with her Device,
+    the short sword Yoishigure. She can heal, attack with pressurized water and make water
+    shields. She is deeply devoted to her brother.
+  appearance: Cute
+  civilian_identity: Student at Hagun Academy
+  quality_of_life: Good
+
+- name: Stella Vermillion
+  franchise: Chivalry Of A Failed Knight
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b88264-v9VFbSWtQq2C.png
+  alias: Crimson Princess
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: Stella is an A-Rank Blazer and the princess of Vermillion, with huge magical power.
+    She controls dragon fire with her greatsword Laevateinn, able to burn through buildings
+    and melt steel. She is a rare genius who trains as hard as Ikki.
+  appearance: Beautiful (red hair)
+  civilian_identity: Student at Hagun Academy, princess
+  quality_of_life: Good (royal, rich and in love)
+
+- name: Touka Toudou
+  franchise: Chivalry Of A Failed Knight
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b143398-ktoGOYxyGim6.jpg
+  alias: Raikiri
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: Touka is the student council president of Hagun Academy and one of its strongest
+    Blazers. She controls lightning with her Device Narukami, and her Raikiri is one of the
+    fastest draw strikes in Japan. She can also sense an opponent's movement through their
+    bioelectricity.
+  appearance: Beautiful
+  civilian_identity: Student council president at Hagun Academy
+  quality_of_life: Good
+
+- name: Felli Loss
+  franchise: Chrome Shelled Regios
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/18951.jpg
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Teen
+  power: Felli is a gifted Psychokinetic who can scan huge areas, communicate over distance
+    and guide her team. Her power is mainly support, but it is extremely strong. She does
+    not like fighting and acts cold, but cares about Layfon.
+  appearance: Cute
+  civilian_identity: Student at Zuellni Academy
+  quality_of_life: Okay
+
+- name: Layfon Alseif
+  franchise: Chrome Shelled Regios
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/18140.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Layfon was one of the twelve Heaven's Blade wielders of Grendan, the strongest Military
+    Artists in the world. He is a master of Kei, fighting with swords and steel threads that
+    can cut giant Contaminoids apart. He tries to hide his strength and live a normal life.
+  appearance: Handsome
+  civilian_identity: Student at Zuellni Academy
+  quality_of_life: It Has its Ups and Downs (exiled from his home, running from his past)
+
+- name: Nina Antalk
+  franchise: Chrome Shelled Regios
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/19012.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: Nina is the captain of the 17th Platoon, fighting with two iron whips and Kei. She
+    is a determined leader who trains harder than anyone. She has a strong bond with the Electronic
+    Spirit of Zuellni.
+  appearance: Beautiful
+  civilian_identity: Student at Zuellni Academy
+  quality_of_life: Okay
+
+- name: Ayla
+  franchise: Chrono Trigger
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b1338-gAbM9bSiwexP.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '20'
+  power: Ayla is the chief of Ioka village in prehistory, a very strong and fast bare-handed
+    fighter. She does not use magic but can fight dinosaurs and Reptites with her fists. She
+    is honest and loves fighting and eating.
+  appearance: Beautiful
+  civilian_identity: Chief of Ioka
+  quality_of_life: Okay
+
+- name: Crono
+  franchise: Chrono Trigger
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b80817-2ilfBWJnIrgR.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: Crono is a silent, brave swordsman who uses Lightning magic. He is skilled with katanas
+    and learns powerful techs like Cyclone and Luminaire. He helped defeat Lavos together
+    with his friends.
+  appearance: Handsome (spiky red hair)
+  civilian_identity: Young man from Truce
+  quality_of_life: Good
+
+- name: Frog
+  franchise: Chrono Trigger
+  cost: 22
+  image: https://upload.wikimedia.org/wikipedia/en/d/db/Frog_Chrono.png
+  alias: Glenn
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Frog is a knight of Guardia cursed by Magus into the body of a humanoid frog. He
+    wields the legendary Masamune and uses Water magic. He is honorable and loyal to the memory
+    of his friend Cyrus.
+  appearance: Inhuman (a frog knight)
+  civilian_identity: Knight of Guardia
+  quality_of_life: It Has its Ups and Downs
+
+- name: Lucca
+  franchise: Chrono Trigger
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b247725-NzPYI7tKVAyM.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: Lucca is a genius inventor who built the teleporter that started the time travel.
+    She fights with guns and hammers and uses Fire magic. She can repair almost any machine.
+  appearance: Cute (glasses and helmet)
+  civilian_identity: Inventor
+  quality_of_life: Good
+
+- name: Marle
+  franchise: Chrono Trigger
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b247726-XtEjA5lVI9Mc.jpg
+  alias: Princess Nadia
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: Marle is a princess of Guardia who fights with a crossbow and uses Water and Ice
+    magic. She can heal and revive allies and is cheerful and brave.
+  appearance: Cute
+  civilian_identity: Princess of Guardia
+  quality_of_life: Good
+
+- name: Robo
+  franchise: Chrono Trigger
+  cost: 22
+  image: https://static.wikia.nocookie.net/chrono/images/a/a6/Robo2.png/revision/latest?cb=20191021190619
+  alias: Prometheus, R-66Y
+  alignment: Neutral Good
+  gender: Male
+  sex: None
+  age: Over 400 years
+  power: Robo is a robot from the future, rebuilt by Lucca. He is strong and durable, fires
+    lasers and can heal allies. He is kind and curious.
+  appearance: Inhuman (a round robot)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: John Casey
+  franchise: Chuck
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/0/0c/JohnCasey_Chuck.png
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: Casey is an NSA agent and former Marine. He is an expert in combat, weapons and tactics.
+    He is loyal to his country and blunt.
+  appearance: Average (gruff and muscular)
+  civilian_identity: Buy More employee, NSA agent
+  quality_of_life: Okay
+
+- name: Morgan Grimes
+  franchise: Chuck
+  cost: 1
+  image: https://upload.wikimedia.org/wikipedia/en/a/a9/Morgan_Grimes.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 20s
+  power: Morgan is Chuck's best friend. He has no special powers, but he knows a lot about
+    video games and pop culture. He later becomes a spy in training.
+  appearance: Average (bearded)
+  civilian_identity: Buy More employee
+  quality_of_life: Okay
+
+- name: Sarah Walker
+  franchise: Chuck
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/5/5f/SarahWalker_Chuck.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: Sarah is a CIA agent and expert in combat, weapons, and infiltration. She protects
+    Chuck as his handler. She is skilled with knives.
+  appearance: Beautiful
+  civilian_identity: CIA agent
+  quality_of_life: Okay
+
+- name: Clare
+  franchise: Claymore
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2188-yjGSCtaC06Yh.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Appears around 18
+  power: Clare is a Claymore, a half-Yoma warrior who fights with a giant sword. She is ranked
+    47th, but her skill grows greatly through training. She has the Quick Sword technique
+    and can sense Yoma energy. She wants revenge on Priscilla.
+  appearance: Beautiful (silver eyes)
+  civilian_identity: Claymore
+  quality_of_life: Poor (constant fighting and danger)
+
+- name: Deneve
+  franchise: Claymore
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2731-WrDFQ5ptu62q.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Appears in her 20s
+  power: Deneve is a Claymore with strong regeneration and dual wielding. She is calm and
+    tough.
+  appearance: Beautiful
+  civilian_identity: Claymore
+  quality_of_life: Poor
+
+- name: Galatea
+  franchise: Claymore
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2771-6dxfEck03vTC.png
+  alias: God-Eye Galatea
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Appears in her 20s
+  power: Galatea is a Claymore who can sense Yoma from very far and control the Yoma energy
+    of others. She is clever and elegant.
+  appearance: Beautiful
+  civilian_identity: Claymore
+  quality_of_life: Okay
+
+- name: Helen
+  franchise: Claymore
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2732-5VWqCclHaR11.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Appears in her 20s
+  power: Helen is a Claymore who can stretch her arms to attack from far. She is loud, cheerful
+    and strong.
+  appearance: Beautiful
+  civilian_identity: Claymore
+  quality_of_life: Poor
+
+- name: Isley
+  franchise: Claymore
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3339-tNSwpBUeUVhX.png
+  alias: Isley of the North
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Centuries old
+  power: Isley is one of the Abyssal Ones, a former male warrior who Awakened. He can transform
+    into an armored centaur and fire arrows. He is a powerful leader.
+  appearance: Handsome (can become a monster)
+  civilian_identity: Lord of the North
+  quality_of_life: Okay
+
+- name: Jean
+  franchise: Claymore
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b3197-rfjKi2zvnpZT.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Appears in her 20s
+  power: Jean is a Claymore who can spin her arm like a drill in her Drill Sword attack. She
+    owes Clare her life.
+  appearance: Beautiful
+  civilian_identity: Claymore
+  quality_of_life: Poor
+
+- name: Miria
+  franchise: Claymore
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2702-VPTwNJWL3ZXF.png
+  alias: Phantom Miria
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Appears in her 20s
+  power: Miria is a Claymore and a skilled leader and tactician. She is incredibly fast and
+    can create afterimages with her Phantom technique. She leads the survivors against the
+    Organization.
+  appearance: Beautiful
+  civilian_identity: Claymore
+  quality_of_life: Poor
+
+- name: Priscilla
+  franchise: Claymore
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b90186-yr2PT4gI2qa3.png
+  alignment: Chaotic Evil
+  gender: Female
+  sex: Female
+  age: Appears as a teen
+  power: Priscilla was a Claymore who became one of the strongest Awakened Beings. She can
+    regenerate from almost any wound and destroy armies. She is insane.
+  appearance: Beautiful (can become a monster)
+  civilian_identity: None
+  quality_of_life: Terrible
+
+- name: Raki
+  franchise: Claymore
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2208.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teen to young adult
+  power: Raki is a human boy who travels with Clare. He later trains as a swordsman. He is
+    brave and kind.
+  appearance: Handsome
+  civilian_identity: Cook, traveler
+  quality_of_life: Poor
+
+- name: Teresa
+  franchise: Claymore
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2398-6SjGbti0dhaE.jpg
+  alias: Teresa of the Faint Smile
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Appears in her 20s
+  power: Teresa was ranked Number 1 and the strongest Claymore of her time, able to sense
+    and read Yoma energy. She could defeat enemies without releasing her Yoma power. She is
+    calm and confident.
+  appearance: Beautiful
+  civilian_identity: Claymore
+  quality_of_life: It Has its Ups and Downs
+
+- name: Rei Ogami
+  franchise: 'Code: Breaker'
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b14451-p0TYGTyu0wfy.png
+  alias: Code:06
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Rei is Code:Breaker number 06, who uses blue flames that burn only what he wants.
+    He is a skilled fighter and very cold. He kills criminals without mercy.
+  appearance: Handsome
+  civilian_identity: High school student, secret agent
+  quality_of_life: Poor
+
+- name: Sakura Sakurakoji
+  franchise: 'Code: Breaker'
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/14452.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: Sakura is a Rare Breed who is immune to special powers. She is also a very strong
+    martial artist. She believes every life matters.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Toki Fujiwara
+  franchise: 'Code: Breaker'
+  cost: 22
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n15582-FTjOiydCwyUE.jpg
+  alias: Code:05
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: Toki is Code:Breaker number 05, who uses electricity. He is loud and cheerful.
+  appearance: Handsome
+  civilian_identity: High school student, secret agent
+  quality_of_life: Okay
+
+- name: Hoid
+  franchise: Cosmere
+  cost: 50
+  image: https://uploads.coppermind.net/Worldsinger_by_Ari_Ibarra.jpg
+  alias: Wit, Cephandrius, Topaz, the Drifter
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 10000 years
+  power: An ancient worldhopper who witnessed the Shattering of Adonalsium and carries fragments
+    of many forms of Investiture, including Allomancy, Lightweaving and Breath. He can cross
+    between worlds through the Cognitive Realm, is nearly impossible to kill, and is a master
+    manipulator, storyteller and swordsman. He rarely shows his full power, preferring to
+    nudge events from the sidelines.
+  appearance: Attractive (angular features, sharp eyes, ever-changing name)
+  civilian_identity: Wandering storyteller and royal Wit
+  quality_of_life: It Has its Ups and Downs (immortal and free, but hunted and bound by old
+    oaths)
+
+- name: Khriss
+  franchise: Cosmere
+  cost: 15
+  image: https://uploads.coppermind.net/Khriss.jpg
+  alias: The Dragonsteel scholar, Khrissalla
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Several centuries
+  power: The foremost scholar of Investiture in the Cosmere, a worldhopper from Taldain who
+    has studied the magic systems of many planets. Her knowledge of Shards, Realmatic theory
+    and the rules of magic is unmatched, and she can travel between worlds. She is not a front-line
+    fighter.
+  appearance: Beautiful (dark skin, white-blond hair)
+  civilian_identity: Scholar and leader of a worldhopping society
+  quality_of_life: Good
+
+- name: Galladon
+  franchise: 'Cosmere: Elantris'
+  cost: 15
+  image: https://uploads.coppermind.net/Galladon.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Several decades
+  power: A Duladen taken by the Shaod years ago, who survives in the fallen city through hard
+    experience and pragmatism. He knows much about Elantris and some AonDor, and becomes a
+    full Elantrian once the Dor is restored, gaining healing and strength.
+  appearance: Average (large, bald, dark-skinned)
+  civilian_identity: Former farmer, now Elantris resident
+  quality_of_life: Poor (gloomy undead life in a ruined city)
+
+- name: Hrathen
+  franchise: 'Cosmere: Elantris'
+  cost: 5
+  image: https://uploads.coppermind.net/Sel-5-Hrathen.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Early 40s
+  power: A Derethi gyorn of the Shu-Dereth faith sent to convert Arelon within three months
+    or see it destroyed. He has no magic, but is a masterful orator, strategist and political
+    manipulator, and wears and fights in armor.
+  appearance: Handsome (tall, imposing, dark hair)
+  civilian_identity: High priest of the Shu-Dereth church
+  quality_of_life: It Has its Ups and Downs (doubts his faith and his orders)
+
+- name: Raoden
+  franchise: 'Cosmere: Elantris'
+  cost: 30
+  image: https://uploads.coppermind.net/Raoden.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: 'The crown prince of Arelon, taken by the Shaod and cast into Elantris. He is a natural
+    leader and the most gifted student of AonDor, the magic of drawing Aons that draws power
+    from the Dor. Once he finds the flaw that broke it, he becomes a true Elantrian: luminous,
+    quickly healing, long-lived and able to draw Aons of immense power that can heal, transport
+    and destroy.'
+  appearance: Handsome (silver skin and white hair once restored)
+  civilian_identity: Prince of Arelon
+  quality_of_life: It Has its Ups and Downs (a rotting outcast until he restores Elantris)
+
+- name: Sarene
+  franchise: 'Cosmere: Elantris'
+  cost: 3
+  image: https://uploads.coppermind.net/Sarene_treefin.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '25'
+  power: A princess of Teod with no magic, but a brilliant politician, diplomat and strategist.
+    She is also a trained fencer and unusually tall and self-assured for a noblewoman.
+  appearance: Beautiful (tall, short blond hair)
+  civilian_identity: Princess of Teod and political widow of Prince Raoden
+  quality_of_life: Good
+
+- name: Elend Venture
+  franchise: 'Cosmere: Mistborn'
+  cost: 30
+  image: https://static.wikia.nocookie.net/mistborn/images/1/10/Elend.png/revision/latest?cb=20161005041207
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '20'
+  power: The idealistic heir of House Venture, a scholar of politics and philosophy who later
+    becomes a powerful Mistborn and emperor. As a Mistborn he can burn every Allomantic metal
+    with great strength, and he leads armies with growing skill.
+  appearance: Handsome (slightly disheveled, always carrying books)
+  civilian_identity: Noble heir, later king
+  quality_of_life: Good
+
+- name: Kelsier
+  franchise: 'Cosmere: Mistborn'
+  cost: 30
+  image: https://uploads.coppermind.net/MB-Deckbuilder_Card_-_Kelsier%2C_The_Survivor_by_Antti_Hakosaari.jpg
+  alias: The Survivor of Hathsin, the Lord Mistborn
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '38'
+  power: A Mistborn who Snapped in the Pits of Hathsin and became the legendary Survivor.
+    He is a skilled Allomancer and knife fighter, a charismatic leader and the best thief-crew
+    planner of the Final Empire, willing to do anything to bring down the Lord Ruler.
+  appearance: Handsome (scarred arms, easy smile)
+  civilian_identity: Master thief and leader of the skaa rebellion
+  quality_of_life: It Has its Ups and Downs (driven by grief and vengeance)
+
+- name: Marasi Colms
+  franchise: 'Cosmere: Mistborn'
+  cost: 8
+  image: https://uploads.coppermind.net/Marasi_Colms_by_Maria_Dimova.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: An Allomantic Pulser who can slow time inside a bubble, a trained constable and a
+    fine shot with a rifle. She is a sharp legal and criminological mind.
+  appearance: Beautiful
+  civilian_identity: Constable in Elendel
+  quality_of_life: Good
+
+- name: Sazed
+  franchise: 'Cosmere: Mistborn'
+  cost: 25
+  image: https://uploads.coppermind.net/Sazed_by_Diego_L%C3%B3pez.jpeg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 40s
+  power: 'A Terris Keeper and Feruchemist who stores attributes in metalminds to tap later:
+    strength, speed, weight, senses, health and, above all, memories. His copper minds hold
+    the knowledge of hundreds of lost religions, and in need he can grow huge and strong or
+    heal grievous wounds.'
+  appearance: Average (tall, lanky, shaved head, stretched earlobes)
+  civilian_identity: Terris steward and scholar
+  quality_of_life: It Has its Ups and Downs (gentle, but burdened by loss and doubt)
+
+- name: TenSoon
+  franchise: 'Cosmere: Mistborn'
+  cost: 15
+  image: https://static.wikia.nocookie.net/mistborn/images/b/b9/Vin_and_TenSoon_by_626elemental.jpg/revision/latest?cb=20100314211106
+  alignment: Lawful Good
+  gender: Male
+  sex: None
+  age: Several centuries
+  power: A kandra who can digest a body and wear its bones as his own, perfectly copying its
+    looks. His Blessing of Potency gives him great strength, and he can take the shape of
+    animals like wolfhounds.
+  appearance: Inhuman (translucent, boneless body wearing borrowed skeletons)
+  civilian_identity: Kandra servant bound by Contract
+  quality_of_life: Poor (bound by harsh Contracts and kandra law)
+
+- name: The Lord Ruler
+  franchise: 'Cosmere: Mistborn'
+  cost: 50
+  image: https://uploads.coppermind.net/Lord_Ruler_by_Mike_Lim.jpg
+  alias: Rashek, the Sliver of Infinity
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: The immortal god-emperor of the Final Empire, a Mistborn and Feruchemist at once
+    who once briefly held the power of Preservation. He combines Allomancy and Feruchemy to
+    keep himself ageless, and his strength, speed, healing and Allomantic power make him effectively
+    unkillable by normal means. He rules through fear and the Steel Ministry.
+  appearance: Handsome (ageless, regal)
+  civilian_identity: God-emperor of the Final Empire
+  quality_of_life: It Has its Ups and Downs (absolute power, but a thousand years of burden
+    and isolation)
+
+- name: Vin
+  franchise: 'Cosmere: Mistborn'
+  cost: 35
+  image: https://uploads.coppermind.net/The_Ascendant_Warrior.jpg
+  alias: Valette Renoux, Lady Heir, the Hero of Ages
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A Mistborn able to burn every Allomantic metal, and one of the most naturally gifted
+    Allomancers ever seen. She is a deadly knife fighter and infiltrator who can Steelpush
+    and Ironpull across rooftops, sense other Allomancers through copper clouds, and even
+    draw on the mists themselves for bursts of enormous power.
+  appearance: Cute (small, thin, dark hair)
+  civilian_identity: Street thief, later noblewoman Valette Renoux
+  quality_of_life: It Has its Ups and Downs (grew up abused on the streets, found a family
+    in Kelsier's crew)
+
+- name: Waxillium Ladrian
+  franchise: 'Cosmere: Mistborn'
+  cost: 25
+  image: https://uploads.coppermind.net/Wax_by_Maria_Dimova.jpg
+  alias: Wax
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 40s
+  power: 'A Twinborn: an Allomantic Coinshot who can Steelpush metal and a Feruchemical Skimmer
+    who can store and tap weight. He combines both to fly, hit like a truck or become nearly
+    weightless, and is a superb gunman and former Roughs lawman.'
+  appearance: Handsome (rugged, mustached)
+  civilian_identity: Lord of House Ladrian, former lawman
+  quality_of_life: It Has its Ups and Downs (haunted by past losses)
+
+- name: Wayne
+  franchise: 'Cosmere: Mistborn'
+  cost: 15
+  image: https://uploads.coppermind.net/Wayne_by_Maria_Dimova.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Late 30s
+  power: 'A Twinborn: an Allomantic Slider who creates bubbles of sped-up time and a Feruchemical
+    Bloodmaker who stores health to heal almost any wound. He is a master of accents and disguise
+    and fights with dueling canes.'
+  appearance: Average (scruffy, hat always on)
+  civilian_identity: Deputy and Wax's partner
+  quality_of_life: Okay (cheerful, though guilt-ridden over his past)
+
+- name: Adolin Kholin
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 15
+  image: https://uploads.coppermind.net/Adolin.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '23'
+  power: The heir of House Kholin and one of the finest duelists on Roshar. He wields a Shardblade
+    whose spren remembers him, wears Shardplate and fights with great skill but no Surgebinding.
+  appearance: Handsome (blond-black hair, fashionable)
+  civilian_identity: Highprince's son
+  quality_of_life: Good
+
+- name: Dalinar Kholin
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 45
+  image: https://static.wikia.nocookie.net/stormlightarchive/images/8/8e/Dalinar_by_shayndl_art.jpg/revision/latest?cb=20261104172829
+  alias: The Blackthorn
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Early 50s
+  power: The Blackthorn, once the most feared warlord of Alethkar, later the first Bondsmith
+    in millennia bonded to the Stormfather. He is an elite Shardbearer and general, and as
+    a Bondsmith can restore Surges, open perpendicularities and connect people and places.
+  appearance: Handsome (large, scarred, imposing)
+  civilian_identity: Highprince of Alethkar and leader of the Radiants
+  quality_of_life: It Has its Ups and Downs (haunted by his past crimes)
+
+- name: Jasnah Kholin
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 40
+  image: https://uploads.coppermind.net/Jasnah_Shuravf.jpg
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: '34'
+  power: A brilliant scholar, atheist and Elsecaller bonded to the inkspren Ivory. She is
+    a master Soulcaster who can turn people to smoke or stone, can step into Shadesmar and
+    is a ruthless political mind.
+  appearance: Beautiful
+  civilian_identity: Princess and scholar
+  quality_of_life: Good
+
+- name: Kaladin
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 40
+  image: https://uploads.coppermind.net/The_Next_Ideal.png
+  alias: Kaladin Stormblessed
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A Windrunner of the Knights Radiant bonded to the honorspren Syl, and a master of
+    the spear. Infused with Stormlight he heals from almost any wound, flies by changing his
+    gravity, and wields Syl as a Shardblade or Shardspear. He grows more powerful with every
+    Ideal he swears.
+  appearance: Handsome (dark hair, slave brands on his forehead)
+  civilian_identity: Former soldier and bridgeman, later Radiant officer
+  quality_of_life: Poor (struggles with depression and loss)
+
+- name: Lift
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 25
+  image: https://uploads.coppermind.net/Edgedancer_by_Paul_Canavan.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '13'
+  power: An Edgedancer bonded to the cultivationspren Wyndle, who turns food into Stormlight.
+    She can make herself frictionless, slide around at speed and heal others, and is uncannily
+    good at sneaking and stealing food.
+  appearance: Cute (short, dark-skinned)
+  civilian_identity: Street urchin, Azish imperial protege
+  quality_of_life: It Has its Ups and Downs
+
+- name: Moash
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 25
+  image: https://uploads.coppermind.net/Moash_Shuravf.jpg
+  alias: Vyre
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Mid 20s
+  power: A former bridgeman who becomes Odium's assassin Vyre. He wields a Shardblade and
+    Shardplate and later fuses with Voidlight-fed powers that let him fly and heal, cutting
+    away his own pain as he pleases.
+  appearance: Average (tall, hard-faced)
+  civilian_identity: Former bridgeman, later Fused servant
+  quality_of_life: Bad (hollowed out by his choices)
+
+- name: Navani Kholin
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 20
+  image: https://static.wikia.nocookie.net/stormlightarchive/images/8/85/Navani_EK.jpg/revision/latest?cb=20150830042150
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Early 50s
+  power: The foremost artifabrian of her age, who invents fabrials and studies Light. Later
+    she bonds the Sibling and becomes a Bondsmith able to influence Urithiru's defenses and
+    the nature of Light itself.
+  appearance: Beautiful
+  civilian_identity: Queen mother and scholar
+  quality_of_life: Good
+
+- name: Shallan Davar
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 35
+  image: https://uploads.coppermind.net/Whelan_Stormlight_Shallan.jpg
+  alias: Veil, Radiant
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: A Lightweaver bonded to the Cryptic Pattern. She weaves illusions of light and sound,
+    Soulcasts objects into other substances, and draws memories with perfect accuracy. Her
+    Shardblade is Pattern himself.
+  appearance: Beautiful (red hair, freckles)
+  civilian_identity: Scholar and Jasnah's ward
+  quality_of_life: It Has its Ups and Downs (buried trauma and split personas)
+
+- name: Szeth
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 40
+  image: https://uploads.coppermind.net/Szeth.jpg
+  alias: Szeth-son-son-Vallano, the Assassin in White
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Early 30s
+  power: The Assassin in White, a Shin Truthless who bears an Honorblade granting Windrunner
+    Surges, later becoming a Skybreaker with the talking sword Nightblood. He is one of the
+    deadliest killers on Roshar, a master of Lashings and combat.
+  appearance: Handsome (bald, pale, large eyes)
+  civilian_identity: Truthless slave and assassin
+  quality_of_life: Terrible (guilt-wracked, commanded to kill)
+
+- name: Venli
+  franchise: 'Cosmere: The Stormlight Archive'
+  cost: 20
+  image: https://uploads.coppermind.net/Call_to_Adventure_-_Willshaper.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: A listener who first brought back the forms of power, later a Willshaper bonded to
+    the lightspren Timbre. She can shift between forms, speaks every language through Voidlight,
+    and becomes a covert Radiant inside the Fused ranks.
+  appearance: Attractive (marbled red and black skin)
+  civilian_identity: Envoy among the singers
+  quality_of_life: Poor (guilt over the doom of her people)
+
+- name: Denth
+  franchise: 'Cosmere: Warbreaker'
+  cost: 20
+  image: https://uploads.coppermind.net/Denth_by_Shuravf.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Centuries old
+  power: A Returned who gave up his Divine Breath to live on as an ordinary man. He is a master
+    swordsman, a skilled Awakener and a mercenary who plays friendly while secretly working
+    for the highest bidder.
+  appearance: Handsome (broad, easy smile)
+  civilian_identity: Mercenary
+  quality_of_life: Poor (hides grief and bitterness behind jokes)
+
+- name: Lightsong
+  franchise: 'Cosmere: Warbreaker'
+  cost: 15
+  image: https://uploads.coppermind.net/Lightsong.jpg
+  alias: Lightsong the Bold, Stennimar
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Returned five years ago
+  power: A Returned god of the Court of Gods, with a Divine Breath that keeps him alive and
+    a high Heightening that gives perfect pitch, color perception and instantly recognizes
+    Breath. He is a witty, self-doubting deity with a knack for investigation, and his Breath
+    can heal.
+  appearance: Handsome (tall, muscular, golden skin)
+  civilian_identity: God of Bravery
+  quality_of_life: Good (comfortable life as a worshipped god)
+
+- name: Siri
+  franchise: 'Cosmere: Warbreaker'
+  cost: 2
+  image: https://uploads.coppermind.net/Siri_by_Egilde_Art.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: The youngest princess of Idris, with no combat power. She is energetic, brave and
+    quick-witted, and as a royal Idrian her hair changes color with her mood.
+  appearance: Beautiful (hair that changes color)
+  civilian_identity: Princess of Idris, queen of Hallandren
+  quality_of_life: It Has its Ups and Downs
+
+- name: Susebron
+  franchise: 'Cosmere: Warbreaker'
+  cost: 30
+  image: https://uploads.coppermind.net/God_King.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Around 50 (looks young)
+  power: The God King of Hallandren, who holds tens of thousands of Breaths and the highest
+    Heightening possible. His tongue was cut out by the priests so he could never use Commands,
+    but his Breath makes him immensely vital and, once he learns to speak, an Awakener of
+    enormous potential.
+  appearance: Handsome (towering, perfect features)
+  civilian_identity: God King of Hallandren
+  quality_of_life: Poor (a silent prisoner of his own priests)
+
+- name: Vasher
+  franchise: 'Cosmere: Warbreaker'
+  cost: 35
+  image: https://uploads.coppermind.net/Zahel-the-Swordmaster.jpg
+  alias: Warbreaker the Peaceful, Kalad, Talaxin, Zahel
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 300 years
+  power: A Returned who holds thousands of Breaths and is one of the greatest Awakeners alive,
+    writer of many of the Commands others use. He animates ropes, cloth and other objects
+    to fight for him and carries Nightblood, a sentient, murderous black sword. He is a veteran
+    swordsman of the Manywar.
+  appearance: Average (scruffy, bearded, deliberately unkempt)
+  civilian_identity: Wandering mercenary
+  quality_of_life: Poor (centuries of guilt)
+
+- name: Vivenna
+  franchise: 'Cosmere: Warbreaker'
+  cost: 8
+  image: https://uploads.coppermind.net/Vivenna_by_ToastSamurai.jpg
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '22'
+  power: The eldest Idrian princess, trained for diplomacy and life at the Hallandren court.
+    Later she learns Awakening from Vasher and becomes a competent Awakener and fighter.
+  appearance: Beautiful
+  civilian_identity: Princess of Idris
+  quality_of_life: It Has its Ups and Downs
+
+- name: Aku Aku
+  franchise: Crash Bandicoot
+  cost: 25
+  image: https://static.wikia.nocookie.net/crashban/images/5/5b/Crash1_Aku_Aku.png/revision/latest?cb=20250318004519
+  alignment: Lawful Good
+  gender: Male
+  sex: None
+  age: Ancient
+  power: An ancient witch doctor spirit bound to a wooden mask. He shields Crash from harm,
+    grants brief invincibility, and guides him with ancient knowledge.
+  appearance: Inhuman (a floating wooden tiki mask with feathers)
+  civilian_identity: Guardian spirit of the Wumpa Islands
+  quality_of_life: Good
+
+- name: Doctor Neo Cortex
+  franchise: Crash Bandicoot
+  cost: 10
+  image: https://upload.wikimedia.org/wikipedia/en/8/87/IAT_Neo_Cortex.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Middle-aged
+  power: A mad scientist who created the Evolvo-Ray and the Cortex Vortex to build an army
+    of mutated animals. He fights with a ray gun, builds giant mechs and airships and has
+    an ego as big as his head.
+  appearance: Ugly (a huge head, an N on his forehead)
+  civilian_identity: Evil scientist
+  quality_of_life: It Has its Ups and Downs
+
+- name: BEN Drowned
+  franchise: Creepypasta Mythos
+  cost: 20
+  image: https://static.wikia.nocookie.net/creepypasta/images/0/00/You_shouldn%27t_have_done_that_by_sarawtf.jpg/revision/latest?cb=20130928192047
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Dead child
+  power: The ghost of a drowned boy who haunts a game cartridge, able to possess computers
+    and electronics and digitally torment people. He can manipulate digital worlds and take
+    the form of a Link doll.
+  appearance: Inhuman (a ghostly green-clad child with black eyes)
+  civilian_identity: None
+  quality_of_life: Terrible
+
+- name: Rogue Amendiares
+  franchise: Cyberpunk 2077
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b290013-vpOI5TjibXM0.jpg
+  alignment: True Neutral
+  gender: Female
+  sex: Female
+  age: Early 60s
+  power: The Queen of the Fixers and Night City's most famous fixer, with vast connections
+    and underworld influence. In her prime she was a deadly solo, and she still handles a
+    gun well.
+  appearance: Beautiful (older, elegant)
+  civilian_identity: Fixer and bar owner
+  quality_of_life: Okay
+
+- name: V
+  franchise: Cyberpunk 2077
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png
+  alignment: Chaotic Neutral
+  gender: Male or Female
+  sex: Male or Female
+  age: Late 20s
+  power: A mercenary with a wide range of cyberware, from Mantis Blades and Sandevistans to
+    quickhacks, who can fight in nearly any style. Carries the Relic, an Arasaka chip with
+    Johnny Silverhand's engram, which makes them resistant to some hacks but slowly kills
+    them.
+  appearance: Attractive
+  civilian_identity: Mercenary
+  quality_of_life: Bad (dying from the Relic)

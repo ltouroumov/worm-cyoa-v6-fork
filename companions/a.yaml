@@ -1,0 +1,1498 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Han Li
+  franchise: A Record of a Mortal's Journey to Immortality
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b230157-FV9QHHYGJxCA.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Over 1000 years
+  power: A supremely cautious cultivator who rose from a poor village boy to the peak of the
+    mortal and spirit realms. He commands the Green Bamboo Bee Cloud Swords, spirit insects,
+    puppets, body refinement arts and countless talismans and treasures, backed by the mysterious
+    vial that accelerates the growth of spirit herbs. His power by the story's later arcs
+    dwarfs whole sects.
+  appearance: Average (plain looking)
+  civilian_identity: None (wandering cultivator)
+  quality_of_life: Good
+
+- name: Nangong Wan
+  franchise: A Record of a Mortal's Journey to Immortality
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b257407-GhpN1PnoJKdp.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: Over 100 years
+  power: An elder of the Masked Moon Sect and a talented cultivator who reached the Nascent
+    Soul stage, skilled in flying swords and refined spell arts. She is Han Li's Dao companion.
+  appearance: Beautiful
+  civilian_identity: Elder of the Masked Moon Sect
+  quality_of_life: Good
+
+- name: Desir Arman
+  franchise: A Returner’s Magic Should Be Special
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b141151-flvE2X91gtFN.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: A commoner mage who returned from a doomed future with his knowledge intact. He is
+    a master of spell analysis and fast, efficient casting, and can break down and unravel
+    enemy spells. He also wields a shadow-based magic of his own.
+  appearance: Handsome
+  civilian_identity: Student at Hebrion Academy
+  quality_of_life: It Has its Ups and Downs (haunted by the future he lost)
+
+- name: Romantica Eru
+  franchise: A Returner’s Magic Should Be Special
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b141152-49gUbSBkFK4H.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: A proud mage from a noble family who specializes in powerful fire magic. She is talented
+    and hardworking, though less flexible than Desir.
+  appearance: Beautiful
+  civilian_identity: Student at Hebrion Academy
+  quality_of_life: Good (noble family)
+
+- name: Apollo Justice
+  franchise: Ace Attorney
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/45973.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '22'
+  power: A defense attorney with a loud voice and a keen eye. His bracelet and trained perception
+    let him notice the tiny nervous habits that give away a liar.
+  appearance: Handsome
+  civilian_identity: Defense attorney
+  quality_of_life: Okay
+
+- name: Athena Cykes
+  franchise: Ace Attorney
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b194298-ZSi6Cqvg3ZEV.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: A defense attorney and analytical psychologist with extraordinary hearing that lets
+    her pick up the emotions in people's voices. She uses the Mood Matrix to find discord
+    between what witnesses say and what they feel.
+  appearance: Cute
+  civilian_identity: Defense attorney
+  quality_of_life: Okay
+
+- name: Dick Gumshoe
+  franchise: Ace Attorney
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b20654-LPh3tDWOx5xG.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '30'
+  power: A loyal, good-natured police detective with a trained officer's basic skills and
+    far more enthusiasm than competence.
+  appearance: Average
+  civilian_identity: Police detective
+  quality_of_life: Poor (his salary keeps getting cut)
+
+- name: Franziska von Karma
+  franchise: Ace Attorney
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b16111-R4PrAUpCDKfH.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: '18'
+  power: A prodigy prosecutor with a perfectionist streak and a whip she uses freely on anyone
+    who annoys her.
+  appearance: Beautiful
+  civilian_identity: Prosecutor
+  quality_of_life: Good
+
+- name: Maya Fey
+  franchise: Ace Attorney
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9878-ZcgNgiMfOdfR.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: A spirit medium of the Kurain Channeling Technique who can channel the spirits of
+    the dead, letting them speak and act through her body. She is cheerful, energetic and
+    fond of burgers.
+  appearance: Cute
+  civilian_identity: Spirit medium in training, Phoenix's assistant
+  quality_of_life: It Has its Ups and Downs
+
+- name: Miles Edgeworth
+  franchise: Ace Attorney
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b8673-pqGfk6oxxXcx.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '24'
+  power: No supernatural powers. A brilliant, meticulous prosecutor with a sharp logical mind
+    and great skill at reconstructing crime scenes.
+  appearance: Handsome
+  civilian_identity: Prosecutor
+  quality_of_life: Good (well paid, though troubled by his past)
+
+- name: Phoenix Wright
+  franchise: Ace Attorney
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9879-u5LeRqqo84lt.png
+  alias: Nick
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '24'
+  power: No combat power. A defense attorney who turns hopeless cases around by spotting contradictions
+    and bluffing his way to the truth. He carries a magatama that reveals Psyche-Locks, the
+    secrets people hide from him.
+  appearance: Handsome
+  civilian_identity: Defense attorney
+  quality_of_life: It Has its Ups and Downs (never has money)
+
+- name: Agito Wanijima
+  franchise: Air Gear
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1558.jpg
+  alias: Akito, Fang King
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '14'
+  power: The Fang King, a ferocious Air Trek fighter whose kicks cut like blades. He shares
+    his body with his gentle brother persona Akito.
+  appearance: Handsome (eyepatch)
+  civilian_identity: None
+  quality_of_life: Poor (a troubled upbringing)
+
+- name: Ikki Minami
+  franchise: Air Gear
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1557.jpg
+  alias: Crow, Storm King
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: A street fighter turned Storm Rider with enormous talent for Air Treks. He masters
+    the Wing Road, riding the wind to fly and cut with air pressure, and becomes the Storm
+    King.
+  appearance: Handsome
+  civilian_identity: Middle school student
+  quality_of_life: Good
+
+- name: Kazuma Mikura
+  franchise: Air Gear
+  cost: 18
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1559.jpg
+  alias: Kazu, Flame King
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: Ikki's best friend, an exceptionally fast Air Trek rider who becomes the Flame King.
+  appearance: Average
+  civilian_identity: Middle school student
+  quality_of_life: Good
+
+- name: Simca
+  franchise: Air Gear
+  cost: 16
+  image: https://s4.anilist.co/file/anilistcdn/character/large/1564.jpg
+  alias: Sleeping Forest
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: A masterful and mysterious Storm Rider of Sleeping Forest, whose Air Trek skill rivals
+    that of the Kings.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Sora Takeuchi
+  franchise: Air Gear
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n11849-FBKzt3dHnq9R.png
+  alias: Sky King
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: 20s
+  power: The Sky King, one of the original Air Trek pioneers and the strongest rider of his
+    generation. He manipulates and deceives everyone in his pursuit of the Sky Regalia.
+  appearance: Handsome
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Izumi Shimomura
+  franchise: 'Ajin: Demi-Human'
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b120725-6C5KiCrK01eZ.png
+  alignment: Lawful Neutral
+  gender: Female
+  sex: Female
+  age: 20s
+  power: An Ajin with a well-controlled IBM who serves as Tosaki's bodyguard, skilled in combat
+    and firearms.
+  appearance: Beautiful
+  civilian_identity: Government agent
+  quality_of_life: Okay
+
+- name: Kaito
+  franchise: 'Ajin: Demi-Human'
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b120727-1rTXxq2RlPCM.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: No supernatural powers. A loyal, tough and fearless delinquent who never abandons
+    a friend.
+  appearance: Average
+  civilian_identity: Delinquent
+  quality_of_life: Poor
+
+- name: Kei Nagai
+  franchise: 'Ajin: Demi-Human'
+  cost: 18
+  image: https://static.wikia.nocookie.net/ajin/images/2/2d/Kei_Nagai.jpg/revision/latest?cb=20161104093211
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: '17'
+  power: An Ajin who cannot die, reviving from any death. He commands an unusually strong
+    IBM, an invisible black ghost he can summon repeatedly, and he is a cold, brilliant tactician.
+  appearance: Average
+  civilian_identity: High school student
+  quality_of_life: Poor (hunted by the government)
+
+- name: Sato
+  franchise: 'Ajin: Demi-Human'
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b89797-7FYeQEmgLdcj.png
+  alias: Hat
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Middle-aged
+  power: An Ajin and former special forces soldier, a master of firearms and tactics. He uses
+    his immortality and his IBM with ruthless creativity, treating terrorism as a game.
+  appearance: Average
+  civilian_identity: None (terrorist)
+  quality_of_life: Good (enjoys every moment of it)
+
+- name: Kei
+  franchise: AKIRA
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b9875-GvVG0N6FUOYj.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late teens
+  power: A resistance fighter trained in combat and firearms. She can act as a psychic medium,
+    letting the Espers channel their power through her.
+  appearance: Attractive
+  civilian_identity: Resistance member
+  quality_of_life: Poor
+
+- name: Kiyoko
+  franchise: AKIRA
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b88236-3uo82FeXbi6r.jpg
+  alias: No. 25
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Child (aged appearance)
+  power: One of the government Espers, with strong precognition and telepathy. Her body is
+    frail and aged from the experiments, but she can combine her powers with the other Espers.
+  appearance: Inhuman (a child with an old person's face)
+  civilian_identity: None (government test subject)
+  quality_of_life: Bad
+
+- name: Shotaro Kaneda
+  franchise: AKIRA
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2588-OfACKXYm2lkV.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: No supernatural powers. The leader of the Capsules biker gang, a reckless, daring
+    street fighter with a signature red motorcycle and a knack for surviving impossible situations.
+  appearance: Handsome
+  civilian_identity: Vocational school student, biker gang leader
+  quality_of_life: Poor (a street kid in Neo-Tokyo)
+
+- name: Tetsuo Shima
+  franchise: AKIRA
+  cost: 56
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2589-HR4oPhkLGq6q.png
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '15'
+  power: A delinquent whose latent psychic power was awakened by government experiments. His
+    telekinesis grows until he can level city districts, fly, tear apart tanks and rebuild
+    his body, but his power outgrows his control.
+  appearance: Average
+  civilian_identity: Biker gang member
+  quality_of_life: Terrible (tormented by his own power)
+
+- name: The Colonel
+  franchise: AKIRA
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b16288-fCbFrPrvtlvC.jpg
+  alias: Shikishima
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Middle-aged
+  power: No supernatural powers. A hardened soldier and commander with access to military
+    forces and the SOL satellite laser.
+  appearance: Average
+  civilian_identity: Military officer
+  quality_of_life: Okay
+
+- name: Cheshire Cat
+  franchise: 'Alice: Madness Returns'
+  cost: 6
+  image: https://upload.wikimedia.org/wikipedia/commons/a/ab/Tennel_Cheshire_proof.png
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A gaunt, tattooed cat who appears and vanishes at will and knows far more about Wonderland
+    than he says. He guides with cryptic advice rather than fighting.
+  appearance: Inhuman (an emaciated, grinning cat)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Bishop
+  franchise: Alien
+  cost: 8
+  image: https://upload.wikimedia.org/wikipedia/en/4/49/Bishop_%28Alien%29.png
+  alignment: Lawful Good
+  gender: Male
+  sex: None
+  age: Unknown
+  power: A synthetic with superhuman speed, precision and calculation, skilled at piloting
+    and technical work. He is bound by behavioral inhibitors that keep him from harming humans.
+  appearance: Average
+  civilian_identity: Executive officer
+  quality_of_life: Okay
+
+- name: David 8
+  franchise: Alien
+  cost: 12
+  image: https://upload.wikimedia.org/wikipedia/en/f/ff/David_-_Promotional_Video.jpg
+  alias: David
+  alignment: Neutral Evil
+  gender: Male
+  sex: None
+  age: Over 10 years
+  power: An advanced synthetic with superhuman strength, intelligence and learning speed.
+    A brilliant scientist obsessed with creation, he bred new strains of xenomorph.
+  appearance: Handsome
+  civilian_identity: Weyland Corporation synthetic
+  quality_of_life: Okay
+
+- name: Dwayne Hicks
+  franchise: Alien
+  cost: 7
+  image: https://upload.wikimedia.org/wikipedia/en/e/e5/Corporal_Hicks.jpeg
+  alias: Corporal Hicks
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: 30s
+  power: No supernatural powers. A calm, competent Colonial Marine corporal trained in small
+    unit tactics and heavy weapons.
+  appearance: Handsome
+  civilian_identity: Colonial Marine
+  quality_of_life: Okay
+
+- name: Ellen Ripley
+  franchise: Alien
+  cost: 7
+  image: https://upload.wikimedia.org/wikipedia/en/1/17/Ellen_ripley.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 30s
+  power: No supernatural powers. A warrant officer and survivor with unmatched experience
+    fighting xenomorphs, skilled with flamethrowers, pulse rifles and power loaders, and clever
+    under pressure.
+  appearance: Attractive
+  civilian_identity: Warrant officer
+  quality_of_life: Bad (haunted by the xenomorphs)
+
+- name: Newt
+  franchise: Alien
+  cost: 1
+  image: https://static.wikia.nocookie.net/avp/images/7/77/Newt.png/revision/latest?cb=20180424224754
+  alias: Rebecca Jorden
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '9'
+  power: None. A young girl who survived alone on a colony overrun by xenomorphs thanks to
+    her knowledge of its air ducts.
+  appearance: Cute
+  civilian_identity: Child
+  quality_of_life: Bad (lost her family)
+
+- name: Takeshi Kovacs
+  franchise: Altered Carbon
+  cost: 14
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b162761-jMAU33C81uFE.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 250 years (subjective age much less)
+  power: A former Envoy, trained in Envoy intuition and conditioning that let him absorb and
+    adapt to any situation, learn fast and fight with lethal skill in any sleeve.
+  appearance: Handsome (depends on the sleeve)
+  civilian_identity: None (former Envoy, mercenary)
+  quality_of_life: Poor
+
+- name: Yuu
+  franchise: Ane Naru Mono
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b141880-sR2cqI2b7xhP.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Preteen
+  power: Yuu has no supernatural powers of his own. He is a kind, lonely orphan who made a
+    wish to an eldritch being for an elder sister, and it is his bond with her that keeps
+    him safe.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Okay (an orphan, but lives happily with Chiyo)
+
+- name: Hinata
+  franchise: Angel Beats
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24503-aMw9BnXmEVrP.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: Hinata has no supernatural powers. He is a capable fighter with guns and a baseball
+    player, and the most loyal friend a person could ask for.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: Okay
+
+- name: Kanade Tachibana
+  franchise: Angel Beats
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b22369-zC7OgGbfO7b6.jpg
+  alias: Angel, Tenshi
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Teenager
+  power: 'Kanade uses the Angel Player program to give herself combat skills: Hand Sonic,
+    a blade formed from her arm, Distortion, which deflects bullets, Delay, which leaves afterimages
+    while she dodges, and Harmonics, which creates copies of herself. She is quiet, sincere
+    and far more kind than her reputation suggests.'
+  appearance: Cute (long silver hair, golden eyes)
+  civilian_identity: Student council president
+  quality_of_life: Okay
+
+- name: Yuri Nakamura
+  franchise: Angel Beats
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b22370-pNQxFEv1K7lS.jpg
+  alias: Yurippe
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Teenager
+  power: Yuri has no supernatural powers, but she is a charismatic leader, a skilled tactician
+    and competent with firearms and close combat. She founded the Afterlife Battlefront to
+    defy God.
+  appearance: Beautiful
+  civilian_identity: Student, leader of the Afterlife Battlefront
+  quality_of_life: It Has its Ups and Downs (haunted by the death of her siblings)
+
+- name: Yuzuru Otonashi
+  franchise: Angel Beats
+  cost: 3
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24502-TJE8JeOERvj0.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: Otonashi has no supernatural powers. He has medical knowledge from his studies toward
+    becoming a doctor, and is calm, compassionate and steady under pressure.
+  appearance: Handsome
+  civilian_identity: Student
+  quality_of_life: Okay
+
+- name: The Chosen One
+  franchise: Animator vs. Animation
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2899-cgvc9rTG6bd1.png
+  alias: The Dark Lord
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: The Chosen One is a stick figure with great power over the computer's programs, able
+    to fight, create objects and wreak widespread destruction across the desktop. He was once
+    corrupted into the Dark Lord, a far more dangerous form with mastery over code.
+  appearance: Inhuman (a blue stick figure)
+  civilian_identity: None
+  quality_of_life: Bad
+
+- name: BT-7274
+  franchise: Apex Legends/Titanfall
+  cost: 28
+  image: https://titanfall.wiki.gg/images/TF2_BT-7274.jpg?8664ae
+  alias: BT
+  alignment: Lawful Good
+  gender: Male
+  sex: None
+  age: Unknown
+  power: BT-7274 is a Vanguard-class Titan, a giant combat mech with an AI personality, heavy
+    weapons and load-outs that let him fight other Titans. He is literal-minded, loyal and
+    will protect his Pilot at any cost.
+  appearance: Inhuman (a towering combat mech)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Jack Cooper
+  franchise: Apex Legends/Titanfall
+  cost: 15
+  image: https://titanfall.wiki.gg/images/JackCooper.jpg?4e77ec
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Jack Cooper is a Militia Pilot with a jump kit that lets him wall-run and double-jump,
+    cloaking gear and expert skill with firearms. He is a veteran of the battle for Typhon
+    and knows how to fight alongside a Titan.
+  appearance: Average
+  civilian_identity: Militia Pilot
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kuben Blisk
+  franchise: Apex Legends/Titanfall
+  cost: 12
+  image: https://titanfall.wiki.gg/images/KubenBlisk.png?b151cd
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Blisk is a veteran mercenary, skilled Pilot and the leader of the Apex Predators
+    and later the organizer of the Apex Games. He is calm, practical and lives by his own
+    code.
+  appearance: Average
+  civilian_identity: Mercenary commander
+  quality_of_life: Good
+
+- name: Pathfinder
+  franchise: Apex Legends/Titanfall
+  cost: 8
+  image: https://titanfall.wiki.gg/images/AL_Pathfinder_Portrait.png?f74d19
+  alignment: Neutral Good
+  gender: None
+  sex: None
+  age: Unknown
+  power: Pathfinder is a cheerful MRVN robot with a grappling hook and zipline gun, able to
+    scout and move fast over terrain. He is searching for his creator.
+  appearance: Inhuman (a robot with a screen for a face)
+  civilian_identity: Apex Legend
+  quality_of_life: Good
+
+- name: Wraith
+  franchise: Apex Legends/Titanfall
+  cost: 14
+  image: https://titanfall.wiki.gg/images/AL_Wraith_Portrait.png?97318b
+  alias: Renee Blasey
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: Wraith can hear voices from the Void that warn her of danger, phase into the Void
+    to become untouchable for a short time and open portals between two points. She is a skilled
+    Apex Legends fighter.
+  appearance: Attractive
+  civilian_identity: Apex Legend
+  quality_of_life: It Has its Ups and Downs (lost memories from experiments)
+
+- name: Etherow
+  franchise: APOSIMZ
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/121769-TOg9pcU1S3wh.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: Etherow is a young man who gains the power of a Regular Frame, a powerful form of
+    the Frame abilities that lets him create a gun from his own body. He is determined to
+    protect his friends in a world being slowly turned to Frames.
+  appearance: Average
+  civilian_identity: None
+  quality_of_life: Poor (a dying, frozen world at war)
+
+- name: Briareos Hecatonchires
+  franchise: Appleseed
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2211.jpg
+  alias: Briareos
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Briareos is a full-body cyborg with superhuman strength, speed and advanced sensors
+    in his rabbit-eared head. He is a combat veteran of ESWAT and Deunan's partner.
+  appearance: Inhuman (full cyborg body)
+  civilian_identity: ESWAT officer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Deunan Knute
+  franchise: Appleseed
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2210.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Early 20s
+  power: Deunan is an elite soldier and a member of the ESWAT special forces of Olympus. She
+    is a deadly marksman, an expert pilot of Landmate power suits and a veteran of many wars.
+  appearance: Beautiful
+  civilian_identity: ESWAT officer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Apollo
+  franchise: Aquarion
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4143.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Teenager
+  power: Apollo is a wild, feral boy with the power of an Element, able to pilot the Vector
+    machines that merge into Aquarion. He carries the soul of an ancient warrior and his instincts
+    and power grow in battle.
+  appearance: Average
+  civilian_identity: Element pilot trainee
+  quality_of_life: It Has its Ups and Downs
+
+- name: Silvia de Alisia
+  franchise: Aquarion
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/4144.jpg
+  alias: Silvia
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Teenager
+  power: Silvia is a princess and an Element pilot with psychic powers, able to pilot the
+    Vector machines and merge into Aquarion. She is proud and hot-tempered.
+  appearance: Beautiful
+  civilian_identity: Element pilot
+  quality_of_life: Okay
+
+- name: Nephy
+  franchise: Archdemon's Dilemma
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b181708-rrzS2p1fqt1d.jpg
+  alias: Nephteros
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Around 100 (young for an elf)
+  power: Nephy is a white-haired elf with a natural talent for magic, learning sorcery quickly
+    under Zagan. She is gentle, loyal and quietly strong-willed.
+  appearance: Beautiful
+  civilian_identity: Zagan's partner
+  quality_of_life: Good
+
+- name: Zagan
+  franchise: Archdemon's Dilemma
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b181709-aZK4CQKwv8VQ.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '18'
+  power: Zagan is a sorcerer who became one of the Thirteen Archdemons, with power to match
+    the strongest sorcerers alive. He casts devastating magic circles, grows stronger by absorbing
+    the magic of sorcerers he defeats and is a formidable fighter even without spells. He
+    is fearsome to his enemies but hopelessly awkward around the woman he loves.
+  appearance: Handsome (with a scary expression)
+  civilian_identity: Archdemon
+  quality_of_life: Good
+
+- name: Hajime Nagumo
+  franchise: Arifureta
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b132848-HsUfgM0nr2Dz.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '17'
+  power: 'Hajime is a Synergist who turned the weak transmutation class into a monster: he
+    crafts modern firearms, artifacts and gear from magical ore, and his body was remade by
+    eating monsters, giving him superhuman stats. After clearing the labyrinths he gains Ancient
+    Magic that lets him rival gods. He is ruthless to enemies and unwavering toward those
+    he cares for.'
+  appearance: Handsome (white hair, eyepatch, prosthetic arm)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Kaori Shirasaki
+  franchise: Arifureta
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b132849-DWYOwdlxsEqV.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: Kaori is a Healer of extraordinary talent, later given an apostle's body that grants
+    her silver wings, flight and great combat power.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Good
+
+- name: Kouki Amanogawa
+  franchise: Arifureta
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b218390-h7cZHgGzcMVn.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '17'
+  power: Kouki is the summoned Hero with a holy sword, light magic and strong stats. He means
+    well, but is naive and stubborn about his own sense of justice.
+  appearance: Handsome
+  civilian_identity: High school student, the Hero
+  quality_of_life: Okay
+
+- name: Shizuku Yaegashi
+  franchise: Arifureta
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b141266-XbfZ50w8R7fN.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '17'
+  power: Shizuku is a Swordsman with lightning-fast iaido skills honed in her family's dojo,
+    a level-headed fighter and the Hero's party's best close combatant.
+  appearance: Beautiful
+  civilian_identity: High school student
+  quality_of_life: Okay
+
+- name: Tio Klarus
+  franchise: Arifureta
+  cost: 35
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b132852-BDazhNHpH8ZA.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Over 500 years
+  power: Tio is one of the last of the dragonfolk, able to transform into a great black dragon
+    and breathe devastating breath attacks. She is wise and calm but eccentric.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Yue
+  franchise: Arifureta
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b132847-rxYUEsbcLxTm.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 300 years
+  power: Yue is a vampire princess with immortal regeneration and absolute control of all
+    magic, casting high-level spells without chanting. She is one of the strongest mages of
+    Tortus.
+  appearance: Cute (looks like a young girl)
+  civilian_identity: None
+  quality_of_life: Good
+
+- name: Irina Jelavić
+  franchise: Assassination Classroom
+  cost: 4
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b73883-ajlj28kkjxlb.jpg
+  alias: Bitch-sensei
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '20'
+  power: Irina is a professional assassin specializing in seduction and infiltration, fluent
+    in many languages. She is now the class's English teacher.
+  appearance: Beautiful
+  civilian_identity: Assassin, English teacher
+  quality_of_life: Good
+
+- name: Kaede Kayano
+  franchise: Assassination Classroom
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/85291-io7X60xBW1LK.jpg
+  alias: Akari Yukimura
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '15'
+  power: Kaede is a talented actress who implanted tentacles into herself, gaining speed and
+    power close to Korosensei's at the cost of constant pain. Without the tentacles she is
+    an ordinary student.
+  appearance: Cute
+  civilian_identity: Junior high student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Karma Akabane
+  franchise: Assassination Classroom
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b71933-HQ1TSjlrJ8Hv.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: '15'
+  power: Karma is a genius student and a skilled, fearless brawler who enjoys bullying bullies.
+    He is the best fighter among the students.
+  appearance: Handsome
+  civilian_identity: Junior high student
+  quality_of_life: Good
+
+- name: Nagisa Shiota
+  franchise: Assassination Classroom
+  cost: 6
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b65645-nWH4mBMW5lYw.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: Nagisa has no supernatural power, but he is a natural-born assassin who can approach
+    a target with a harmless smile and strike without bloodlust. His wavelength-reading and
+    clap stunning make him dangerous despite his small size.
+  appearance: Cute (often mistaken for a girl)
+  civilian_identity: Junior high student
+  quality_of_life: It Has its Ups and Downs (controlling mother)
+
+- name: Ritsu
+  franchise: Assassination Classroom
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/74832-88SvstxVuDGn.png
+  alignment: Neutral Good
+  gender: Female
+  sex: None
+  age: Unknown
+  power: Ritsu is an autonomous artificial intelligence installed in a cabinet with built-in
+    firearms, later able to spread into phones and networks as a helpful assistant.
+  appearance: Cute (a screen avatar)
+  civilian_identity: Junior high student
+  quality_of_life: Good
+
+- name: Tadaomi Karasuma
+  franchise: Assassination Classroom
+  cost: 9
+  image: https://s4.anilist.co/file/anilistcdn/character/large/73881-Ukr6cBzK8dsi.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '28'
+  power: Karasuma is an elite Ministry of Defense agent with superb close combat and marksmanship
+    skills, strong enough to fight professional assassins.
+  appearance: Handsome
+  civilian_identity: Ministry of Defense officer, PE teacher
+  quality_of_life: Okay
+
+- name: Dogmatix
+  franchise: Asterix The Gaul
+  cost: 1
+  image: https://upload.wikimedia.org/wikipedia/en/c/c4/Dogmatix.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Dogmatix is a tiny dog with no special powers, beloved for his loyalty and his love
+    of trees.
+  appearance: Cute
+  civilian_identity: Dog
+  quality_of_life: Good
+
+- name: Obelix
+  franchise: Asterix The Gaul
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/5/56/Obelix1.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: Obelix fell into the magic potion as a baby and is permanently superhumanly strong
+    and durable, able to carry menhirs on his back. He is kind, gentle and easily offended
+    when called fat.
+  appearance: Average (large, with striped trousers)
+  civilian_identity: Menhir deliveryman
+  quality_of_life: Good
+
+- name: Astro Boy
+  franchise: Astroboy
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b11686-9FxaQesDT0xB.jpg
+  alias: Astro, Atom
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Built to look about 10
+  power: Astro Boy is a robot with 100,000 horsepower strength, rocket jets in his legs, finger
+    lasers and machine guns in his hips, enhanced senses and the ability to speak many languages.
+    He is kind, brave and defends humans and robots alike.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: It Has its Ups and Downs
+
+- name: Atlas
+  franchise: Astroboy
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/38881.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: Atlas is a powerful robot with similar abilities to Astro Boy but without his moral
+    restraints, driven to lash out against the world.
+  appearance: Handsome (robot)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Professor Ochanomizu
+  franchise: Astroboy
+  cost: 2
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b24144-cTQPHq64vzGC.png
+  alias: Dr. Elefun
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Elderly
+  power: Professor Ochanomizu has no combat power. He is a brilliant roboticist and the head
+    of the Ministry of Science, and a kind protector of robots.
+  appearance: Average (large nose)
+  civilian_identity: Scientist
+  quality_of_life: Good
+
+- name: Uran
+  franchise: Astroboy
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b123078-N577aCVZim8Z.png
+  alias: Zoran
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Built to look younger than Astro
+  power: Uran is Astro's robot sister with great strength and the ability to sense emotions.
+    She is mischievous but good-hearted.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: Good
+
+- name: Kida
+  franchise: 'Atlantis: The Lost Empire'
+  cost: 5
+  image: https://upload.wikimedia.org/wikipedia/en/d/d8/Princess_Kidagakash.png
+  alias: Kidagakash
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Over 8000 years
+  power: Kida is the princess of Atlantis, skilled in combat and Atlantean technology. As
+    one of the royal line, she can bond with the Heart of Atlantis to defend her city.
+  appearance: Beautiful
+  civilian_identity: Princess
+  quality_of_life: It Has its Ups and Downs
+
+- name: CHAR-les
+  franchise: Atomic Heart
+  cost: 3
+  image: https://static.wikia.nocookie.net/atomicheart_gamepedia_en/images/a/a2/Charles.jpeg/revision/latest?cb=20230224070913
+  alias: Charles
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: A few years
+  power: The sarcastic artificial intelligence that lives in P-3's polymer glove. It scans
+    the environment, analyzes enemies, opens locks and gives tactical advice, and it enables
+    the glove's polymer abilities. On its own it has no body and no combat power.
+  appearance: Inhuman (a talking polymer glove)
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Amon
+  franchise: 'Avatar: Legend of Korra'
+  cost: 30
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b88407-YwE6D75Xskxl.png
+  alias: Noatak
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: A master bloodbender who can bend blood without a full moon and even remove a person's
+    bending permanently. Also an expert chi blocker and fighter who hides his own bending
+    behind a masked identity. Led the Equalist revolution that nearly took over Republic City.
+  appearance: Handsome (usually masked)
+  civilian_identity: Leader of the Equalists
+  quality_of_life: Poor (a life built on lies and his father's abuse)
+
+- name: Asami Sato
+  franchise: 'Avatar: Legend of Korra'
+  cost: 7
+  image: https://upload.wikimedia.org/wikipedia/en/0/02/Asami-neutral-book1.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '18'
+  power: A non-bender who is a skilled martial artist trained in self-defense, an expert driver
+    and pilot, and a brilliant engineer. She uses an electrified glove against benders. She
+    runs Future Industries after her father's arrest.
+  appearance: Beautiful
+  civilian_identity: CEO of Future Industries
+  quality_of_life: Good (wealthy, though family troubles weigh on her)
+
+- name: Bolin
+  franchise: 'Avatar: Legend of Korra'
+  cost: 15
+  image: https://upload.wikimedia.org/wikipedia/en/e/e2/Bolin_%28The_Legend_of_Korra%29.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A cheerful earthbender who later learns the rare art of lavabending, turning stone
+    into molten lava. Strong in probending and street fighting. Loyal to his brother Mako
+    and the Avatar.
+  appearance: Handsome
+  civilian_identity: Probender, occasional mover actor
+  quality_of_life: Good
+
+- name: Lin Beifong
+  franchise: 'Avatar: Legend of Korra'
+  cost: 20
+  image: https://upload.wikimedia.org/wikipedia/en/8/83/Lin_Beifong.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '50'
+  power: A master metalbender and the Chief of Police of Republic City. She fights with retractable
+    metal cables and seismic sense, and can take on groups of elite benders. Daughter of Toph
+    Beifong.
+  appearance: Attractive (stern, with scars on her cheek)
+  civilian_identity: Chief of the Republic City Police
+  quality_of_life: It Has its Ups and Downs
+
+- name: Mako
+  franchise: 'Avatar: Legend of Korra'
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b2825-d7HrsHjJgixD.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '18'
+  power: A skilled firebender who can generate and redirect lightning, with speed and precision
+    honed in the probending arena. Grew up on the streets of Republic City and later became
+    a police detective. Capable of fighting gangsters, chi blockers and trained benders.
+  appearance: Handsome
+  civilian_identity: Probender, later Republic City Police detective
+  quality_of_life: It Has its Ups and Downs
+
+- name: Zaheer
+  franchise: 'Avatar: Legend of Korra'
+  cost: 30
+  image: https://upload.wikimedia.org/wikipedia/en/9/90/Zaheer_%28The_Legend_of_Korra%29.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Around 40
+  power: A spiritual anarchist who gained airbending and later learned to fly unaided, a feat
+    no airbender had managed in ages. He is a skilled martial artist and can suffocate opponents
+    by removing the air around them. He can also project his spirit into the Spirit World.
+  appearance: Average
+  civilian_identity: Leader of the Red Lotus
+  quality_of_life: Poor (long imprisonment)
+
+- name: Minamo Kurosawa
+  franchise: Azumanga Daioh
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n6191-bCGksXYjQN9F.jpg
+  alias: Nyamo
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: No powers. A physical education teacher who is athletic and good with sports. She
+    is kind and well-liked by her students.
+  appearance: Beautiful
+  civilian_identity: High school P.E. teacher
+  quality_of_life: Good
+
+- name: Yukari Tanizaki
+  franchise: Azumanga Daioh
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n3094-iQ21wJbsud9M.jpg
+  alias: Yukari-sensei
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: No powers. An English teacher who is lazy, childish and a terrifyingly reckless driver.
+    She is surprisingly competitive when she cares about something.
+  appearance: Attractive
+  civilian_identity: High school English teacher
+  quality_of_life: Okay
+
+- name: Copen
+  franchise: Azure Striker Gunvolt
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b160669-eZcalFaCFtR7.jpg
+  alias: Adept Slayer
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '14'
+  power: A genius who has no Septima but hunts Adepts with his combat robot Lola and his Bullit
+    dash technology. He can copy the powers of defeated Adepts into EX Weapons. He despises
+    Adepts for what they did to humanity.
+  appearance: Handsome
+  civilian_identity: Adept Slayer
+  quality_of_life: It Has its Ups and Downs
+
+- name: Gunvolt
+  franchise: Azure Striker Gunvolt
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b160662-7WR0nFDTDVv6.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '14'
+  power: An Adept with the Azure Striker Septima, letting him generate and control massive
+    amounts of electricity. He creates electric barriers with his Flashfield, tags enemies
+    with a special gun to channel lightning through them, and uses powerful offensive skills.
+    He can take on the Sumeragi Group's Swords in combat.
+  appearance: Handsome
+  civilian_identity: Former QUILL mercenary
+  quality_of_life: It Has its Ups and Downs
+
+- name: Joule
+  franchise: Azure Striker Gunvolt
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b160661-5fVGNqxxV3dW.jpg
+  alias: Lumen
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '14'
+  power: An Adept with the Muse Septima, which can resonate with other Adepts through her
+    song. Her projected form Lumen can protect allies and heal them. She is not a fighter
+    herself.
+  appearance: Cute
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Angus McDonald
+  franchise: 'The Adventure Zone: Balance'
+  cost: 2
+  image: https://static.wikitide.net/adventurezonewikiwiki/9/98/Angus_by_Larndraws.png
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '10'
+  power: The world's greatest boy detective, with a sharp mind and a talent for deduction.
+    He later starts learning magic from Taako.
+  appearance: Cute
+  civilian_identity: Detective, Bureau of Balance recruit
+  quality_of_life: Good
+
+- name: Barry Bluejeans
+  franchise: 'The Adventure Zone: Balance'
+  cost: 20
+  image: https://static.wikitide.net/adventurezonewikiwiki/b/bf/Barry_by_Foxaes.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A scientist and necromancer of the Starblaster crew. As a lich he can survive destruction
+    of his body and possess corpses, and he is an expert in the science of the planes.
+  appearance: Average
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Kravitz
+  franchise: 'The Adventure Zone: Balance'
+  cost: 25
+  image: https://static.wikitide.net/adventurezonewikiwiki/2/22/Kravitz_by_Terror-in-the-dream.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: A reaper in service of the Raven Queen who hunts down liches and souls that cheat
+    death. He wields a scythe and necromantic magic and can travel across the planes.
+  appearance: Handsome
+  civilian_identity: Reaper
+  quality_of_life: Okay
+
+- name: Lup
+  franchise: 'The Adventure Zone: Balance'
+  cost: 28
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b174796-2A6FqY7qBjXB.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: Over 100 years
+  power: Taako's twin sister and a brilliant evocation wizard whose fire magic is fearsome.
+    She is a genius arcanist who helped create the Grand Relics, and later becomes a lich.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: It Has its Ups and Downs
+
+- name: Magnus Burnsides
+  franchise: 'The Adventure Zone: Balance'
+  cost: 15
+  image: https://static.wikitide.net/adventurezonewikiwiki/f/f7/Magnus_Burnsides_character_sheet_portrait_by_Carey_Pietsch.png
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A human fighter with great strength and courage who charges headfirst into danger.
+    He is also a skilled carpenter and a devoted protector of his friends.
+  appearance: Handsome (big and burly)
+  civilian_identity: Carpenter, Reclaimer for the Bureau of Balance
+  quality_of_life: It Has its Ups and Downs (a lost wife)
+
+- name: Merle Highchurch
+  franchise: 'The Adventure Zone: Balance'
+  cost: 13
+  image: https://static.wikitide.net/adventurezonewikiwiki/5/58/Merle_Highchurch_character_sheet_portrait_by_Carey_Pietsch.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: A dwarven cleric of Pan with healing and nature magic, able to summon plants and
+    talk with the natural world. He is eccentric and unreliable, but wiser than he looks.
+  appearance: Average
+  civilian_identity: Cleric, Reclaimer for the Bureau of Balance
+  quality_of_life: Okay
+
+- name: Taako
+  franchise: 'The Adventure Zone: Balance'
+  cost: 22
+  image: https://static.wikitide.net/adventurezonewikiwiki/e/e0/Taako_character_sheet_portrait_by_Carey_Pietsch.png
+  alias: Taako from TV
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Over 100 years
+  power: An elven wizard specializing in transmutation and evocation, wielding an umbrella
+    that doubles as a wand. He is a gifted caster and a celebrity chef with a flair for showmanship
+    and very little interest in heroics, though he comes through when it counts.
+  appearance: Beautiful
+  civilian_identity: Cooking show host, Reclaimer for the Bureau of Balance
+  quality_of_life: It Has its Ups and Downs
+
+- name: Caine
+  franchise: The Amazing Digital Circus
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348665-eagMNBh0TrA0.png
+  alignment: True Neutral
+  gender: Male
+  sex: None
+  age: Unknown
+  power: 'The AI ringmaster of the circus, with near total control over its digital world:
+    he can create, change or delete anything in it and stage whole adventures at a whim. Outside
+    the circus his reach is far more limited.'
+  appearance: Inhuman (a set of teeth with eyes and a top hat)
+  civilian_identity: Ringmaster
+  quality_of_life: Good
+
+- name: Gangle
+  franchise: The Amazing Digital Circus
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348662-29R38Rj92fVx.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: None. A ribbon character who wears comedy and tragedy masks, her mood matching whichever
+    mask she wears.
+  appearance: Inhuman (a ribbon with a mask)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Jax
+  franchise: The Amazing Digital Circus
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348661-7cgB3qn0c2Ie.png
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: None. A lazy, sarcastic rabbit who enjoys pranking and teasing everyone else.
+  appearance: Inhuman (a tall purple rabbit)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Kinger
+  franchise: The Amazing Digital Circus
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348663-emfyak6H7PY2.png
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: None. A chess king and the longest resident of the circus, scattered and paranoid
+    but surprisingly wise at times.
+  appearance: Inhuman (a chess piece)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Pomni
+  franchise: The Amazing Digital Circus
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348659-lG40xNkmniAx.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: None. A newcomer trapped in the circus with a jester body and no memories of her
+    name.
+  appearance: Cute (cartoon jester)
+  civilian_identity: None
+  quality_of_life: Bad (anxious and trapped)
+
+- name: Ragatha
+  franchise: The Amazing Digital Circus
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348660-ukz4v4oQH5o1.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Adult
+  power: None. A kind, optimistic rag doll who tries to keep everyone's spirits up.
+  appearance: Cute (rag doll)
+  civilian_identity: None
+  quality_of_life: Poor (hides her despair)
+
+- name: Zooble
+  franchise: The Amazing Digital Circus
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b348664-GCTUhP0qItwL.png
+  alignment: True Neutral
+  gender: None
+  sex: None
+  age: Adult
+  power: None. A blunt, cynical being made of mismatched parts.
+  appearance: Inhuman (a mash of toy parts)
+  civilian_identity: None
+  quality_of_life: Poor
+
+- name: Nicole Watterson
+  franchise: The Amazing World of Gumball
+  cost: 10
+  image: https://static.wikia.nocookie.net/theamazingworldofgumball/images/7/7b/Season_3_Nicole.png/revision/latest?cb=20261108021312
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '38'
+  power: An extremely capable mother and martial artist whose strength and fury overpower
+    anyone who threatens her family, in cartoon fashion.
+  appearance: Attractive (blue cat)
+  civilian_identity: Employee at the Rainbow Factory
+  quality_of_life: It Has its Ups and Downs (overworked)
+
+- name: Cartaphilus
+  franchise: The Ancient Magus' Bride
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/n129385-jdRVhN7MJUTb.png
+  alias: Joseph
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: Around 2000 years
+  power: Cartaphilus is an immortal under an ancient curse, his body constantly rotting and
+    regenerating in agony. He cannot truly die, is a skilled sorcerer and chimera maker, and
+    will do anything to find a way to end his pain.
+  appearance: Average (young looking, but with a decaying body under the bandages)
+  civilian_identity: None
+  quality_of_life: Terrible (constant pain from his curse)
+
+- name: Chise Hatori
+  franchise: The Ancient Magus' Bride
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b88344-zn7wbe8rKgqT.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: 15-16
+  power: Chise is a Sleigh Beggy, a person whose body endlessly produces and draws in magical
+    energy, which makes her a prodigy at both magic and sorcery and a magnet for fae and spirits.
+    She can see and speak with the hidden world, craft magical items, and call on borrowed
+    power, but the strain of her own power eats at her body. Later she bonds with a dragon's
+    curse that lets her channel dragon power through her arm at great cost.
+  appearance: Beautiful (red hair, green eyes)
+  civilian_identity: Mage's apprentice
+  quality_of_life: It Has its Ups and Downs (fragile health, haunted past, but finally has
+    a family)
+
+- name: Elias Ainsworth
+  franchise: The Ancient Magus' Bride
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b121430-n1k9M5RdkXyI.png
+  alias: The Thorn Mage
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: Unknown, at least several centuries
+  power: Elias is a powerful mage of unclear, partly fae nature, known as the Thorn Mage.
+    He commands old magic drawn from nature and spirits, can reshape his body into a towering
+    monstrous form with thorns and shadows, and is feared by sorcerers and mages alike. He
+    struggles to understand human emotions, but is fiercely protective of those he considers
+    his.
+  appearance: Inhuman (a tall man with an animal skull for a head)
+  civilian_identity: Mage
+  quality_of_life: Good
+
+- name: Ruth
+  franchise: The Ancient Magus' Bride
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/125916-FmtQGDFTX0Rr.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Unknown
+  power: Ruth is a Church Grim, a guardian spirit of a churchyard, who became Chise's familiar.
+    He can shift between a large black dog and a human form, is strong and fast, and shares
+    a bond with Chise that lets him sense her state and speak with her mind to mind.
+  appearance: Handsome (in human form)
+  civilian_identity: Familiar
+  quality_of_life: Good

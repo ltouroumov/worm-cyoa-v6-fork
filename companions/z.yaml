@@ -1,0 +1,89 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Hoshimi Miyabi
+  franchise: Zenless Zone Zero
+  cost: 40
+  image: https://upload.wikimedia.org/wikipedia/en/5/52/Hoshimi_Miyabi.png
+  alias: Miyabi
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: Young adult
+  power: The captain of Section 6 and one of New Eridu's few Void Hunters, the strongest class
+    of Hollow fighters. She is a master swordswoman whose frost-laced strikes can cut down
+    the most dangerous Ethereals. She is gentle and a little naive outside of battle.
+  appearance: Beautiful
+  civilian_identity: Void Hunter
+  quality_of_life: Good
+
+- name: Fiona
+  franchise: Zoids
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/12288.jpg
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Unknown
+  power: A Zoidian girl found in ancient ruins with no memories. She can communicate with
+    Zoids and Organoids and has some knowledge of ancient Zoidian technology. She is also
+    a capable pilot.
+  appearance: Beautiful
+  civilian_identity: None
+  quality_of_life: Okay
+
+- name: Irvine
+  franchise: Zoids
+  cost: 10
+  image: https://s4.anilist.co/file/anilistcdn/character/large/11742.jpg
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A mercenary pilot of the Command Wolf, skilled with long range and sniping attacks.
+    He is a capable fighter and survivor. He is cynical but helps Van.
+  appearance: Handsome
+  civilian_identity: Mercenary
+  quality_of_life: Okay
+
+- name: Raven
+  franchise: Zoids
+  cost: 15
+  image: https://s4.anilist.co/file/anilistcdn/character/large/14863.jpg
+  alignment: Chaotic Evil
+  gender: Male
+  sex: Male
+  age: '16'
+  power: A cold, gifted Zoid pilot bonded with the Organoid Shadow. He pilots the Geno Saurer
+    and later the Geno Breaker, whose charged particle cannon can wipe out squads of Zoids.
+    He is one of the best pilots of his era.
+  appearance: Handsome
+  civilian_identity: Zoid pilot
+  quality_of_life: Poor
+
+- name: Van Flyheight
+  franchise: Zoids
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/2681.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '15'
+  power: A talented young Zoid pilot who fights in the Shield Liger and later the Blade Liger.
+    He is bonded to the Organoid Zeke, who can fuse with his Zoid to make it stronger and
+    faster. Outside his Zoid he is a normal teen with some fighting skill.
+  appearance: Handsome
+  civilian_identity: Zoid pilot
+  quality_of_life: Okay

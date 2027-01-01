@@ -1,0 +1,375 @@
+# Crossover Companions added by the build (step "Crossover Companions", companions.build).
+#
+# Each entry becomes a Crossover Companion titled "<name> (<franchise>)", in the row of
+# the category of its franchise. The build rebuilds them every run, so edit them here,
+# not in the editor. A companion with the same title made in the editor wins: its
+# entry here is skipped.
+#
+#   name: the character, without the franchise
+#   franchise: the franchise, spelled like its Alternate Earth
+#   cost: CP, from 1 to 60, by power level
+#   image: where the picture comes from; the build stores it once in images/ (delete
+#          the stored obj-Comp--<Franchise>--<Name>.webp to download it again)
+#   alias, alignment, gender, sex, age, power, appearance, civilian_identity,
+#   quality_of_life: the text, in this order
+
+- name: Zhang Xuan
+  franchise: Library of Heaven's Path
+  cost: 50
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b265220-g2EtbwPDNP8T.jpg
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Early 20s
+  power: A teacher who owns the Library of Heaven's Path, a mystical library in his mind that
+    compiles a book on anything he sees, revealing all its flaws and how to perfect it. He
+    uses it to create flawless cultivation techniques, cure others and rise rapidly to the
+    top of the cultivation world.
+  appearance: Handsome
+  civilian_identity: Master Teacher
+  quality_of_life: Good
+
+- name: Jumba Jookiba
+  franchise: Lilo & Stitch
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/16989.jpg
+  alias: Dr. Jumba
+  alignment: Chaotic Neutral
+  gender: Male
+  sex: Male
+  age: Adult
+  power: A brilliant alien mad scientist who created Stitch and hundreds of other experiments.
+    He can build advanced weapons, spaceships and creatures, and he is large and strong.
+  appearance: Inhuman (a large four-eyed alien)
+  civilian_identity: Evil genius
+  quality_of_life: Good
+
+- name: Lilo Pelekai
+  franchise: Lilo & Stitch
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b305534-D93EK7VrEC5b.png
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '6'
+  power: None. She is a lonely but imaginative little girl who loves Elvis, hula and strange
+    creatures, and who taught Stitch about ohana.
+  appearance: Cute
+  civilian_identity: Elementary school student
+  quality_of_life: It Has its Ups and Downs (an orphan with few friends)
+
+- name: Pleakley
+  franchise: Lilo & Stitch
+  cost: 1
+  image: https://s4.anilist.co/file/anilistcdn/character/large/16990.jpg
+  alias: Agent Wendy Pleakley
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Adult
+  power: None. He is a nervous alien bureaucrat and self-proclaimed expert on Earth, armed
+    only with alien gadgets.
+  appearance: Inhuman (a thin, one-eyed green alien)
+  civilian_identity: Galactic Federation agent
+  quality_of_life: Good
+
+- name: Stitch
+  franchise: Lilo & Stitch
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b16988-heqzpSMsoSNs.png
+  alias: Experiment 626
+  alignment: Chaotic Good
+  gender: Male
+  sex: Male
+  age: Young
+  power: A genetic experiment built for destruction. He has superhuman strength, speed and
+    durability, a fireproof and bulletproof body, and can lift thousands of times his own
+    weight. He thinks faster than a supercomputer and can hide extra arms, antennae and back
+    spines.
+  appearance: Inhuman (a small blue alien)
+  civilian_identity: Lilo's dog
+  quality_of_life: Good (he found his ohana)
+
+- name: Atsuko Kagari
+  franchise: Little Witch Academia
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/81645-dvD1Ac67IkpJ.png
+  alias: Akko
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A girl from a non-magical family who enrolled at Luna Nova after seeing Shiny Chariot's
+    shows. She is clumsy with magic but stubborn and learns fast, and she can wield the Shiny
+    Rod, a legendary staff that unlocks powerful spells.
+  appearance: Cute
+  civilian_identity: Student at Luna Nova
+  quality_of_life: Good
+
+- name: Diana Cavendish
+  franchise: Little Witch Academia
+  cost: 12
+  image: https://s4.anilist.co/file/anilistcdn/character/large/81709-N5Yff4r6geiM.png
+  alignment: Lawful Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: The most gifted student at Luna Nova and heir to a noble witch family. She is talented
+    at nearly every kind of magic, especially healing, and studies hard to live up to her
+    name.
+  appearance: Beautiful
+  civilian_identity: Student at Luna Nova
+  quality_of_life: Good
+
+- name: Lotte Jansson
+  franchise: Little Witch Academia
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b81711-fd0bFfcJPeOz.png
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A kind, quiet witch with a talent for communicating with spirits and calming them.
+    She is a devoted fan of the Night Fall novels.
+  appearance: Cute
+  civilian_identity: Student at Luna Nova
+  quality_of_life: Good
+
+- name: Sucy Manbavaran
+  franchise: Little Witch Academia
+  cost: 5
+  image: https://s4.anilist.co/file/anilistcdn/character/large/81699-mAzqlNupKWOB.jpg
+  alignment: Chaotic Neutral
+  gender: Female
+  sex: Female
+  age: '16'
+  power: A mischievous witch who is an expert in potions and poisons, and who uses her friends
+    as test subjects. She is highly resistant to poison herself.
+  appearance: Attractive
+  civilian_identity: Student at Luna Nova
+  quality_of_life: Good
+
+- name: Ursula Callistis
+  franchise: Little Witch Academia
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b81717-hMZbou3IEKKJ.png
+  alias: Shiny Chariot, Chariot du Nord
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: Late 20s
+  power: Formerly the famous Shiny Chariot, whose magic shows inspired Akko. She is a very
+    powerful witch who once wielded the Shiny Rod, and now teaches at Luna Nova under a false
+    name.
+  appearance: Beautiful
+  civilian_identity: Teacher at Luna Nova
+  quality_of_life: It Has its Ups and Downs (guilty about her past)
+
+- name: Aragorn
+  franchise: Lord of the Rings
+  cost: 15
+  image: https://tolkiengateway.net/w/images/6/6e/Yulia_Alekseeva_-_Aragorn_in_Rivendell.jpg
+  alias: Strider, Elessar
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '87'
+  power: The heir of Isildur, a Dúnedain ranger with long life, a master swordsman and tracker.
+    He has healing hands and wields the sword Andúril.
+  appearance: Handsome
+  civilian_identity: Ranger, later King of Gondor
+  quality_of_life: It Has its Ups and Downs
+
+- name: Boromir
+  franchise: Lord of the Rings
+  cost: 8
+  image: https://tolkiengateway.net/w/images/c/c0/Catherine_Karina_Chmiel_-_Son_of_Gondor.jpg
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '41'
+  power: A captain of Gondor and a skilled warrior. He is brave and loyal to his people, but
+    the Ring tempts him.
+  appearance: Handsome
+  civilian_identity: Captain of Gondor
+  quality_of_life: Okay
+
+- name: Elrond
+  franchise: Lord of the Rings
+  cost: 30
+  image: https://tolkiengateway.net/w/images/d/dd/Tatyafinwe_-_Portrait_of_Elrond.jpg
+  alias: Lord of Rivendell
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: Over 6000 years
+  power: The Half-elven lord of Rivendell and bearer of Vilya, the Ring of Air. He is a great
+    healer and loremaster who keeps his valley safe.
+  appearance: Handsome
+  civilian_identity: Lord of Rivendell
+  quality_of_life: Good
+
+- name: Frodo Baggins
+  franchise: Lord of the Rings
+  cost: 2
+  image: https://tolkiengateway.net/w/images/d/dd/Matt_Stewart_-_Frodo_Baggins.webp
+  alias: Ring-bearer
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '50'
+  power: A hobbit who carried the One Ring to Mount Doom. He has no combat skills, but his
+    willpower resisted the Ring longer than almost anyone could.
+  appearance: Attractive
+  civilian_identity: Hobbit of the Shire
+  quality_of_life: Poor (wounded by the quest)
+
+- name: Gandalf
+  franchise: Lord of the Rings
+  cost: 50
+  image: https://upload.wikimedia.org/wikipedia/en/b/bd/Gandalf_from_The_Trolls_are_Turned_to_Stone_-_J.R.R_Tolkien.jpg
+  alias: Mithrandir, Gandalf the Grey, Gandalf the White, Olórin
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Thousands of years
+  power: A Maia spirit in the body of an old man, one of the Istari sent to oppose Sauron.
+    He is a powerful wizard who fought a Balrog and returned from death as Gandalf the White,
+    bearer of the Ring of Fire, Narya.
+  appearance: Average (an old man with a long beard)
+  civilian_identity: Wandering wizard
+  quality_of_life: Okay
+
+- name: Gimli
+  franchise: Lord of the Rings
+  cost: 10
+  image: https://tolkiengateway.net/w/images/6/6f/Matt_Stewart_-_Forty-Two.jpg
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '139'
+  power: A sturdy Dwarf warrior who fights with axes. He is tough, strong and fearless.
+  appearance: Average
+  civilian_identity: Dwarf warrior
+  quality_of_life: Good
+
+- name: Legolas
+  franchise: Lord of the Rings
+  cost: 12
+  image: https://tolkiengateway.net/w/images/7/7e/L%C4%ABga_K%C4%BCavi%C5%86a_-_Legolas_%28cropped%29.jpg
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: Over 2000 years
+  power: An immortal Elf prince of Mirkwood and a master archer. He has keen senses, great
+    agility and tireless endurance.
+  appearance: Handsome
+  civilian_identity: Prince of Mirkwood
+  quality_of_life: Good
+
+- name: Samwise Gamgee
+  franchise: Lord of the Rings
+  cost: 2
+  image: https://tolkiengateway.net/w/images/c/c6/Nia_Kovalevski_-_Sam.jpg
+  alias: Sam
+  alignment: Lawful Good
+  gender: Male
+  sex: Male
+  age: '38'
+  power: Frodo's loyal gardener and companion. He is brave and hardy for a hobbit, and even
+    carried the Ring for a time without being corrupted.
+  appearance: Average
+  civilian_identity: Gardener
+  quality_of_life: Good
+
+- name: Saruman
+  franchise: Lord of the Rings
+  cost: 45
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b351738-tXrSgwwkFIwF.jpg
+  alias: Saruman the White, Curunír
+  alignment: Lawful Evil
+  gender: Male
+  sex: Male
+  age: Thousands of years
+  power: The head of the Istari and once the greatest of the wizards. He is a powerful wizard
+    whose voice can sway and command others, and he raised an army of Uruk-hai at Isengard.
+  appearance: Average
+  civilian_identity: Lord of Isengard
+  quality_of_life: Good
+
+- name: Tom Bombadil
+  franchise: Lord of the Rings
+  cost: 55
+  image: https://upload.wikimedia.org/wikipedia/commons/1/1e/Tom_Bombadil_frees_the_Hobbits_from_Old_Man_Willow.jpg
+  alignment: True Neutral
+  gender: Male
+  sex: Male
+  age: As old as the world
+  power: A mysterious being of unknown nature whom the One Ring has no power over. Within
+    his land he is master, and he commands with his songs.
+  appearance: Average
+  civilian_identity: Master of the Old Forest
+  quality_of_life: Good
+
+- name: Éowyn
+  franchise: Lord of the Rings
+  cost: 8
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b353256-NMoTsPfrSLgG.jpg
+  alias: Lady of Rohan, White Lady of Rohan
+  alignment: Neutral Good
+  gender: Female
+  sex: Female
+  age: '24'
+  power: A shieldmaiden of Rohan and a capable swordswoman. She slew the Witch-king of Angmar
+    at the Battle of the Pelennor Fields.
+  appearance: Beautiful
+  civilian_identity: Noblewoman of Rohan
+  quality_of_life: It Has its Ups and Downs
+
+- name: Ferris Eris
+  franchise: The Legend of The Legendary Heroes
+  cost: 25
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b33118-N30l4Epk3bx9.jpg
+  alignment: Chaotic Good
+  gender: Female
+  sex: Female
+  age: '19'
+  power: A superhuman swordswoman of the Eris house, whose members train in a sword style
+    beyond normal human limits. She moves faster than the eye can follow and can cut down
+    trained soldiers and mages with ease, and she is obsessed with dango.
+  appearance: Beautiful
+  civilian_identity: Noble swordswoman of the Eris house
+  quality_of_life: Okay
+
+- name: Ryner Lute
+  franchise: The Legend of The Legendary Heroes
+  cost: 40
+  image: https://s4.anilist.co/file/anilistcdn/character/large/b33117-u2otU89hlP2z.png
+  alias: Alpha Stigma Bearer
+  alignment: Neutral Good
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A lazy but brilliant mage who bears the Alpha Stigma, letting him analyze and copy
+    any magic he sees and cast it at once. He masters magic from many nations, but when his
+    Stigma goes berserk he becomes an unstoppable monster that slaughters everything around
+    him.
+  appearance: Handsome (messy hair, sleepy eyes)
+  civilian_identity: Traveling agent of the Roland Empire
+  quality_of_life: Poor (feared and hunted as a monster)
+
+- name: Sion Astal
+  franchise: The Legend of The Legendary Heroes
+  cost: 20
+  image: https://s4.anilist.co/file/anilistcdn/character/large/33119.jpg
+  alias: The Hero King
+  alignment: Lawful Neutral
+  gender: Male
+  sex: Male
+  age: '19'
+  power: A commoner who rose to become king of the Roland Empire, a genius strategist and
+    skilled fighter and mage. He is willing to use any means to build a kind world, and carries
+    a dark power of his own.
+  appearance: Handsome
+  civilian_identity: King of the Roland Empire
+  quality_of_life: It Has its Ups and Downs (ruling a kingdom at war takes a toll on him)
